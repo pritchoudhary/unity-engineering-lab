@@ -24,7 +24,7 @@ UNITY_SCRIPTING=/Applications/Unity/Hub/Editor/6000.5.2f1/Unity.app/Contents/Res
 
 The executable runs 64 model checks and writes 24 cases to stdout. Compare this output with `tests/fixtures/pathfinding-csharp.json`. `npm test` checks browser route lengths against the checked-in output. This proves compiled model agreement, not Editor execution or native rendering.
 
-In Unity, **Validate Pathfinding Models** runs the same pure checks. **Validate Pathfinding Play Mode** requires the saved lab to be running and checks ten controlled-input cases, resetting to lesson one afterward. It does not certify physical input, visual layout or player exports. Batch entry `EngineeringLab.Pathfinding.Editor.PathfindingEditor.GenerateAndValidate` checks import and the saved component; it does not overwrite an existing scene.
+In Unity, **Validate Pathfinding Models** runs the same pure checks. **Validate Pathfinding Play Mode** requires the saved lab to be running and contains sixteen controlled-input cases (the six sound-budget edit regressions still require a new Editor run), resetting to lesson one afterward. It does not certify physical input, visual layout or player exports. Batch entry `EngineeringLab.Pathfinding.Editor.PathfindingEditor.GenerateAndValidate` checks import and the saved component; it does not overwrite an existing scene.
 
 ## Current review gate
 

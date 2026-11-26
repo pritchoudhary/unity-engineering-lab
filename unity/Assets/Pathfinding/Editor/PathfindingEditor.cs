@@ -29,6 +29,14 @@ namespace EngineeringLab.Pathfinding.Editor
                 lab.soundBudget=1;lab.EmitSound();check(lab.memory.location.Value.y==6,"quiet event retains observation");
                 lab.soundBudget=40;lab.EmitSound();check(lab.memory.location.Value.y==2,"audible event updates observation");
                 lab.doorOpen=false;lab.Replan();lab.EmitSound();check(!lab.memory.heard&&!lab.route.distance.HasValue,"closed door blocks hearing and navigation");
+                lab.SelectLesson(2);lab.EmitSound();var remembered=lab.memory.location.Value;
+                lab.playing=true;lab.time=2;lab.SetSoundBudget(1);
+                check(!lab.playing&&lab.time==0,"hearing-budget edit pauses and rewinds");
+                check(lab.memory.location.HasValue&&lab.memory.location.Value.x==remembered.x&&lab.memory.location.Value.y==remembered.y,"budget edit preserves observation");
+                lab.SetSoundBudget(40);check(lab.memory.location.Value.y==remembered.y,"larger budget does not emit automatically");
+                lab.SetSoundBudget(-20);check(lab.soundBudget==1,"budget lower bound");
+                lab.SetSoundBudget(99);check(lab.soundBudget==40,"budget upper bound");
+                lab.SetSoundBudget(float.NaN);lab.SetSoundBudget(float.PositiveInfinity);check(lab.soundBudget==40,"invalid budget ignored");
                 check(Missions.LabScenes.Names.Length==11&&Missions.LabScenes.Names[10]=="PathfindingLab","runtime/build registry");
                 Debug.Log("PATHFINDING_PLAY_PASS "+checks+" controlled-input checks; not physical pointer or visual certification");
             } finally {lab.SelectLesson(0);}

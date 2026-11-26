@@ -323,3 +323,10 @@ Added native warehouse pathfinding source, scene, three lessons, shared scene/bu
 Resolved the next carryover gate before starting another roadmap project. A normal Hub launch of the Engineering Lab project imported the saved PathfindingLab scene and ran 64 model plus 10 actual controlled-input Play-mode checks on Unity 6000.5.2f1. The temporary project-guarded driver returned the owned project to Edit mode and was removed. Results, source/scene hashes, sanitized markers and driver transcript are retained in `validation/pathfinding-unity-2026-11-26`. No unrelated project was changed.
 
 Physical pointer/keyboard controls, native selector round trip, desktop/narrow visual captures and exported-player runs remain pending; CUA selection still targeted another open Unity instance. The source integration remains draft review work. Added the previously missing Pathfinding faceless video brief with three application stories, reproducible tuning comparisons, failure cases and a viewer challenge. No footage, upload, deployment or new project completion claim.
+
+
+## November 26 — Pathfinding hardware review awaiting correct window
+
+The user requested physical controls, visual/narrow review and native scene switching. CUA attached to the unrelated MagicChance instance and its window menu timed out. Requested the Engineering Lab window in foreground; no changes were made to the unrelated project. Physical and visual outcomes remain pending.
+
+Corrected an independently found sound-budget control inconsistency: edits now pause and rewind while preserving last-heard memory and never emitting automatically. Added six regressions to the native Play suite. Runtime and Editor source compile with the previously recorded CS1701 warning; the new sixteen-check suite has not run. Removed the unused temporary test driver. Continue from the pending foreground-window request before claiming native input or visual acceptance.

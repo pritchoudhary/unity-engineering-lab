@@ -34,6 +34,14 @@ namespace EngineeringLab.Pathfinding
         }
         public void SelectLesson(int index){lesson=Mathf.Clamp(index,0,2);source=lesson==0?new P(18,10):new P(18,6);halfWidth=.35f;doorOpen=astar=true;showGraph=false;soundBudget=20;memory.Clear();feedback=lesson==2?"Emit an event to create a remembered investigation target.":"Click the floor to choose a destination. Run starts movement.";Replan();}
         public void SetSource(P point){source=new P(System.Math.Max(.2,System.Math.Min(19.8,point.x)),System.Math.Max(.2,System.Math.Min(11.8,point.y)));Replan();}
+        public void SetSoundBudget(float value){
+            if(float.IsNaN(value)||float.IsInfinity(value))return;
+            float next=Mathf.Round(Mathf.Clamp(value,1,40));
+            if(next==soundBudget)return;
+            soundBudget=next;
+            // Editing the hearing budget never emits a new observation or silently resumes playback.
+            Replan();
+        }
         public void EmitSound(){bool heard=memory.Emit(source,StartPoint,SpatialNavigation.Warehouse(doorOpen),soundBudget);feedback=heard?"Heard: remembered event position updated.":"Not heard. Previous observation retained.";Replan();}
         public void Replan(){
             playing=false;time=0;P? target=lesson==2?memory.location:source;
@@ -72,7 +80,7 @@ namespace EngineeringLab.Pathfinding
             float next=Mathf.Round(GUILayout.HorizontalSlider(halfWidth,.15f,1.5f)*20)/20;if(next!=halfWidth){halfWidth=next;Replan();}
             GUILayout.BeginHorizontal();if(GUILayout.Button("Compact",button,GUILayout.MinHeight(36))){halfWidth=.35f;Replan();}if(GUILayout.Button("Wide cargo",button,GUILayout.MinHeight(36))){halfWidth=1.3f;Replan();}GUILayout.EndHorizontal();
             bool d=GUILayout.Toggle(doorOpen,"Doorway open"),a=GUILayout.Toggle(astar,"A* (off = Dijkstra)"),g=GUILayout.Toggle(showGraph,"Show visibility connections");if(d!=doorOpen||a!=astar||g!=showGraph){doorOpen=d;astar=a;showGraph=g;Replan();}
-            if(lesson==2){GUILayout.Label("Sound budget: "+soundBudget.ToString("F0")+" m",style);soundBudget=Mathf.Round(GUILayout.HorizontalSlider(soundBudget,1,40));if(GUILayout.Button("Emit sound",button,GUILayout.MinHeight(38)))EmitSound();if(GUILayout.Button("Forget observation",button,GUILayout.MinHeight(36))){memory.Clear();Replan();}GUILayout.Label("Last heard: "+(memory.location.HasValue?memory.location.Value.x.ToString("F1")+", "+memory.location.Value.y.ToString("F1")+" m":"unknown"),style);}
+            if(lesson==2){GUILayout.Label("Sound budget: "+soundBudget.ToString("F0")+" m",style);SetSoundBudget(GUILayout.HorizontalSlider(soundBudget,1,40));if(GUILayout.Button("Emit sound",button,GUILayout.MinHeight(38)))EmitSound();if(GUILayout.Button("Forget observation",button,GUILayout.MinHeight(36))){memory.Clear();Replan();}GUILayout.Label("Last heard: "+(memory.location.HasValue?memory.location.Value.x.ToString("F1")+", "+memory.location.Value.y.ToString("F1")+" m":"unknown"),style);}
             GUILayout.Label("Body route: "+(route?.distance.HasValue==true?route.distance.Value.ToString("F2")+" m":route?.reason??"No observation"),style);GUILayout.Label("Point reference: "+(reference?.distance.HasValue==true?reference.distance.Value.ToString("F2")+" m":"none")+"\nExpanded: "+(route?.expanded.Count??0)+" nodes",style);
             GUI.enabled=route?.distance.HasValue==true;if(GUILayout.Button(playing?"Pause":"Run route",button,GUILayout.MinHeight(40))){if(time>=6)time=0;playing=!playing;}GUI.enabled=true;
             GUILayout.Label("Inspect "+time.ToString("F2")+" / 6 s",style);float seek=GUILayout.HorizontalSlider(time,0,6);if(seek!=time){time=seek;playing=false;}if(GUILayout.Button("Rewind",button,GUILayout.MinHeight(36))){time=0;playing=false;}
