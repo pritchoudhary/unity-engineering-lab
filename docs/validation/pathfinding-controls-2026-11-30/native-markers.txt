@@ -1,0 +1,4 @@
+PATHFINDING_MODEL_PASS 64 checks
+PATHFINDING_PLAY_PASS 21 controlled-input checks; viewport=1510x684; not physical pointer or visual certification
+PATHFINDING_MODEL_PASS 64 checks
+PATHFINDING_PLAY_PASS 21 controlled-input checks; viewport=1510x684; not physical pointer or visual certification
