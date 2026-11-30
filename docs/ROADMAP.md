@@ -1,6 +1,12 @@
-# Unity Engineering Lab — two projects per week
+# Unity Engineering Lab — 100-project roadmap
 
-Updated November 2, 2026. Target: 52 projects across 26 weekly batches, November 2, 2026–May 2, 2027. Scheduled continuation remains within the existing November 2–April 26 automation window; Monday and Thursday work sessions support the two-project weekly target. The final Monday session should assess both final-week projects and report remaining work honestly.
+Updated November 30, 2026. **User target: 100 distinct engineering projects, accelerated beyond the original two-per-week plan.** This supersedes the 52-project target; the brief intermediate 50-project request was corrected to 100. The existing Monday/Thursday schedule remains a continuation checkpoint, not a cap on work requested between sessions. No new completion deadline or automatic publishing cadence has been agreed.
+
+The original 52 concepts below remain the foundation backlog. The additional 48 proposed concepts are in [ROADMAP-100.md](ROADMAP-100.md). Dates in the original table are historical sequencing anchors, not the current delivery promise. Count distinct reusable systems, not cosmetic applications. Every project still needs three working applications, a saved intuitive Unity scene, evidence and a video brief.
+
+Accelerate through dependency-based batches: reuse shared UI/testing/export infrastructure, implement independent projects in parallel when authorized, and validate integration in sequence. Keep at most two new projects actively integrating at once; carry native/player quality gaps explicitly rather than silently marking them complete. Review throughput after each batch before setting a date for 100.
+
+Current next batch: **Finite-State Machine Workbench (#12 in implemented catalog), then Utility AI**. They feed later ability, interaction and worker systems. Existing Pathfinding player/WebGL checks remain carryover. Implementation counts and release-ready counts must be reported separately.
 
 This is a proposed working backlog, not a claim that all titles were previously agreed or completed. The first four preserve the established sequence; later titles expand it for the new cadence. Reorder based on dependencies and actual progress. A missed target carries forward explicitly; do not trade away the learning standard or count variants as separate finished projects.
 
@@ -37,7 +43,7 @@ Every project must satisfy [EXPERIMENT-STANDARD.md](EXPERIMENT-STANDARD.md): at 
 
 ## November 20 checkpoint
 
-Week 3: Scene Placement browser and native workflow milestones are recorded in PROGRESS.md. Ballistics now has its three-use-case native lesson and browser companion, with native model/Play checks, 900-case C# parity evidence and browser interaction QA. Both Week 3 implementation milestones are reviewable. Native physical control QA, Rigidbody comparison and player/export validation remain explicit carryover; complete the relevant quality gates before calling the projects release-ready. Week 4 remains Steering Behaviors and Flocking, subject to carryover capacity.
+Week 3: Scene Placement browser and native workflow milestones are recorded in PROGRESS.md. Ballistics now has its three-use-case native lesson and browser companion, with native model/Play checks, 900-case C# parity evidence and browser interaction QA. Both Week 3 implementation milestones are reviewable. Native physical control QA, Rigidbody comparison and player/export validation remain explicit carryover; complete the relevant quality gates before calling the projects release-ready. Week 4 originally targeted Steering Behaviors and Flocking; both were later brought forward as recorded below.
 
 ## November 23 checkpoint
 

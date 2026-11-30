@@ -337,3 +337,14 @@ Corrected an independently found sound-budget control inconsistency: edits now p
 Completed actual Editor pointer/Space control checks, larger and 900×650 compact visual review, and Pathfinding → Spring → Pathfinding scene switching. Fixed panel clicks leaking into floor destination placement, scaled typography/hit areas and stale Forget feedback. Corrected a Play-test precondition that rejected a valid empty observation. The final imported source passes 21 controlled-input checks; the native model menu passes 64. Screenshot evidence, source hashes, actual route/search metrics and the intermediate guard failure are retained in `validation/pathfinding-controls-2026-11-30/results.md`.
 
 Left Pathfinding open in Edit mode. No server or exported player started. macOS/WebGL execution for the eleventh scene, exhaustive keyboard/touch/focus review and final aesthetic acceptance remain open. No footage, deployment or merge claimed.
+
+
+## November 30 — PR #6 merged; 100-project plan and FSM implementation milestone
+
+User explicitly approved PR #6 merge; GitHub confirmed squash commit `aee317d` after both CI checks passed. Native Pathfinding player/WebGL execution remains carryover.
+
+User expanded the goal to **100 total distinct projects**, accelerated beyond the old 52/two-per-week plan; the brief 50 request is superseded. Preserved the original 52 concepts and added 48 dependency-labeled proposals in ROADMAP-100.md. Updated the existing automation target while preserving Monday/Thursday check-ins. No deadline for all 100 is agreed.
+
+Added project 12, Finite-State Machine Workbench: warehouse alert confirmation, loading-bay obstruction interlock and charge/interrupt/cooldown. Browser controls provide explicit event/time input, checkpoint inspection, transition reasons and fixed-reference comparisons. Added corresponding C# models, source-authored saved scene, Editor menus and appended runtime/export registry. 97 Node tests, 17 compiled C# checks, 15 parity cases, native source compilation and production static/typechecked build pass. Actual narrow browser controls exercised all three scenarios and a differing timing policy; screenshot/results in validation/state-machine-2026-11-30.
+
+Unity Editor is closed; new native scene import/Play, polished direct interactions, goal/failure/retry review and exports remain pending. No new native completion or video-footage claim. Browser preview stopped. Next is native review of this milestone and Utility AI. Publication and future merge remain separately approval-gated.

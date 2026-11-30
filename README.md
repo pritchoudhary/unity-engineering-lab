@@ -60,7 +60,7 @@ The featured browser lesson now uses a separate SI-unit, one-mass base-excitatio
 Read `docs/EXPERIMENT-STANDARD.md` before extending the portfolio. The spring application selector includes suspension, interrupted UI highlights, reversing-target camera tracking, and repeated-impulse recovery. The last three share the scalar solver and use deterministic input sequences with fixed-reference graphs, tunable stiffness/damping, task metrics, and manual inspection. Their normalized animation units are intentionally separate from the suspension lesson's SI units.
 
 ### Delivery roadmap
-Target two projects per week across 26 weekly batches. See [the expanded 52-project roadmap](docs/ROADMAP.md) for pairs, application scopes, dependencies, and the quality gate. Scheduled sessions: Monday and Thursday, 09:00 Asia/Kolkata, through April 26, 2027.
+Target **100 distinct engineering projects**, accelerated beyond the original two-per-week plan. See [the roadmap](docs/ROADMAP.md) and [48 additional proposed systems](docs/ROADMAP-100.md) for dependencies, batching and the quality gate. No completion deadline for all 100 is agreed. Scheduled sessions: Monday and Thursday, 09:00 Asia/Kolkata, through April 26, 2027.
 
 ### Scene Health Inspector browser prototype
 Three synthetic lessons cover prefab migration, dependency handoff, and inactive hierarchy. The prototype includes object inspection, scan scope and severity filters, coverage metrics, predictions, reset, and deliberate modeled repairs. Full-scene error counts prevent filters from masquerading as fixes. It does not parse or modify Unity scenes; the separate native Editor tool scans the active scene. See `docs/SCENE-HEALTH-MILESTONE.md` for the manifest contract and verification limits.
@@ -105,3 +105,7 @@ For local performance review, append `?labPerf=1` to a route. The hidden `#lab-p
 ## Spatial pathfinding in Unity (under review)
 
 Open `unity/Assets/Scenes/PathfindingLab.unity` or **Tools → Engineering Lab → Open Pathfinding Lab**. The C# companion has warehouse route search, square-body doorway clearance and event-based sound investigation. It is registered with the native lab selector and player export list. The optional browser grid lessons remain browser-only. Native scene import, visual/physical Play review and exports are pending; compiled model checks are not a completed Unity playthrough. See [Pathfinding integration](docs/PATHFINDING-UNITY.md).
+
+### State Machine Workbench (review milestone)
+
+Project 12 adds warehouse sight confirmation, a loading-bay obstruction interlock and a charged pulse ability. The browser route is `/projects/state-machine-workbench/`; native source and the saved companion scene are in `unity/Assets/StateMachines/` and `unity/Assets/Scenes/StateMachineLab.unity`. See [the implementation and validation scope](docs/STATE-MACHINE-WORKBENCH.md). Native import, physical controls, presentation and exports are pending; this is not a release-ready Unity claim.

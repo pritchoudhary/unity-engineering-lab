@@ -1,0 +1,154 @@
+Browser tab: 2, Title: "Finite-State Machine Workbench | Pritish Choudhary", URL: "http://127.0.0.1:3080/projects/state-machine-workbench/".
+0 AXWebArea Finite-State Machine Workbench | Pritish Choudhary, URL: 127.0.0.1:3080/projects/state-machine-workbench/
+	1 link Description: Skip to content, Value: 127.0.0.1:3080/projects/state-machine-workbench/#main
+	2 container
+		3 link Description: pc. Pritish Choudhary UNITY ENGINEERING LAB, Value: 127.0.0.1:3080/
+		4 container Main navigation
+			5 link Description: Lab, Value: 127.0.0.1:3080/
+			6 link Description: About, Value: 127.0.0.1:3080/about/
+			7 link Description: Experience & Skills, Value: 127.0.0.1:3080/experience/
+			8 link Description: Contact, Value: 127.0.0.1:3080/contact/
+	9 container main
+		10 link Description: All experiments, Value: 127.0.0.1:3080/#experiments
+		11 container
+			12 text FINITE-STATE MACHINE WORKBENCH  /  TOOLS
+			13 heading Every action has a right moment., Value: 1
+				14 text Every action has a right moment.
+			15 text A brief sighting, blocked doorway and early trigger release need different rules.
+			16 link Description: Try the experiment, Value: 127.0.0.1:3080/projects/state-machine-workbench/#workbench
+			17 link Description: Find its limits, Value: 127.0.0.1:3080/projects/state-machine-workbench/#failure
+			18 image Four connected state nodes show a guarded transition and a rejected input.
+		19 container Practical applications
+			20 text Patrol and alert confirmation Door lifecycle and obstruction Charge, interrupt and cooldown
+		21 container Your experiment briefing
+			22 container
+				23 heading The question, Value: 2
+					24 text The question
+				25 text What makes an input legal now, and why did the state change?
+			26 container
+				27 heading Your first change, Value: 2
+					28 text Your first change
+				29 text Keep the input script fixed; compare a 0.5-second timing policy with the 1.5-second reference.
+			30 container
+				31 heading The evidence, Value: 2
+					32 text The evidence
+				33 text Inspect timestamped transition reasons, rejected inputs and successful shots.
+		34 container workbench
+			35 heading Take the controls, Value: 2
+				36 text Take the controls
+			37 text Choose an application below. Use its named reference and repeatable inputs to judge your result.
+			38 container State machine applications
+				39 checkbox Warehouse watch, Value: 0
+				40 checkbox Loading-bay interlock, Value: 0
+				41 checkbox Pulse launcher, Value: 1
+			135 container
+				136 text EVENTS → GUARDS → TRANSITIONS
+				137 heading Pulse launcher, Value: 2
+					138 text Pulse launcher
+				139 text Try a short charge, a complete charge, and an interruption.
+				140 container Pulse launcher: Ready
+				141 text Ready
+				142 text Clock  2.25  s · state age  0.00  s Released before charge completed
+				143 container Possible states
+					144 text Ready Charging Cooldown
+				145 heading Direct controls, Value: 3
+					146 text Direct controls
+				147 text Send an input, then advance time deliberately. Inputs at the same clock time preserve their order.
+				148 button Press trigger
+				149 button Release trigger
+				150 button Interrupt
+				151 button Advance 0.25 s
+					152 text Advance 
+					153 text 0.25
+					154 text  s
+				155 button Advance 1 s
+					156 text Advance 
+					157 text 1
+					158 text  s
+				159 button Advance 2 s
+					160 text Advance 
+					161 text 2
+					162 text  s
+				163 text Minimum charge / cooldown seconds :
+				164 container
+					165 text 3.00  s
+				166 slider (settable, integer) Minimum charge / cooldown seconds: 3.00 s, Value: 3
+				167 button Quick · 0.5 s
+				168 button Reference · 1.5 s
+				169 button Deliberate · 3 s
+				170 text Timing edits replay the same inputs from the start. This compares policies, not a live timer edit.
+				171 button Load repeatable stress test
+				172 button Reset inputs
+				173 text Inspect input  6  of  6
+				174 slider (settable, integer) Inspect input 6 of 6, Value: 6
+				175 text New inputs at an earlier checkpoint replace the later branch. No autoplay; reduced-motion users see the same evidence.
+				176 table Same inputs, fixed 1.5-second reference
+					177 text Same inputs, fixed 1.5-second reference
+					178 row
+						179 cell
+							180 text Evidence
+						181 cell
+							182 text Your timing
+						183 cell
+							184 text Reference
+					185 row
+						186 cell
+							187 text Current state
+						188 cell
+							189 text Ready
+						190 cell
+							191 text Cooldown
+					192 row
+						193 cell
+							194 text Transitions
+						195 cell
+							196 text 4
+						197 cell
+							198 text 4
+					199 row
+						200 cell
+							201 text Rejected / early inputs
+						202 cell
+							203 text 2
+						204 cell
+							205 text 1
+					206 row
+						207 cell
+							208 text Successful shots
+						209 cell
+							210 text 0
+						211 cell
+							212 text 1
+				213 button (expanded) Transition evidence, Secondary Actions: Collapse
+					214 text Transition evidence
+				225 content list
+					226 container
+						227 text 0.00  s ·  Ready  →  Charging Press trigger :  Charge started
+					228 container
+						229 text 0.25  s ·  Charging  →  Ready Release trigger :  Released before charge completed
+					230 container
+						231 text 0.25  s ·  Ready  →  Charging Press trigger :  Charge started
+					232 container
+						233 text 2.25  s ·  Charging  →  Ready Release trigger :  Released before charge completed
+				215 heading Use it for, Value: 3
+					216 text Use it for
+				217 text An ability with legal inputs, charge requirements and cooldown.
+				218 heading Choose another approach when, Value: 3
+					219 text Choose another approach when
+				220 text Overlapping abilities, queued combo inputs or animation authority without a richer orchestration layer.
+				221 heading Try to explain, Value: 3
+					222 text Try to explain
+				223 text Load the stress test. Predict what changes at 0.5 versus 3 seconds. Find the first event where the two policies disagree.
+				224 text Unity mapping: a pure C# controller owns transitions and event evidence; a MonoBehaviour presents the scenario. Timer transitions occur at exact boundaries. This browser implementation is JavaScript, not an embedded Unity player.
+		125 container failure
+			126 heading Push it until the trade-off appears., Value: 2
+				127 text Push it until the trade-off appears.
+			128 text Load the stress test. A fast response can confirm a false alarm; a blocked sensor must override a close request.
+		129 container Keep exploring
+			130 link Description: Next question: Make it responsive. Keep it under control., Value: 127.0.0.1:3080/projects/spring-physics-lab/
+			131 link Description: Inspect the Unity source, Value: github.com/pritchoudhary/unity-engineering-lab
+	132 container
+		133 text PRITISH CHOUDHARY  / Unity Engineering Lab
+		134 link Description: GitHub, Value: github.com/pritchoudhary/unity-engineering-lab
+
+The focused UI element is 169 button Deliberate · 3 s
