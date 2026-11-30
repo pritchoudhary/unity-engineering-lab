@@ -330,3 +330,10 @@ Physical pointer/keyboard controls, native selector round trip, desktop/narrow v
 The user requested physical controls, visual/narrow review and native scene switching. CUA attached to the unrelated MagicChance instance and its window menu timed out. Requested the Engineering Lab window in foreground; no changes were made to the unrelated project. Physical and visual outcomes remain pending.
 
 Corrected an independently found sound-budget control inconsistency: edits now pause and rewind while preserving last-heard memory and never emitting automatically. Added six regressions to the native Play suite. Runtime and Editor source compile with the previously recorded CS1701 warning; the new sixteen-check suite has not run. Removed the unused temporary test driver. Continue from the pending foreground-window request before claiming native input or visual acceptance.
+
+
+## November 30 — Pathfinding physical controls and native roundtrip reviewed
+
+Completed actual Editor pointer/Space control checks, larger and 900×650 compact visual review, and Pathfinding → Spring → Pathfinding scene switching. Fixed panel clicks leaking into floor destination placement, scaled typography/hit areas and stale Forget feedback. Corrected a Play-test precondition that rejected a valid empty observation. The final imported source passes 21 controlled-input checks; the native model menu passes 64. Screenshot evidence, source hashes, actual route/search metrics and the intermediate guard failure are retained in `validation/pathfinding-controls-2026-11-30/results.md`.
+
+Left Pathfinding open in Edit mode. No server or exported player started. macOS/WebGL execution for the eleventh scene, exhaustive keyboard/touch/focus review and final aesthetic acceptance remain open. No footage, deployment or merge claimed.

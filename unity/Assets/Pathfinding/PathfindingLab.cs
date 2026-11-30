@@ -42,6 +42,7 @@ namespace EngineeringLab.Pathfinding
             // Editing the hearing budget never emits a new observation or silently resumes playback.
             Replan();
         }
+        public void ForgetObservation(){memory.Clear();feedback="Observation cleared. Emit a new event to create a destination.";Replan();}
         public void EmitSound(){bool heard=memory.Emit(source,StartPoint,SpatialNavigation.Warehouse(doorOpen),soundBudget);feedback=heard?"Heard: remembered event position updated.":"Not heard. Previous observation retained.";Replan();}
         public void Replan(){
             playing=false;time=0;P? target=lesson==2?memory.location:source;
@@ -60,33 +61,51 @@ namespace EngineeringLab.Pathfinding
             if(lesson==2&&memory.location.HasValue){var p=memory.location.Value;Line("Last heard marker",new List<P>{new P(p.x-.25,p.y-.25),new P(p.x+.25,p.y-.25),new P(p.x+.25,p.y+.25),new P(p.x-.25,p.y+.25),new P(p.x-.25,p.y-.25)},soundMat,.06f,.18f);}
         }
         void OnApplicationFocus(bool focus){if(!focus)playing=false;}
+        float InterfaceScale=>Mathf.Clamp(Screen.height/800f,1f,1.6f);
+        float PanelPixels=>Mathf.Min(360*InterfaceScale,Screen.width*.42f);
+        public bool PlaceFromScreen(Vector2 point){
+            if(!view||labsOpen||point.x<0||point.y<0||point.x>=Screen.width-PanelPixels||point.y>=Screen.height)return false;
+            var ray=view.ScreenPointToRay(point);var plane=new Plane(Vector3.up,Vector3.zero);
+            if(!plane.Raycast(ray,out float distance))return false;
+            var floor=ray.GetPoint(distance);double x=floor.x+10,y=floor.z+6;
+            if(x<0||x>20||y<0||y>12)return false;
+            SetSource(new P(x,y));return true;
+        }
         void Update(){
-            if(!view)return;float panel=Mathf.Min(360,Screen.width*.42f);view.rect=new Rect(0,0,1-panel/Screen.width,1);view.orthographicSize=Mathf.Max(7.8f,11f/view.aspect);
+            if(!view)return;float panel=PanelPixels;view.rect=new Rect(0,0,1-panel/Screen.width,1);view.orthographicSize=Mathf.Max(7.8f,11f/view.aspect);
             if(labsOpen)return;
-            if(Input.GetMouseButtonDown(0)&&Input.mousePosition.x<Screen.width-panel){var ray=view.ScreenPointToRay(Input.mousePosition);var plane=new Plane(Vector3.up,Vector3.zero);if(plane.Raycast(ray,out float distance)){var p=ray.GetPoint(distance);SetSource(new P(p.x+10,p.z+6));}}
             if(Input.GetKeyDown(KeyCode.Space)&&route!=null&&route.distance.HasValue){if(time>=6)time=0;playing=!playing;}
             if(playing){time=Mathf.Min(6,time+Mathf.Max(0,Time.unscaledDeltaTime));if(time>=6)playing=false;}
             if(route!=null&&route.path.Count>0)robot.position=V(SpatialNavigation.Along(route.path,time/6),.25f);
         }
         void OnGUI(){
-            float width=Mathf.Min(360,Screen.width*.42f);var style=new GUIStyle(GUI.skin.label){wordWrap=true,fontSize=15};var button=new GUIStyle(GUI.skin.button){fontSize=14,wordWrap=true};
-            GUILayout.BeginArea(new Rect(Screen.width-width,0,width,Screen.height),GUI.skin.box);scroll=GUILayout.BeginScrollView(scroll);
+            float scale=InterfaceScale,w=Screen.width/scale,h=Screen.height/scale,width=PanelPixels/scale;
+            var previous=GUI.matrix;
+            var style=new GUIStyle(GUI.skin.label){wordWrap=true,fontSize=16};var button=new GUIStyle(GUI.skin.button){fontSize=16,wordWrap=true};
+            var toggle=new GUIStyle(GUI.skin.toggle){fontSize=15,wordWrap=true};
+            // GUI and Game-view Input.mousePosition can use different display scales.
+            // Only a GUI click outside the actual instrument panel can place a destination.
+            var e=Event.current;
+            if(e.type==EventType.MouseDown&&e.button==0&&PlaceFromScreen(new Vector2(e.mousePosition.x,Screen.height-e.mousePosition.y)))e.Use();
+            GUI.matrix=Matrix4x4.Scale(new Vector3(scale,scale,1));
+            GUILayout.BeginArea(new Rect(w-width,0,width,h),GUI.skin.box);scroll=GUILayout.BeginScrollView(scroll);
             GUILayout.Label("PATHFINDING / WAREHOUSE",style);
             if(GUILayout.Button(labsOpen?"Back to lesson":"Choose a lab",button,GUILayout.MinHeight(38))){labsOpen=!labsOpen;playing=false;}
-            if(labsOpen){for(int i=0;i<Missions.LabScenes.Names.Length;i++){int index=i;if(GUILayout.Button(Missions.LabScenes.Titles[i],button,GUILayout.MinHeight(38))&&Application.CanStreamedLevelBeLoaded("Assets/Scenes/"+Missions.LabScenes.Names[index]+".unity"))SceneManager.LoadScene("Assets/Scenes/"+Missions.LabScenes.Names[index]+".unity");}GUILayout.EndScrollView();GUILayout.EndArea();return;}
-            var names=new[]{"1  Route around storage","2  Fit through a doorway","3  Investigate a sound"};for(int i=0;i<3;i++)if(GUILayout.Button(names[i],button,GUILayout.MinHeight(36)))SelectLesson(i);
+            if(labsOpen){for(int i=0;i<Missions.LabScenes.Names.Length;i++){int index=i;if(GUILayout.Button(Missions.LabScenes.Titles[i],button,GUILayout.MinHeight(38))&&Application.CanStreamedLevelBeLoaded("Assets/Scenes/"+Missions.LabScenes.Names[index]+".unity"))SceneManager.LoadScene("Assets/Scenes/"+Missions.LabScenes.Names[index]+".unity");}GUILayout.EndScrollView();GUILayout.EndArea();GUI.matrix=previous;return;}
+            var names=new[]{"Route around storage","Fit through a doorway","Investigate a sound"};
+            for(int i=0;i<3;i++){var old=GUI.backgroundColor;if(i==lesson)GUI.backgroundColor=new Color(.65f,.8f,.7f);if(GUILayout.Button(names[i],button,GUILayout.MinHeight(40)))SelectLesson(i);GUI.backgroundColor=old;}
             GUILayout.Label(lesson==0?"Can a direct line reach a destination behind storage? Compare the two searches.":lesson==1?"Can the point route fit a 2.6 m robot through a 2.4 m door?":"Move the source silently after hearing it. Does the robot remember or secretly track it?",style);
             GUILayout.Label("Body width: "+(halfWidth*2).ToString("F2")+" m / doorway 2.40 m",style);
             float next=Mathf.Round(GUILayout.HorizontalSlider(halfWidth,.15f,1.5f)*20)/20;if(next!=halfWidth){halfWidth=next;Replan();}
             GUILayout.BeginHorizontal();if(GUILayout.Button("Compact",button,GUILayout.MinHeight(36))){halfWidth=.35f;Replan();}if(GUILayout.Button("Wide cargo",button,GUILayout.MinHeight(36))){halfWidth=1.3f;Replan();}GUILayout.EndHorizontal();
-            bool d=GUILayout.Toggle(doorOpen,"Doorway open"),a=GUILayout.Toggle(astar,"A* (off = Dijkstra)"),g=GUILayout.Toggle(showGraph,"Show visibility connections");if(d!=doorOpen||a!=astar||g!=showGraph){doorOpen=d;astar=a;showGraph=g;Replan();}
-            if(lesson==2){GUILayout.Label("Sound budget: "+soundBudget.ToString("F0")+" m",style);SetSoundBudget(GUILayout.HorizontalSlider(soundBudget,1,40));if(GUILayout.Button("Emit sound",button,GUILayout.MinHeight(38)))EmitSound();if(GUILayout.Button("Forget observation",button,GUILayout.MinHeight(36))){memory.Clear();Replan();}GUILayout.Label("Last heard: "+(memory.location.HasValue?memory.location.Value.x.ToString("F1")+", "+memory.location.Value.y.ToString("F1")+" m":"unknown"),style);}
+            bool d=GUILayout.Toggle(doorOpen,"Doorway open",toggle),a=GUILayout.Toggle(astar,"A* (off = Dijkstra)",toggle),g=GUILayout.Toggle(showGraph,"Show visibility connections",toggle);if(d!=doorOpen||a!=astar||g!=showGraph){doorOpen=d;astar=a;showGraph=g;Replan();}
+            if(lesson==2){GUILayout.Label("Sound budget: "+soundBudget.ToString("F0")+" m",style);SetSoundBudget(GUILayout.HorizontalSlider(soundBudget,1,40));if(GUILayout.Button("Emit sound",button,GUILayout.MinHeight(38)))EmitSound();if(GUILayout.Button("Forget observation",button,GUILayout.MinHeight(36))){ForgetObservation();}GUILayout.Label("Last heard: "+(memory.location.HasValue?memory.location.Value.x.ToString("F1")+", "+memory.location.Value.y.ToString("F1")+" m":"unknown"),style);}
             GUILayout.Label("Body route: "+(route?.distance.HasValue==true?route.distance.Value.ToString("F2")+" m":route?.reason??"No observation"),style);GUILayout.Label("Point reference: "+(reference?.distance.HasValue==true?reference.distance.Value.ToString("F2")+" m":"none")+"\nExpanded: "+(route?.expanded.Count??0)+" nodes",style);
             GUI.enabled=route?.distance.HasValue==true;if(GUILayout.Button(playing?"Pause":"Run route",button,GUILayout.MinHeight(40))){if(time>=6)time=0;playing=!playing;}GUI.enabled=true;
             GUILayout.Label("Inspect "+time.ToString("F2")+" / 6 s",style);float seek=GUILayout.HorizontalSlider(time,0,6);if(seek!=time){time=seek;playing=false;}if(GUILayout.Button("Rewind",button,GUILayout.MinHeight(36))){time=0;playing=false;}
             GUILayout.Label(feedback,style);GUILayout.Label("Orange: body route. Pale: point route and clearance. Gold: last heard. Click floor to place the destination/source. Space pauses. Playback is normalized to 6 seconds, not a speed simulation.",style);
             GUILayout.Label("Square footprint, fixed orientation; no NavMesh bake or avoidance. Sound uses shortest open-space distance and perfect event localization, not physical acoustics. Emission listens from the start and rewinds playback.",style);
-            GUILayout.EndScrollView();GUILayout.EndArea();
+            GUILayout.EndScrollView();GUILayout.EndArea();GUI.matrix=previous;
         }
         void OnDestroy(){foreach(var m in materials)if(m)Destroy(m);}
     }

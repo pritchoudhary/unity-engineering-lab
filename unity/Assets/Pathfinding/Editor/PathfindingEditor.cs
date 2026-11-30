@@ -19,7 +19,7 @@ namespace EngineeringLab.Pathfinding.Editor
         {
             if(!Application.isPlaying)throw new InvalidOperationException("Open PathfindingLab and enter Play mode first.");
             var lab=UnityEngine.Object.FindAnyObjectByType<PathfindingLab>();
-            if(!lab||lab.route==null)throw new InvalidOperationException("The saved Pathfinding scene must have started.");
+            if(!lab)throw new InvalidOperationException("The saved Pathfinding scene must have started.");
             int checks=0;Action<bool,string> check=(ok,label)=>{if(!ok)throw new Exception(label);checks++;};
             try {
                 lab.SelectLesson(0);check(!lab.playing&&lab.time==0,"starts paused");check(lab.route.distance.HasValue,"warehouse route");
@@ -37,8 +37,15 @@ namespace EngineeringLab.Pathfinding.Editor
                 lab.SetSoundBudget(-20);check(lab.soundBudget==1,"budget lower bound");
                 lab.SetSoundBudget(99);check(lab.soundBudget==40,"budget upper bound");
                 lab.SetSoundBudget(float.NaN);lab.SetSoundBudget(float.PositiveInfinity);check(lab.soundBudget==40,"invalid budget ignored");
+                lab.SelectLesson(1);var originalSource=lab.source;
+                check(!lab.PlaceFromScreen(new Vector2(Screen.width-1,Screen.height/2f)),"panel click rejected by floor placement");
+                check(lab.source.x==originalSource.x&&lab.source.y==originalSource.y,"panel placement preserves destination");
+                check(!lab.PlaceFromScreen(new Vector2(-1,20))&&!lab.PlaceFromScreen(new Vector2(20,-1)),"outside Game view rejected");
+                lab.SelectLesson(2);lab.EmitSound();lab.playing=true;lab.time=2;lab.ForgetObservation();
+                check(!lab.memory.location.HasValue&&lab.route==null,"forget removes remembered destination and route");
+                check(!lab.playing&&lab.time==0,"forget pauses and rewinds playback");
                 check(Missions.LabScenes.Names.Length==11&&Missions.LabScenes.Names[10]=="PathfindingLab","runtime/build registry");
-                Debug.Log("PATHFINDING_PLAY_PASS "+checks+" controlled-input checks; not physical pointer or visual certification");
+                Debug.Log("PATHFINDING_PLAY_PASS "+checks+" controlled-input checks; viewport="+Screen.width+"x"+Screen.height+"; not physical pointer or visual certification");
             } finally {lab.SelectLesson(0);}
         }
         public static void GenerateAndValidate(){Create();Validate();var scene=EditorSceneManager.OpenScene(ScenePath);int labs=0;foreach(var root in scene.GetRootGameObjects())if(root.GetComponent<PathfindingLab>())labs++;if(labs!=1)throw new Exception("Expected one saved PathfindingLab component.");Debug.Log("PATHFINDING_SCENE_PASS");}
