@@ -4,7 +4,7 @@ User direction, November 2, 2026: release the portfolio work on YouTube after Ap
 
 ## Timing
 
-Build and capture reusable material during the November–April project work. Begin video production/release planning in May 2027, after reviewing completed projects and remaining work. The roadmap's final weekly batch ends May 2, so use actual readiness rather than promising all 52 projects will be ready on May 1. Choose release frequency, channel branding, narration method, and episode order nearer launch. No YouTube publishing automation is authorized by this plan.
+Build and capture reusable material during the November–April project work. Begin video production/release planning in May 2027, after reviewing completed projects and remaining work. The original dated roadmap ended May 2; the expanded target is now 100 projects without an agreed completion date. Use actual readiness when selecting the May launch batch. Choose release frequency, channel branding, narration method, and episode order nearer launch. No YouTube publishing automation is authorized by this plan.
 
 ## Explain the problem before the equation
 
