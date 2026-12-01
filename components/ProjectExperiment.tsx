@@ -1,6 +1,7 @@
 'use client';
 import dynamic from 'next/dynamic';
 function Loading(){return <p className="experiment-loading" role="status">Opening this experiment…</p>;}
+const NoiseField=dynamic(()=>import('./NoiseFieldStudy'),{loading:Loading});
 const NavigationCost=dynamic(()=>import('./NavigationCostStudy'),{loading:Loading});
 const UtilityAI=dynamic(()=>import('./UtilityAIStudy'),{loading:Loading});
 const StateMachine=dynamic(()=>import('./StateMachineStudy'),{loading:Loading});
@@ -14,6 +15,7 @@ const Ballistics=dynamic(()=>import('./BallisticsStudy'),{loading:Loading});
 const Steering=dynamic(()=>import('./SteeringStudy'),{loading:Loading});
 const Systems=dynamic(()=>import('./SystemStudies'),{loading:Loading});
 export default function ProjectExperiment({slug}:{slug:string}){
+ if(slug==='noise-field-explorer')return <NoiseField/>;
  if(slug==='navigation-cost-field')return <NavigationCost/>;
  if(slug==='utility-ai-sandbox')return <UtilityAI/>;
  if(slug==='state-machine-workbench')return <StateMachine/>;

@@ -1,0 +1,5 @@
+using System;using System.Globalization;using System.Linq;using EngineeringLab.NoiseField;
+class NoiseFieldParity {
+ static string N(double x)=>x.ToString("R",CultureInfo.InvariantCulture);
+ static void Main(){Console.Error.WriteLine("FIELD_MODEL_PASS "+FieldChecks.Run()+" checks");for(int kind=0;kind<3;kind++)foreach(int seed in new[]{17,31})for(int profile=0;profile<3;profile++)foreach(bool tuned in new[]{false,true}){var o=profile==2?FieldModel.Stress(kind):FieldModel.Defaults(kind);o.seed=seed;if(profile==1){o.frequency=.5;o.octaves=1;o.persistence=0;}if(tuned){o.gain=1.5;o.strength=1.2;o.threshold=.5;o.heading=-15;}var r=FieldModel.Evaluate(kind,o);var m=r.metrics;Console.WriteLine(string.Join("|",kind,seed,profile,tuned?1:0,string.Join(",",new[]{m.min,m.max,m.mean,m.roughness,m.maxSlope,m.coverage,m.regions,m.windRms,m.drift,m.dockError}.Select(N)),string.Join(",",r.values.Select(N)),string.Join(",",r.heights.Select(N)),string.Join(",",r.slopes.Select(N)),string.Join(",",r.windX.Select(N)),string.Join(",",r.windY.Select(N)),string.Join(",",r.mask.Select(v=>v?1:0)),string.Join(",",r.trail.SelectMany(p=>new[]{p.x,p.y,p.t}).Select(N))));}}
+}

@@ -1,0 +1,13 @@
+export type Kind='terrain'|'wind'|'mask';
+export type Options={seed:number;frequency:number;octaves:number;persistence:number;gain:number;strength:number;threshold:number;heading:number};
+export type Point={x:number;y:number;t:number};
+export type Metrics={min:number;max:number;mean:number;roughness:number;maxSlope:number;coverage:number;regions:number;windRms:number;drift:number;dockError:number};
+export type Result={width:number;height:number;values:number[];heights:number[];slopes:number[];windX:number[];windY:number[];mask:boolean[];trail:Point[];metrics:Metrics};
+export const kinds:Kind[];
+export function defaults(kind?:Kind):Options;
+export function stress(kind?:Kind):Options;
+export function lattice(x:number,y:number,seed:number):number;
+export function sample(x:number,y:number,options:Options):number;
+export function windAt(x:number,y:number,options:Options):{x:number;y:number};
+export function traceWind(options:Options,dt?:number):Point[];
+export function evaluate(kind:Kind,options:Options):Result;
