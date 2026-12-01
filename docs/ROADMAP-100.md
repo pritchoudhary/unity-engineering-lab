@@ -4,7 +4,7 @@ User direction: November 30, 2026. Target 25 total projects this week (November 
 
 ## Execution order and acceptance
 
-- Current: FSM native implementation and requested Editor validation passed; Utility AI is in progress. Existing projects retain individually recorded validation scopes. Neither eleven nor twelve means fully released.
+- Current: FSM native implementation and requested Editor validation passed; Utility AI also passes Editor/browser review; next is Navigation Cost Field Debugger. Existing projects retain individually recorded validation scopes. Thirteen implementations does not mean thirteen published projects.
 - Next foundations: navigation costs; procedural fields/terrain; stateful interaction/abilities; collision/constraints. Build consumers after their dependencies exist.
 - Later batches: authoring/data, rendering/audio, performance, multiplayer, tooling. Order additions within these groups according to dependencies and user feedback.
 - Parallelize independent model/scenario work when authorized; serialize shared registry and native scene switching. Keep no more than two new integrations active to bound review cost.
@@ -44,8 +44,8 @@ Numbers below are **catalog/sequence positions**, not the immutable proposal IDs
 | 9 | Camera Composition Rig | Implemented; framing foundation |
 | 10 | Visibility & Occlusion Toolkit | Implemented; query/perception foundation |
 | 11 | Pathfinding Lab | Implemented; native review performed; player/WebGL carryover |
-| 12 | Finite-State Machine Workbench | In progress; finish native implementation and validation first |
-| 13 | Utility AI Sandbox | Next after FSM; graded competing needs |
+| 12 | Finite-State Machine Workbench | Editor and browser reviewed; awaiting publication approval |
+| 13 | Utility AI Sandbox | Editor and browser reviewed; awaiting publication approval |
 | 14 | Navigation Cost Painter | Pathfinding; movement classes and cost semantics |
 | 15 | Noise & Field Explorer | Seeded scalar/vector fields before terrain consumers |
 | 16 | Procedural Terrain Lab | Noise/fields; three terrain constraints |
