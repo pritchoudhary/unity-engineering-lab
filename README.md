@@ -129,3 +129,10 @@ Fifteen implementations have recorded review scopes; thirteen are published. Ten
 Project 16 consumes seeded fields for coastal settlement, road cut/fill grading and connected reservoir inundation. Browser `/projects/procedural-terrain-lab/`; saved scene `unity/Assets/Scenes/ProceduralTerrainLab.unity`, opened through Tools → Engineering Lab → Open Procedural Terrain Lab. Manual rebuild, direct inspection, goals and failure/retry keep the authored constraints visible. Actual 14,444 native model assertions, 18 compiled parity cases and 42 Editor Play assertions at compact/desktop sizes pass. All three physical tasks and scene roundtrip reviewed; 138 repository tests and production static/typechecked build pass. See [implementation](docs/PROCEDURAL-TERRAIN.md) and [evidence](docs/validation/terrain-2026-12-01/results.md).
 
 Sixteen implementations have individual review scopes; thirteen remain published. PR10 merged at ad90496; projects14–16 are unpublished. Nine implementations remain toward25. Next: Flood Fill & Regions. Exported players remain excluded.
+
+
+## Flood Fill & Regions
+
+Project17 demonstrates seed-relative paint selection, room-door connectivity and global habitat-patch filtering. Browser `/projects/flood-fill-regions/`; saved native scene `unity/Assets/Scenes/RegionsLab.unity`, opened through Tools → Engineering Lab → Open Flood Fill and Regions. Evaluate explicitly, inspect a cell, change tolerance/doors/adjacency or minimum patch size, and compare with the named original unedited fixture. Native tasks include direct editing, manual reveal, failure/retry and two-region survey.
+
+Actual148Node tests,21,233C#assertions,18compiledparitycases and40EditorPlayassertions at900×650/1920×1080 pass. Browser/native physical controls, layouts and scene switching reviewed. See [implementation](docs/REGIONS.md) and [actual review](docs/validation/regions-2026-12-01/results.md). Seventeen implementations reviewed; thirteen published; eight remain toward25. Next: Procedural Dungeon Builder. Exported players remain excluded.

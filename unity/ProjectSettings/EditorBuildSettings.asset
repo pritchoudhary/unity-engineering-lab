@@ -53,4 +53,7 @@ EditorBuildSettings:
   - enabled: 1
     path: Assets/Scenes/ProceduralTerrainLab.unity
     guid: 8833baf09bc642f183bc01391c92bd17
+  - enabled: 1
+    path: Assets/Scenes/RegionsLab.unity
+    guid: e22f5bb9129949fcb1255e17a712aa31
   m_configObjects: {}

@@ -1,0 +1,23 @@
+using System;
+using UnityEditor;
+using UnityEditor.SceneManagement;
+using UnityEngine;
+namespace EngineeringLab.Regions.Editor {
+ public static class RegionsEditor {
+  const string ScenePath="Assets/Scenes/RegionsLab.unity";
+  [MenuItem("Tools/Engineering Lab/Open Flood Fill and Regions")]
+  public static void Open(){if(EditorApplication.isPlaying){Debug.LogWarning("Stop Play before opening RegionsLab.");return;}if(EditorSceneManager.SaveCurrentModifiedScenesIfUserWantsTo())EditorSceneManager.OpenScene(ScenePath);}
+  [MenuItem("Tools/Engineering Lab/Validate Regions Models")]
+  public static void Models(){Debug.Log("REGIONS_MODEL_PASS "+RegionChecks.Run()+" checks");}
+  [MenuItem("Tools/Engineering Lab/Validate Regions Scene")]
+  public static void Scene(){if(EditorApplication.isPlaying)throw new Exception("Stop Play before saved-scene validation.");if(!EditorSceneManager.SaveCurrentModifiedScenesIfUserWantsTo())return;var scene=EditorSceneManager.OpenScene(ScenePath);int count=0;foreach(var root in scene.GetRootGameObjects()){foreach(var component in root.GetComponentsInChildren<Component>(true))if(!component)throw new Exception("Missing saved script.");count+=root.GetComponentsInChildren<RegionsLab>(true).Length;}if(count!=1)throw new Exception("Expected one RegionsLab controller.");Debug.Log("REGIONS_SCENE_PASS one controller, no missing saved scripts");}
+  [MenuItem("Tools/Engineering Lab/Validate Regions Play Mode")]
+  public static void Play(){if(!Application.isPlaying)throw new Exception("Enter RegionsLab Play mode first.");var lab=UnityEngine.Object.FindAnyObjectByType<RegionsLab>();if(!lab)throw new Exception("RegionsLab missing.");int checks=0;Action<bool,string> check=(ok,why)=>{if(!ok)throw new Exception(why);checks++;};int original=lab.lesson;try{
+   lab.Select(0);check(lab.dirty&&lab.result==null&&!lab.completed,"manual paint start");lab.Commit();check(lab.failed,"stale bucket rejected");lab.Retry();lab.Apply();check(lab.result.metrics.reachedCount==48&&lab.result.metrics.leakCount==0,"precise baseline region");lab.Commit();check(lab.failed,"uninspected bucket rejected");lab.Retry();lab.Apply();lab.Pick(68);lab.Step();check(lab.reveal==8&&!lab.completed,"manual visit reveal");lab.Commit();check(lab.completed&&!lab.failed,"precise bucket committed");lab.Retry();lab.LoadStress();lab.Apply();lab.Pick(68);check(lab.result.metrics.leakCount>0,"stress pigment leakage");lab.Commit();check(lab.failed,"leaky bucket rejected");lab.Retry();lab.Tune("seed",0);lab.Apply();lab.Pick(0);lab.Commit();check(lab.failed,"wrong seed cannot bypass intended fill");
+   lab.Select(1);lab.Apply();lab.Pick(34);check(!lab.result.metrics.targetReached,"closed floorplan exit disconnected");lab.Commit();check(lab.failed,"disconnected exit rejected");lab.Retry();lab.ToggleCell(88);check(lab.dirty&&lab.result==null,"door edit invalidates evidence");lab.Apply();lab.Pick(157);check(lab.RoomsReady,"repaired door joins exit");check(!lab.reference.metrics.targetReached,"original unedited door reference");lab.Commit();check(lab.completed,"floor access completion");lab.Retry();lab.ToggleCell(88);lab.Tune("diagonal",1);lab.Apply();lab.Pick(157);lab.Commit();check(lab.failed,"diagonal cannot replace cardinal room task");
+   lab.Select(2);lab.Tune("minimum",1);lab.Apply();lab.Pick(34);lab.Commit();check(lab.failed,"unfiltered noise rejected");lab.Retry();lab.Apply();lab.Pick(140);lab.Commit();check(lab.failed,"removed speckle rejected");lab.Retry();lab.Apply();lab.Pick(34);check(lab.HabitatReady,"useful habitat feasible");lab.Commit();check(!lab.completed&&lab.surveyed.Count==1,"first retained component surveyed");lab.Commit();check(lab.surveyed.Count==1&&!lab.completed,"repeat component not counted twice");lab.Pick(40);lab.Commit();check(lab.completed&&lab.surveyed.Count==2,"two useful components completion");
+   for(int kind=0;kind<3;kind++){lab.Select(kind);lab.LoadStress();check(lab.dirty,"stress explicit "+kind);lab.Apply();check(!lab.dirty&&lab.result!=null,"stress evaluates "+kind);lab.Retry();check(lab.dirty&&!lab.completed&&!lab.failed&&lab.surveyed.Count==0,"retry clear "+kind);lab.SetMenu(true);lab.Apply();check(lab.result==null,"menu blocks evaluate "+kind);lab.SetMenu(false);lab.Apply();lab.Pick(34);lab.Tune("diagonal",1);check(lab.dirty&&lab.result==null,"policy hides stale evidence "+kind);int cameras=0;foreach(var camera in UnityEngine.Object.FindObjectsByType<Camera>())if(camera.isActiveAndEnabled)cameras++;check(cameras==1,"one active camera "+kind);}
+   Debug.Log("REGIONS_PLAY_PASS "+checks+" scenario checks; Game="+lab.gameWidth+"x"+lab.gameHeight+"; physical and visual review separate");
+  }finally{lab.Select(original);}}
+ }
+}

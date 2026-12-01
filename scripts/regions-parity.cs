@@ -1,0 +1,5 @@
+using System;using System.Linq;using System.Globalization;using EngineeringLab.Regions;
+class RegionsParity {
+ static string N(double n)=>n.ToString("R",CultureInfo.InvariantCulture);
+ static void Main(){Console.Error.WriteLine("REGIONS_MODEL_PASS "+RegionChecks.Run()+" checks");for(int kind=0;kind<3;kind++)for(int alternate=0;alternate<2;alternate++)for(int profile=0;profile<3;profile++){var o=profile==2?RegionModel.Stress(kind):RegionModel.Defaults(kind);if(alternate==1)o.seedCell=40;if(profile==1){o.tolerance=.2;o.diagonal=true;o.minSize=4;o.threshold=.5;if(kind==1)o.edits=new[]{88};}var r=RegionModel.Evaluate(kind,o);var m=r.metrics;Console.WriteLine(string.Join("|",kind,alternate,profile,string.Join(",",new[]{m.reachedCount,m.eligibleCount,m.componentCount,m.retainedCount,m.retainedRegions,m.removedCount,m.targetReached?1:0,m.leakCount}),string.Join(",",r.values.Select(N)),string.Join(",",r.eligible.Select(v=>v?1:0)),string.Join(",",r.reached.Select(v=>v?1:0)),string.Join(",",r.labels),string.Join(",",r.sizes),string.Join(",",r.retained.Select(v=>v?1:0)),string.Join(",",r.order)));}}
+}
