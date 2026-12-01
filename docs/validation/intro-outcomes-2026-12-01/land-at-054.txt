@@ -1,0 +1,474 @@
+- link "Skip to content":
+  - /url: "#main"
+- banner:
+  - link "pc. Pritish Choudhary UNITY ENGINEERING LAB":
+    - /url: /
+    - generic: pc.
+    - text: Pritish Choudhary
+    - generic: UNITY ENGINEERING LAB
+  - navigation "Main navigation":
+    - link "Lab":
+      - /url: /
+    - link "About":
+      - /url: /about/
+    - link "Experience & Skills":
+      - /url: /experience/
+    - link "Contact":
+      - /url: /contact/
+- main:
+  - text: Unity Engineering Lab / Pritish Choudhary
+  - heading "What happens if you change it?" [level=1]:
+    - text: What happens
+    - generic: if you change it?
+  - paragraph: Get into the details of Unity through experiments you can actually use. Take a practical problem, change one input, and discover why the outcome changes.
+  - link "Find an experiment":
+    - /url: "#experiments"
+  - link "Meet the engineer":
+    - /url: /experience/
+  - paragraph: An expanding collection of physics, motion, AI, camera and authoring studies. More questions to explore, more experiments to build.
+  - complementary "Make it land. Lose the wobble.":
+    - generic: A SMALL EXPERIMENT. A REAL DESIGN DECISION.
+    - heading "Make it land. Lose the wobble." [level=2]:
+      - text: Make it land.
+      - emphasis: Lose the wobble.
+    - paragraph: A menu highlight moves to its new tab. Will it cross the target before it settles?
+    - generic "Choose a damping setup":
+      - button "Bouncy ζ 0.25":
+        - text: Bouncy
+        - generic: ζ 0.25
+      - button "Critical ζ 1.00" [pressed]:
+        - text: Critical
+        - generic: ζ 1.00
+      - button "Heavy ζ 1.80":
+        - text: Heavy
+        - generic: ζ 1.80
+    - img "Menu highlight at 0.83 normalized units; target 1; time 0.54 seconds":
+      - generic: YOUR MENU HIGHLIGHT
+      - generic: Critical reference · ζ 1.00
+      - generic: Settings target
+    - generic "Run two different outcomes":
+      - paragraph: Run the same move two ways. Each button changes damping and starts the motion.
+      - button "Show a bounce"
+      - button "Land without a bounce" [pressed]
+    - button "Replay current setup"
+    - button "Play"
+    - button "Reset time"
+    - status:
+      - strong: 0.0% peak beyond the target.
+      - paragraph: The highlight approaches the target without crossing it. Critical damping removes overshoot for this ideal move. Try Heavy above to see a slower arrival.
+    - generic "Inspect the timing and model"
+    - text: Inspect the motion
+    - status: 0.54 s
+    - slider "Inspect the motion" [active]: "0.54"
+    - img "Predicted position over three seconds, with a fixed critical reference":
+      - generic: 0 s
+      - generic: 3 s
+      - generic: Position over time · target = 1
+    - paragraph: Normalized UI motion, fixed natural frequency 6 rad/s. This ideal step has no interruptions or frame-step error. Real interfaces need both tested.
+    - link "Explore suspension, interfaces, cameras and impacts":
+      - /url: /projects/spring-physics-lab/
+  - region "One question. A few connected discoveries.":
+    - generic: Follow a practical problem
+    - heading "One question. A few connected discoveries." [level=2]:
+      - text: One question.
+      - text: A few connected discoveries.
+    - paragraph: Start anywhere. These short routes show how one useful system leads to the next—and where its responsibility ends.
+    - article:
+      - heading "Keep the player in view" [level=3]
+      - paragraph: A camera follows well. Why does it still feel wrong?
+      - paragraph: Start with response, add framing, then check the space around the camera.
+      - list:
+        - link "Feel the follow Tune lag and recovery.":
+          - /url: /projects/spring-physics-lab/
+          - generic: Feel the follow
+          - generic: Tune lag and recovery.
+        - link "Choose the frame Keep useful context visible.":
+          - /url: /projects/camera-composition/
+          - generic: Choose the frame
+          - generic: Keep useful context visible.
+        - link "Protect the view Test the camera body against cover.":
+          - /url: /projects/visibility-occlusion/
+          - generic: Protect the view
+          - generic: Test the camera body against cover.
+    - article:
+      - heading "Make an agent’s choice explainable" [level=3]
+      - paragraph: It chose a sensible action. Is that action legal now?
+      - paragraph: Separate preference, action state and the route an agent can actually take.
+      - list:
+        - link "Compare priorities Inspect scores and hard guards.":
+          - /url: /projects/utility-ai-sandbox/
+          - generic: Compare priorities
+          - generic: Inspect scores and hard guards.
+        - link "Control the transition Explain when an action is allowed.":
+          - /url: /projects/state-machine-workbench/
+          - generic: Control the transition
+          - generic: Explain when an action is allowed.
+        - link "Find a usable route Account for cost, clearance and knowledge.":
+          - /url: /projects/pathfinding-lab/
+          - generic: Find a usable route
+          - generic: Account for cost, clearance and knowledge.
+    - article:
+      - heading "Generate a level you can finish" [level=3]
+      - paragraph: The map looks convincing. Can anyone use it?
+      - paragraph: Build the ground, prove the route, then see what local tile rules can—and cannot—guarantee.
+      - list:
+        - link "Shape useful ground Measure slopes and earthwork.":
+          - /url: /projects/procedural-terrain-lab/
+          - generic: Shape useful ground
+          - generic: Measure slopes and earthwork.
+        - link "Prove access Check connections and key order.":
+          - /url: /projects/procedural-dungeon-builder/
+          - generic: Prove access
+          - generic: Check connections and key order.
+        - link "Constrain the pieces Match neighbors; audit the whole layout.":
+          - /url: /projects/wave-function-collapse/
+          - generic: Constrain the pieces
+          - generic: Match neighbors; audit the whole layout.
+  - text: Pick a question worth exploring
+  - heading "A collection of small discoveries." [level=2]:
+    - text: A collection of
+    - text: small discoveries.
+  - paragraph: Different settings. Different constraints. A shared way to learn by trying, comparing and asking why.
+  - generic: What are you trying to build?
+  - paragraph: Search a practical problem, then explore the mechanism behind it.
+  - searchbox "What are you trying to build?"
+  - generic "Suggested experiment searches":
+    - generic: Start with a question
+    - button "Follow an actor"
+    - button "Lead a moving target"
+    - button "Repair a scene"
+  - generic "Explore experiments by topic":
+    - button "All experiments" [pressed]
+    - button "Motion"
+    - button "Tools"
+    - button "AI"
+    - button "Cameras"
+  - status: 20 experiments to explore
+  - article:
+    - link "Explore Spring Physics Lab":
+      - /url: /projects/spring-physics-lab/
+      - img "A menu highlight overshoots its destination, then settles along a spring response curve."
+    - generic: Spring Physics Lab
+    - heading "Make it responsive. Keep it under control." [level=3]:
+      - link "Make it responsive. Keep it under control.":
+        - /url: /projects/spring-physics-lab/
+    - paragraph: Feel why removing a bounce can also make motion slower.
+    - generic: Suspension over a changing road
+    - generic: Interruptible interface motion
+    - generic: Camera tracking and impact recovery
+    - link "Try Spring Physics Lab":
+      - /url: /projects/spring-physics-lab/
+    - generic "What will I learn?"
+  - article:
+    - link "Explore Scene Health Inspector":
+      - /url: /projects/scene-health-inspector/
+      - img "Three scene objects expose a disconnected dependency beside a deliberate repair connection."
+    - generic: Scene Health Inspector
+    - heading "Find the fault. Prove the repair." [level=3]:
+      - link "Find the fault. Prove the repair.":
+        - /url: /projects/scene-health-inspector/
+    - paragraph: Learn why a quiet inspector is not always a healthy scene.
+    - generic: Missing behavior during handoff
+    - generic: Broken required connections
+    - generic: Inactive pooled dependencies
+    - link "Try Scene Health Inspector":
+      - /url: /projects/scene-health-inspector/
+    - generic "What will I learn?"
+  - article:
+    - link "Explore Vehicle Suspension":
+      - /url: /projects/vehicle-suspension/
+      - img "A suspended vehicle body rides above two wheels on an uneven proving road."
+    - generic: Vehicle Suspension
+    - heading "A smoother ride has a cost." [level=3]:
+      - link "A smoother ride has a cost.":
+        - /url: /projects/vehicle-suspension/
+    - paragraph: Balance body movement, wheel contact and recovery.
+    - generic: Rough-road ride comfort
+    - generic: Braking and pitch control
+    - generic: A depression and contact recovery
+    - link "Try Vehicle Suspension":
+      - /url: /projects/vehicle-suspension/
+    - generic "What will I learn?"
+  - article:
+    - link "Explore Modern Spline Editor":
+      - /url: /projects/spline-editor/
+      - img "Two movable control handles bend a courier rail through an arrival gate."
+    - generic: Modern Spline Editor
+    - heading "A beautiful curve can still move badly." [level=3]:
+      - link "A beautiful curve can still move badly.":
+        - /url: /projects/spline-editor/
+    - paragraph: See why equal time steps do not mean equal travel distances.
+    - generic: A camera rail with steady travel
+    - generic: A road ribbon with useful width
+    - generic: A patrol route with endpoint waiting
+    - link "Try Modern Spline Editor":
+      - /url: /projects/spline-editor/
+    - generic "What will I learn?"
+  - article:
+    - link "Explore Scene Placement Toolkit":
+      - /url: /projects/scene-placement/
+      - img "A sculpture, a bench and a display occupy separate snapped gallery positions."
+    - generic: Scene Placement Toolkit
+    - heading "Place with a rule. Inspect the exceptions." [level=3]:
+      - link "Place with a rule. Inspect the exceptions.":
+        - /url: /projects/scene-placement/
+    - paragraph: Turn repeated manual work into a controlled authoring decision.
+    - generic: An evenly spaced exhibition grid
+    - generic: Signs aligned to a hillside
+    - generic: Vegetation with minimum spacing
+    - link "Try Scene Placement Toolkit":
+      - /url: /projects/scene-placement/
+    - generic "What will I learn?"
+  - article:
+    - link "Explore Ballistics Lab":
+      - /url: /projects/ballistics-lab/
+      - img "Two projectile arcs compare clearing a wall with striking its face."
+    - generic: Ballistics Lab
+    - heading "Aim where the target will be." [level=3]:
+      - link "Aim where the target will be.":
+        - /url: /projects/ballistics-lab/
+    - paragraph: Separate a feasible trajectory from a useful shot.
+    - generic: Choose a launch speed and arc
+    - generic: Clear cover before a timed fuse
+    - generic: Intercept a moving target
+    - link "Try Ballistics Lab":
+      - /url: /projects/ballistics-lab/
+    - generic "What will I learn?"
+  - article:
+    - link "Explore Steering Behaviors":
+      - /url: /projects/steering-behaviors/
+      - img "A delivery robot bends its route around an obstacle toward an open dock."
+    - generic: Steering Behaviors
+    - heading "Arrive at the dock. Without sailing past it." [level=3]:
+      - link "Arrive at the dock. Without sailing past it.":
+        - /url: /projects/steering-behaviors/
+    - paragraph: Give movement enough time and space to change direction.
+    - generic: A robot docking at a destination
+    - generic: Local obstacle avoidance
+    - generic: Pursuit of a moving courier
+    - link "Try Steering Behaviors":
+      - /url: /projects/steering-behaviors/
+    - generic "What will I learn?"
+  - article:
+    - link "Explore Flocking Lab":
+      - /url: /projects/flocking-lab/
+      - img "Individual agents converge through a narrow gate toward a shared destination."
+    - generic: Flocking Lab
+    - heading "Keep the group. Get through the gap." [level=3]:
+      - link "Keep the group. Get through the gap.":
+        - /url: /projects/flocking-lab/
+    - paragraph: See where convincing collective movement stops being safe movement.
+    - generic: A migrating flock
+    - generic: A school staying together under threat
+    - generic: A constrained transfer through a gate
+    - link "Try Flocking Lab":
+      - /url: /projects/flocking-lab/
+    - generic "What will I learn?"
+  - article:
+    - link "Explore Camera Composition Rig":
+      - /url: /projects/camera-composition/
+      - img "A moving subject leaves a camera dead zone while a wider safe frame preserves context."
+    - generic: Camera Composition Rig
+    - heading "Frame the action. Let the camera rest." [level=3]:
+      - link "Frame the action. Let the camera rest.":
+        - /url: /projects/camera-composition/
+    - paragraph: Balance useful visibility against unnecessary camera movement.
+    - generic: A platformer dead zone
+    - generic: Racing velocity look-ahead
+    - generic: Perspective fit around an exhibit
+    - link "Try Camera Composition Rig":
+      - /url: /projects/camera-composition/
+    - generic "What will I learn?"
+  - article:
+    - link "Explore Visibility & Occlusion Toolkit":
+      - /url: /projects/visibility-occlusion/
+      - img "A wall interrupts one sight ray while a second route reaches the visible relay."
+    - generic: Visibility & Occlusion Toolkit
+    - heading "A clear ray can still be the wrong answer." [level=3]:
+      - link "A clear ray can still be the wrong answer.":
+        - /url: /projects/visibility-occlusion/
+    - paragraph: Separate geometry from the decision you make with it.
+    - generic: Camera-body clearance around cover
+    - generic: Enemy sight with short-term memory
+    - generic: Interaction prompts through walls
+    - link "Try Visibility & Occlusion Toolkit":
+      - /url: /projects/visibility-occlusion/
+    - generic "What will I learn?"
+  - article:
+    - link "Explore Pathfinding Lab":
+      - /url: /projects/pathfinding-lab/
+      - img "A robot navigates around warehouse storage through a doorway, with visible graph connections and a sound source."
+    - generic: Pathfinding Lab
+    - heading "Find a route. Know why it wins." [level=3]:
+      - link "Find a route. Know why it wins.":
+        - /url: /projects/pathfinding-lab/
+    - paragraph: A short path can be expensive. A heard sound can become a destination.
+    - generic: Continuous routes and body clearance
+    - generic: Graph search and terrain costs
+    - generic: Sound-driven investigation
+    - link "Try Pathfinding Lab":
+      - /url: /projects/pathfinding-lab/
+    - generic "What will I learn?"
+  - article:
+    - link "Explore Finite-State Machine Workbench":
+      - /url: /projects/state-machine-workbench/
+      - img "Four connected state nodes show a guarded transition and a rejected input."
+    - generic: Finite-State Machine Workbench
+    - heading "Every action has a right moment." [level=3]:
+      - link "Every action has a right moment.":
+        - /url: /projects/state-machine-workbench/
+    - paragraph: A brief sighting, blocked doorway and early trigger release need different rules.
+    - generic: Patrol and alert confirmation
+    - generic: Door lifecycle and obstruction
+    - generic: Charge, interrupt and cooldown
+    - link "Try Finite-State Machine Workbench":
+      - /url: /projects/state-machine-workbench/
+    - generic "What will I learn?"
+  - article:
+    - link "Explore Utility AI Sandbox":
+      - /url: /projects/utility-ai-sandbox/
+      - img "Three competing action scores select an eligible job while a blocked resource excludes the highest raw score."
+    - generic: Utility AI Sandbox
+    - heading "Choose with a reason. Switch when it matters." [level=3]:
+      - link "Choose with a reason. Switch when it matters.":
+        - /url: /projects/utility-ai-sandbox/
+    - paragraph: A useful decision balances urgency, availability and the cost of changing your mind.
+    - generic: Combat triage
+    - generic: Maintenance dispatch
+    - generic: Expedition needs
+    - link "Try Utility AI Sandbox":
+      - /url: /projects/utility-ai-sandbox/
+    - generic "What will I learn?"
+  - article:
+    - link "Explore Navigation Cost Field Debugger":
+      - /url: /projects/navigation-cost-field/
+      - img "A painted traversal-cost field bends a delivery route around expensive cells while a short reference crosses them."
+    - generic: Navigation Cost Field Debugger
+    - heading "A short route can hide an expensive decision." [level=3]:
+      - link "A short route can hide an expensive decision.":
+        - /url: /projects/navigation-cost-field/
+    - paragraph: Make every traversal cost and hard exclusion visible.
+    - generic: Terrain effort and a delivery detour
+    - generic: Congestion and movement-class access
+    - generic: Hazard preference versus hard exclusion
+    - link "Try Navigation Cost Field Debugger":
+      - /url: /projects/navigation-cost-field/
+    - generic "What will I learn?"
+  - article:
+    - link "Explore Noise & Field Explorer":
+      - /url: /projects/noise-field-explorer/
+      - img "Layered terrain contours, wind vectors and a threshold material mask reveal three applications of the same seeded field."
+    - generic: Noise & Field Explorer
+    - heading "One seed. Three very different decisions." [level=3]:
+      - link "One seed. Three very different decisions.":
+        - /url: /projects/noise-field-explorer/
+    - paragraph: Turn a continuous field into terrain, wind and material coverage.
+    - generic: Terrain relief and build-site slope
+    - generic: Wind drift and heading compensation
+    - generic: Material coverage and fragmented masks
+    - link "Try Noise & Field Explorer":
+      - /url: /projects/noise-field-explorer/
+    - generic "What will I learn?"
+  - article:
+    - link "Explore Procedural Terrain Lab":
+      - /url: /projects/procedural-terrain-lab/
+      - img "A coastal relief, graded road and connected blue reservoir show three constraints on seeded terrain."
+    - generic: Procedural Terrain Lab
+    - heading "Build on the ground. Account for what changes." [level=3]:
+      - link "Build on the ground. Account for what changes.":
+        - /url: /projects/procedural-terrain-lab/
+    - paragraph: Turn attractive heights into measurable world-building decisions.
+    - generic: A dry coastal settlement site
+    - generic: A graded road and its cut/fill cost
+    - generic: A connected reservoir and storage
+    - link "Try Procedural Terrain Lab":
+      - /url: /projects/procedural-terrain-lab/
+    - generic "What will I learn?"
+  - article:
+    - link "Explore Flood Fill & Regions":
+      - /url: /projects/flood-fill-regions/
+      - img "Connected cells form a painted region, a doorway links rooms and separate habitat patches are counted."
+    - generic: Flood Fill & Regions
+    - heading "Connected is a rule. Make it visible." [level=3]:
+      - link "Connected is a rule. Make it visible.":
+        - /url: /projects/flood-fill-regions/
+    - paragraph: Control what a region includes—and discover what it cannot reach.
+    - generic: Paint-bucket selection with tolerance
+    - generic: Room access through repaired doors
+    - generic: Connected habitat patches and size filtering
+    - link "Try Flood Fill & Regions":
+      - /url: /projects/flood-fill-regions/
+    - generic "What will I learn?"
+  - article:
+    - link "Explore Procedural Dungeon Builder":
+      - /url: /projects/procedural-dungeon-builder/
+      - img "Carved corridors link room blocks, cave cells cluster into connected floors and a key precedes a locked gate."
+    - generic: Procedural Dungeon Builder
+    - heading "Generate a world. Prove a way through." [level=3]:
+      - link "Generate a world. Prove a way through.":
+        - /url: /projects/procedural-dungeon-builder/
+    - paragraph: A convincing layout still needs connected space and a legal route.
+    - generic: Rooms linked by carved corridors
+    - generic: Cave smoothing and connected floors
+    - generic: Keys, locked gates and progression order
+    - link "Try Procedural Dungeon Builder":
+      - /url: /projects/procedural-dungeon-builder/
+    - generic "What will I learn?"
+  - article:
+    - link "Explore Wave Function Collapse Lab":
+      - /url: /projects/wave-function-collapse/
+      - img "Unresolved tile domains narrow into matching door, road and material-edge modules beside one visible contradiction."
+    - generic: Wave Function Collapse Lab
+    - heading "Every piece fits. Does the whole plan work?" [level=3]:
+      - link "Every piece fits. Does the whole plan work?":
+        - /url: /projects/wave-function-collapse/
+    - paragraph: See how one tile choice changes its neighbors—and why fitting pieces still need a useful global result.
+    - generic: Required room access in a modular interior
+    - generic: A village road with a junction budget
+    - generic: Categorical seams and mosaic coverage
+    - link "Try Wave Function Collapse Lab":
+      - /url: /projects/wave-function-collapse/
+    - generic "What will I learn?"
+  - article:
+    - link "Explore Coordinate Space Lab":
+      - /url: /projects/coordinate-space-lab/
+      - img "A rotated tool frame, two facing sockets and camera-relative ground arrows distinguish three coordinate-space tasks."
+    - generic: Coordinate Space Lab
+    - heading "Same numbers. A different place." [level=3]:
+      - link "Same numbers. A different place.":
+        - /url: /projects/coordinate-space-lab/
+    - paragraph: A tool, a socket and a camera each need a clear frame of reference.
+    - generic: Place a crane tool in its parent frame
+    - generic: Align two modular sockets
+    - generic: Move a courier relative to a camera
+    - link "Try Coordinate Space Lab":
+      - /url: /projects/coordinate-space-lab/
+    - generic "What will I learn?"
+  - text: Not every convincing animation is a reliable system
+  - heading "Make it work. Then ask where it fails." [level=2]:
+    - text: Make it work.
+    - text: Then ask where it fails.
+  - paragraph: A flock can look natural and still overlap. A clear ray can leave a camera clipping through cover. The interesting lesson often starts where the simplest version stops working.
+  - link "Explore the visibility problem":
+    - /url: /projects/visibility-occlusion/
+  - text: Built to keep evolving
+  - heading "Learn the mechanism. Take the idea further." [level=2]:
+    - text: Learn the mechanism.
+    - text: Take the idea further.
+  - paragraph: I’m building more studies and sharing the practical decisions behind them. Each is a starting point for understanding a system, rather than a promise that one solution fits every project.
+  - link "Why I’m building the lab":
+    - /url: /about/
+  - article:
+    - heading "You set the pace" [level=3]
+    - paragraph: Start deliberately, pause, inspect and repeat. Experiments run when you choose to use them.
+  - article:
+    - heading "The comparison stays visible" [level=3]
+    - paragraph: Named references and measurable outcomes let you judge the change, beyond how it looks.
+  - article:
+    - heading "The evidence has boundaries" [level=3]
+    - paragraph: These are browser teaching models. Corresponding native Unity Editor work and its validation are documented separately.
+- contentinfo:
+  - generic: PRITISH CHOUDHARY / Unity Engineering Lab
+  - link "GitHub":
+    - /url: https://github.com/pritchoudhary/unity-engineering-lab
+- alert
