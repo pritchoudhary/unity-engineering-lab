@@ -1,0 +1,12 @@
+export type Kind='terrain'|'traffic'|'hazard';
+export type Layer='wall'|'narrow'|'terrain'|'traffic'|'hazard';
+export type Cell={wall:boolean;narrow:boolean;terrain:number;traffic:number;hazard:number};
+export type Map={width:number;height:number;start:number;goal:number;cells:Cell[]};
+export type Options={kind:Kind;weight:number;movement:'pedestrian'|'carrier';threshold:number};
+export type Metrics={reachable:boolean;steps:number;cost:number;exposure:number;congestion:number};
+export type Result={field:number[];costs:number[];walkable:boolean[];path:number[];referencePath:number[];metrics:Metrics;referenceMetrics:Metrics;expanded:number};
+export const kinds:Kind[];
+export function defaults(kind:Kind):Options;
+export function createMap(kind:Kind,stress?:boolean):Map;
+export function paint(map:Map,index:number,layer:Layer,value:number):Map;
+export function solve(map:Map,options:Options):Result;

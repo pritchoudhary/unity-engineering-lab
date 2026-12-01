@@ -3,6 +3,7 @@ import styles from './ExperimentArt.module.css';
 
 type Props = { slug: string; large?: boolean; className?: string; decorative?: boolean };
 const descriptions: Record<string, string> = {
+ 'navigation-cost-field':'A painted traversal-cost field bends a delivery route around expensive cells while a short reference crosses them.',
  'utility-ai-sandbox':'Three competing action scores select an eligible job while a blocked resource excludes the highest raw score.',
  'state-machine-workbench':'Four connected state nodes show a guarded transition and a rejected input.',
  'pathfinding-lab':'A robot navigates around warehouse storage through a doorway, with visible graph connections and a sound source.',
@@ -30,6 +31,7 @@ function Robot({ x, y, rotate = 0 }: { x: number; y: number; rotate?: number }) 
 
 function Scene({ slug }: { slug: string }) {
   switch (slug) {
+    case 'navigation-cost-field': return <Drawing>{Array.from({length:35},(_,i)=><rect key={i} x={75+(i%7)*48} y={38+Math.floor(i/7)*46} width="42" height="40" rx="4" className={i%7===3&&i<28?styles.rustFill:styles.panelFill}/>)}<path d="M96 150h280" className={styles.dashed}/><path d="M96 150v91h280v-91" className={styles.rustLine} strokeWidth="5"/><circle cx="96" cy="150" r="8" className={styles.creamFill}/><circle cx="376" cy="150" r="8" className={styles.creamFill}/></Drawing>;
     case 'utility-ai-sandbox': return <Drawing><path d="M80 220V60m0 160h320" className={styles.faint}/><rect x="110" y="115" width="60" height="105" rx="7" className={styles.panelFill}/><rect x="210" y="65" width="60" height="155" rx="7" className={styles.rustFill}/><rect x="310" y="145" width="60" height="75" rx="7" className={styles.panelFill}/><path d="m225 35 15 15 15-15m-130 55 30-30m-30 0 30 30"/><path d="M200 245h80" className={styles.rustLine}/></Drawing>;
     case 'state-machine-workbench': return <Drawing><path d="M140 100H340V200H140Z"/><path d="m320 90 20 10-20 10m-160 80-20 10 20 10"/><Node x={140} y={100} active/><Node x={340} y={100}/><Node x={340} y={200}/><Node x={140} y={200}/><path d="M240 50v35m-10-10 10 10 10-10" className={styles.rustLine}/></Drawing>;
     case 'pathfinding-lab': return <Drawing>
