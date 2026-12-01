@@ -1,0 +1,9 @@
+export type Kind='combat'|'worker'|'survival';
+export type Inputs=Record<string,number>;
+export type Row={name:string;score:number;eligible:boolean;reason:string};
+export type Decision={rows:Row[];selected:string;best:string;retained:boolean;gap:number};
+export type Scenario={title:string;inputs:{key:string;label:string;meaning:string}[];resourceLabel:string;biasLabel:string;initial:Inputs;task:string;use:string;avoid:string};
+export const scenarios:Record<Kind,Scenario>;
+export const stressInputs:Record<Kind,Inputs[]>;
+export function evaluate(kind:Kind,inputs:Inputs,bias?:number,current?:string|null,margin?:number):Decision;
+export function simulate(kind:Kind,sequence?:Inputs[],bias?:number,margin?:number):{frames:(Decision&{inputs:Inputs})[];switches:number};

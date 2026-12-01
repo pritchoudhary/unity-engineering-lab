@@ -1,6 +1,7 @@
 'use client';
 import dynamic from 'next/dynamic';
 function Loading(){return <p className="experiment-loading" role="status">Opening this experiment…</p>;}
+const UtilityAI=dynamic(()=>import('./UtilityAIStudy'),{loading:Loading});
 const StateMachine=dynamic(()=>import('./StateMachineStudy'),{loading:Loading});
 const Pathfinding=dynamic(()=>import('./PathfindingStudy'),{loading:Loading});
 const Spring=dynamic(()=>import('./SpringApplications'),{loading:Loading});
@@ -12,6 +13,7 @@ const Ballistics=dynamic(()=>import('./BallisticsStudy'),{loading:Loading});
 const Steering=dynamic(()=>import('./SteeringStudy'),{loading:Loading});
 const Systems=dynamic(()=>import('./SystemStudies'),{loading:Loading});
 export default function ProjectExperiment({slug}:{slug:string}){
+ if(slug==='utility-ai-sandbox')return <UtilityAI/>;
  if(slug==='state-machine-workbench')return <StateMachine/>;
  if(slug==='pathfinding-lab')return <Pathfinding/>;
  if(slug==='spring-physics-lab')return <Spring/>;
