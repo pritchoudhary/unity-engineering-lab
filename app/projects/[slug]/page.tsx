@@ -1,15 +1,16 @@
 import type { Metadata } from 'next';
-import Link from 'next/link';
+import Link from '../../../components/PortfolioLink';
 import {notFound} from 'next/navigation';
 import ProjectExperiment from '../../../components/ProjectExperiment';
 import ExperimentArt from '../../../components/ExperimentArt';
 import SpringLab from '../../../components/SpringLab';
 import styles from '../../../components/LabExperience.module.css';
+import {experimentUrl} from '../../../lib/portfolio-links.mjs';
 import {projects} from '../../../lib/projects';
 import {experimentGuides} from '../../../lib/experiment-guides';
 export async function generateMetadata({params}:{params:Promise<{slug:string}>}):Promise<Metadata>{
  const {slug}=await params,p=projects.find(x=>x.slug===slug);if(!p)return {};
- return {title:p.title,description:p.description,alternates:{canonical:`/projects/${slug}/`},openGraph:{type:'website',title:p.title,description:p.description,url:`/projects/${slug}/`,images:[{url:'/social-preview.jpg'}]},twitter:{card:'summary_large_image',title:p.title,description:p.description,images:['/social-preview.jpg']}};
+ return {title:p.title,description:p.description,alternates:{canonical:experimentUrl(slug) ?? `/projects/${slug}/`},openGraph:{type:'website',title:p.title,description:p.description,url:experimentUrl(slug) ?? `/projects/${slug}/`,images:[{url:'/social-preview.jpg'}]},twitter:{card:'summary_large_image',title:p.title,description:p.description,images:['/social-preview.jpg']}};
 }
 export function generateStaticParams(){return projects.map(p=>({slug:p.slug}));}
 export default async function Project({params}:{params:Promise<{slug:string}>}){

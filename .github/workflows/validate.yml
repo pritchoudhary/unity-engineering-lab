@@ -14,3 +14,8 @@ jobs:
       - run: npm ci
       - run: npm test
       - run: npm run build
+      - name: Build Portfoliobox embed navigation
+        run: npm run build
+        env:
+          LAB_EMBED_MIRROR: "1"
+          SITE_ORIGIN: https://pritchoudhary.github.io

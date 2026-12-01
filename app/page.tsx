@@ -1,5 +1,5 @@
 import type { Metadata } from 'next';
-import Link from 'next/link';
+import Link from '../components/PortfolioLink';
 import SpringIntro from '../components/SpringIntro';
 import ExperimentArt from '../components/ExperimentArt';
 import ExperimentCollection from '../components/ExperimentCollection';

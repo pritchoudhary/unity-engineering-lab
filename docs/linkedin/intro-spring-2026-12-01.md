@@ -29,7 +29,7 @@ In the lab, you can make those changes yourself, compare a fixed reference, paus
 I’ll keep building more studies and sharing the reasoning, trade-offs and failure cases behind them.
 
 Explore Spring Physics Lab:
-https://pritchoudhary.github.io/projects/spring-physics-lab/
+https://www.pritishchoudhary.com/unityengineeringlab-springphysicslab
 
 Which Unity system would you like to understand more deeply?
 
