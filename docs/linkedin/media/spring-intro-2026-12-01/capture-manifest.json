@@ -47,32 +47,33 @@
   },
   "files": {
     "camera.mp4": {
-      "bytes": 212082,
-      "sha256": "dffda1cc06e6845233c025558a183b018d823275fbbb1a719bd0c945e0ba4b29"
+      "bytes": 212431,
+      "sha256": "7c4806aecd5257e0d6a990a3c8ce7c66092be9563c304fa9879a0378c68a4f84"
     },
     "camera.gif": {
-      "bytes": 948312,
-      "sha256": "9bd074223b12317be6e7b28a84675a7341125767bd32a55b26e8ad1b54dac264"
+      "bytes": 955140,
+      "sha256": "bcbedbbe082a49154b872ab37c68b2dda69aff514ec86d6dfe7938931c148d59"
     },
     "spring-introduction.mp4": {
-      "bytes": 705347,
-      "sha256": "d79b342405a40b94d220eb76cca31a62922daae74934f6f8e612fcbb7b95d1fb"
+      "bytes": 714888,
+      "sha256": "ecba930561cda6c189ac410c3e57f884943afabbbda53cb3c7fcb73ddaa0d108"
     },
     "interface.mp4": {
-      "bytes": 200050,
-      "sha256": "e8115707c9a9655746147c83c42c5e7c337fab52db50853142eb32606efdec89"
+      "bytes": 204923,
+      "sha256": "226fa7101eebb032cd87ab7df3fd6e28838516a7d019cebdf16c7789015f2a99"
     },
     "suspension.mp4": {
-      "bytes": 294973,
-      "sha256": "79b57d263987eb22ccd6d25698a9a5718e76df3140b7bf36e588f253b684caf6"
+      "bytes": 299292,
+      "sha256": "41727f67561eba1f8633fda3a29f4892545f283568eeb74f6cd25731201017b8"
     },
     "interface.gif": {
-      "bytes": 635057,
-      "sha256": "63c3784f9cca4040cba22281e1c94f23935b9d9f1b07ee487071ad1c275853eb"
+      "bytes": 647161,
+      "sha256": "101a48acc6e67c254a3df1426828464d1f8de7102d532005535f09aa3ade7b0a"
     },
     "suspension.gif": {
-      "bytes": 1448602,
-      "sha256": "fdcc77eadeac840901f7a2d5bd6f644fd463282af9f9acea9755b37cda5145ae"
+      "bytes": 1455831,
+      "sha256": "e1a0ef5a8019f6f5ed8c2859e73a5cb8ba1565eccdddbcc19e2272ec629d05d6"
     }
-  }
+  },
+  "caption_revision": "Replaced technical checkpoint and acceleration/settling overlays with plain-language takeaways for the three-GIF LinkedIn introduction; tuning values remain visible. Underlying captured frames and model metrics are unchanged."
 }

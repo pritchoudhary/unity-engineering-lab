@@ -11,3 +11,5 @@ Each comparison is provided as GIF and MP4. `spring-introduction.mp4` combines a
 Captions report the lesson's own complete-run metrics. UI/Camera positions use normalized units; suspension is a single moving-mass model with prescribed wheel motion, not a validated vehicle model. Settling is the lesson's post-bump ±2mm/±5mm/s criterion over its8second horizon. These learning constraints do not size real suspension components.
 
 Nothing was posted, uploaded or scheduled to LinkedIn or YouTube. The website remains the approved18-project release.
+
+The LinkedIn revision uses plain-language takeaways in place of technical error/jolt/settling overlays. Tuning values remain visible, and the underlying measurements remain documented in the capture manifest. The post links directly to https://pritchoudhary.github.io/projects/spring-physics-lab/.
