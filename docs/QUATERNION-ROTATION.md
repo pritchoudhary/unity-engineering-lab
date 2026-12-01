@@ -26,7 +26,7 @@ Quaternions `q` and `−q` describe the same orientation. Mixing that pair50/50 
 
 The uncorrected comparison is **not Unity's Quaternion.Lerp implementation**. Unity's API normalizes its interpolation; do not infer its behavior from this intentionally incomplete teaching rule. Normalized linear interpolation with appropriate sign handling is useful in some real applications; SLERP's constant angular progression is the specific reference here. Neither interpolation rule plans a collision-free camera position or establishes perceptual camera comfort.
 
-Metrics include angular deviation from the shortest-arc reference, angular progress from the initial pose, and the raw component-blend length before normalization. If that length collapses, the result is explicitly invalid and cannot be accepted as zero error.
+At exactly180° endpoint separation, two opposite arcs are equally short. A unique turn direction requires an authored preference; float and double arithmetic can choose different branches at that tie. Metrics include angular deviation from this implementation's chosen shortest-arc reference, angular progress from the initial pose, and the raw component-blend length before normalization. If that length collapses, the result is explicitly invalid and cannot be accepted as zero error.
 
 ## Coordinate and API mapping
 
@@ -53,3 +53,6 @@ Official API references:
 `tests/quaternion-rotation.test.mjs` contains independent expanded axis-matrix and Rodrigues-vector oracles, unit/sign invariants, angular-rate/monotonicity properties, composition cases and antipodal/input guards. `scripts/quaternion-parity.cs` executes the real compiled C# model and emits77 cases consumed by `tests/quaternion-parity.test.mjs`. Endpoint quaternions, rotated basis vectors, acceptance and sampled motion traces are compared. Angular metrics permit a1e−4degree cross-runtime tolerance because inverse cosine amplifies tiny dot-product differences near identical rotations; vector/quaternion components use1e−8.
 
 Actual browser controls, responsive visuals, native Editor API comparisons, saved-scene checks, Play-mode checks, physical controls, failure/retry and scene switching must be recorded separately before counting this project reviewed. Exported-player checks remain excluded by the user's instruction.
+
+
+Actual browser/native acceptance is recorded in [the December1 evidence](validation/quaternion-2026-12-01/results.md), including the initial180° oracle failure and successful narrowly qualified rerun.

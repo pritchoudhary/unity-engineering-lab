@@ -1,0 +1,134 @@
+- link "Skip to content":
+  - /url: "#main"
+- banner:
+  - link "pc. Pritish Choudhary UNITY ENGINEERING LAB":
+    - /url: /
+    - generic: pc.
+    - text: Pritish Choudhary
+    - generic: UNITY ENGINEERING LAB
+  - navigation "Main navigation":
+    - link "Lab":
+      - /url: /
+    - link "About":
+      - /url: /about/
+    - link "Experience & Skills":
+      - /url: /experience/
+    - link "Contact":
+      - /url: /contact/
+- main:
+  - link "All experiments":
+    - /url: /#experiments
+  - generic: Quaternion Rotation Lab / Motion
+  - heading "Choose the turn. Understand the route." [level=1]
+  - paragraph: A target, a craft and a camera each need a useful orientation—not just plausible angle values.
+  - link "Try the experiment":
+    - /url: "#workbench"
+  - link "Find its limits":
+    - /url: "#failure"
+  - img "A tracking barrel, banked airframe and two authored camera orientations expose different routes through 3D rotation."
+  - generic "Practical applications":
+    - generic: Rate-limited target acquisition
+    - generic: Banking about the craft’s own axis
+    - generic: Shortest-arc inspection-view handoff
+  - region "Your experiment briefing":
+    - article:
+      - heading "The question" [level=2]
+      - paragraph: Which way should an object turn, and whose axis defines the rotation?
+    - article:
+      - heading "Your first change" [level=2]
+      - paragraph: Keep the target or authored poses fixed. Change one turn budget, composition rule or handoff weight, then apply deliberately.
+    - article:
+      - heading "The evidence" [level=2]
+      - paragraph: Measure deadline miss angle, actual spatial turn rate and rotated basis differences against a fixed correct-rule reference.
+  - heading "Take the controls" [level=2]
+  - paragraph: Choose an application below. Use its named reference and repeatable inputs to judge your result.
+  - region "Quaternion rotation practical applications":
+    - navigation "Rotation scenarios":
+      - button "01 Acquire a target":
+        - generic: "01"
+        - text: Acquire a target
+      - button "02 Bank around the craft" [pressed]:
+        - generic: "02"
+        - text: Bank around the craft
+      - button "03 Hand off an inspection view":
+        - generic: "03"
+        - text: Hand off an inspection view
+    - paragraph: COMPOSITION / WHOSE AXIS IS IT?
+    - heading "Bank around the craft" [level=2]
+    - paragraph: A craft needs to bank around its own forward axis while retaining its commanded heading and climb. Applying the same roll around a world axis can send the nose somewhere else.
+    - generic: AIRFRAME ORIENTATION RIG
+    - generic: ORIENTATION APPLIED
+    - button "Inspect craft axes; arrow keys change bank":
+      - img "A 3D airframe and its rotated forward, up and right axes compare local and world banking":
+        - generic: 3D orientation / fixed isometric view
+        - generic: forward
+        - generic: up
+        - generic: right
+        - generic: HEADING + CLIMB / THEN CHOOSE THE ROLL FRAME
+        - generic: One bank angle. Different multiplication order. Different orientation.
+    - generic: Applied orientation
+    - generic: Correct-rule reference
+    - generic: Target / authored pose
+    - paragraph: The craft and its axes are rotated by the actual quaternion. Focus the stage and use arrows to change bank by 5°.
+    - text: SAME TASK / FIXED CORRECT RULE
+    - paragraph: The reference always applies roll around the craft’s local forward axis, using the same heading, climb and bank.
+    - generic: Changing the tested rule does not change the reference rule. Changing a task input updates both sides of the same task.
+    - complementary:
+      - heading "Choose the rotation frame" [level=3]
+      - paragraph: Change one input. Apply explicitly. Explain what changed.
+      - group "Rule to test":
+        - generic: Rule to test
+        - radio "Roll about the craft" [checked]
+        - generic: Roll about the craft
+        - radio "Roll about the world axis"
+        - generic: Roll about the world axis
+      - text: Craft heading
+      - status "Craft heading 60": 60 °
+      - slider "Craft heading": "60"
+      - text: Craft climb angle
+      - status "Craft climb angle 20": 20 °
+      - slider "Craft climb angle": "20"
+      - text: Bank angle
+      - status "Bank angle 30 The local and world axes agree only in particular orientations.": 30 °
+      - slider "Bank angle": "30"
+      - generic: The local and world axes agree only in particular orientations.
+      - button "Apply the bank" [active]
+      - button "Original setup"
+      - button "Stress case"
+      - button "Clear result"
+      - status: Task passed within the declared orientation and speed tolerances. Inspect the basis, then change one input.
+    - generic "Full attempt evidence":
+      - article:
+        - generic: Orientation mismatch
+        - strong: 0.00°
+        - generic: Angle from the complete local-roll reference; tolerance ≤ 1°.
+      - article:
+        - generic: Nose direction difference
+        - strong: 0.00°
+        - generic: Same bank input can deflect the nose when composed around the world axis.
+      - article:
+        - generic: Up-axis difference
+        - strong: 0.00°
+        - generic: The craft’s actual up direction compared with the fixed reference.
+    - article:
+      - heading "Predict, apply, explain" [level=3]
+      - paragraph: Preserve the local-roll reference heading and orientation to within one degree. Hold bank fixed while changing heading, then compare local and world composition. Find the heading at which the mistake becomes hard to see.
+      - paragraph: Keep the input fixed while comparing rules. A passed endpoint alone does not establish that the intermediate route or speed was useful.
+    - article:
+      - heading "Where this helps" [level=3]
+      - paragraph: Banking visual rigs, attached equipment and articulated orientation composition with explicitly chosen local or world axes.
+      - heading "Where to choose something else" [level=3]
+      - paragraph: This is an orientation composition lesson, not an aerodynamic flight model. It does not predict lift, steering forces, stability or passage clearance.
+    - generic "From this rotation lesson to Unity"
+  - heading "Push it until the trade-off appears." [level=2]
+  - paragraph: Cross the angle boundary, swap multiplication order or blend opposite quaternion representations. Valid endpoints do not guarantee a useful intermediate route.
+  - navigation "Keep exploring":
+    - 'link "Next question: Make it responsive. Keep it under control."':
+      - /url: /projects/spring-physics-lab/
+    - link "Inspect the Unity source":
+      - /url: https://github.com/pritchoudhary/unity-engineering-lab
+- contentinfo:
+  - generic: PRITISH CHOUDHARY / Unity Engineering Lab
+  - link "GitHub":
+    - /url: https://github.com/pritchoudhary/unity-engineering-lab
+- alert

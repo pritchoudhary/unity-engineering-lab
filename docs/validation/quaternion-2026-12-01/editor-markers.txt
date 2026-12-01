@@ -1,0 +1,5 @@
+QUATERNION_SCENE_PASS one controller, no missing saved scripts
+QUATERNION_PLAY_PASS 36 scenario checks; Game=1920x1080; physical and visual review separate
+QUATERNION_PLAY_PASS 36 scenario checks; Game=1920x1080; physical and visual review separate
+QUATERNION_PLAY_PASS 36 scenario checks; Game=900x650; physical and visual review separate
+QUATERNION_MODEL_PASS 1259 pure checks; 1200 actual Unity Quaternion comparisons

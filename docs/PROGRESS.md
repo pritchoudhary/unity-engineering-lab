@@ -493,3 +493,18 @@ Following explicit user direction, prepared a copy/paste LinkedIn introduction o
 ## December 1 — landing prediction flow replaced by distinct actions
 
 The user rejected prediction-only buttons because they did not change motion. Replaced them with Show a bounce (zeta0.25) and Land without a bounce (zeta1), each selecting its setup and starting deliberate playback. Actual same-time browser inspection at0.54s shows1.44 versus0.83 for target1, with44.4% versus0%peakovershoot. Fixed replay restarts during active playback; checked rapid switching, reset,390pxlayout and empty captured browser warnings/errors. Static/TypeScript build passes. Evidence:validation/intro-outcomes-2026-12-01/results.md. This supersedes the earlier acknowledged-prediction fix; it does not claim the new behavior is public before publication.
+
+
+## December1 — Coordinate merge and approved twenty-project release
+
+User explicitly approved merging open PRs and continuing. PR16 merged at24687f556cf8a387fd585fbf9f3eccb7bf487bcc after the latest post/GIF and distinct landing-action fixes passed checks. User separately approved publishing that concrete20-project release. Artifactcb798b2642545ab0509edf3aa2e933c63d87564f reported built; actual custom-domain review showed20projects, both working landing actions (44.4% bounce/0% no-bounce), all20HTTP200 routes and mobile390px without observed horizontal overflow. Source merges do not automatically publish future projects.
+
+## December1 — Quaternion Rotation Lab reviewed
+
+Project21 adds genuine3D quaternion turret tracking, craft-local banking and inspection-camera pose handoff. Each has useful tunables, fixed reference rules, repeatable failures, learning/use/avoid guidance, native manual tasks and a planned faceless video brief. Invalid zero-quaternion and ambiguous up-vector requests are explicit. The raw component mix is a deliberately incomplete teaching comparison, not Unity Quaternion.Lerp; world roll is valid when intended but fails this craft-local brief.
+
+188 repository Node tests,1,259 compiled C# assertions,77 actual compiled parity cases, saved-scene validation and36 Editor Play checks at1920×1080/900×650 pass. Actual model-menu validation initially failed its equivalent-sign SLERP oracle at exact180° separation (case90). Added narrow tie handling that preserves strict path equality elsewhere and validates unit length/shortest angular progress for that nonunique tie; no model behavior changed. Root refreshed and reran the actual Editor:1,259 pure checks plus1,200 actual Unity Quaternion comparisons pass. ExistingCS1701 warning remains.
+
+Physical review completed all3tasks, verified the first turretF advances0.1s with17.84° remaining, exercised three banking gates and negated-sign handoff samples, rejected/repaired raw handoff at900×650, and verified bearing edits clear progress. Quaternion → Spring → Quaternion returns paused awaiting Apply. Browser checks cover raw Euler rate/miss, slow/vertical stress, local/world pose differences, raw long-arc/zero blending, sign equivalence, manual inspection, stale hiding and actual1280/768/390widths without observed horizontal overflow; captured warning/error logs empty. A failed viewport override was labeled honestly by renaming its538px captures. Final production static/TypeScript build passes21routes. Evidence: validation/quaternion-2026-12-01/results.md.
+
+**21 implementations reviewed,20 merged,20 live.** Quaternion remains a review change; no merge/publication approval is inferred. Four remain toward25byDecember6. Next: Inverse Kinematics Lab. No exported-player checks or project21 footage/upload. Temporary preview stopped; Unity left in Edit mode.
