@@ -1,0 +1,34 @@
+using System;
+using System.Collections.Generic;
+using UnityEngine;
+namespace EngineeringLab.WaveCollapse {
+ public sealed partial class WfcLab:MonoBehaviour {
+  public int lesson,selectedCell=31,selectedTile,budget,actions,gameWidth,gameHeight;
+  [NonSerialized] public WfcModel.Options options;[NonSerialized] public WfcModel.Result result,reference;
+  public bool dirty=true,completed,failed;public string status="";bool menu;
+  public readonly HashSet<int> surveyed=new HashSet<int>(),stamps=new HashSet<int>();
+  static readonly string[] Titles={"MODULAR ROOM / ACCESS REVIEW","VILLAGE STREETS / DELIVERY PLAN","SEAM WORKSHOP / MATERIAL TILING"};
+  void Start(){Select(lesson);}
+  bool Editable=>!menu&&!completed&&!failed;
+  public void Select(int kind){lesson=Mathf.Clamp(kind,0,2);options=WfcModel.Defaults(lesson);result=reference=null;budget=actions=0;dirty=true;completed=failed=menu=false;selectedCell=31;selectedTile=0;surveyed.Clear();stamps.Clear();scroll=Vector2.zero;status="Paused. Initialize constraints, observe one choice, then inspect its consequences.";BuildStage();}
+  public void Retry(){Select(lesson);}
+  public void SetMenu(bool value){menu=value;scroll=Vector2.zero;}
+  public void Tune(string key,double value){if(!Editable||double.IsNaN(value)||double.IsInfinity(value))return;if(key=="seed")options.seed=Mathf.Clamp((int)value,0,65535);else if(key=="weight")options.branchWeight=Math.Max(.1,Math.Min(4,value));else if(key=="accent")options.accentWeight=Math.Max(.1,Math.Min(4,value));else if(key=="junction")options.allowJunctions=value!=0;else return;Invalidate("Rule changed. Old domains and global evidence are hidden until initialization.");}
+  void Invalidate(string message){result=reference=null;dirty=true;budget=actions=0;surveyed.Clear();stamps.Clear();status=message;BuildStage();}
+  public void Pick(int cell){if(cell<0||cell>=80)return;selectedCell=cell;Pose();}
+  public void CycleTile(int direction){var tiles=WfcModel.Catalog(lesson);selectedTile=(selectedTile+direction+tiles.Length)%tiles.Length;}
+  public void TogglePin(){if(!Editable)return;var pins=new List<WfcModel.Pin>(options.pins);int at=pins.FindIndex(p=>p.cell==selectedCell);if(at>=0&&pins[at].tile==selectedTile)pins.RemoveAt(at);else{if(at>=0)pins.RemoveAt(at);pins.Add(new WfcModel.Pin(selectedCell,selectedTile));}options.pins=pins.ToArray();Invalidate("Pin changed. Initialize to propagate the authored constraint.");}
+  public void LoadStress(){if(!Editable)return;options=WfcModel.Stress(lesson);Invalidate("Conflicting adjacent pins loaded. Initialize and locate the first empty domain.");}
+  public void Initialize(){if(!Editable)return;budget=actions=0;surveyed.Clear();stamps.Clear();Evaluate();status="Initialized. Boundaries and pins propagated. N observes one minimum-domain cell; G finishes the bounded attempt.";}
+  void Evaluate(){result=WfcModel.Evaluate(lesson,options,budget);var o=WfcModel.Defaults(lesson);o.seed=options.seed;reference=WfcModel.Evaluate(lesson,o);dirty=false;BuildStage();}
+  public void Step(){if(!Editable)return;if(dirty||result==null){Initialize();return;}if(result.contradiction){status="No legal tile remains. Inspect the empty domain; repair a pin or retry.";return;}budget=Math.Min(80,budget+1);Evaluate();status=result.complete?"Local seams complete. Global access or material limits still need a separate audit.":"One weighted observation applied, then adjacency propagated. Nothing advances on its own.";}
+  public void Finish(){if(!Editable)return;budget=80;actions=0;surveyed.Clear();stamps.Clear();Evaluate();status=result.contradiction?"Contradiction: a cell has no legal module. No backtracking or silent retry is performed.":"Bounded attempt complete. Inspect the global evidence before exercising this design.";}
+  public bool InteriorReady=>result!=null&&result.complete&&result.metrics.exitReached&&result.reached[23]&&result.reached[43]&&result.reached[26]&&result.reached[46];
+  public bool StreetReady=>result!=null&&result.complete&&result.metrics.exitReached&&result.metrics.junctionCount<=18;
+  public bool MosaicReady=>result!=null&&result.complete&&result.metrics.accentCount>=1&&result.metrics.accentCount<=8&&result.metrics.coverage>=.25&&result.metrics.coverage<=.55;
+  public void Act(){if(!Editable||dirty||result==null)return;if(!result.complete){status="Finish a consistent tile assignment before the practical task.";return;}if(lesson==0){int[] rooms={23,43,26,46,38};foreach(int cell in rooms)if(!surveyed.Contains(cell)){if(!result.reached[cell]){status="Required room is not accessible. Seam consistency alone did not prove access.";return;}surveyed.Add(cell);selectedCell=cell;actions++;status="Required location "+actions+" / 5 surveyed; other disconnected rooms are not certified.";Pose();return;}}else if(lesson==1){if(!StreetReady){status="Delivery rejected: connect both depot endpoints and keep at most 18 junctions.";return;}actions=Math.Min(result.path.Length-1,actions+1);selectedCell=result.path[actions];status="Courier step "+actions+" / "+(result.path.Length-1)+". Each F advances one matching-road cell; other road islands remain outside this delivery.";Pose();}else{int tile=result.cells[selectedCell];if(tile<0)return;stamps.Add(tile==15?15:0);actions=stamps.Count;status="Material inspection "+actions+" / 2: sample one four-light accent face and one ordinary face.";Pose();}}
+  public void Commit(){if(!Editable)return;bool success=!dirty&&result!=null&&!result.contradiction&&result.metrics.seamErrors==0&&(lesson==0?InteriorReady&&surveyed.Count==5:lesson==1?StreetReady&&actions==result.path.Length-1:MosaicReady&&stamps.Count==2);if(success){completed=true;status="Design accepted within the stated task. Local compatibility and global evidence were checked separately.";}else{failed=true;status=lesson==0?"Rejected: finish local seams, restore access to four required room ends and survey all five locations.":lesson==1?"Rejected: finish local seams, connect depots, respect the 18-junction budget and exercise delivery.":"Rejected: finish seams, keep 25–55% light-edge coverage with 1–8 accent faces, and inspect both face classes.";}Pose();}
+  void Update(){FitCamera();if(!Editable)return;if(Input.GetKeyDown(KeyCode.R))Initialize();if(Input.GetKeyDown(KeyCode.N))Step();if(Input.GetKeyDown(KeyCode.G))Finish();if(Input.GetKeyDown(KeyCode.F))Act();if(Input.GetKeyDown(KeyCode.P))TogglePin();if(Input.GetKeyDown(KeyCode.LeftBracket))CycleTile(-1);if(Input.GetKeyDown(KeyCode.RightBracket))CycleTile(1);if(Input.GetKeyDown(KeyCode.Space))Commit();int x=selectedCell%10,y=selectedCell/10;if(Input.GetKeyDown(KeyCode.LeftArrow))x=Math.Max(0,x-1);if(Input.GetKeyDown(KeyCode.RightArrow))x=Math.Min(9,x+1);if(Input.GetKeyDown(KeyCode.UpArrow))y=Math.Max(0,y-1);if(Input.GetKeyDown(KeyCode.DownArrow))y=Math.Min(7,y+1);if(y*10+x!=selectedCell)Pick(y*10+x);}
+  void OnDestroy(){ClearArt();foreach(var t in textures)if(t)Destroy(t);}
+ }
+}

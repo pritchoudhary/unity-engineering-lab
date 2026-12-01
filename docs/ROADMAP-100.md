@@ -4,7 +4,7 @@ User direction: November 30, 2026. Target 25 total projects this week (November 
 
 ## Execution order and acceptance
 
-- Current: FSM native implementation and requested Editor validation passed; Utility AI also passes Editor/browser review; Navigation Cost Field Debugger now passes model/browser/Editor review; Noise & Field Explorer, Procedural Terrain Lab and Flood Fill & Regions now pass model/browser/Editor review. Existing projects retain individually recorded validation scopes. Sixteen projects and the discovery update are published after explicit approval; project 17 is reviewed and merged but unpublished. Project 18 passes browser/Editor review and remains on a review branch.
+- Current: FSM native implementation and requested Editor validation passed; Utility AI also passes Editor/browser review; Navigation Cost Field Debugger now passes model/browser/Editor review; Noise & Field Explorer, Procedural Terrain Lab and Flood Fill & Regions now pass model/browser/Editor review. Existing projects retain individually recorded validation scopes. Sixteen projects and the discovery update are published after explicit approval; project 17 is reviewed and merged but unpublished. Project 18 passes browser/Editor review and is merged through PR14; project19/WFC is browser/Editor reviewed on its feature branch. The prepared18-project release was deferred by the user.
 - Next foundations: navigation costs; procedural fields/terrain; stateful interaction/abilities; collision/constraints. Build consumers after their dependencies exist.
 - Later batches: authoring/data, rendering/audio, performance, multiplayer, tooling. Order additions within these groups according to dependencies and user feedback.
 - Parallelize independent model/scenario work when authorized; serialize shared registry and native scene switching. Keep no more than two new integrations active to bound review cost.
@@ -14,7 +14,7 @@ User direction: November 30, 2026. Target 25 total projects this week (November 
 
 ## Active cadence and first-week target
 
-The target is **25 cumulative projects by Sunday, December 6, 2026**, including the now-published16 projects. Seven further distinct projects remain to reach 25, starting with Wave Function Collapse Lab. Native Editor carryover must stay visible; publishing or a passing model test does not by itself make a project fully validated.
+The target is **25 cumulative projects by Sunday, December 6, 2026**, including the now-published16 projects. Six further distinct projects remain to reach 25, starting with Coordinate Space Lab. Native Editor carryover must stay visible; publishing or a passing model test does not by itself make a project fully validated.
 
 Planning assumption: “four months” means rolling monthly windows beginning November 30, rather than four named calendar months. This gives the following review checkpoints; confirm/revise these dates if the user chooses calendar-month reporting.
 
@@ -51,7 +51,7 @@ Numbers below are **catalog/sequence positions**, not the immutable proposal IDs
 | 16 | Procedural Terrain Lab | Browser/Editor reviewed and published; coastal sites, grading and connected storage |
 | 17 | Flood Fill & Regions | Browser/Editor reviewed; unpublished; paint selection, room repair and patch filtering |
 | 18 | Procedural Dungeon Builder | Browser/Editor reviewed; unpublished; rooms, cave survey and key–lock progression |
-| 19 | Wave Function Collapse Lab | Tile constraints; region checks for disconnected results |
+| 19 | Wave Function Collapse Lab | Browser/Editor reviewed; unpublished; hard pins, local sockets and separate access/material audits |
 | 20 | Coordinate Space Lab | Existing transforms; foundation for spatial animation |
 | 21 | Quaternion Rotation Lab | Coordinate spaces; robust orientation rules |
 | 22 | Inverse Kinematics Lab | Coordinate spaces and rotations |

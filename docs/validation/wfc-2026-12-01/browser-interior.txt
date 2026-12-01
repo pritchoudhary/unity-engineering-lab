@@ -1,0 +1,150 @@
+- link "Skip to content":
+  - /url: "#main"
+- banner:
+  - link "pc. Pritish Choudhary UNITY ENGINEERING LAB":
+    - /url: /
+    - generic: pc.
+    - text: Pritish Choudhary
+    - generic: UNITY ENGINEERING LAB
+  - navigation "Main navigation":
+    - link "Lab":
+      - /url: /
+    - link "About":
+      - /url: /about/
+    - link "Experience & Skills":
+      - /url: /experience/
+    - link "Contact":
+      - /url: /contact/
+- main:
+  - link "All experiments":
+    - /url: /#experiments
+  - generic: Wave Function Collapse Lab / Tools
+  - heading "Every piece fits. Does the whole plan work?" [level=1]
+  - paragraph: See how one tile choice changes its neighbors—and why fitting pieces still need a useful global result.
+  - link "Try the experiment":
+    - /url: "#workbench"
+  - link "Find its limits":
+    - /url: "#failure"
+  - img "Unresolved tile domains narrow into matching door, road and material-edge modules beside one visible contradiction."
+  - generic "Practical applications":
+    - generic: Required room access in a modular interior
+    - generic: A village road with a junction budget
+    - generic: Categorical seams and mosaic coverage
+  - region "Your experiment briefing":
+    - article:
+      - heading "The question" [level=2]
+      - paragraph: If every neighboring piece fits, does the whole layout work?
+    - article:
+      - heading "Your first change" [level=2]
+      - paragraph: Keep the seed fixed. Change one hard pin, palette rule or preference, then propagate deliberately.
+    - article:
+      - heading "The evidence" [level=2]
+      - paragraph: Inspect remaining tile domains, contradictions and completed-plan access or coverage against original same-seed rules.
+  - heading "Take the controls" [level=2]
+  - paragraph: Choose an application below. Use its named reference and repeatable inputs to judge your result.
+  - region "Wave function collapse practical applications":
+    - navigation "Tile assembly scenarios":
+      - button "Plan a modular interior" [pressed]
+      - button "Connect a village street"
+      - button "Compose a seamless mosaic"
+    - paragraph: ROOM KIT / FIT IS NOT ACCESS
+    - heading "Plan a modular interior" [level=2]
+    - paragraph: Fit room modules along matching door edges. Then audit the four required room doors and the entrance-to-exit corridor. Other locally valid rooms can still be isolated.
+    - generic: 10 × 8 / SEED 17
+    - generic: ASSEMBLED
+    - button "Inspect tile domains":
+      - 'img "Plan a modular interior: assigned modules, unresolved domains and constraint audit"'
+    - generic: No pending observation
+    - generic: "Number: legal tiles remaining"
+    - generic: "Cross: no legal tile"
+    - generic: "Outline: inspected cell"
+    - heading "C1 / R1" [level=3]
+    - paragraph: Assigned East room door.
+    - paragraph: East room door
+    - paragraph: Click the map or focus it and use arrow keys. Source and destination markers apply to access scenarios.
+    - article:
+      - 'img "Plan a modular interior: assigned modules, unresolved domains and constraint audit"'
+      - text: SAME-SEED ORIGINAL RULES
+      - heading "A finished comparison" [level=3]
+      - paragraph: Original palette, weights and pins; current seed. Partial domains are compared with a fully assembled reference, not a synchronized intermediate step.
+    - complementary:
+      - heading "Author one useful constraint" [level=3]
+      - paragraph: Choose rules before assembly. A pin is a hard requirement; a weight is a preference.
+      - text: Generation seed
+      - spinbutton "Tile generation seed": "17"
+      - text: Foyer preference
+      - status "Foyer preference 1 Preference for branching modules; it does not guarantee a connected network.": "1.0"
+      - slider "Foyer preference": "1"
+      - generic: Preference for branching modules; it does not guarantee a connected network.
+      - group "Pin the inspected cell":
+        - generic: Pin the inspected cell
+        - generic: Required module
+        - combobox "Required module":
+          - option "Solid wall" [selected]
+          - option "North room door"
+          - option "East room door"
+          - option "South room door"
+          - option "West room door"
+          - option "East–west hall"
+          - option "North–south hall"
+          - option "Four-door foyer"
+          - option "North–east hall"
+          - option "East–south hall"
+          - option "South–west hall"
+          - option "West–north hall"
+        - paragraph:
+          - text: N 0 · E 0 · S 0 · W 0
+          - text: "Socket order: north, east, south, west."
+        - button "Fix chosen tile here"
+        - button "Unpin this cell"
+        - paragraph: "12 hard pins. Selected cell: unconstrained by a pin."
+      - button "Propagate pins"
+      - button "Observe one cell" [disabled]
+      - button "Finish layout"
+      - button "Check this plan" [active]
+      - button "Reference rules"
+      - button "Stress constraints"
+      - button "Reset"
+      - status: "Critical access passed: the corridor, exit and four required room doors are reachable. Other floor networks may remain isolated; this is not whole-building connectivity or clearance."
+    - article:
+      - text: Assigned cells
+      - strong: 80 / 80
+      - text: Reference 80 / 80
+      - text: Singleton domains; unresolved cells are not final tiles
+    - article:
+      - text: Empty domains
+      - strong: "0"
+      - text: Reference 0
+      - text: A zero-option cell is a contradiction
+    - article:
+      - text: Exit access
+      - strong: Reachable
+      - text: Reference Reachable
+      - text: Global socket-route audit after assignment
+    - article:
+      - text: Reachable floor
+      - strong: 12 / 70
+      - text: Reference 12 / 70
+      - text: 16 floor networks; 58 floor cells remain unreachable
+    - article:
+      - heading "Predict, observe, explain" [level=3]
+      - paragraph: Keep the seed fixed. Pin a module at a doorway, propagate its consequences, then finish the layout. Does every open edge still connect, and can the exit be reached?
+      - paragraph: Use the stress constraints to repeat a failure. An empty domain means this run is stuck; it does not prove that every possible layout under the original palette is impossible.
+    - article:
+      - heading "Where this helps" [level=3]
+      - paragraph: Modular room assembly, authored doorway restrictions and preflight checks for a room kit.
+      - heading "Where to use something else" [level=3]
+      - paragraph: Matching sockets do not prove useful room size, furnishings, collision clearance or a baked NavMesh. Connectivity must be checked after assembly.
+    - generic "What is collapsing, and what maps into Unity?"
+  - heading "Push it until the trade-off appears." [level=2]
+  - paragraph: A hard pin can leave a neighbor with no legal tile. A locally matching layout can still have isolated rooms, too many junctions or unsuitable material coverage.
+  - navigation "Keep exploring":
+    - 'link "Next question: Make it responsive. Keep it under control."':
+      - /url: /projects/spring-physics-lab/
+    - link "Inspect the Unity source":
+      - /url: https://github.com/pritchoudhary/unity-engineering-lab
+- contentinfo:
+  - generic: PRITISH CHOUDHARY / Unity Engineering Lab
+  - link "GitHub":
+    - /url: https://github.com/pritchoudhary/unity-engineering-lab
+- alert

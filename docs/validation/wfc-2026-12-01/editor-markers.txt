@@ -1,0 +1,5 @@
+WFC_MODEL_PASS 446717 checks
+WFC_SCENE_PASS one controller, no missing saved scripts
+WFC_PLAY_PASS 37 scenario checks; Game=900x650; physical and visual review separate
+WFC_PLAY_PASS 39 scenario checks; Game=900x650; physical and visual review separate
+WFC_PLAY_PASS 39 scenario checks; Game=1920x1080; physical and visual review separate
