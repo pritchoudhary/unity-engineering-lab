@@ -3,6 +3,7 @@ import styles from './ExperimentArt.module.css';
 
 type Props = { slug: string; large?: boolean; className?: string; decorative?: boolean };
 const descriptions: Record<string, string> = {
+ 'flood-fill-regions':'Connected cells form a painted region, a doorway links rooms and separate habitat patches are counted.',
  'procedural-terrain-lab':'A coastal relief, graded road and connected blue reservoir show three constraints on seeded terrain.',
  'noise-field-explorer':'Layered terrain contours, wind vectors and a threshold material mask reveal three applications of the same seeded field.',
  'navigation-cost-field':'A painted traversal-cost field bends a delivery route around expensive cells while a short reference crosses them.',
@@ -33,6 +34,8 @@ function Robot({ x, y, rotate = 0 }: { x: number; y: number; rotate?: number }) 
 
 function Scene({ slug }: { slug: string }) {
   switch (slug) {
+    case 'flood-fill-regions': return <Drawing>{Array.from({length:48},(_,i)=><rect key={i} x={55+i%8*46} y={30+Math.floor(i/8)*40} width="40" height="34" rx="5" className={([9,10,17,18,25,26,27].includes(i))?styles.rustFill:styles.panelFill}/>)}<path d="M207 77v112m0-56h48" strokeWidth="5"/><circle cx="124" cy="126" r="8" className={styles.creamFill}/><path d="M308 85h54v65h-54Z" strokeDasharray="5 4"/></Drawing>;
+
     case 'procedural-terrain-lab': return <Drawing><path d="M45 230 100 180 150 200 210 70 270 130 340 95 430 230Z" className={styles.panelFill}/><path d="M45 230 100 180 150 200 210 70 270 130 340 95 430 230"/><path d="M70 220Q140 190 205 200T400 185" className={styles.rustLine} strokeWidth="9"/><path d="M220 225h190v35H220Z" className={styles.faint}/><path d="M220 240h190" strokeDasharray="7 5"/><rect x="105" y="140" width="28" height="33" className={styles.creamFill}/></Drawing>;
 
     case 'noise-field-explorer': return <Drawing><path d="M50 220Q110 60 190 150T430 75M50 180Q110 20 190 110T430 35M50 260Q110 100 190 190T430 115" className={styles.faint}/><path d="M50 220Q110 60 190 150T430 75" className={styles.rustLine} strokeWidth="4"/>{[0,1,2,3].map(i=><g key={i}><path d={`M${70+i*92} 70l35-15m-13-3 13 3-7 12`}/><rect x={70+i*92} y="245" width="40" height="25" rx="4" className={i%2?styles.rustFill:styles.panelFill}/></g>)}</Drawing>;

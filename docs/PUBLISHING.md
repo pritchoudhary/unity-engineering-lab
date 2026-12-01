@@ -73,3 +73,8 @@ PRs7/8 merged after passing checks with explicit user approval. Source merge a1a
 ## December 1 — Noise merged, terrain reviewed
 
 User approved PR10 merge; source squash ad90496 includes reviewed project15. Project16 terrain is now browser/Editor reviewed on its feature branch. The live static artifact remains a664cf0 with13projects; new source merges do not deploy the mirror. Portfoliobox discovery/wrapper preparation is isolated in sibling outputs/portfoliobox-next for review.
+
+
+## December 1 — Terrain and discovery merged; regions reviewed
+
+Explicit approval merged PR11 ataf30765 and PR12 atf00050a. Source includes16projects plus practical-question discovery. Project17 Regions is now browser/Editor reviewed on its feature branch. Static mirror remains a664cf0 with13live projects. No new publication, admin mutation or domain change occurred.

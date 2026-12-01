@@ -1,6 +1,7 @@
 'use client';
 import dynamic from 'next/dynamic';
 function Loading(){return <p className="experiment-loading" role="status">Opening this experiment…</p>;}
+const Regions=dynamic(()=>import('./RegionsStudy'),{loading:Loading});
 const Terrain=dynamic(()=>import('./TerrainStudy'),{loading:Loading});
 const NoiseField=dynamic(()=>import('./NoiseFieldStudy'),{loading:Loading});
 const NavigationCost=dynamic(()=>import('./NavigationCostStudy'),{loading:Loading});
@@ -16,6 +17,7 @@ const Ballistics=dynamic(()=>import('./BallisticsStudy'),{loading:Loading});
 const Steering=dynamic(()=>import('./SteeringStudy'),{loading:Loading});
 const Systems=dynamic(()=>import('./SystemStudies'),{loading:Loading});
 export default function ProjectExperiment({slug}:{slug:string}){
+ if(slug==='flood-fill-regions')return <Regions/>;
  if(slug==='procedural-terrain-lab')return <Terrain/>;
  if(slug==='noise-field-explorer')return <NoiseField/>;
  if(slug==='navigation-cost-field')return <NavigationCost/>;

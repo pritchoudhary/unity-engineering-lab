@@ -1,0 +1,11 @@
+export type Kind='paint'|'rooms'|'habitat';
+export type Options={seedCell:number;tolerance:number;diagonal:boolean;threshold:number;minSize:number;edits:number[]};
+export type Metrics={reachedCount:number;eligibleCount:number;componentCount:number;retainedCount:number;retainedRegions:number;removedCount:number;targetReached:boolean;leakCount:number};
+export type Result={width:number;height:number;values:number[];eligible:boolean[];reached:boolean[];labels:number[];sizes:number[];retained:boolean[];order:number[];source:number;target:number;metrics:Metrics};
+export const kinds:Kind[];
+export function defaults(kind?:Kind):Options;
+export function stress(kind?:Kind):Options;
+export function fixture(kind?:Kind):number[];
+export function neighbors(id:number,width:number,height:number,diagonal?:boolean):number[];
+export function labelRegions(eligible:boolean[],width:number,height:number,diagonal?:boolean):{labels:number[];sizes:number[]};
+export function evaluate(kind:Kind,options:Options):Result;
