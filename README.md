@@ -122,3 +122,10 @@ Project14 exposes terrain effort, congestion/class access and hazard exclusion a
 Project 15 turns seeded value noise into three practical applications: terrain foundation survey, compensated drone delivery and material coating. Browser: `/projects/noise-field-explorer/`. Unity scene: `unity/Assets/Scenes/NoiseFieldLab.unity`, opened via Tools → Engineering Lab → Open Noise Field Explorer. All actions are manual; compare the same seed before applying a new setting. Actual 4,698 native model checks, 36 compiled parity cases and 43 Play assertions at both 1920×1080 and 900×650 passed. All three native challenges, direct controls, failure/retry, scene switching and responsive browser layouts were reviewed. See [implementation](docs/NOISE-FIELD.md) and [actual evidence](docs/validation/noise-field-2026-12-01/results.md).
 
 Fifteen implementations have recorded review scopes; thirteen are published. Ten more implementations remain toward the 25-project target. Next: Procedural Terrain Lab. Exported-player checks remain excluded by user instruction.
+
+
+## Procedural Terrain Lab
+
+Project 16 consumes seeded fields for coastal settlement, road cut/fill grading and connected reservoir inundation. Browser `/projects/procedural-terrain-lab/`; saved scene `unity/Assets/Scenes/ProceduralTerrainLab.unity`, opened through Tools → Engineering Lab → Open Procedural Terrain Lab. Manual rebuild, direct inspection, goals and failure/retry keep the authored constraints visible. Actual 14,444 native model assertions, 18 compiled parity cases and 42 Editor Play assertions at compact/desktop sizes pass. All three physical tasks and scene roundtrip reviewed; 138 repository tests and production static/typechecked build pass. See [implementation](docs/PROCEDURAL-TERRAIN.md) and [evidence](docs/validation/terrain-2026-12-01/results.md).
+
+Sixteen implementations have individual review scopes; thirteen remain published. PR10 merged at ad90496; projects14–16 are unpublished. Nine implementations remain toward25. Next: Flood Fill & Regions. Exported players remain excluded.

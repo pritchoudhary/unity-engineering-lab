@@ -404,3 +404,17 @@ Project 15 adds terrain survey, crosswind drone delivery and material-coating ap
 129 repository Node tests, 4,698 actual Unity model assertions, 36 compiled parity cases, saved-scene validation and 43 Play assertions at both 1920×1080 and 900×650 passed. Physical controls completed all three native challenges, checked steep-site/straight-flight rejection and retry, direct terrain/mask picking, single-step flight, and Noise → NavigationCost → Noise switching. Browser tuning, stress, same-seed reference updates, flight inspection and 1280/768/390 layouts reviewed with no captured console warnings/errors. Production static/typechecked build passed. Evidence: validation/noise-field-2026-12-01/results.md. Stills exist; no video footage recorded. Exported players excluded.
 
 Fifteen implementations now have individually recorded review scopes; thirteen remain published. Ten implementations remain toward 25 by December 6; this is a target, not a completion guarantee. Next: Procedural Terrain Lab, using the reviewed seeded field model. Temporary server stopped; Unity left in Edit mode. Project 15 prepared for a review PR, with no merge/publication approval inferred from PR9 authorization.
+
+
+## December 1 — Noise PR merged; Procedural Terrain started
+
+User explicitly approved PR10 merge and continuation to Procedural Terrain Lab, with a separate Portfoliobox implementation agent. PR10 checks passed at4ed6312; squash merged atad90496. Project15 is merged, not published. Started project16 on feat/procedural-terrain-lab, with independent terrain model/native implementation and Portfoliobox preparation in parallel. No publication approval inferred.
+
+
+## December 1 — Procedural Terrain reviewed; Portfoliobox prepared in parallel
+
+Project16 adds coastal settlement, road grading with cut/fill budget and connected reservoir intake. Reuses the reviewed seeded field and provides distinct operational constraints, small tunables, same-seed comparison, stress, direct inspection and meaningful goals/failure/retry. Fixed exact road-width semantics, submerged coastal protrusion, reservoir/header framing and GUI redraw outside the cropped camera before final acceptance.
+
+138 Node tests,14,444 actual Unity model assertions,18 compiled parity cases, saved-scene validation and42 Play assertions at both900×650 and1920×1080 pass. All3 native tasks completed through physical controls; baseline road budget rejection/retry, direct terrain picks, final island/reservoir recheck and Terrain→Noise→Terrain roundtrip reviewed. Browser controls, stale hiding, seed23 reset/reference, exact-width1 corridor, isolated-low-cell rejection and1280/768/390 layouts reviewed. Production static/typechecked build passed. Evidence: validation/terrain-2026-12-01/results.md. Temporary server stopped; Unity leftEditmode. No exported players, footage or publication.
+
+Sixteen implementations have individual recorded review scopes; thirteen remain published. Nine projects remain toward25byDecember6. Next: Flood Fill & Regions, followed by procedural dungeon consumers. A separate agent prepared Portfoliobox discovery/wrapper improvements outside this repo for review; no live publication inferred. New project16 PR remains review-gated, independent of the approved PR10 merge.

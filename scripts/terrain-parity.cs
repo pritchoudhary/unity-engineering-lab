@@ -1,0 +1,5 @@
+using System;using System.Linq;using System.Globalization;using EngineeringLab.TerrainLab;
+class TerrainParity {
+ static string N(double n)=>n.ToString("R",CultureInfo.InvariantCulture);
+ static void Main(){Console.Error.WriteLine("TERRAIN_MODEL_PASS "+TerrainChecks.Run()+" checks");for(int kind=0;kind<3;kind++)foreach(int seed in new[]{17,31})for(int profile=0;profile<3;profile++){var o=profile==2?TerrainModel.Stress(kind):TerrainModel.Defaults(kind);o.seed=seed;if(profile==1){o.waterLevel=kind==2?2:0;o.roadLevel=1.6;o.roadGrade=.05;}var r=TerrainModel.Evaluate(kind,o);var m=r.metrics;Console.WriteLine(string.Join("|",kind,seed,profile,string.Join(",",new[]{m.dryFraction,m.maxSlope,m.cut,m.fill,m.roadMaxGrade,m.originalRoadMaxGrade,m.floodedFraction,m.storage,m.isolatedLow}.Select(N)),string.Join(",",r.original.Select(N)),string.Join(",",r.heights.Select(N)),string.Join(",",r.slopes.Select(N)),string.Join(",",r.dry.Select(v=>v?1:0)),string.Join(",",r.road.Select(v=>v?1:0)),string.Join(",",r.flooded.Select(v=>v?1:0))));}}
+}

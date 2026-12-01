@@ -1,0 +1,9 @@
+export type Kind='island'|'road'|'reservoir';
+export type Options={seed:number;frequency:number;amplitude:number;falloff:number;waterLevel:number;roadLevel:number;roadWidth:number;roadGrade:number};
+export type Metrics={dryFraction:number;maxSlope:number;cut:number;fill:number;roadMaxGrade:number;originalRoadMaxGrade:number;floodedFraction:number;storage:number;isolatedLow:number};
+export type Result={width:number;height:number;source:number;original:number[];heights:number[];slopes:number[];dry:boolean[];road:boolean[];flooded:boolean[];metrics:Metrics};
+export const kinds:Kind[];
+export function defaults(kind?:Kind):Options;
+export function stress(kind?:Kind):Options;
+export function evaluate(kind:Kind,options:Options):Result;
+export function connectedFlood(heights:number[],width:number,height:number,level:number,source:number):boolean[];
