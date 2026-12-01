@@ -59,3 +59,8 @@ Native event-handler checks and captures are recorded in [the November 17 result
 Ballistics uses **Tools → Engineering Lab → Open Ballistics Lab** or its saved scene directly. Press Play to create the presentation, which starts paused. Its model checks are under Validate Ballistics. See [Ballistics native milestone](BALLISTICS.md) for three applications, settings and current validation limits. The older four-scene validation command does not include this new standalone lesson.
 
 Steering uses **Tools → Engineering Lab → Open Steering Behaviors** or its saved scene directly. START HERE includes Inspector instructions; press Play for the paused lesson. Model checks use Validate Steering. Its standalone scene is separate from the older four-scene validation command. See [Steering studies](STEERING.md) for practical settings, native verification and limitations.
+
+
+## Procedural Dungeon Builder — December 1
+
+Open `Assets/Scenes/ProceduralDungeonLab.unity` or Tools → Engineering Lab → Open Procedural Dungeon Builder. R generates; click floor or use WASD/arrows to walk. Rooms require every station, caves require three separated anchors (F), and the vault requires keys before locks. N is an explicit next-waypoint traversal; Space checks the exercised task. Nothing auto-cycles. Actual scene, model/Play, physical controls, compact/desktop presentation and selector roundtrip reviewed. See [acceptance evidence](validation/dungeon-2026-12-01/results.md). Exported players remain excluded.

@@ -3,6 +3,7 @@ import styles from './ExperimentArt.module.css';
 
 type Props = { slug: string; large?: boolean; className?: string; decorative?: boolean };
 const descriptions: Record<string, string> = {
+ 'procedural-dungeon-builder':'Carved corridors link room blocks, cave cells cluster into connected floors and a key precedes a locked gate.',
  'flood-fill-regions':'Connected cells form a painted region, a doorway links rooms and separate habitat patches are counted.',
  'procedural-terrain-lab':'A coastal relief, graded road and connected blue reservoir show three constraints on seeded terrain.',
  'noise-field-explorer':'Layered terrain contours, wind vectors and a threshold material mask reveal three applications of the same seeded field.',
@@ -34,6 +35,7 @@ function Robot({ x, y, rotate = 0 }: { x: number; y: number; rotate?: number }) 
 
 function Scene({ slug }: { slug: string }) {
   switch (slug) {
+    case 'procedural-dungeon-builder': return <Drawing><path d="M105 80h140v120h130" className={styles.rustLine} strokeWidth="16"/>{[[60,40,90,80],[200,40,90,80],[330,160,90,80]].map(([x,y,w,h],i)=><rect key={i} x={x} y={y} width={w} height={h} rx="9" className={styles.panelFill}/>)}<circle cx="180" cy="80" r="11" className={styles.creamFill}/><path d="M190 80h26m-7 0v10"/><rect x="235" y="150" width="20" height="28" rx="3" className={styles.rustFill}/><path d="M240 150v-7a5 5 0 0 1 10 0v7"/><path d="m91 79 10 10 18-23m244 134h22"/></Drawing>;
     case 'flood-fill-regions': return <Drawing>{Array.from({length:48},(_,i)=><rect key={i} x={55+i%8*46} y={30+Math.floor(i/8)*40} width="40" height="34" rx="5" className={([9,10,17,18,25,26,27].includes(i))?styles.rustFill:styles.panelFill}/>)}<path d="M207 77v112m0-56h48" strokeWidth="5"/><circle cx="124" cy="126" r="8" className={styles.creamFill}/><path d="M308 85h54v65h-54Z" strokeDasharray="5 4"/></Drawing>;
 
     case 'procedural-terrain-lab': return <Drawing><path d="M45 230 100 180 150 200 210 70 270 130 340 95 430 230Z" className={styles.panelFill}/><path d="M45 230 100 180 150 200 210 70 270 130 340 95 430 230"/><path d="M70 220Q140 190 205 200T400 185" className={styles.rustLine} strokeWidth="9"/><path d="M220 225h190v35H220Z" className={styles.faint}/><path d="M220 240h190" strokeDasharray="7 5"/><rect x="105" y="140" width="28" height="33" className={styles.creamFill}/></Drawing>;

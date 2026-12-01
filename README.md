@@ -121,18 +121,23 @@ Project14 exposes terrain effort, congestion/class access and hazard exclusion a
 
 Project 15 turns seeded value noise into three practical applications: terrain foundation survey, compensated drone delivery and material coating. Browser: `/projects/noise-field-explorer/`. Unity scene: `unity/Assets/Scenes/NoiseFieldLab.unity`, opened via Tools → Engineering Lab → Open Noise Field Explorer. All actions are manual; compare the same seed before applying a new setting. Actual 4,698 native model checks, 36 compiled parity cases and 43 Play assertions at both 1920×1080 and 900×650 passed. All three native challenges, direct controls, failure/retry, scene switching and responsive browser layouts were reviewed. See [implementation](docs/NOISE-FIELD.md) and [actual evidence](docs/validation/noise-field-2026-12-01/results.md).
 
-Fifteen implementations have recorded review scopes; thirteen are published. Ten more implementations remain toward the 25-project target. Next: Procedural Terrain Lab. Exported-player checks remain excluded by user instruction.
+Historical project15 checkpoint; see the latest project entry below for current counts. Exported-player checks remain excluded by user instruction.
 
 
 ## Procedural Terrain Lab
 
 Project 16 consumes seeded fields for coastal settlement, road cut/fill grading and connected reservoir inundation. Browser `/projects/procedural-terrain-lab/`; saved scene `unity/Assets/Scenes/ProceduralTerrainLab.unity`, opened through Tools → Engineering Lab → Open Procedural Terrain Lab. Manual rebuild, direct inspection, goals and failure/retry keep the authored constraints visible. Actual 14,444 native model assertions, 18 compiled parity cases and 42 Editor Play assertions at compact/desktop sizes pass. All three physical tasks and scene roundtrip reviewed; 138 repository tests and production static/typechecked build pass. See [implementation](docs/PROCEDURAL-TERRAIN.md) and [evidence](docs/validation/terrain-2026-12-01/results.md).
 
-Sixteen implementations have individual review scopes; thirteen remain published. PR10 merged at ad90496; projects14–16 are unpublished. Nine implementations remain toward25. Next: Flood Fill & Regions. Exported players remain excluded.
+Historical project16 checkpoint. PR10 merged at ad90496; projects14–16 were subsequently published with the discovery update. Exported players remain excluded.
 
 
 ## Flood Fill & Regions
 
 Project17 demonstrates seed-relative paint selection, room-door connectivity and global habitat-patch filtering. Browser `/projects/flood-fill-regions/`; saved native scene `unity/Assets/Scenes/RegionsLab.unity`, opened through Tools → Engineering Lab → Open Flood Fill and Regions. Evaluate explicitly, inspect a cell, change tolerance/doors/adjacency or minimum patch size, and compare with the named original unedited fixture. Native tasks include direct editing, manual reveal, failure/retry and two-region survey.
 
-Actual148Node tests,21,233C#assertions,18compiledparitycases and40EditorPlayassertions at900×650/1920×1080 pass. Browser/native physical controls, layouts and scene switching reviewed. See [implementation](docs/REGIONS.md) and [actual review](docs/validation/regions-2026-12-01/results.md). Seventeen implementations reviewed; thirteen published; eight remain toward25. Next: Procedural Dungeon Builder. Exported players remain excluded.
+Actual148Node tests,21,233C#assertions,18compiledparitycases and40EditorPlayassertions at900×650/1920×1080 pass. Browser/native physical controls, layouts and scene switching reviewed. See [implementation](docs/REGIONS.md) and [actual review](docs/validation/regions-2026-12-01/results.md). Seventeen implementations reviewed and merged; sixteen published; eight remain toward25. Next: Procedural Dungeon Builder. Exported players remain excluded.
+
+
+## Procedural Dungeon Builder
+
+Project18 adds seeded room connections, cellular cave generation and stateful key–lock progression. Browser route `/projects/procedural-dungeon-builder/`; see [the model and boundaries](docs/PROCEDURAL-DUNGEON.md) and [planned video brief](docs/video-briefs/procedural-dungeon-builder.md). Native scene: `unity/Assets/Scenes/ProceduralDungeonLab.unity`, opened through Tools → Engineering Lab → Open Procedural Dungeon Builder. Actual saved-scene validation,247,420C#model assertions,27compiled parity cases and41EditorPlay assertions at900×650/1920×1080 pass. All three native tasks, direct pointer/keyboard controls and Dungeon→Spring→Dungeon switching reviewed.158repository Node tests and production static/typechecked build pass. See [actual evidence](docs/validation/dungeon-2026-12-01/results.md). Eighteen implementations have individual review scopes; sixteen are published. Seven remain toward25. Next: Wave Function Collapse Lab. Exported-player checks remain excluded.

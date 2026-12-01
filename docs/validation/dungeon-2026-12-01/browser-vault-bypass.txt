@@ -1,0 +1,129 @@
+- link "Skip to content":
+  - /url: "#main"
+- banner:
+  - link "pc. Pritish Choudhary UNITY ENGINEERING LAB":
+    - /url: /
+    - generic: pc.
+    - text: Pritish Choudhary
+    - generic: UNITY ENGINEERING LAB
+  - navigation "Main navigation":
+    - link "Lab":
+      - /url: /
+    - link "About":
+      - /url: /about/
+    - link "Experience & Skills":
+      - /url: /experience/
+    - link "Contact":
+      - /url: /contact/
+- main:
+  - link "All experiments":
+    - /url: /#experiments
+  - generic: Procedural Dungeon Builder / Tools
+  - heading "Generate a world. Prove a way through." [level=1]
+  - paragraph: A convincing layout still needs connected space and a legal route.
+  - link "Try the experiment":
+    - /url: "#workbench"
+  - link "Find its limits":
+    - /url: "#failure"
+  - img "Carved corridors link room blocks, cave cells cluster into connected floors and a key precedes a locked gate."
+  - generic "Practical applications":
+    - generic: Rooms linked by carved corridors
+    - generic: Cave smoothing and connected floors
+    - generic: Keys, locked gates and progression order
+  - region "Your experiment briefing":
+    - article:
+      - heading "The question" [level=2]
+      - paragraph: When does a generated map become a playable level?
+    - article:
+      - heading "Your first change" [level=2]
+      - paragraph: Keep the seed fixed. Change a corridor connection, cave smoothing or key placement, then generate deliberately.
+    - article:
+      - heading "The evidence" [level=2]
+      - paragraph: Inspect connected floor, reachable area and the legal route against the original same-seed settings.
+  - heading "Take the controls" [level=2]
+  - paragraph: Choose an application below. Use its named reference and repeatable inputs to judge your result.
+  - region "Procedural dungeon practical applications":
+    - navigation "Dungeon scenarios":
+      - button "Connect the expedition rooms"
+      - button "Carve a connected cave"
+      - button "Make the keys obtainable" [pressed]
+    - paragraph: VAULT / ACCESS IS A STATE, NOT A COLOR
+    - heading "Make the keys obtainable" [level=2]
+    - paragraph: "Two locked doors divide a vault. A floor route can exist while progression is impossible: a key behind its own door cannot unlock itself."
+    - generic: 24 × 16 / SEED 17
+    - generic: GENERATED / INSPECTABLE
+    - button "Inspect dungeon map":
+      - img "Vault floorplan with two keys, their doors and state-aware reachability":
+        - generic: "1"
+        - generic: "2"
+    - generic: Floor
+    - generic: Reachable
+    - generic: Exit route
+    - paragraph: "Click to inspect, or focus the map and use arrow keys. Circle: entrance. Diamond: exit. Numbered rings are keys; bars are their matching doors."
+    - heading "C4 / R8" [level=3]
+    - paragraph: Floor · reachable · pocket 1 (153 cells). Pocket labels ignore locks; the reachability highlight includes keys.
+    - paragraph:
+      - text: "KEYS 1: C14/R8 · 2: C13/R8"
+      - text: "DOORS 1: C9/R8 · 2: C17/R8"
+    - article:
+      - img "Vault floorplan with two keys, their doors and state-aware reachability":
+        - generic: "1"
+        - generic: "2"
+      - paragraph: SAME-SEED REFERENCE
+      - heading "Original generation rules" [level=3]
+      - paragraph: Keep the seed fixed. The comparison uses that seed with this scenario’s original rules, including the original key positions and cleanup policy.
+    - complementary:
+      - heading "Author the access order" [level=3]
+      - paragraph: Change one rule. Generate explicitly. Inspect what the rule actually guarantees.
+      - text: Generation seed
+      - spinbutton "Generation seed": "17"
+      - text: First key offset
+      - status "First key offset 8 Shift the first key along the vault. Putting it behind its own door creates a deadlock.": "8"
+      - slider "First key offset": "8"
+      - generic: Shift the first key along the vault. Putting it behind its own door creates a deadlock.
+      - checkbox "Add a passage around the locked doors" [checked]
+      - text: Add a passage around the locked doors
+      - paragraph: The second key and both locks stay fixed. A bypass can reach the exit while invalidating the intended progression.
+      - button "Generate dungeon"
+      - button "Check this plan" [active]
+      - button "Reference controls"
+      - button "Stress case"
+      - button "Reset"
+      - status: "Progression rejected: exit reachable, 2 keys obtainable, a lock can be bypassed. An exit route alone is not the complete requirement."
+    - article:
+      - generic: Exit access
+      - strong: Reachable
+      - text: Reference Reachable
+      - text: Reachability includes the carried-key state
+    - article:
+      - generic: Obtainable keys
+      - strong: 2 / 2
+      - text: Reference 2 / 2
+      - text: Distinct keys collected across reachable states
+    - article:
+      - generic: Lock necessity
+      - strong: Bypassed
+      - text: Reference Preserved
+      - text: Whether the exit remains reachable with a required lock closed
+    - article:
+      - heading "Predict, generate, explain" [level=3]
+      - paragraph: "Move the first key behind its door and generate. Inspect where the explorer stops. Bring it back before the door, then test the bypass passage: reaching the exit does not prove both locks mattered."
+      - paragraph: Load the repeatable stress case, generate and check the rejection. Then reset and repair one rule. A new seed changes the problem; it does not explain which rule helped.
+    - article:
+      - heading "Where this helps" [level=3]
+      - paragraph: Key–lock ordering checks, progression prototypes and debugging reachability with collectible state.
+      - heading "Where to use something else" [level=3]
+      - paragraph: This bounded puzzle uses two non-consumable keys, four-neighbor movement and instant collection. It does not handle combat, consumable inventories, soft locks after spending items or arbitrary quest logic.
+    - generic "From generation rules to a Unity level"
+  - heading "Push it until the trade-off appears." [level=2]
+  - paragraph: A disconnected room can look usable. Smoothing can close a cave. A key behind its own lock cannot open the route.
+  - navigation "Keep exploring":
+    - 'link "Next question: Make it responsive. Keep it under control."':
+      - /url: /projects/spring-physics-lab/
+    - link "Inspect the Unity source":
+      - /url: https://github.com/pritchoudhary/unity-engineering-lab
+- contentinfo:
+  - generic: PRITISH CHOUDHARY / Unity Engineering Lab
+  - link "GitHub":
+    - /url: https://github.com/pritchoudhary/unity-engineering-lab
+- alert

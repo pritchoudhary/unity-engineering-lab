@@ -1,0 +1,8 @@
+DUNGEON_MODEL_PASS 247420 checks
+DUNGEON_SCENE_PASS one controller, no missing saved scripts
+DUNGEON_PLAY_PASS 38 scenario checks; Game=1920x1080; physical and visual review separate
+DUNGEON_PLAY_PASS 38 scenario checks; Game=900x650; physical and visual review separate
+DUNGEON_PLAY_PASS 38 scenario checks; Game=900x650; physical and visual review separate
+DUNGEON_PLAY_PASS 38 scenario checks; Game=1920x1080; physical and visual review separate
+DUNGEON_PLAY_PASS 41 scenario checks; Game=1920x1080; physical and visual review separate
+DUNGEON_PLAY_PASS 41 scenario checks; Game=900x650; physical and visual review separate

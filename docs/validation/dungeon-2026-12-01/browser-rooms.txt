@@ -1,0 +1,127 @@
+- link "Skip to content":
+  - /url: "#main"
+- banner:
+  - link "pc. Pritish Choudhary UNITY ENGINEERING LAB":
+    - /url: /
+    - generic: pc.
+    - text: Pritish Choudhary
+    - generic: UNITY ENGINEERING LAB
+  - navigation "Main navigation":
+    - link "Lab":
+      - /url: /
+    - link "About":
+      - /url: /about/
+    - link "Experience & Skills":
+      - /url: /experience/
+    - link "Contact":
+      - /url: /contact/
+- main:
+  - link "All experiments":
+    - /url: /#experiments
+  - generic: Procedural Dungeon Builder / Tools
+  - heading "Generate a world. Prove a way through." [level=1]
+  - paragraph: A convincing layout still needs connected space and a legal route.
+  - link "Try the experiment":
+    - /url: "#workbench"
+  - link "Find its limits":
+    - /url: "#failure"
+  - img "Carved corridors link room blocks, cave cells cluster into connected floors and a key precedes a locked gate."
+  - generic "Practical applications":
+    - generic: Rooms linked by carved corridors
+    - generic: Cave smoothing and connected floors
+    - generic: Keys, locked gates and progression order
+  - region "Your experiment briefing":
+    - article:
+      - heading "The question" [level=2]
+      - paragraph: When does a generated map become a playable level?
+    - article:
+      - heading "Your first change" [level=2]
+      - paragraph: Keep the seed fixed. Change a corridor connection, cave smoothing or key placement, then generate deliberately.
+    - article:
+      - heading "The evidence" [level=2]
+      - paragraph: Inspect connected floor, reachable area and the legal route against the original same-seed settings.
+  - heading "Take the controls" [level=2]
+  - paragraph: Choose an application below. Use its named reference and repeatable inputs to judge your result.
+  - region "Procedural dungeon practical applications":
+    - navigation "Dungeon scenarios":
+      - button "Connect the expedition rooms" [pressed]
+      - button "Carve a connected cave"
+      - button "Make the keys obtainable"
+    - paragraph: CHAMBERS / STRUCTURE BEFORE DECORATION
+    - heading "Connect the expedition rooms" [level=2]
+    - paragraph: Make a seeded set of chambers usable as one floorplan. Connecting the exit is not enough if another room is stranded.
+    - generic: 24 × 16 / SEED 17
+    - generic: GENERATED / INSPECTABLE
+    - button "Inspect dungeon map" [active]:
+      - img "Expedition chambers and corridors with reachable floor and exit route"
+    - generic: Floor
+    - generic: Reachable
+    - generic: Exit route
+    - paragraph: "Click to inspect, or focus the map and use arrow keys. Circle: entrance. Diamond: exit."
+    - heading "C6 / R5" [level=3]
+    - paragraph: Floor · reachable · pocket 1 (109 cells).
+    - article:
+      - img "Expedition chambers and corridors with reachable floor and exit route"
+      - paragraph: SAME-SEED REFERENCE
+      - heading "Original generation rules" [level=3]
+      - paragraph: Keep the seed fixed. The comparison uses that seed with this scenario’s original rules, including the original key positions and cleanup policy.
+    - complementary:
+      - heading "Lay out the expedition" [level=3]
+      - paragraph: Change one rule. Generate explicitly. Inspect what the rule actually guarantees.
+      - text: Generation seed
+      - spinbutton "Generation seed": "17"
+      - text: Chamber count
+      - status "Chamber count 6 Chambers occupy seeded slots; extra rooms need extra chain links.": "6"
+      - slider "Chamber count": "6"
+      - generic: Chambers occupy seeded slots; extra rooms need extra chain links.
+      - text: Corridor links
+      - status "Corridor links 5 Connect this many successive chamber pairs. Unused links do not add loops.": "5"
+      - slider "Corridor links": "5"
+      - generic: Connect this many successive chamber pairs. Unused links do not add loops.
+      - text: Corridor width
+      - status "Corridor width 1 Whole grid cells. More floor area is not a verified character clearance.": "1"
+      - slider "Corridor width": "1"
+      - generic: Whole grid cells. More floor area is not a verified character clearance.
+      - button "Generate dungeon"
+      - button "Check this plan"
+      - button "Reference controls"
+      - button "Stress case"
+      - button "Reset"
+      - status: Generated. Inspect a cell and compare with the same-seed original rules. No animation or regeneration starts on its own.
+    - article:
+      - generic: Reachable floor
+      - strong: 109 / 109
+      - text: Reference 109 / 109
+      - text: Unit floor cells connected to the entrance
+    - article:
+      - generic: Separate pockets
+      - strong: "1"
+      - text: Reference 1
+      - text: Four-neighbor floor components
+    - article:
+      - generic: Exit route
+      - strong: 39 steps
+      - text: Reference 39 steps
+      - text: Grid steps; no body-clearance or travel-time claim
+    - article:
+      - heading "Predict, generate, explain" [level=3]
+      - paragraph: Keep the seed and room count fixed. Remove one corridor link and generate again. Which room loses access? Restore only that connection, then compare how widening corridors changes the floor area.
+      - paragraph: Load the repeatable stress case, generate and check the rejection. Then reset and repair one rule. A new seed changes the problem; it does not explain which rule helped.
+    - article:
+      - heading "Where this helps" [level=3]
+      - paragraph: Room-based level blockouts, corridor connectivity tools and repeatable layout prototypes.
+      - heading "Where to use something else" [level=3]
+      - paragraph: A connected unit-cell floor is not proof of character clearance, a valid NavMesh, interesting pacing or a complete dungeon. Rooms use fixed slots; this is not arbitrary room packing.
+    - generic "From generation rules to a Unity level"
+  - heading "Push it until the trade-off appears." [level=2]
+  - paragraph: A disconnected room can look usable. Smoothing can close a cave. A key behind its own lock cannot open the route.
+  - navigation "Keep exploring":
+    - 'link "Next question: Make it responsive. Keep it under control."':
+      - /url: /projects/spring-physics-lab/
+    - link "Inspect the Unity source":
+      - /url: https://github.com/pritchoudhary/unity-engineering-lab
+- contentinfo:
+  - generic: PRITISH CHOUDHARY / Unity Engineering Lab
+  - link "GitHub":
+    - /url: https://github.com/pritchoudhary/unity-engineering-lab
+- alert
