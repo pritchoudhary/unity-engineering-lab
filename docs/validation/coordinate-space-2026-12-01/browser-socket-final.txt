@@ -1,0 +1,149 @@
+- link "Skip to content":
+  - /url: "#main"
+- banner:
+  - link "pc. Pritish Choudhary UNITY ENGINEERING LAB":
+    - /url: /
+    - generic: pc.
+    - text: Pritish Choudhary
+    - generic: UNITY ENGINEERING LAB
+  - navigation "Main navigation":
+    - link "Lab":
+      - /url: /
+    - link "About":
+      - /url: /about/
+    - link "Experience & Skills":
+      - /url: /experience/
+    - link "Contact":
+      - /url: /contact/
+- main:
+  - link "All experiments":
+    - /url: /#experiments
+  - generic: Coordinate Space Lab / Tools
+  - heading "Same numbers. A different place." [level=1]
+  - paragraph: A tool, a socket and a camera each need a clear frame of reference.
+  - link "Try the experiment":
+    - /url: "#workbench"
+  - link "Find its limits":
+    - /url: "#failure"
+  - img "A rotated tool frame, two facing sockets and camera-relative ground arrows distinguish three coordinate-space tasks."
+  - generic "Practical applications":
+    - generic: Place a crane tool in its parent frame
+    - generic: Align two modular sockets
+    - generic: Move a courier relative to a camera
+  - region "Your experiment briefing":
+    - article:
+      - heading "The question" [level=2]
+      - paragraph: Whose coordinates describe where you want to go?
+    - article:
+      - heading "Your first change" [level=2]
+      - paragraph: Change one parent angle, scale or camera heading. Apply deliberately and inspect the axes before trusting the result.
+    - article:
+      - heading "The evidence" [level=2]
+      - paragraph: Compare placement error, connector alignment and grounded displacement with a fixed reference under the same task.
+  - heading "Take the controls" [level=2]
+  - paragraph: Choose an application below. Use its named reference and repeatable inputs to judge your result.
+  - region "Coordinate space practical applications":
+    - navigation "Coordinate scenarios":
+      - button "Place a crane tool"
+      - button "Dock a modular connector" [pressed]
+      - button "Steer relative to a camera"
+    - paragraph: ASSEMBLY / ALIGN THE SOCKET, NOT THE PIVOT
+    - heading "Dock a modular connector" [level=2]
+    - paragraph: The connector sits away from its module pivot. Solve the module pose so the connector reaches the receiving port and faces it.
+    - generic: PLANAR WORLD / METRES
+    - generic: OPERATION APPLIED
+    - button "Inspect connector placement; arrow keys move receiving port":
+      - img "Module pivot and connector aligned against a receiving port":
+        - generic: 1 m grid · view fits setup
+        - generic: X
+        - generic: "Y"
+        - generic: parent origin
+        - generic: Within the declared task tolerances.
+    - generic: Applied result
+    - generic: Correct-space reference
+    - generic: Receiving target
+    - paragraph: Focus the stage and use arrows to relocate the receiving port in 0.25 m steps, or use the target controls.
+    - strong: Receiving port
+    - paragraph: World (3.00, 3.00) m · bearing 115°.
+    - text: SAME TASK · FIXED CORRECT-SPACE RULE
+    - paragraph: Connector/tool destination (3.00, 3.00) m.
+    - generic: The task parameters stay identical. The reference always uses the full connector-pose solution; it never adopts the tested rule.
+    - complementary:
+      - heading "Define the frame, then place it" [level=3]
+      - paragraph: Change one value at a time. Apply is explicit.
+      - group "Operation to test":
+        - generic: Operation to test
+        - radio "Solve connector pose" [checked]
+        - generic: Solve connector pose
+        - radio "Position only · ignore facing"
+        - generic: Position only · ignore facing
+      - text: Parent bearing
+      - status "Parent bearing 35": 35 °
+      - slider "Parent bearing": "35"
+      - text: Parent world X
+      - status "Parent world X -2": "-2.00 m"
+      - slider "Parent world X": "-2"
+      - text: Parent world Y
+      - status "Parent world Y -1": "-1.00 m"
+      - slider "Parent world Y": "-1"
+      - text: Parent X scale
+      - status "Parent X scale 1.5 Zero scale is deliberately singular; inverse coordinates cannot be recovered.": 1.50 ×
+      - slider "Parent X scale": "1.5"
+      - generic: Zero scale is deliberately singular; inverse coordinates cannot be recovered.
+      - text: Parent Y scale
+      - status "Parent Y scale 0.8": 0.80 ×
+      - slider "Parent Y scale": "0.8"
+      - text: Connector local X
+      - status "Connector local X 1.2": 1.20 m
+      - slider "Connector local X": "1.2"
+      - text: Connector local bearing
+      - status "Connector local bearing 25": 25 °
+      - slider "Connector local bearing": "25"
+      - text: Receiving world X
+      - status "Receiving world X 3": 3.00 m
+      - slider "Receiving world X": "3"
+      - text: Receiving world Y
+      - status "Receiving world Y 3": 3.00 m
+      - slider "Receiving world Y": "3"
+      - text: Receiving bearing
+      - status "Receiving bearing 115": 115 °
+      - slider "Receiving bearing": "115"
+      - button "Apply placement" [active]
+      - button "Original setup"
+      - button "Stress case"
+      - button "Clear result"
+      - status: Task passed. The measured result meets this application’s alignment and movement rules.
+    - article:
+      - generic: Position error
+      - strong: 0.000 m
+      - generic: Distance from the intended same-task destination.
+    - article:
+      - generic: Connector heading error
+      - strong: 0.00°
+      - generic: Angular difference from the required facing pose.
+    - article:
+      - generic: Task audit
+      - strong: Passed
+      - generic: The result is checked against the application’s declared tolerances.
+    - article:
+      - heading "Predict, apply, explain" [level=3]
+      - paragraph: Fit the connector within 0.1 m and 1° of the receiving pose. Try a position-only placement, then account for the connector offset and orientation.
+      - paragraph: Load Stress case to repeat a failure. Repair the rule or the singular input, then apply again. A hidden stale result cannot count as evidence.
+    - article:
+      - heading "Where this helps" [level=3]
+      - paragraph: Modular room connections, equipment mounting and attachment previews.
+      - heading "Where to choose another approach" [level=3]
+      - paragraph: Pose alignment does not check mesh penetration, clearances or safe movement. This rigid planar socket model does not solve arbitrary nested non-uniform shear.
+    - generic "From this coordinate lesson to Unity"
+  - heading "Push it until the trade-off appears." [level=2]
+  - paragraph: Treat a local offset as a world position, forget a socket offset or skip diagonal input clamping or choose world axes for a camera-relative command. Correct arithmetic can still answer the wrong spatial question.
+  - navigation "Keep exploring":
+    - 'link "Next question: Make it responsive. Keep it under control."':
+      - /url: /projects/spring-physics-lab/
+    - link "Inspect the Unity source":
+      - /url: https://github.com/pritchoudhary/unity-engineering-lab
+- contentinfo:
+  - generic: PRITISH CHOUDHARY / Unity Engineering Lab
+  - link "GitHub":
+    - /url: https://github.com/pritchoudhary/unity-engineering-lab
+- alert

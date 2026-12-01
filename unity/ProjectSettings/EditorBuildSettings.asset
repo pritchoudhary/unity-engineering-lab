@@ -62,4 +62,7 @@ EditorBuildSettings:
   - enabled: 1
     path: Assets/Scenes/WaveCollapseLab.unity
     guid: 2e57a845063d4407b4f5f81a78c9b151
+  - enabled: 1
+    path: Assets/Scenes/CoordinateSpaceLab.unity
+    guid: 8bcbc883dfde4f97bfcd71dc99584ccc
   m_configObjects: {}

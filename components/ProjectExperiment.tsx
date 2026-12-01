@@ -1,6 +1,7 @@
 'use client';
 import dynamic from 'next/dynamic';
 function Loading(){return <p className="experiment-loading" role="status">Opening this experiment…</p>;}
+const CoordinateSpace=dynamic(()=>import('./CoordinateSpaceStudy'),{loading:Loading});
 const WaveCollapse=dynamic(()=>import('./WaveCollapseStudy'),{loading:Loading});
 const Dungeon=dynamic(()=>import('./DungeonStudy'),{loading:Loading});
 const Regions=dynamic(()=>import('./RegionsStudy'),{loading:Loading});
@@ -19,6 +20,7 @@ const Ballistics=dynamic(()=>import('./BallisticsStudy'),{loading:Loading});
 const Steering=dynamic(()=>import('./SteeringStudy'),{loading:Loading});
 const Systems=dynamic(()=>import('./SystemStudies'),{loading:Loading});
 export default function ProjectExperiment({slug}:{slug:string}){
+ if(slug==='coordinate-space-lab')return <CoordinateSpace/>;
  if(slug==='wave-function-collapse')return <WaveCollapse/>;
  if(slug==='procedural-dungeon-builder')return <Dungeon/>;
  if(slug==='flood-fill-regions')return <Regions/>;

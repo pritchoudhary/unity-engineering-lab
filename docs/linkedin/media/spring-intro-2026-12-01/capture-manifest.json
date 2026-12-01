@@ -1,0 +1,79 @@
+{
+  "capture_date": "2026-12-01",
+  "source_base_commit": "73ba60c33a599a3aaea9433c264fba3b61327b8f",
+  "source_sha256": {
+    "components/PracticalSpringLab.tsx": "65800af351d0f6238c7d81d94f957bbc149595e9c5d0594acc469622f4019b6c",
+    "lib/motion-experiments.mjs": "fa562e4218db34c976c2081ee96b63f835f5f8ef4a18a9b72e47764d6dd5885f",
+    "lib/spring.mjs": "ae43791020ff5b740385ee2d10515ffc00d221177bed7c8160f4c5ed78538ef2"
+  },
+  "method": "Actual browser UI timeline controls scrubbed to specified times, screenshots captured; cropped and captioned with sharp/ffmpeg. GIF/MP4 presentation has holds and is not realtime performance evidence. No synthetic motion frames or Unity footage.",
+  "settings": {
+    "suspension": {
+      "phases": [
+        "Weak:500 N\u00b7s/m",
+        "Balanced:1800 N\u00b7s/m"
+      ],
+      "same_input": "80 mm bump,0.5 s crossing,1\u00d7speed",
+      "times": "0..7.9 s,0.1 s sample spacing",
+      "metrics": [
+        "5.96 m/s\u00b2 peak jolt,5.90 s settling",
+        "5.46 m/s\u00b2 peak jolt,1.47 s settling"
+      ]
+    },
+    "interface": {
+      "phases": [
+        "stiffness55,dampingratio0.3",
+        "stiffness55,dampingratio1"
+      ],
+      "same_input": "target0\u21921at0.5s\u21920at0.75s",
+      "times": "0..3.9 s,0.1 s sample spacing",
+      "metrics": [
+        "0.021 units error at2s",
+        "0.001 units error at2s"
+      ]
+    },
+    "camera": {
+      "phases": [
+        "stiffness15,dampingratio0.7",
+        "stiffness25,dampingratio0.7"
+      ],
+      "same_input": "runright0.5..1.5s,reverseuntil2.5s,stop",
+      "times": "0..3.9 s,0.1 s sample spacing",
+      "metrics": [
+        "0.023 units error at3s",
+        "0.012 units error at3s"
+      ]
+    }
+  },
+  "files": {
+    "camera.mp4": {
+      "bytes": 212431,
+      "sha256": "7c4806aecd5257e0d6a990a3c8ce7c66092be9563c304fa9879a0378c68a4f84"
+    },
+    "camera.gif": {
+      "bytes": 955140,
+      "sha256": "bcbedbbe082a49154b872ab37c68b2dda69aff514ec86d6dfe7938931c148d59"
+    },
+    "spring-introduction.mp4": {
+      "bytes": 714888,
+      "sha256": "ecba930561cda6c189ac410c3e57f884943afabbbda53cb3c7fcb73ddaa0d108"
+    },
+    "interface.mp4": {
+      "bytes": 204923,
+      "sha256": "226fa7101eebb032cd87ab7df3fd6e28838516a7d019cebdf16c7789015f2a99"
+    },
+    "suspension.mp4": {
+      "bytes": 299292,
+      "sha256": "41727f67561eba1f8633fda3a29f4892545f283568eeb74f6cd25731201017b8"
+    },
+    "interface.gif": {
+      "bytes": 647161,
+      "sha256": "101a48acc6e67c254a3df1426828464d1f8de7102d532005535f09aa3ade7b0a"
+    },
+    "suspension.gif": {
+      "bytes": 1455831,
+      "sha256": "e1a0ef5a8019f6f5ed8c2859e73a5cb8ba1565eccdddbcc19e2272ec629d05d6"
+    }
+  },
+  "caption_revision": "Replaced technical checkpoint and acceleration/settling overlays with plain-language takeaways for the three-GIF LinkedIn introduction; tuning values remain visible. Underlying captured frames and model metrics are unchanged."
+}
