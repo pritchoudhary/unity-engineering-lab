@@ -68,3 +68,8 @@ Source implementation 097d3ec passed GitHub validation. Generated artifact 65a61
 ## December1 — approved13-project release
 
 PRs7/8 merged after passing checks with explicit user approval. Source merge a1ab220 produced audited static artifact a664cf0; GitHub Pages reported built. Actual custom-domain Chrome review showed13projects, working FSM and Utility AI inputs, and About education without the degree title. All13hosted routes returnedHTTP200. Release evidence is retained in sibling outputs/lab-release-2026-12-01. Navigation Cost Field Debugger subsequently merged through approved PR9 at6e862f2; this does not itself publish a14thproject.
+
+
+## December 1 — Noise merged, terrain reviewed
+
+User approved PR10 merge; source squash ad90496 includes reviewed project15. Project16 terrain is now browser/Editor reviewed on its feature branch. The live static artifact remains a664cf0 with13projects; new source merges do not deploy the mirror. Portfoliobox discovery/wrapper preparation is isolated in sibling outputs/portfoliobox-next for review.
