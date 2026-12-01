@@ -1,0 +1,11 @@
+export type Kind='interiors'|'streets'|'mosaic';
+export type Pin={cell:number;tile:number};
+export type Options={seed:number;branchWeight:number;allowJunctions:boolean;accentWeight:number;pins:Pin[]};
+export type Tile={id:number;name:string;sockets:number[];weight:number};
+export type Metrics={resolved:number;remaining:number;contradictions:number;seamErrors:number;floorCount:number;reachedCount:number;componentCount:number;junctionCount:number;accentCount:number;exitReached:boolean;coverage:number};
+export type Result={width:number;height:number;tiles:Tile[];domains:number[][];cells:number[];decisions:number;complete:boolean;contradiction:boolean;nextCell:number;source:number;target:number;path:number[];reached:boolean[];metrics:Metrics};
+export const kinds:Kind[];
+export function catalog(kind?:Kind):Tile[];
+export function defaults(kind?:Kind):Options;
+export function stress(kind?:Kind):Options;
+export function evaluate(kind:Kind,options:Options,steps?:number):Result;

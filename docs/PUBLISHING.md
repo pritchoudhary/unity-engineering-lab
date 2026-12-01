@@ -78,3 +78,11 @@ User approved PR10 merge; source squash ad90496 includes reviewed project15. Pro
 ## December 1 — Terrain and discovery merged; regions reviewed
 
 Explicit approval merged PR11 ataf30765 and PR12 atf00050a. Source includes16projects plus practical-question discovery. Project17 Regions is now browser/Editor reviewed on its feature branch. Static mirror remains a664cf0 with13live projects. No new publication, admin mutation or domain change occurred.
+
+
+## December 1 — sixteen live, eighteen merged
+
+The approved16-project artifact6f3290e was published fromf00050a and verified through the actual Portfoliobox domain (see sibling outputs/lab-release-16-2026-12-01). PR13merged32341bb adds Regions; PR14mergede2ff9f9 adds Dungeon. Those source merges do not deploy the static mirror. An isolated18-project artifact is prepared frome2ff9f9; publication requires explicit approval for that concrete update. Project19/WFC and new homepage learning paths remain feature-branch review work.
+
+
+User deferred18-project publication after reviewing the concrete release option. Prepared output remains sibling `lab-release-18-source/out`, with audit in `lab-release-18-2026-12-01/audit.json`. It is not deployed. Live mirror remains6f3290e/16projects.
