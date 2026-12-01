@@ -1,0 +1,125 @@
+- link "Skip to content":
+  - /url: "#main"
+- banner:
+  - link "pc. Pritish Choudhary UNITY ENGINEERING LAB":
+    - /url: /
+    - generic: pc.
+    - text: Pritish Choudhary
+    - generic: UNITY ENGINEERING LAB
+  - navigation "Main navigation":
+    - link "Lab":
+      - /url: /
+    - link "About":
+      - /url: /about/
+    - link "Experience & Skills":
+      - /url: /experience/
+    - link "Contact":
+      - /url: /contact/
+- main:
+  - link "All experiments":
+    - /url: /#experiments
+  - generic: Procedural Dungeon Builder / Tools
+  - heading "Generate a world. Prove a way through." [level=1]
+  - paragraph: A convincing layout still needs connected space and a legal route.
+  - link "Try the experiment":
+    - /url: "#workbench"
+  - link "Find its limits":
+    - /url: "#failure"
+  - img "Carved corridors link room blocks, cave cells cluster into connected floors and a key precedes a locked gate."
+  - generic "Practical applications":
+    - generic: Rooms linked by carved corridors
+    - generic: Cave smoothing and connected floors
+    - generic: Keys, locked gates and progression order
+  - region "Your experiment briefing":
+    - article:
+      - heading "The question" [level=2]
+      - paragraph: When does a generated map become a playable level?
+    - article:
+      - heading "Your first change" [level=2]
+      - paragraph: Keep the seed fixed. Change a corridor connection, cave smoothing or key placement, then generate deliberately.
+    - article:
+      - heading "The evidence" [level=2]
+      - paragraph: Inspect connected floor, reachable area and the legal route against the original same-seed settings.
+  - heading "Take the controls" [level=2]
+  - paragraph: Choose an application below. Use its named reference and repeatable inputs to judge your result.
+  - region "Procedural dungeon practical applications":
+    - navigation "Dungeon scenarios":
+      - button "Connect the expedition rooms"
+      - button "Carve a connected cave" [pressed]
+      - button "Make the keys obtainable"
+    - paragraph: CAVERN / LOCAL RULES, GLOBAL CONSEQUENCES
+    - heading "Carve a connected cave" [level=2]
+    - paragraph: Turn seeded rock into a cave floor, then decide whether isolated pockets should survive. Smoothing and connectivity solve different problems.
+    - generic: 24 × 16 / SEED 17
+    - generic: GENERATED / INSPECTABLE
+    - button "Inspect dungeon map":
+      - img "Cellular cavern with connected pockets and selected floor cell"
+    - generic: Floor
+    - generic: Reachable
+    - generic: Exit route
+    - paragraph: "Click to inspect, or focus the map and use arrow keys. Circle: entrance. Diamond: exit."
+    - heading "C10 / R2" [level=3]
+    - paragraph: "Solid cell: excluded from the floor graph."
+    - article:
+      - img "Cellular cavern with connected pockets and selected floor cell"
+      - paragraph: SAME-SEED REFERENCE
+      - heading "Original generation rules" [level=3]
+      - paragraph: Keep the seed fixed. The comparison uses that seed with this scenario’s original rules, including the original key positions and cleanup policy.
+    - complementary:
+      - heading "Shape the cavern" [level=3]
+      - paragraph: Change one rule. Generate explicitly. Inspect what the rule actually guarantees.
+      - text: Generation seed
+      - spinbutton "Generation seed": "17"
+      - text: Initial wall density
+      - status "Initial wall density 0.6 A seeded initial wall probability; final coverage is measured after smoothing.": "0.60"
+      - slider "Initial wall density": "0.6"
+      - generic: A seeded initial wall probability; final coverage is measured after smoothing.
+      - text: Smoothing passes
+      - status "Smoothing passes 0 Synchronous eight-neighbor cellular passes; floor connectivity still uses four neighbors.": "0"
+      - slider "Smoothing passes": "0"
+      - generic: Synchronous eight-neighbor cellular passes; floor connectivity still uses four neighbors.
+      - checkbox "Keep only the largest cave pocket"
+      - text: Keep only the largest cave pocket
+      - button "Generate dungeon"
+      - button "Check this plan" [active]
+      - button "Reference controls"
+      - button "Stress case"
+      - button "Reset"
+      - status: "Cave rejected: 44 pockets and 1 reachable floor cells. Keep one pocket with at least 60 cells; avoid smoothing all useful floor away."
+    - article:
+      - generic: Connected floor
+      - strong: "1"
+      - text: Reference 239
+      - text: Floor cells reachable from the chosen entrance
+    - article:
+      - generic: Cave pockets
+      - strong: "44"
+      - text: Reference 1
+      - text: Components remaining after optional cleanup
+    - article:
+      - generic: Floor coverage
+      - strong: 33.3%
+      - text: Reference 62.2%
+      - text: Final floor cells divided by all grid cells
+    - article:
+      - heading "Predict, generate, explain" [level=3]
+      - paragraph: "Keep the seed and density fixed. Change the number of smoothing passes, then generate. Try retaining only the largest pocket: can you keep one connected cave with at least 60 floor cells?"
+      - paragraph: Load the repeatable stress case, generate and check the rejection. Then reset and repair one rule. A new seed changes the problem; it does not explain which rule helped.
+    - article:
+      - heading "Where this helps" [level=3]
+      - paragraph: Cave-like tile maps, cellular terrain blockouts and component cleanup after local generation.
+      - heading "Where to use something else" [level=3]
+      - paragraph: The cellular rule does not simulate geology, erosion or traversable 3D caves. Filtering removes smaller pockets; it does not build a passage between them or guarantee useful space.
+    - generic "From generation rules to a Unity level"
+  - heading "Push it until the trade-off appears." [level=2]
+  - paragraph: A disconnected room can look usable. Smoothing can close a cave. A key behind its own lock cannot open the route.
+  - navigation "Keep exploring":
+    - 'link "Next question: Make it responsive. Keep it under control."':
+      - /url: /projects/spring-physics-lab/
+    - link "Inspect the Unity source":
+      - /url: https://github.com/pritchoudhary/unity-engineering-lab
+- contentinfo:
+  - generic: PRITISH CHOUDHARY / Unity Engineering Lab
+  - link "GitHub":
+    - /url: https://github.com/pritchoudhary/unity-engineering-lab
+- alert

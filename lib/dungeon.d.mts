@@ -1,0 +1,9 @@
+export type Kind='rooms'|'caves'|'keys';
+export type Options={seed:number;roomCount:number;links:number;corridorWidth:number;density:number;smoothing:number;keepLargest:boolean;keyShift:number;bypass:boolean};
+export type Room={x:number;y:number;width:number;height:number;center:number};
+export type Metrics={floorCount:number;componentCount:number;reachedCount:number;largestSize:number;coverage:number;exitReached:boolean;pathLength:number;keysCollected:number;lockBypassed:boolean};
+export type Result={width:number;height:number;floor:boolean[];labels:number[];sizes:number[];reached:boolean[];order:number[];path:number[];rooms:Room[];doors:number[];keys:number[];source:number;target:number;metrics:Metrics};
+export const kinds:Kind[];
+export function defaults(kind?:Kind):Options;
+export function stress(kind?:Kind):Options;
+export function evaluate(kind:Kind,options:Options):Result;

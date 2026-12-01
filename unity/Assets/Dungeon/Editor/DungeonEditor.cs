@@ -1,0 +1,28 @@
+using System;
+using UnityEditor;
+using UnityEditor.SceneManagement;
+using UnityEngine;
+namespace EngineeringLab.Dungeon.Editor {
+ [CustomEditor(typeof(DungeonLab))]
+ public sealed class DungeonInspector:UnityEditor.Editor {
+  public override void OnInspectorGUI(){EditorGUILayout.HelpBox("Three seeded design tasks: deliver through every room, survey a connected cavern, and collect keys before their matching locks. Enter Play to generate deliberately and move with WASD/arrows or by clicking a destination. No autonomous demo cycling.",MessageType.Info);DrawDefaultInspector();if(GUILayout.Button("Open saved dungeon demonstration"))DungeonEditor.Open();}
+ }
+ public static class DungeonEditor {
+  const string ScenePath="Assets/Scenes/ProceduralDungeonLab.unity";
+  [MenuItem("Tools/Engineering Lab/Open Procedural Dungeon Builder")]
+  public static void Open(){if(EditorApplication.isPlaying){Debug.LogWarning("Stop Play before opening ProceduralDungeonLab.");return;}if(EditorSceneManager.SaveCurrentModifiedScenesIfUserWantsTo())EditorSceneManager.OpenScene(ScenePath);}
+  [MenuItem("Tools/Engineering Lab/Validate Dungeon Models")]
+  public static void Models(){Debug.Log("DUNGEON_MODEL_PASS "+DungeonModel.Check()+" checks");}
+  [MenuItem("Tools/Engineering Lab/Validate Dungeon Scene")]
+  public static void Scene(){if(EditorApplication.isPlaying)throw new Exception("Stop Play before saved-scene validation.");if(!EditorSceneManager.SaveCurrentModifiedScenesIfUserWantsTo())return;var scene=EditorSceneManager.OpenScene(ScenePath);int count=0;foreach(var root in scene.GetRootGameObjects()){foreach(var component in root.GetComponentsInChildren<Component>(true))if(!component)throw new Exception("Missing saved script.");count+=root.GetComponentsInChildren<DungeonLab>(true).Length;}if(count!=1)throw new Exception("Expected one DungeonLab controller.");Debug.Log("DUNGEON_SCENE_PASS one controller, no missing saved scripts");}
+  [MenuItem("Tools/Engineering Lab/Validate Dungeon Play Mode")]
+  public static void Play(){if(!Application.isPlaying)throw new Exception("Enter DungeonLab Play mode first.");var lab=UnityEngine.Object.FindAnyObjectByType<DungeonLab>();if(!lab)throw new Exception("DungeonLab missing.");int checks=0;Action<bool,string> check=(ok,why)=>{if(!ok)throw new Exception(why);checks++;};int original=lab.lesson;try{
+   lab.Select(0);check(lab.dirty&&lab.result==null&&!lab.completed,"manual start");lab.Commit();check(lab.failed,"stale rejected");lab.Retry();lab.Generate();check(lab.result.metrics.componentCount==1,"connected room layout");lab.Commit();check(lab.failed,"unvisited rooms rejected");lab.Retry();lab.Generate();for(int i=0;i<8;i++)lab.NextWaypoint();check(lab.visited.Count==lab.result.rooms.Length,"all stations visited");check(lab.actor==lab.result.target,"room exit reached");lab.Commit();check(lab.completed,"rooms committed");lab.Retry();lab.LoadStress();lab.Generate();for(int i=0;i<8;i++)lab.NextWaypoint();lab.Commit();check(lab.failed,"disconnected rooms rejected");
+   lab.Select(1);lab.Generate();check(lab.result.metrics.floorCount>=60&&lab.result.metrics.componentCount==1,"usable cavern");for(int i=0;i<3;i++){lab.NextWaypoint();lab.PlaceAnchor();}check(lab.anchors.Count==3,"separated cave anchors");lab.PlaceAnchor();check(lab.anchors.Count==3,"duplicate anchor blocked");lab.Commit();check(lab.completed,"cave survey committed");lab.Retry();lab.LoadStress();lab.Generate();lab.Commit();check(lab.failed,"fragmented cave rejected");
+   lab.Select(1);lab.Tune("seed",5);lab.Tune("density",.65);lab.Tune("smooth",5);lab.Generate();check(lab.actor==-1&&lab.result.metrics.floorCount==0,"empty cave has no actor");lab.PlaceAnchor();lab.Move(1,0);lab.WalkTo(10);lab.NextWaypoint();check(lab.anchors.Count==0&&lab.actor==-1,"empty cave controls do not index missing actor");lab.Commit();check(lab.failed,"empty cave rejected");
+   lab.Select(2);lab.Generate();int source=lab.actor;lab.WalkTo(lab.result.target);check(lab.actor==source&&lab.inventory.Count==0,"locked target cannot be walked before pickup");lab.NextWaypoint();check(lab.inventory.Contains(0),"first key collected");lab.NextWaypoint();check(lab.inventory.Count==2,"second key collected");lab.NextWaypoint();check(lab.actor==lab.result.target,"vault exit reached");lab.Commit();check(lab.completed,"key progression committed");lab.Retry();lab.LoadStress();lab.Generate();check(!lab.result.metrics.exitReached,"deadlocked key stress");lab.NextWaypoint();check(lab.inventory.Count==0,"key behind own lock remains blocked");lab.Commit();check(lab.failed,"deadlocked design rejected");lab.Retry();lab.Tune("bypass",1);lab.Generate();for(int i=0;i<3;i++)lab.NextWaypoint();check(lab.result.metrics.lockBypassed,"bypass detected");lab.Commit();check(lab.failed,"bypass rejected even with keys");
+   for(int kind=0;kind<3;kind++){lab.Select(kind);lab.Generate();lab.Tune("seed",23);check(lab.dirty&&lab.result==null,"edit hides stale evidence "+kind);lab.Generate();check(lab.reference!=null,"same-seed reference "+kind);lab.Retry();check(lab.dirty&&!lab.completed&&!lab.failed&&lab.walks==0,"retry clears progression "+kind);lab.SetMenu(true);lab.Generate();check(lab.result==null,"menu blocks generation "+kind);lab.SetMenu(false);lab.Generate();int cameras=0;foreach(var camera in UnityEngine.Object.FindObjectsByType<Camera>())if(camera.isActiveAndEnabled)cameras++;check(cameras==1,"one active camera "+kind);}
+   Debug.Log("DUNGEON_PLAY_PASS "+checks+" scenario checks; Game="+lab.gameWidth+"x"+lab.gameHeight+"; physical and visual review separate");
+  }finally{lab.Select(original);}}
+ }
+}
