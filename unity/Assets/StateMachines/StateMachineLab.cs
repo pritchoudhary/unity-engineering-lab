@@ -1,49 +1,82 @@
+using System;
 using System.Collections.Generic;
 using UnityEngine;
-using UnityEngine.SceneManagement;
 namespace EngineeringLab.StateMachines {
- public sealed class StateMachineLab:MonoBehaviour {
-  public int lesson;public float timing=1.5f;
+ // Runtime scenario shell. The pure event model is the authority; scene art never drives legal states.
+ public sealed partial class StateMachineLab:MonoBehaviour {
+  public int lesson;
+  public float timing=1.5f;
   public StateMachineModel model,reference;
-  readonly List<string> events=new List<string>();readonly List<double> advances=new List<double>();readonly List<Material> materials=new List<Material>();
-  GameObject stage;Camera cameraView;Transform subject,gate,signal;Vector2 scroll;bool menu;GUIStyle text,heading,button;
-  static readonly string[] Titles={"WAREHOUSE WATCH","LOADING BAY INTERLOCK","PULSE TRAINING RANGE"};
-  static readonly string[] Tasks={"Confirm a sustained sighting. Cancel a brief one. Then lose sight and search.","Open the bay, begin closure, block the sensor. Clear it before retrying.","Charge a pulse, release, recover. An early release or interruption cannot fire."};
-  void Start(){Select(0);}
-  public void Select(int k){lesson=Mathf.Clamp(k,0,2);events.Clear();advances.Clear();Rebuild();BuildStage();}
-  public void Send(string e,double dt=0){events.Add(e);advances.Add(dt);model.Send(e,dt,timing);reference.Send(e,dt,1.5);Pose();}
-  void Rebuild(){model=new StateMachineModel(lesson);reference=new StateMachineModel(lesson);for(int i=0;i<events.Count;i++){model.Send(events[i],advances[i],timing);reference.Send(events[i],advances[i],1.5);}Pose();}
-  public void Stress(){events.Clear();advances.Clear();model=new StateMachineModel(lesson);reference=new StateMachineModel(lesson);StateMachineModel.Stress(model,timing);StateMachineModel.Stress(reference,1.5);Pose();}
-  Material Mat(Color c){var m=new Material(Shader.Find("Unlit/Color"));m.color=c;materials.Add(m);return m;}
-  Transform Box(string name,Vector3 p,Vector3 size,Color color){var go=GameObject.CreatePrimitive(PrimitiveType.Cube);go.name=name;go.transform.SetParent(stage.transform);go.transform.position=p;go.transform.localScale=size;go.GetComponent<Renderer>().sharedMaterial=Mat(color);return go.transform;}
-  void BuildStage(){if(stage){stage.SetActive(false);Destroy(stage);}foreach(var m in materials)Destroy(m);materials.Clear();stage=new GameObject("Scenario - "+Titles[lesson]);
-   var cam=new GameObject("Scenario camera");cam.transform.SetParent(stage.transform);cameraView=cam.AddComponent<Camera>();cameraView.clearFlags=CameraClearFlags.SolidColor;cameraView.backgroundColor=new Color(.035f,.07f,.08f);cameraView.orthographic=true;cameraView.orthographicSize=8;cam.transform.position=new Vector3(8,12,-13);cam.transform.LookAt(new Vector3(0,0,1));
-   Box("Slate floor",Vector3.zero,new Vector3(16,.15f,12),new Color(.12f,.22f,.23f));
-   for(int i=-3;i<=3;i++)Box("Floor seam",new Vector3(i*2,.1f,0),new Vector3(.025f,.015f,12),new Color(.24f,.34f,.33f));
-   if(lesson==0){Box("Storage west",new Vector3(-5,.9f,2),new Vector3(2,1.8f,4),new Color(.3f,.4f,.33f));Box("Storage east",new Vector3(4,.7f,-2),new Vector3(3,1.4f,2),new Color(.3f,.4f,.33f));subject=Box("Patrol unit",new Vector3(-1,.6f,0),new Vector3(.9f,1.2f,.9f),new Color(.5f,.8f,.7f));signal=Box("Sighting beacon",new Vector3(4,.8f,3),new Vector3(.5f,1.6f,.5f),new Color(.95f,.56f,.25f));}
-   if(lesson==1){Box("Left frame",new Vector3(-3,2,1),new Vector3(.5f,4,.6f),new Color(.5f,.65f,.6f));Box("Right frame",new Vector3(3,2,1),new Vector3(.5f,4,.6f),new Color(.5f,.65f,.6f));Box("Header",new Vector3(0,4,1),new Vector3(6.5f,.5f,.6f),new Color(.5f,.65f,.6f));gate=Box("Sliding gate",new Vector3(0,2,1),new Vector3(5.5f,3.6f,.35f),new Color(.32f,.55f,.5f));signal=Box("Sensor obstruction",new Vector3(0,.5f,-.5f),Vector3.one,new Color(.95f,.56f,.25f));subject=null;}
-   if(lesson==2){Box("Range pedestal",new Vector3(-3,.5f,0),new Vector3(2,1,2),new Color(.28f,.42f,.4f));subject=Box("Charge core",new Vector3(-3,1.5f,0),Vector3.one,new Color(.5f,.85f,.7f));Box("Target stand",new Vector3(4,1,2),new Vector3(.2f,2,.2f),Color.gray);signal=Box("Target plate",new Vector3(4,2.2f,2),new Vector3(2,2,.3f),new Color(.95f,.56f,.25f));}
-   Pose();
+  public bool running,completed,failed;
+  public int goalPhase;
+  public int gameWidth,gameHeight;
+  public string status="";
+  readonly List<string> inputs=new List<string>();readonly List<double> durations=new List<double>();
+  public int InputCount=>inputs.Count;
+  bool sight,holding;float gateOrigin,gateFraction;string lastDoorState="Closed";
+  const int MaxInputs=2048;
+  static readonly string[] Titles={"WAREHOUSE WATCH","BAY 04 / INTERLOCK","PULSE RANGE"};
+  static readonly string[][] Goals={
+   new[]{"Reveal briefly, advance 0.25 s, then hide before confirmation.","Reveal again. Confirm the sighting to enter Chase.","Hide the intruder to enter Search.","Let the search timer expire. Return to Patrol."},
+   new[]{"Request an opening. Wait for Open.","Request closure.","Block the sensor before closure finishes.","Wait for the safety reversal to reopen the bay.","Clear the obstruction.","Request closure and reach Closed."},
+   new[]{"Hold the launcher until charged, then release one pulse.","Wait for cooldown to return Ready.","Start another charge, then interrupt it.","Recover to Ready without firing another pulse."}
+  };
+  void Start(){Select(lesson);}
+  public void Select(int k){ReleaseCapture();running=false;scroll=Vector2.zero;lesson=Mathf.Clamp(k,0,2);ResetModel();BuildStage();}
+  void ResetModel(){inputs.Clear();durations.Clear();model=new StateMachineModel(lesson);reference=new StateMachineModel(lesson);completed=failed=false;goalPhase=0;sight=false;gateOrigin=gateFraction=0;lastDoorState="Closed";status="Paused. You control every event and the clock.";}
+  public void Retry(){Select(lesson);}
+  public void SetMenu(bool value){if(value){running=false;if(model!=null&&lesson==2&&model.state=="Charging"){holding=false;Send("Interrupt");}}menu=value;scroll=Vector2.zero;ReleaseCapture();}
+  public void SetTiming(float value){if(float.IsNaN(value)||float.IsInfinity(value))return;timing=Mathf.Clamp(Mathf.Round(value*4)/4,.25f,4);Retry();status="Timing changed. Same challenge, reset to a clean start.";}
+  public void ToggleClock(){if(completed||failed||menu)return;running=!running;status=running?"Clock running. Space pauses; events still belong to you.":"Paused. Advance time or inspect the evidence.";}
+  public void Send(string input,double dt=0){
+   if(model==null||completed||failed||menu)return;
+   if(input=="Advance"){Advance(dt);return;}
+   if(inputs.Count>=MaxInputs){running=false;status="Input limit reached. Retry for a clean recording.";return;}
+   var before=model.state;var previousAge=model.age;int previousShots=model.shots;
+   inputs.Add(input);durations.Add(0);model.Send(input,0,timing);reference.Send(input,0,1.5);
+   if(input=="See intruder")sight=true;if(input=="Lose sight")sight=false;
+   if(lesson==1&&model.state!=before){gateOrigin=gateFraction;lastDoorState=model.state;}
+   if(lesson==0){
+    if(goalPhase==0&&input=="Lose sight"&&before=="Alert"&&previousAge>0&&model.state=="Patrol")goalPhase=1;
+    else if(goalPhase==2&&model.state=="Search")goalPhase=3;
+   }
+   if(lesson==1){if(goalPhase==1&&model.state=="Closing")goalPhase=2;else if(goalPhase==2&&input=="Block sensor"&&before=="Closing"&&model.state=="Opening")goalPhase=3;else if(goalPhase==4&&input=="Clear sensor"&&!model.blocked)goalPhase=5;}
+   if(lesson==2){if(input=="Release trigger"&&before=="Charging"&&model.shots==previousShots)Fail("Released early. No pulse fired. Retry and hold until charge reaches 100%.");else if(goalPhase==0&&model.shots==1)goalPhase=1;else if(goalPhase==2&&input=="Interrupt"&&before=="Charging")goalPhase=3;else if(model.shots>1)Fail("The second charge must be interrupted, not fired. Retry the sequence.");}
+   if(!failed)status=model.log.Count>0?model.log[model.log.Count-1]:"Input received.";
+   Evaluate();Pose();
   }
-  void Pose(){if(model==null||!stage)return;if(lesson==0&&subject){subject.localScale=new Vector3(.9f,model.state=="Alert"||model.state=="Chase"?1.8f:1.2f,.9f);subject.position=new Vector3(model.state=="Chase"?2:-1,.6f,model.state=="Search"?2:0);}if(lesson==1&&gate){float x=model.state=="Open"?5.5f:model.state=="Opening"?2.8f:model.state=="Closing"?1.4f:0;gate.position=new Vector3(x,2,1);signal.gameObject.SetActive(model.blocked);}if(lesson==2&&subject)subject.localScale=Vector3.one*(model.state=="Charging"?1+Mathf.Min(1,(float)model.age/timing):1);}
-  void Update(){if(cameraView){float panel=Mathf.Min(Screen.width*.43f,540);cameraView.rect=new Rect(0,0,1-panel/Screen.width,1);cameraView.orthographicSize=Mathf.Max(7,9/cameraView.aspect);}}
-  void OnGUI(){if(model==null)return;float scale=Mathf.Clamp(Screen.height/800f,1,1.5f),width=Mathf.Min(Screen.width*.43f,540)/scale;var prev=GUI.matrix;GUI.matrix=Matrix4x4.Scale(Vector3.one*scale);
-   text=new GUIStyle(GUI.skin.label){fontSize=16,wordWrap=true};heading=new GUIStyle(text){fontSize=24,fontStyle=FontStyle.Bold};button=new GUIStyle(GUI.skin.button){fontSize=16,wordWrap=true};
-   GUILayout.BeginArea(new Rect(Screen.width/scale-width,0,width,Screen.height/scale),GUI.skin.box);scroll=GUILayout.BeginScrollView(scroll);
-   GUILayout.Label(Titles[lesson],heading);GUILayout.Label("CONTROLLED EVENTS / NO AUTOPLAY",text);
-   if(GUILayout.Button(menu?"Back to scenario":"Choose a lab",button,GUILayout.MinHeight(40)))menu=!menu;
-   if(menu){for(int i=0;i<Missions.LabScenes.Names.Length;i++)if(GUILayout.Button(Missions.LabScenes.Titles[i],button,GUILayout.MinHeight(40)))SceneManager.LoadScene("Assets/Scenes/"+Missions.LabScenes.Names[i]+".unity");}
-   else{for(int i=0;i<3;i++)if(GUILayout.Button((i==lesson?"● ":"")+Titles[i],button,GUILayout.MinHeight(40)))Select(i);
-    GUILayout.Label(Tasks[lesson],text);GUILayout.Label(model.state+" / "+model.time.ToString("F2")+" s",heading);GUILayout.Label("State age "+model.age.ToString("F2")+" s",text);
-    foreach(var e in StateMachineModel.Events[lesson])if(GUILayout.Button(e,button,GUILayout.MinHeight(40)))Send(e);
-    GUILayout.BeginHorizontal();foreach(double dt in new[]{.25,1,2})if(GUILayout.Button("+ "+dt+" s",button,GUILayout.MinHeight(40)))Send("Advance",dt);GUILayout.EndHorizontal();
-    GUILayout.Label("Timing policy: "+timing.ToString("F2")+" s",text);float next=Mathf.Round(GUILayout.HorizontalSlider(timing,.25f,4)*4)/4;if(next!=timing){timing=next;events.Clear();advances.Clear();Rebuild();}
-    GUILayout.Label("Timing edits reset inputs. Fixed reference: 1.50 s.",text);if(GUILayout.Button("Repeat stress comparison",button,GUILayout.MinHeight(44)))Stress();if(GUILayout.Button("Reset inputs",button,GUILayout.MinHeight(40)))Select(lesson);
-    GUILayout.Label("Tuned: "+model.state+" / "+model.transitions+" transitions / "+model.rejected+" rejected / "+model.shots+" shots",text);GUILayout.Label("Reference: "+reference.state+" / "+reference.transitions+" transitions / "+reference.rejected+" rejected / "+reference.shots+" shots",text);
-    GUILayout.Label("EVENT EVIDENCE",heading);for(int i=Mathf.Max(0,model.log.Count-12);i<model.log.Count;i++)GUILayout.Label(model.log[i],text);
-    GUILayout.Label("Discrete state lesson: not real safety control, navigation, animation blending or a physical charge simulation. One input changes at most one state; timer remainders are retained.",text);
-   }GUILayout.EndScrollView();GUILayout.EndArea();GUI.matrix=prev;
+  public void Advance(double dt){
+   if(model==null||completed||failed||menu)return;
+   if(double.IsNaN(dt)||double.IsInfinity(dt)||dt<0||dt>10)throw new ArgumentOutOfRangeException(nameof(dt));
+   if(dt==0)return;
+   // Merge adjacent clock ticks to bound history and preserve a useful replay recipe.
+   if(inputs.Count>0&&inputs[inputs.Count-1]=="Advance"&&durations[durations.Count-1]+dt<=10)durations[durations.Count-1]+=dt;
+   else {if(inputs.Count>=MaxInputs){running=false;return;}inputs.Add("Advance");durations.Add(dt);}
+   model.Send("Advance",dt,timing);reference.Send("Advance",dt,1.5);Evaluate();Pose();
   }
-  void OnDestroy(){if(stage)Destroy(stage);foreach(var m in materials)if(m)Destroy(m);}
+  void Evaluate(){
+   if(failed||completed)return;
+   if(lesson==0){if(goalPhase==0&&model.state=="Chase")Fail("The brief sighting was confirmed. Retry and hide it before the timer expires.");else if(goalPhase==1&&model.state=="Chase")goalPhase=2;else if(goalPhase==3&&model.state=="Patrol")Complete();}
+   if(lesson==1){if(goalPhase==0&&model.state=="Open")goalPhase=1;else if(goalPhase==2&&model.state=="Closed")Fail("Closure finished before you blocked the sensor. Retry and intervene during Closing.");else if(goalPhase==3&&model.state=="Open")goalPhase=4;else if(goalPhase==5&&model.state=="Closed")Complete();}
+   if(lesson==2){if(goalPhase==1&&model.state=="Ready")goalPhase=2;else if(goalPhase==3&&model.state=="Ready"&&model.shots==1)Complete();}
+  }
+  void Fail(string reason){failed=true;running=false;holding=false;status=reason;}
+  void Complete(){completed=true;running=false;holding=false;status="Challenge complete. Inspect the transitions, then change one timing policy and retry.";}
+  public void Stress(){Retry();StateMachineModel.Stress(model,timing);StateMachineModel.Stress(reference,1.5);running=false;status="Fixed analytical stress run. Retry to return to the playable challenge.";Pose();}
+  public void ContextAction(){if(lesson==0)Send(sight?"Lose sight":"See intruder");if(lesson==1)Send(model.blocked?"Clear sensor":"Block sensor");}
+  public bool BeginCharge(){if(lesson!=2||menu||failed||completed||model.state!="Ready")return false;holding=true;Send("Press trigger");return true;}
+  public void EndCharge(){if(!holding)return;holding=false;Send("Release trigger");}
+  void ReleaseCapture(){holding=false;if(GUIUtility.hotControl==pointerControl)GUIUtility.hotControl=0;}
+  void OnApplicationFocus(bool focus){if(!focus){running=false;holding=false;if(model!=null&&lesson==2&&model.state=="Charging")Send("Interrupt");}}
+  void Update(){
+   FitCamera();
+   if(menu||model==null)return;
+   if(Input.GetKeyDown(KeyCode.Space))ToggleClock();
+   if(Input.GetKeyDown(KeyCode.E))ContextAction();
+   if(Input.GetKeyDown(KeyCode.F))BeginCharge();if(Input.GetKeyUp(KeyCode.F))EndCharge();
+   if(Input.GetKeyDown(KeyCode.X)&&lesson==2){holding=false;Send("Interrupt");}
+   if(running)Advance(Math.Min(.1,Math.Max(0,Time.unscaledDeltaTime)));
+  }
+  void OnDestroy(){ReleaseCapture();ClearArt();foreach(var t in uiTextures)if(t)Destroy(t);}
  }
 }

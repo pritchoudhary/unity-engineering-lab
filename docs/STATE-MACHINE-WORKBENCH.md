@@ -12,9 +12,9 @@ Every input has a timestamp, previous/next state and reason. The tunable timing 
 
 Browser: choose a scenario, send inputs and explicitly advance time. Load the repeatable stress sequence and compare 0.5 versus 3 seconds. Inspect earlier input checkpoints; a new input replaces the later branch. Changing timing replays the retained inputs under the new policy. No autoplay, background timer or motion is needed.
 
-Native source: open `Assets/Scenes/StateMachineLab.unity` through **Tools → Engineering Lab → Open State Machine Workbench**. The source prepares three different primitive stages and manual controls, event evidence and a fixed reference. Timing edits reset native inputs; the stress comparison replays a fixed recipe. Native parity is model-level, not identical browser UI behavior.
+Native: open `Assets/Scenes/StateMachineLab.unity` through **Tools → Engineering Lab → Open State Machine Workbench**. Three distinct stages now provide direct beacon/cargo/core interaction, keyboard alternatives, an explicit clock, manual stepping, state-based objectives, failure reasons and retry. Timing edits reset the native challenge; the analytical stress recipe compares identical event inputs against1.5 seconds. Browser timing edits instead replay the retained input history.
 
-The corresponding Editor menu includes pure-model and scripted Play checks. The scene is source-authored and has **not yet been imported or visually accepted in Unity**. The native presentation is an initial workbench, still pending the user's polished-playable-scenario standard, direct scene interactions and goal/failure/retry review. Do not count it as a finished native mission.
+The saved scene imported and passed80 actual native model checks and26 Editor scenario checks. All three challenges were physically exercised at900×650 and visually reviewed at1920×1080; native scene switching also passed. The user subsequently opted out of exported-player checks; those are not native acceptance gates. See `validation/fsm-native-2026-11-30/results.md`; native completion here means the explicitly scoped Unity Editor checks, not an exported-player claim.
 
 ## What this teaches and when to avoid it
 
@@ -24,7 +24,7 @@ Timers transition at their exact threshold and preserve elapsed remainder. Input
 
 ## Validation
 
-See `validation/state-machine-2026-11-30/results.md`. Current evidence: 97 Node tests, 17 compiled C# model checks, 15 C#/JavaScript stress-case comparisons, production static build with type checking, direct native source compilation, and actual browser control review at a narrow viewport. Actual Unity import/Play, native visual/physical checks and player/WebGL exports remain open.
+See `validation/state-machine-2026-11-30/results.md`. Current evidence: 98 Node tests, 80 compiled C# model checks, 15 C#/JavaScript stress-case comparisons, production static build with type checking, direct native source compilation, and actual browser control review at a narrow viewport. Actual Editor import/Play and scoped physical/visual review now pass; exported-player checks are excluded by user instruction.
 
 Reproduce compiled C# cases using the installed Unity Mono compiler and runner:
 

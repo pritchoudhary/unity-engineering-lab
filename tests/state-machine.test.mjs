@@ -7,3 +7,11 @@ test('interrupt produces no shot, illegal events preserve age, inputs immutable'
 test('large and partitioned time advances agree at boundaries',()=>{for(const kind of ['guard','door','ability']){const first=kind==='guard'?'See intruder':kind==='door'?'Request open':'Press trigger';let s=step(kind,initial(kind),first);if(kind==='ability')s=step(kind,step(kind,s,'Advance',2),'Release trigger');const a=step(kind,s,'Advance',3),b=step(kind,step(kind,s,'Advance',1),'Advance',2);assert.deepEqual(a,b);}});
 test('three repeatable stress scripts expose different timing outcomes',()=>{for(const kind of ['guard','door','ability']){assert.deepEqual(replay(kind,stressScripts[kind]),replay(kind,stressScripts[kind]));assert.notDeepEqual(replay(kind,stressScripts[kind],.25),replay(kind,stressScripts[kind],4));}});
 test('invalid timing and inputs are rejected',()=>{assert.throws(()=>step('guard',initial('guard'),'Advance',-1));assert.throws(()=>step('guard',initial('guard'),'Advance',1,NaN));assert.throws(()=>step('guard',initial('guard'),'Teleport'));});
+
+test('timers never transition early inside the former epsilon window',()=>{for(const threshold of [.25,.5,1.5,3,4]){
+ const epsilon=1e-10;
+ for(const [kind,event,before,after] of [['guard','See intruder','Alert','Chase'],['door','Request open','Opening','Open']]){
+  let s=step(kind,initial(kind),event,0,threshold);s=step(kind,s,'Advance',threshold-epsilon,threshold);assert.equal(s.state,before);s=step(kind,s,'Advance',epsilon,threshold);assert.equal(s.state,after);
+ }
+ let s=replay('ability',[['Press trigger'],['Advance',threshold],['Release trigger']],threshold);s=step('ability',s,'Advance',threshold-epsilon,threshold);assert.equal(s.state,'Cooldown');s=step('ability',s,'Advance',epsilon,threshold);assert.equal(s.state,'Ready');
+}});

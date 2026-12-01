@@ -1,16 +1,65 @@
 # Accelerated expansion: 100 distinct projects
 
-User direction: November 30, 2026. Target 100 total, replacing 52 and superseding the brief 50-project request. Preserve the original 52 concepts in ROADMAP.md; the 48 proposed additions below bring the idea backlog to exactly 100. These identifiers are backlog IDs, not implementation counts or delivery order. Each row is a proposed reusable system with three intended applications, not a completed project.
+User direction: November 30, 2026. Target 25 total projects this week (November 30–December 6), and 25 per month over four months to reach 100, replacing 52 and superseding the brief 50-project request. Preserve the original 52 concepts in ROADMAP.md; the 48 proposed additions below bring the idea backlog to exactly 100. These identifiers are backlog IDs, not implementation counts or delivery order. Each row is a proposed reusable system with three intended applications, not a completed project.
 
 ## Execution order and acceptance
 
-- Current: finish the FSM milestone, then Utility AI. Existing 11 projects have different validation depths; neither eleven nor twelve means fully released.
+- Current: FSM native implementation and requested Editor validation passed; Utility AI is in progress. Existing projects retain individually recorded validation scopes. Neither eleven nor twelve means fully released.
 - Next foundations: navigation costs; procedural fields/terrain; stateful interaction/abilities; collision/constraints. Build consumers after their dependencies exist.
 - Later batches: authoring/data, rendering/audio, performance, multiplayer, tooling. Order additions within these groups according to dependencies and user feedback.
-- Parallelize independent model/scenario work when authorized; serialize shared registry, native scene switching and export integration. Keep no more than two new integrations active to bound review cost.
-- Every project: three distinct applications, meaningful tunables, fixed evidence, repeatable stress input, learning task, use/avoid guidance, Unity mapping, saved native scene and faceless video brief. Player/visual validation remains its own gate.
-- Use a milestone ledger: proposed → models/scenarios implemented → native import/Play reviewed → exported player checked → approved for publication. Only the final gate earns release-ready status.
-- Reassess sustainable throughput after the next two-project batch. No deadline for all 100 has been agreed. Acceleration is not authorization to publish, merge future PRs or skip review.
+- Parallelize independent model/scenario work when authorized; serialize shared registry and native scene switching. Keep no more than two new integrations active to bound review cost.
+- Every project: three distinct applications, meaningful tunables, fixed evidence, repeatable stress input, learning task, use/avoid guidance, Unity mapping, saved native scene and faceless video brief. Actual Unity Editor controls and visual validation remain required.
+- Use a milestone ledger: proposed → models/scenarios implemented → native import/Play/controls/visuals reviewed → approved for publication. Only the final gate earns release-ready status.
+- Reassess sustainable throughput after each batch against the 25-per-month target. The four-month dates below are planning checkpoints, not a completion guarantee. Acceleration is not authorization to publish, merge future PRs or skip review.
+
+## Active cadence and first-week target
+
+The target is **25 cumulative projects by Sunday, December 6, 2026**, including the existing 11 implementations and the in-progress FSM. That means finishing FSM and adding 13 further distinct projects, rather than adding 25 on top of the current catalog. Native Editor carryover must stay visible; publishing or a passing model test does not by itself make a project fully validated.
+
+Planning assumption: “four months” means rolling monthly windows beginning November 30, rather than four named calendar months. This gives the following review checkpoints; confirm/revise these dates if the user chooses calendar-month reporting.
+
+| Planning window | Cumulative project target | Work accounting |
+|---|---|---|
+| Nov 30–Dec 29, 2026 | 25 | Includes existing projects; pull the implementation target forward to Dec 6, then close review/validation carryover |
+| Dec 30, 2026–Jan 29, 2027 | 50 | Next 25 distinct projects, plus explicit validation carryover |
+| Jan 30–Feb 27, 2027 | 75 | Next 25 distinct projects, plus explicit validation carryover |
+| Feb 28–Mar 29, 2027 | 100 | Final 25 target; report actual validated coverage and remaining backlog |
+
+These windows do not expand the recurring check-in schedule or authorize publication. Track four separate totals at every checkpoint: working implementations, native-reviewed projects, exported-player-checked projects and approved releases. Keep the same experiment standard for each; if the target slips, record the gap instead of reducing scope or counting variants.
+
+## Proposed first 25 in dependency order
+
+Numbers below are **catalog/sequence positions**, not the immutable proposal IDs in the additional-systems table. Reordering existing concepts does not add or remove any of the 100 projects.
+
+| Sequence | Project | Dependency / current status |
+|---|---|---|
+| 1 | Spring Physics Lab | Implemented; retain existing validation scope |
+| 2 | Scene Health Inspector | Implemented; retain existing validation scope |
+| 3 | Vehicle Suspension Simulator | Implemented; spring foundation |
+| 4 | Modern Spline Editor | Implemented; curve foundation |
+| 5 | Scene Placement Toolkit | Implemented; placement foundation |
+| 6 | Ballistics Lab | Implemented; motion/aiming foundation |
+| 7 | Steering Behaviors | Implemented; movement foundation |
+| 8 | Flocking Lab | Implemented; neighbor behavior foundation |
+| 9 | Camera Composition Rig | Implemented; framing foundation |
+| 10 | Visibility & Occlusion Toolkit | Implemented; query/perception foundation |
+| 11 | Pathfinding Lab | Implemented; native review performed; player/WebGL carryover |
+| 12 | Finite-State Machine Workbench | In progress; finish native implementation and validation first |
+| 13 | Utility AI Sandbox | Next after FSM; graded competing needs |
+| 14 | Navigation Cost Painter | Pathfinding; movement classes and cost semantics |
+| 15 | Noise & Field Explorer | Seeded scalar/vector fields before terrain consumers |
+| 16 | Procedural Terrain Lab | Noise/fields; three terrain constraints |
+| 17 | Flood Fill & Regions | Existing grid foundation; connectivity before dungeon consumers |
+| 18 | Procedural Dungeon Builder | Seeded layout and region checks |
+| 19 | Wave Function Collapse Lab | Tile constraints; region checks for disconnected results |
+| 20 | Coordinate Space Lab | Existing transforms; foundation for spatial animation |
+| 21 | Quaternion Rotation Lab | Coordinate spaces; robust orientation rules |
+| 22 | Inverse Kinematics Lab | Coordinate spaces and rotations |
+| 23 | Animation Blending Workbench | FSM and orientation; pose composition |
+| 24 | Rope & Cable Dynamics | Existing spring concepts; bounded constraint solver |
+| 25 | Collision Response Lab | Existing motion/query concepts; explicit contact response |
+
+This is an aggressive proposed queue, not a claim that sequence 13–25 is started or complete. Advance only after the preceding dependency is usable. Independent model work may run in parallel when authorized; native integration and review stay bounded. The remaining original concepts and all 48 expansion ideas remain in the same 100-project backlog.
 
 ## Additional 48 proposed systems
 
@@ -66,3 +115,7 @@ User direction: November 30, 2026. Target 100 total, replacing 52 and supersedin
 | 100 | Snapshot Compression Lab | transform quantization; delta state; packet loss recovery | interpolation, replay |
 
 All assets and narratives should remain original or attributed. These are bounded educational prototypes; networking, safety, AI and performance claims need evidence specific to the demonstrated environment. Browser analogies are not validated Unity exports.
+
+## Native acceptance scope — November 30 user clarification
+
+The user explicitly opted out of exported-player checks for all projects. Do not build or launch macOS/WebGL players as a completion gate. Validate native projects in the Unity Editor: actual scene import/compilation, model and Play checks, physical controls, desktop/compact visual review, failure/retry and scene switching. Keep browser JavaScript checks separate. Previous export failures are historical evidence, not required carryover under this new scope. Publication and merge still require their own authorization.

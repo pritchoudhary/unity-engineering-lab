@@ -16,6 +16,6 @@ Viewer challenge: load each stress test, predict the first event where tuned/ref
 
 Shot sequence: recognizable input failure → event/state diagram → one timing change → three applications → rejected-input evidence → viewer challenge. Use optional voice-over, large captions and clear cursor focus; make the explanation understandable muted. Include a simple event/guard/state diagram and a timer boundary marker.
 
-Capture status: actual browser review still `docs/validation/state-machine-2026-11-30/browser-pulse.png`; no video footage exists. No Unity Editor or exported-player capture exists for this project. Browser is JavaScript; native source compilation and model tests do not establish Unity rendering. Record exact commit, viewport and input sequence only when actual footage is made.
+Capture status: actual browser review still `docs/validation/state-machine-2026-11-30/browser-pulse.png`; no video footage exists. Actual Editor stills now exist in `docs/validation/fsm-native-2026-11-30/`: `guard-complete.png`, `door-obstruction.png`, `pulse-direct-hold.png`, and the three `final-desktop-*.png` views. No exported-player capture exists yet. Browser is JavaScript; Editor rendering/input was reviewed separately; model tests do not establish exported-player rendering. Record exact commit, viewport and input sequence only when actual footage is made.
 
 Original code, SVG and primitive geometry. No external music/art/narration provider chosen. Narration method and May launch cadence remain undecided; no upload or publication authorized.

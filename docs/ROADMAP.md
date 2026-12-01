@@ -1,12 +1,12 @@
 # Unity Engineering Lab — 100-project roadmap
 
-Updated November 30, 2026. **User target: 100 distinct engineering projects, accelerated beyond the original two-per-week plan.** This supersedes the 52-project target; the brief intermediate 50-project request was corrected to 100. The existing Monday/Thursday schedule remains a continuation checkpoint, not a cap on work requested between sessions. No new completion deadline or automatic publishing cadence has been agreed.
+Updated November 30, 2026. **User target: reach 25 total projects this week (November 30–December 6), then maintain a target of 25 projects per month to reach 100 over four months.** The first 25 are cumulative and include existing projects; they are not 25 additional projects. This replaces the old 52-project/two-per-week cadence and the intermediate 50-project request. Monday/Thursday remain continuation checkpoints, not a cap on work between sessions. These are delivery targets, not guarantees or automatic publication approval.
 
 The original 52 concepts below remain the foundation backlog. The additional 48 proposed concepts are in [ROADMAP-100.md](ROADMAP-100.md). Dates in the original table are historical sequencing anchors, not the current delivery promise. Count distinct reusable systems, not cosmetic applications. Every project still needs three working applications, a saved intuitive Unity scene, evidence and a video brief.
 
-Accelerate through dependency-based batches: reuse shared UI/testing/export infrastructure, implement independent projects in parallel when authorized, and validate integration in sequence. Keep at most two new projects actively integrating at once; carry native/player quality gaps explicitly rather than silently marking them complete. Review throughput after each batch before setting a date for 100.
+Accelerate through dependency-based batches: reuse shared UI/testing/export infrastructure, implement independent projects in parallel when authorized, and validate integration in sequence. Keep at most two new projects actively integrating at once; carry native/player quality gaps explicitly rather than silently marking them complete. Review actual throughput and remaining validation work after each batch; carry missed work forward honestly against the four-month target.
 
-Current next batch: **Finite-State Machine Workbench (#12 in implemented catalog), then Utility AI**. They feed later ability, interaction and worker systems. Existing Pathfinding player/WebGL checks remain carryover. Implementation counts and release-ready counts must be reported separately.
+Current next batch: **finish Finite-State Machine Workbench native implementation and validation, then Utility AI**. They feed later ability, interaction and worker systems. FSM has completed the requested Editor review; Utility AI is now in progress. Exported-player checks are excluded by user instruction. Implementation, native-Editor-reviewed and published counts remain separate. The proposed dependency-aware first-25 sequence and monthly checkpoints are in [ROADMAP-100.md](ROADMAP-100.md); the original dated table below is historical sequencing, not the active calendar.
 
 This is a proposed working backlog, not a claim that all titles were previously agreed or completed. The first four preserve the established sequence; later titles expand it for the new cadence. Reorder based on dependencies and actual progress. A missed target carries forward explicitly; do not trade away the learning standard or count variants as separate finished projects.
 
@@ -57,13 +57,17 @@ The user rejected the prototype Unity appearance and requested a professional vi
 
 ## Scope boundaries and weekly workflow
 
-- Monday: review carryover, implement and validate the first project; establish the second project's shared core and demonstrations when feasible.
-- Thursday: implement and validate the second project; close gaps in the pair and record next steps.
+- Monday/Thursday: review carryover and continue the active dependency-based batch; the old one-project-per-session split is superseded by the monthly target.
+- Between checkpoints, continue user-requested work toward the same batch. Finish FSM native implementation/validation before beginning Utility AI integration.
 - Use previous systems as dependencies, but demonstrate a distinct new capability. For example, the spring lesson has a prescribed wheel position; the vehicle project adds wheel contact and coupled body behavior. The camera rig adds composition and visibility beyond scalar spring following.
 - Advanced items such as networking, soft bodies, and destruction are bounded educational prototypes. State exclusions and keep production-readiness claims proportional to evidence.
 - Planned titles stay marked planned until built. Browser demonstrations do not establish Unity or WebGL validation. Public deployment remains separately authorized.
-- At each checkpoint record actual tests, working examples, limitations, blockers, and carryover. Two per week is the delivery target, not an automatic completion label.
+- At each checkpoint record actual tests, working examples, limitations, blockers, and carryover. Twenty-five per month is the delivery target, not an automatic completion label; this week targets 25 cumulative projects.
 
 ## After April: faceless YouTube release phase
 
-Beginning in May 2027, turn completed experiments into simple visual explanations, using screen recordings, diagrams, captions, and voice-over without a face camera. Prepare video briefs and repeatable capture recipes during development so the launch phase has source material ready. See [YOUTUBE-PLAN.md](YOUTUBE-PLAN.md) for episode structure, initial ideas, capture requirements, and unresolved release decisions. The final project batch ends May 2; choose the launch batch based on actual readiness. No upload cadence or public publication is committed yet.
+Beginning in May 2027, turn completed experiments into simple visual explanations, using screen recordings, diagrams, captions, and voice-over without a face camera. Prepare video briefs and repeatable capture recipes during development so the launch phase has source material ready. See [YOUTUBE-PLAN.md](YOUTUBE-PLAN.md) for episode structure, initial ideas, capture requirements, and unresolved release decisions. The old final batch date of May 2 is historical; choose the May video launch batch based on actual readiness under the accelerated plan. No upload cadence or public publication is committed yet.
+
+## Native acceptance scope — November 30 user clarification
+
+The user explicitly opted out of exported-player checks for all projects. Do not build or launch macOS/WebGL players as a completion gate. Validate native projects in the Unity Editor: actual scene import/compilation, model and Play checks, physical controls, desktop/compact visual review, failure/retry and scene switching. Keep browser JavaScript checks separate. Previous export failures are historical evidence, not required carryover under this new scope. Publication and merge still require their own authorization.

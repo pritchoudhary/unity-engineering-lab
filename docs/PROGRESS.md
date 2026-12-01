@@ -353,3 +353,17 @@ Unity Editor is closed; new native scene import/Play, polished direct interactio
 ## November 30 scheduled carryover — export registry count corrected
 
 Follow-up integration audit found that the export builder still required exactly eleven labs, so adding FSM as the twelfth would fail before building. Replaced the stale count with registry consistency checks: preserve at least the original mission count and require a title for every scene. Existing duplicate-name and actual saved-scene checks remain in the build loop. Full native runtime/Editor source recompilation passed with the recorded CS1701 reference warning. No player export, Unity scene import or visual acceptance is claimed. Updated the YouTube planning text to reflect the 100-project target without assigning a completion deadline. Continue the same draft PR #7; next native/FSM and Pathfinding export gates remain open.
+
+
+## November 30 — FSM native challenges and Editor validation; four-month target
+
+Implemented direct beacon/cargo/core input and E/F/X/Space alternatives, explicit clock/manual stepping, three state-based objectives, meaningful failure/retry, custom readable controls, deliberate original stage art, fixed references and dedicated scene selection. Actual saved-scene import,80 native model checks and26 final Editor scenario checks pass. Physical compact review completed all three challenges; final1920×1080 visual review and FSM → Spring → FSM switching passed.98 Node tests and production static/typechecked build pass. Fixed an early-timer epsilon bug in both models and a callout obscuring scene input. Native/macOS evidence is scoped in validation/fsm-native-2026-11-30/results.md.
+
+Targeted macOS FSM player builds (0 errors,5 warnings). CLI launch aborts in macOS application registration; CUA app launch timed out. No player execution report or player screenshots exist yet. Requested manual launch of the development export and its opt-in validation button; expected28 player assertions are not claimed as run. WebGL and combined12-scene exports remain open. No preview server, deployment or merge.
+
+User now targets25 cumulative projects by December6 and25 per month over four months to100. ROADMAP.md records rolling windows through March29 as a planning assumption and a concrete first25 dependency queue. Updated the existing automation target; preserved Monday/Thursday checkpoints and separate implementation/native/export/release counts. FSM Editor implementation/review is complete within scope; exported-player validation remains a visible gate before full release. Utility AI follows this work.
+
+
+## November 30 — user excludes all exported-player checks
+
+User explicitly instructed to skip exported-player checks always and ensure Unity runs properly. Native acceptance now means actual Unity Editor import/compile, model/Play tests, physical controls, visuals at desktop/compact sizes, goals/failure/retry and scene switching. Export failures remain honest historical records but are no longer completion blockers. Removed only the newly created uncommitted FSM validation-only export/harness helpers; existing shared build tooling and generated local artifacts remain. FSM now satisfies the requested Editor validation scope. Proceed to Utility AI. No player execution success, publication or merge is implied.

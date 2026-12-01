@@ -1,0 +1,11 @@
+{
+  "target": "StandaloneOSX",
+  "unityVersion": "6000.5.2f1",
+  "scene": "Assets/Scenes/StateMachineLab.unity",
+  "output": "Builds/FsmReview/FsmReview.app",
+  "result": "Succeeded",
+  "bytes": 279548519,
+  "errors": 0,
+  "warnings": 5,
+  "seconds": 1.995796
+}

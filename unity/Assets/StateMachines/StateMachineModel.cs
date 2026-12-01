@@ -16,7 +16,7 @@ namespace EngineeringLab.StateMachines {
     double remaining=seconds;
     while(remaining>0){bool timed=kind==0&&(state=="Alert"||state=="Search")||kind==1&&(state=="Opening"||state=="Closing")||kind==2&&state=="Cooldown";
      double amount=timed?Math.Min(remaining,Math.Max(0,threshold-age)):remaining;age+=amount;time+=amount;remaining-=amount;
-     if(timed&&age>=threshold-1e-9){string old=state;state=kind==0?(old=="Alert"?"Chase":"Patrol"):kind==1?(old=="Opening"?"Open":"Closed"):"Ready";age=0;transitions++;Record(old,"Timer","Timing threshold reached");}else break;
+     if(timed&&age>=threshold){string old=state;state=kind==0?(old=="Alert"?"Chase":"Patrol"):kind==1?(old=="Opening"?"Open":"Closed"):"Ready";age=0;transitions++;Record(old,"Timer","Timing threshold reached");}else break;
     }return;
    }
    string from=state,to=state,reason="";
