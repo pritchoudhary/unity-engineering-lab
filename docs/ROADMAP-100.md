@@ -1,0 +1,121 @@
+# Accelerated expansion: 100 distinct projects
+
+User direction: November 30, 2026. Target 25 total projects this week (November 30–December 6), and 25 per month over four months to reach 100, replacing 52 and superseding the brief 50-project request. Preserve the original 52 concepts in ROADMAP.md; the 48 proposed additions below bring the idea backlog to exactly 100. These identifiers are backlog IDs, not implementation counts or delivery order. Each row is a proposed reusable system with three intended applications, not a completed project.
+
+## Execution order and acceptance
+
+- Current: FSM native implementation and requested Editor validation passed; Utility AI is in progress. Existing projects retain individually recorded validation scopes. Neither eleven nor twelve means fully released.
+- Next foundations: navigation costs; procedural fields/terrain; stateful interaction/abilities; collision/constraints. Build consumers after their dependencies exist.
+- Later batches: authoring/data, rendering/audio, performance, multiplayer, tooling. Order additions within these groups according to dependencies and user feedback.
+- Parallelize independent model/scenario work when authorized; serialize shared registry and native scene switching. Keep no more than two new integrations active to bound review cost.
+- Every project: three distinct applications, meaningful tunables, fixed evidence, repeatable stress input, learning task, use/avoid guidance, Unity mapping, saved native scene and faceless video brief. Actual Unity Editor controls and visual validation remain required.
+- Use a milestone ledger: proposed → models/scenarios implemented → native import/Play/controls/visuals reviewed → approved for publication. Only the final gate earns release-ready status.
+- Reassess sustainable throughput after each batch against the 25-per-month target. The four-month dates below are planning checkpoints, not a completion guarantee. Acceleration is not authorization to publish, merge future PRs or skip review.
+
+## Active cadence and first-week target
+
+The target is **25 cumulative projects by Sunday, December 6, 2026**, including the existing 11 implementations and the in-progress FSM. That means finishing FSM and adding 13 further distinct projects, rather than adding 25 on top of the current catalog. Native Editor carryover must stay visible; publishing or a passing model test does not by itself make a project fully validated.
+
+Planning assumption: “four months” means rolling monthly windows beginning November 30, rather than four named calendar months. This gives the following review checkpoints; confirm/revise these dates if the user chooses calendar-month reporting.
+
+| Planning window | Cumulative project target | Work accounting |
+|---|---|---|
+| Nov 30–Dec 29, 2026 | 25 | Includes existing projects; pull the implementation target forward to Dec 6, then close review/validation carryover |
+| Dec 30, 2026–Jan 29, 2027 | 50 | Next 25 distinct projects, plus explicit validation carryover |
+| Jan 30–Feb 27, 2027 | 75 | Next 25 distinct projects, plus explicit validation carryover |
+| Feb 28–Mar 29, 2027 | 100 | Final 25 target; report actual validated coverage and remaining backlog |
+
+These windows do not expand the recurring check-in schedule or authorize publication. Track four separate totals at every checkpoint: working implementations, native-reviewed projects, exported-player-checked projects and approved releases. Keep the same experiment standard for each; if the target slips, record the gap instead of reducing scope or counting variants.
+
+## Proposed first 25 in dependency order
+
+Numbers below are **catalog/sequence positions**, not the immutable proposal IDs in the additional-systems table. Reordering existing concepts does not add or remove any of the 100 projects.
+
+| Sequence | Project | Dependency / current status |
+|---|---|---|
+| 1 | Spring Physics Lab | Implemented; retain existing validation scope |
+| 2 | Scene Health Inspector | Implemented; retain existing validation scope |
+| 3 | Vehicle Suspension Simulator | Implemented; spring foundation |
+| 4 | Modern Spline Editor | Implemented; curve foundation |
+| 5 | Scene Placement Toolkit | Implemented; placement foundation |
+| 6 | Ballistics Lab | Implemented; motion/aiming foundation |
+| 7 | Steering Behaviors | Implemented; movement foundation |
+| 8 | Flocking Lab | Implemented; neighbor behavior foundation |
+| 9 | Camera Composition Rig | Implemented; framing foundation |
+| 10 | Visibility & Occlusion Toolkit | Implemented; query/perception foundation |
+| 11 | Pathfinding Lab | Implemented; native review performed; player/WebGL carryover |
+| 12 | Finite-State Machine Workbench | In progress; finish native implementation and validation first |
+| 13 | Utility AI Sandbox | Next after FSM; graded competing needs |
+| 14 | Navigation Cost Painter | Pathfinding; movement classes and cost semantics |
+| 15 | Noise & Field Explorer | Seeded scalar/vector fields before terrain consumers |
+| 16 | Procedural Terrain Lab | Noise/fields; three terrain constraints |
+| 17 | Flood Fill & Regions | Existing grid foundation; connectivity before dungeon consumers |
+| 18 | Procedural Dungeon Builder | Seeded layout and region checks |
+| 19 | Wave Function Collapse Lab | Tile constraints; region checks for disconnected results |
+| 20 | Coordinate Space Lab | Existing transforms; foundation for spatial animation |
+| 21 | Quaternion Rotation Lab | Coordinate spaces; robust orientation rules |
+| 22 | Inverse Kinematics Lab | Coordinate spaces and rotations |
+| 23 | Animation Blending Workbench | FSM and orientation; pose composition |
+| 24 | Rope & Cable Dynamics | Existing spring concepts; bounded constraint solver |
+| 25 | Collision Response Lab | Existing motion/query concepts; explicit contact response |
+
+This is an aggressive proposed queue, not a claim that sequence 13–25 is started or complete. Advance only after the preceding dependency is usable. Independent model work may run in parallel when authorized; native integration and review stay bounded. The remaining original concepts and all 48 expansion ideas remain in the same 100-project backlog.
+
+## Additional 48 proposed systems
+
+| ID | Project / reusable capability | Three practical applications | Dependency |
+|---|---|---|---|
+| 53 | Behavior Tree Debugger | patrol branch; rescue sequence; interrupted repair | FSM, perception |
+| 54 | GOAP Planner | gather/craft; resupply; rescue preparation | state model, cost search |
+| 55 | Blackboard & Knowledge Store | expiring threat; shared squad clue; resource discovery | events, perception |
+| 56 | Influence Map Lab | tactical pressure; resource attraction; safe retreat | fields, navigation costs |
+| 57 | Tactical Cover Selector | exposure scoring; flanking position; fallback cover | visibility, navigation |
+| 58 | Squad Coordination | formation slots; role assignment; regroup | steering, pathfinding |
+| 59 | Reservation Scheduler | shared workbench; one-lane crossing; docking bays | FSM, time windows |
+| 60 | Task Allocation Lab | courier dispatch; repair priorities; harvesting jobs | utility, assignment solver |
+| 61 | Grid Field-of-View | room exploration; smoke-limited sight; fog memory | grid geometry |
+| 62 | Hex-Grid Toolkit | tactical range; axial placement; weighted routes | graph search |
+| 63 | Flood Fill & Regions | connected rooms; paint bucket; enclosed liquid cells | grid representation |
+| 64 | Geometric Query Workbench | cone selection; swept circle; nearest surface | vector geometry |
+| 65 | Convex Hull & Bounds | placement envelope; selection outline; broad-phase proxy | geometry queries |
+| 66 | Polygon Triangulation | floor mesh; map region; irregular UI mask | geometry queries |
+| 67 | Mesh Simplification | prop LOD; terrain patch; collision proxy | mesh analysis |
+| 68 | Runtime Mesh Deformation | dented panel; bent sign; sculpt brush | mesh data |
+| 69 | Signed Distance Fields | soft shape union; avoidance field; outline mask | field explorer |
+| 70 | Voronoi & Delaunay Lab | territory partition; sample neighbors; procedural cells | geometric predicates |
+| 71 | Erosion Workbench | rain channels; thermal slippage; sediment settling | terrain, fields |
+| 72 | Road Network Generator | city blocks; terrain-aware road; branching trail | spline, costs |
+| 73 | Constraint Layout Solver | room furniture; modular facade; dashboard packing | constraint representation |
+| 74 | Procedural Vegetation | branching plant; canopy distribution; growth limits | curves, seeded randomness |
+| 75 | Tile Autotiling Toolkit | wall joins; shoreline edges; connected pipes | neighborhood rules |
+| 76 | Runtime Decal Projector | impact mark; placement preview; area telegraph | mesh/UV queries |
+| 77 | Coordinate Space Lab | world/local handle; socket alignment; camera-relative input | transforms |
+| 78 | Floating Origin Toolkit | distant vehicle; orbital scene; streamed route | coordinate spaces |
+| 79 | Quaternion Rotation Lab | turret tracking; banking craft; orientation blending | coordinate spaces |
+| 80 | PID Controller Lab | platform leveling; cruise speed; motor aiming | spring/control basics |
+| 81 | Kinematic Character Controller | slopes; step climbing; moving platforms | swept collision |
+| 82 | Platformer Jump Workbench | jump height; coyote window; variable release | character movement, input |
+| 83 | Input Buffer & Combo Parser | ordered combo; hold recognition; buffered action | input recording, FSM |
+| 84 | Time Domain Toolkit | hit stop; slow-motion projectile; unscaled UI | clock abstraction |
+| 85 | Camera Shot Sequencer | dialogue cuts; replay shot; guided exhibit | camera, splines |
+| 86 | Dialogue Graph Runtime | conditional reply; interrupt/resume; localized choice | state graph, data schema |
+| 87 | Quest Dependency Toolkit | branching objective; optional milestone; recoverable quest | DAGs, save state |
+| 88 | Economy & Crafting Rules | recipe graph; scarcity loop; upgrade trade-off | inventory, dependency graph |
+| 89 | Event Channel Inspector | damage flow; objective signal; async loading event | typed event routing |
+| 90 | Command & Undo Toolkit | scene placement undo; inventory action; puzzle rollback | snapshots, commands |
+| 91 | Data Validation Pipeline | item schema; dialogue links; asset contract | scene health, schemas |
+| 92 | Localization Layout Lab | text expansion; RTL layout; plural rules | UI, data validation |
+| 93 | Virtualized List Benchmark | inventory grid; event log; asset browser | UI, profiling |
+| 94 | Async Loading Orchestrator | cancellable scene load; dependency group; progress weighting | lifecycle, async tasks |
+| 95 | Addressable Lifetime Lab | shared texture; scene lease; pooled asset | loading, reference counting |
+| 96 | Texture Streaming Budget | mip selection; camera distance; constrained residency | asset audit, memory |
+| 97 | GPU Instancing Workbench | vegetation field; repeated props; moving markers | render budget |
+| 98 | Render Target & Portal Lab | monitor feed; planar portal; recursive depth limit | camera, render targets |
+| 99 | Network Authority Simulator | contested pickup; ownership transfer; host validation | networking, state events |
+| 100 | Snapshot Compression Lab | transform quantization; delta state; packet loss recovery | interpolation, replay |
+
+All assets and narratives should remain original or attributed. These are bounded educational prototypes; networking, safety, AI and performance claims need evidence specific to the demonstrated environment. Browser analogies are not validated Unity exports.
+
+## Native acceptance scope — November 30 user clarification
+
+The user explicitly opted out of exported-player checks for all projects. Do not build or launch macOS/WebGL players as a completion gate. Validate native projects in the Unity Editor: actual scene import/compilation, model and Play checks, physical controls, desktop/compact visual review, failure/retry and scene switching. Keep browser JavaScript checks separate. Previous export failures are historical evidence, not required carryover under this new scope. Publication and merge still require their own authorization.

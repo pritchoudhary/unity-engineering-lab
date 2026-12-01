@@ -1,0 +1,6 @@
+STATE_MACHINE_SCENE_PASS one controller, no missing saved scripts
+STATE_MACHINE_MODEL_PASS 80 checks
+STATE_MACHINE_PLAY_PASS 24 scenario checks; physical/visual review separate
+STATE_MACHINE_PLAY_PASS 26 scenario checks; Game=1920x1080; physical/visual review separate
+FSM_MAC_REVIEW_BUILD_PASS /Users/pritishchoudhary/Documents/Codex/2026-10-29/le/outputs/unity-engineering-lab/Builds/FsmReview/FsmReview.app; launch with -fsm-validation-output <absolute evidence directory> to opt into scripted checks. This export does not auto-run validation.
+FSM_MAC_REVIEW_BUILD_PASS /Users/pritishchoudhary/Documents/Codex/2026-10-29/le/outputs/unity-engineering-lab/Builds/FsmReview/FsmReview.app; launch with -fsm-validation-output <absolute evidence directory> to opt into scripted checks. This export does not auto-run validation.

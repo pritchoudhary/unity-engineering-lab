@@ -1,0 +1,8 @@
+{
+  "lib/state-machine.mjs": "2cdeed3edbda43fb94be5ad5414b8d1b7edc8f81739eae65e643932deef45dfb",
+  "unity/Assets/StateMachines/StateMachineModel.cs": "d7810fc2b46ceac1c9dcd948ef4f30b69aa0277292769b6f9a8f1fbc49ffae24",
+  "unity/Assets/StateMachines/StateMachineChecks.cs": "97ca7dbe7c6e98a5fa9edc1d77a373a593975af7a86a9fb6b6c7bd545c36fa9d",
+  "unity/Assets/StateMachines/StateMachineLab.cs": "01f760cb7c7e9886aa373ca4306142e7f2205fb8ece3f201ff7e2c8954be3a6b",
+  "unity/Assets/Scenes/StateMachineLab.unity": "9378e3d8a0a811af59abd75877f8c11df0b372d8d07bfc83956e1071119481b8",
+  "tests/fixtures/state-machine-csharp.json": "4dc55cdcc7b98b045ddf1322062413dd9521f6caf16929c81758c1388871c1ba"
+}

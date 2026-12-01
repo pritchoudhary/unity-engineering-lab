@@ -44,7 +44,7 @@ namespace EngineeringLab.Pathfinding.Editor
                 lab.SelectLesson(2);lab.EmitSound();lab.playing=true;lab.time=2;lab.ForgetObservation();
                 check(!lab.memory.location.HasValue&&lab.route==null,"forget removes remembered destination and route");
                 check(!lab.playing&&lab.time==0,"forget pauses and rewinds playback");
-                check(Missions.LabScenes.Names.Length==11&&Missions.LabScenes.Names[10]=="PathfindingLab","runtime/build registry");
+                check(Missions.LabScenes.Names.Length>=11&&Missions.LabScenes.Names[10]=="PathfindingLab","runtime/build registry");
                 Debug.Log("PATHFINDING_PLAY_PASS "+checks+" controlled-input checks; viewport="+Screen.width+"x"+Screen.height+"; not physical pointer or visual certification");
             } finally {lab.SelectLesson(0);}
         }

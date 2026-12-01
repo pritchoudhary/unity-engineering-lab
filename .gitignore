@@ -12,3 +12,6 @@ unity/UserSettings/
 # Local credentials never belong in the public source tree.
 .env*
 !.env.example
+
+# Reproducible local Unity review exports, never source assets.
+/Builds/

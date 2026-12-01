@@ -47,7 +47,8 @@ namespace EngineeringLab.Missions.Editor
 
         static string[] SavedScenes()
         {
-            if (LabScenes.Names.Length != 11) throw new BuildFailedException("Expected eleven named native labs.");
+            if (LabScenes.Names.Length < NativeMission.SceneNames.Length || LabScenes.Names.Length != LabScenes.Titles.Length)
+                throw new BuildFailedException("Lab registry must preserve the native missions and supply one title per scene.");
             var scenes = new string[LabScenes.Names.Length];
             var names = new HashSet<string>(StringComparer.Ordinal);
             for (int i = 0; i < scenes.Length; i++)

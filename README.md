@@ -27,9 +27,9 @@ python3 -m http.server 3080 --bind 127.0.0.1 --directory out
 
 Open [the local preview](http://127.0.0.1:3080/). Stop it with Ctrl+C when finished; this does not affect the published website. The static preview avoids a macOS sandbox FSEvent failure observed with Turbopack's development watcher. Production builds use the supported Webpack option because Turbopack's CSS worker also encountered a sandbox port-binding failure. `npm run dev` is available in an ordinary supported development environment. The build produces `out/`; the Python server is for local review only.
 
-## Native Unity players and validation
+## Native Unity Editor validation
 
-Open `unity/` with Unity 6000.5.2f1 to inspect the saved scenes. The player build pipeline exports all ten existing scenes to a separate macOS application or WebGL directory. It does not regenerate scenes or replace the Editor’s scene list.
+Open `unity/` with Unity 6000.5.2f1 to inspect and run the saved scenes. Native acceptance covers actual import/compile, model and Play checks, physical controls, desktop/compact visual review, failure/retry and scene switching. Per user instruction, skip exported-player checks for all projects. Existing build tooling below is optional historical capability, not a required validation step.
 
 Use `EngineeringLab.Missions.Editor.LabPlayerBuild.BuildMacOS` or `BuildWebGL` for normal players. `BuildMacOSValidation` and `BuildWebGLValidation` compile the opt-in test harness; tests start only with the explicit launch argument or URL query described in [Player testing](docs/PLAYER-TESTING.md). Normal players compile the harness out.
 
@@ -60,7 +60,7 @@ The featured browser lesson now uses a separate SI-unit, one-mass base-excitatio
 Read `docs/EXPERIMENT-STANDARD.md` before extending the portfolio. The spring application selector includes suspension, interrupted UI highlights, reversing-target camera tracking, and repeated-impulse recovery. The last three share the scalar solver and use deterministic input sequences with fixed-reference graphs, tunable stiffness/damping, task metrics, and manual inspection. Their normalized animation units are intentionally separate from the suspension lesson's SI units.
 
 ### Delivery roadmap
-Target two projects per week across 26 weekly batches. See [the expanded 52-project roadmap](docs/ROADMAP.md) for pairs, application scopes, dependencies, and the quality gate. Scheduled sessions: Monday and Thursday, 09:00 Asia/Kolkata, through April 26, 2027.
+Target **25 total projects this week (November 30–December 6, 2026)** and **25 per month over four months to reach 100**. The first 25 include the existing catalog. Finish FSM native implementation/validation, then Utility AI. See [the roadmap](docs/ROADMAP.md) and [the 100-project plan](docs/ROADMAP-100.md) for the proposed dependency order, rolling monthly checkpoints and quality gate. Track implementation separately from native/export validation; targets are not completion guarantees. Scheduled continuation checkpoints remain Monday and Thursday, 09:00 Asia/Kolkata, through April 26, 2027.
 
 ### Scene Health Inspector browser prototype
 Three synthetic lessons cover prefab migration, dependency handoff, and inactive hierarchy. The prototype includes object inspection, scan scope and severity filters, coverage metrics, predictions, reset, and deliberate modeled repairs. Full-scene error counts prevent filters from masquerading as fixes. It does not parse or modify Unity scenes; the separate native Editor tool scans the active scene. See `docs/SCENE-HEALTH-MILESTONE.md` for the manifest contract and verification limits.
@@ -104,4 +104,8 @@ For local performance review, append `?labPerf=1` to a route. The hidden `#lab-p
 
 ## Spatial pathfinding in Unity (under review)
 
-Open `unity/Assets/Scenes/PathfindingLab.unity` or **Tools → Engineering Lab → Open Pathfinding Lab**. The C# companion has warehouse route search, square-body doorway clearance and event-based sound investigation. It is registered with the native lab selector and player export list. The optional browser grid lessons remain browser-only. Native scene import, visual/physical Play review and exports are pending; compiled model checks are not a completed Unity playthrough. See [Pathfinding integration](docs/PATHFINDING-UNITY.md).
+Open `unity/Assets/Scenes/PathfindingLab.unity` or **Tools → Engineering Lab → Open Pathfinding Lab**. The C# companion has warehouse route search, square-body doorway clearance and event-based sound investigation. It is registered with the native lab selector and player export list. The optional browser grid lessons remain browser-only. Native scene import, visual/physical Play review and scene switching passed. Exported-player checks are excluded by user instruction; browser and Editor evidence remain distinct. See [Pathfinding integration](docs/PATHFINDING-UNITY.md).
+
+### State Machine Workbench (review milestone)
+
+Project 12 adds warehouse sight confirmation, a loading-bay obstruction interlock and a charged pulse ability. The browser route is `/projects/state-machine-workbench/`; native source and the saved companion scene are in `unity/Assets/StateMachines/` and `unity/Assets/Scenes/StateMachineLab.unity`. See [the implementation and validation scope](docs/STATE-MACHINE-WORKBENCH.md). Native import,80 model checks,26 Play scenario checks, physical controls, desktop/compact presentation and scene switching passed. Exported-player checks are excluded by user instruction.
