@@ -97,3 +97,7 @@ The user subsequently explicitly authorized publication. Audited18-project artif
 Following explicit user approval, source24687f556cf8a387fd585fbf9f3eccb7bf487bcc produced the approved20-project mirror. Generated artifactcb798b2642545ab0509edf3aa2e933c63d87564f was pushed and GitHub Pages reported built. Actual custom-domain review showed20projects and working distinct landing actions: Show a bounce produced44.4% overshoot; Land without a bounce produced0%. All20 project routes returnedHTTP200. Mobile390px review found no horizontal overflow. No DNS or Portfoliobox admin migration occurred.
 
 Quaternion/project21 remains a separate review change and is excluded from that deployed build. Current totals21reviewed/20merged/20live do not authorize another deployment. No LinkedIn/YouTube upload occurred.
+
+## December 1 — Direct experiment pages
+
+All 21 current experiments now have native Portfoliobox pages using the user-selected `/unityengineeringlab-<compactslug>` format. Their public titles and exact embed sources were checked through the browser. See [Experiment URLs](EXPERIMENT-URLS.md). The route-navigation source change is prepared separately; until its reviewed mirror build is published, existing app cards retain the old iframe-only navigation. No DNS change or migration occurred.

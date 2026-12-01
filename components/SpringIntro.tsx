@@ -1,6 +1,6 @@
 'use client';
 import {playbackTime} from '../lib/playback-time.mjs';
-import Link from 'next/link';
+import Link from './PortfolioLink';
 import {useEffect,useMemo,useRef,useState,useId} from 'react';
 import {springPosition,peakOvershoot} from '../lib/spring-intro.mjs';
 const setups=[{name:'Bouncy',zeta:.25},{name:'Critical',zeta:1},{name:'Heavy',zeta:1.8}];

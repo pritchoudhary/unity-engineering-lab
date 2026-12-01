@@ -1,4 +1,4 @@
-import Link from 'next/link';
+import Link from './PortfolioLink';
 import styles from './PracticePaths.module.css';
 const paths=[
  {kind:'camera',title:'Keep the player in view',question:'A camera follows well. Why does it still feel wrong?',lesson:'Start with response, add framing, then check the space around the camera.',steps:[['spring-physics-lab','Feel the follow','Tune lag and recovery.'],['camera-composition','Choose the frame','Keep useful context visible.'],['visibility-occlusion','Protect the view','Test the camera body against cover.']]},

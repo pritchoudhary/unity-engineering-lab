@@ -1,5 +1,5 @@
 import type { Metadata } from 'next';
-import Link from 'next/link';
+import Link from '../../components/PortfolioLink';
 import styles from '../../components/Career.module.css';
 
 export const metadata: Metadata = {

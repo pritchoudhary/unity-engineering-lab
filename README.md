@@ -8,6 +8,8 @@ Visit **[pritishchoudhary.com](https://www.pritishchoudhary.com/)** to explore t
 
 Portfoliobox hosts the main site and embeds the published browser app served by GitHub Pages. The live website stays available independently of the developer's computer. Native Unity scenes are separate and require the Unity Editor; the browser lessons are JavaScript experiences, not Unity WebGL builds.
 
+Share individual experiments using their Portfoliobox pages, for example **[Spring Physics Lab](https://www.pritishchoudhary.com/unityengineeringlab-springphysicslab)**. All current direct links and the process for adding future pages are in [Experiment URLs](docs/EXPERIMENT-URLS.md).
+
 ## Contributing and approvals
 
 Changes to `main` go through a pull request and Pritish’s review. See [the contribution workflow](CONTRIBUTING.md). Public access lets you read and fork the source; it does not grant push access.
