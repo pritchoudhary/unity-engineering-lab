@@ -1,0 +1,4 @@
+Coordinate pure C# model: 1,208 assertions passed using mcs/mono.
+Coordinate compiled C#/JS parity: 28 actual compiled cases match validity, acceptance and application-specific geometry/evidence (heading tolerance 1e-5 degrees). Irrelevant per-application result fields are excluded.
+Independent JS checks include 1,000 affine/inverse round trips, 800 reflected/nonuniform socket poses and camera yaw/pitch grids.
+Actual Unity Transform comparisons, saved-scene and Play checks are recorded separately after Editor execution.

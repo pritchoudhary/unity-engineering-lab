@@ -1,0 +1,78 @@
+{
+  "capture_date": "2026-12-01",
+  "source_base_commit": "73ba60c33a599a3aaea9433c264fba3b61327b8f",
+  "source_sha256": {
+    "components/PracticalSpringLab.tsx": "65800af351d0f6238c7d81d94f957bbc149595e9c5d0594acc469622f4019b6c",
+    "lib/motion-experiments.mjs": "fa562e4218db34c976c2081ee96b63f835f5f8ef4a18a9b72e47764d6dd5885f",
+    "lib/spring.mjs": "ae43791020ff5b740385ee2d10515ffc00d221177bed7c8160f4c5ed78538ef2"
+  },
+  "method": "Actual browser UI timeline controls scrubbed to specified times, screenshots captured; cropped and captioned with sharp/ffmpeg. GIF/MP4 presentation has holds and is not realtime performance evidence. No synthetic motion frames or Unity footage.",
+  "settings": {
+    "suspension": {
+      "phases": [
+        "Weak:500 N\u00b7s/m",
+        "Balanced:1800 N\u00b7s/m"
+      ],
+      "same_input": "80 mm bump,0.5 s crossing,1\u00d7speed",
+      "times": "0..7.9 s,0.1 s sample spacing",
+      "metrics": [
+        "5.96 m/s\u00b2 peak jolt,5.90 s settling",
+        "5.46 m/s\u00b2 peak jolt,1.47 s settling"
+      ]
+    },
+    "interface": {
+      "phases": [
+        "stiffness55,dampingratio0.3",
+        "stiffness55,dampingratio1"
+      ],
+      "same_input": "target0\u21921at0.5s\u21920at0.75s",
+      "times": "0..3.9 s,0.1 s sample spacing",
+      "metrics": [
+        "0.021 units error at2s",
+        "0.001 units error at2s"
+      ]
+    },
+    "camera": {
+      "phases": [
+        "stiffness15,dampingratio0.7",
+        "stiffness25,dampingratio0.7"
+      ],
+      "same_input": "runright0.5..1.5s,reverseuntil2.5s,stop",
+      "times": "0..3.9 s,0.1 s sample spacing",
+      "metrics": [
+        "0.023 units error at3s",
+        "0.012 units error at3s"
+      ]
+    }
+  },
+  "files": {
+    "camera.mp4": {
+      "bytes": 212082,
+      "sha256": "dffda1cc06e6845233c025558a183b018d823275fbbb1a719bd0c945e0ba4b29"
+    },
+    "camera.gif": {
+      "bytes": 948312,
+      "sha256": "9bd074223b12317be6e7b28a84675a7341125767bd32a55b26e8ad1b54dac264"
+    },
+    "spring-introduction.mp4": {
+      "bytes": 705347,
+      "sha256": "d79b342405a40b94d220eb76cca31a62922daae74934f6f8e612fcbb7b95d1fb"
+    },
+    "interface.mp4": {
+      "bytes": 200050,
+      "sha256": "e8115707c9a9655746147c83c42c5e7c337fab52db50853142eb32606efdec89"
+    },
+    "suspension.mp4": {
+      "bytes": 294973,
+      "sha256": "79b57d263987eb22ccd6d25698a9a5718e76df3140b7bf36e588f253b684caf6"
+    },
+    "interface.gif": {
+      "bytes": 635057,
+      "sha256": "63c3784f9cca4040cba22281e1c94f23935b9d9f1b07ee487071ad1c275853eb"
+    },
+    "suspension.gif": {
+      "bytes": 1448602,
+      "sha256": "fdcc77eadeac840901f7a2d5bd6f644fd463282af9f9acea9755b37cda5145ae"
+    }
+  }
+}

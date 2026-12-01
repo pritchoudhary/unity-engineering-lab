@@ -1,0 +1,6 @@
+COORDINATE_MODEL_PASS 1208 pure checks; 378 actual Unity Transform checks
+COORDINATE_SCENE_PASS one controller, no missing saved scripts
+COORDINATE_PLAY_PASS 42 scenario checks; Game=1920x1080; physical and visual review separate
+COORDINATE_PLAY_PASS 42 scenario checks; Game=900x650; physical and visual review separate
+COORDINATE_PLAY_PASS 42 scenario checks; Game=900x650; physical and visual review separate
+COORDINATE_PLAY_PASS 42 scenario checks; Game=1920x1080; physical and visual review separate

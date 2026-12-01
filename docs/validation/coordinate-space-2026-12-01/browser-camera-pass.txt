@@ -1,0 +1,138 @@
+- link "Skip to content":
+  - /url: "#main"
+- banner:
+  - link "pc. Pritish Choudhary UNITY ENGINEERING LAB":
+    - /url: /
+    - generic: pc.
+    - text: Pritish Choudhary
+    - generic: UNITY ENGINEERING LAB
+  - navigation "Main navigation":
+    - link "Lab":
+      - /url: /
+    - link "About":
+      - /url: /about/
+    - link "Experience & Skills":
+      - /url: /experience/
+    - link "Contact":
+      - /url: /contact/
+- main:
+  - link "All experiments":
+    - /url: /#experiments
+  - generic: Coordinate Space Lab / Tools
+  - heading "Same numbers. A different place." [level=1]
+  - paragraph: A tool, a socket and a camera each need a clear frame of reference.
+  - link "Try the experiment":
+    - /url: "#workbench"
+  - link "Find its limits":
+    - /url: "#failure"
+  - img "A rotated tool frame, two facing sockets and camera-relative ground arrows distinguish three coordinate-space tasks."
+  - generic "Practical applications":
+    - generic: Place a crane tool in its parent frame
+    - generic: Align two modular sockets
+    - generic: Move a courier relative to a camera
+  - region "Your experiment briefing":
+    - article:
+      - heading "The question" [level=2]
+      - paragraph: Whose coordinates describe where you want to go?
+    - article:
+      - heading "Your first change" [level=2]
+      - paragraph: Change one parent angle, scale or camera heading. Apply deliberately and inspect the axes before trusting the result.
+    - article:
+      - heading "The evidence" [level=2]
+      - paragraph: Compare placement error, connector alignment and grounded displacement with a fixed reference under the same task.
+  - heading "Take the controls" [level=2]
+  - paragraph: Choose an application below. Use its named reference and repeatable inputs to judge your result.
+  - region "Coordinate space practical applications":
+    - navigation "Coordinate scenarios":
+      - button "Place a crane tool"
+      - button "Dock a modular connector"
+      - button "Steer relative to a camera" [pressed]
+    - paragraph: GROUND MOVEMENT / FORWARD DEPENDS ON THE VIEW
+    - heading "Steer relative to a camera" [level=2]
+    - paragraph: A courier needs a grounded input direction. Rotate the camera, choose a command, then compare camera-relative steering with world-axis or unclamped camera input.
+    - generic: PLAN VIEW / WORLD X–Z
+    - generic: OPERATION APPLIED
+    - button "Inspect camera movement; arrow keys select input":
+      - img "Camera ground basis and courier displacement":
+        - generic: 1 m grid · view fits setup
+        - generic: X
+        - generic: Z
+        - generic: courier start
+        - generic: Within the declared task tolerances.
+    - generic: Applied result
+    - generic: Correct-space reference
+    - generic: Receiving target
+    - paragraph: Choose a command with the input pad or focus the stage and use arrows. Apply performs one move; nothing loops.
+    - strong: Input in camera axes
+    - paragraph: Right 1 · forward 1. Bearing 60°, pitch 35°.
+    - text: SAME TASK · FIXED CORRECT-SPACE RULE
+    - paragraph: Grounded destination (0.86, -0.96) m.
+    - generic: The task parameters stay identical. The reference always uses normalized grounded camera steering; it never adopts the tested rule.
+    - complementary:
+      - heading "Give the courier a command" [level=3]
+      - paragraph: Change one value at a time. Apply is explicit.
+      - group "Operation to test":
+        - generic: Operation to test
+        - radio "Grounded camera-relative" [checked]
+        - generic: Grounded camera-relative
+        - radio "World-axis input"
+        - generic: World-axis input
+        - radio "Unclamped camera input"
+        - generic: Unclamped camera input
+      - text: Camera ground bearing
+      - status "Camera ground bearing 60": 60 °
+      - slider "Camera ground bearing": "60"
+      - text: Camera pitch
+      - 'status "Camera pitch 35 90° points straight down: no ground heading remains."': 35 °
+      - slider "Camera pitch": "35"
+      - generic: "90° points straight down: no ground heading remains."
+      - text: Command distance
+      - status "Command distance 4": 4.00 m
+      - slider "Command distance": "4"
+      - generic "Courier input pad":
+        - button "Forward"
+        - button "Forward-left"
+        - button "Forward-right" [pressed]
+        - button "Left"
+        - button "Stop"
+        - button "Right"
+        - button "Back"
+      - button "Apply one move" [active]
+      - button "Original setup"
+      - button "Stress case"
+      - button "Clear result"
+      - status: Task passed. The measured result meets this application’s alignment and movement rules.
+    - article:
+      - generic: Ground destination error
+      - strong: 0.000 m
+      - generic: Distance from the intended same-task destination.
+    - article:
+      - generic: Travel distance
+      - strong: 4.000 m
+      - generic: Full command travel; diagonal input is clamped to one.
+    - article:
+      - generic: Speed ratio
+      - strong: 1.000×
+      - generic: Measured travel divided by the commanded distance. Stop input has zero travel.
+    - article:
+      - heading "Predict, apply, explain" [level=3]
+      - paragraph: Issue a deliberate move with the expected ground heading and no diagonal speed boost. Compare the grounded displacement and travel distance against the fixed movement rule.
+      - paragraph: Load Stress case to repeat a failure. Repair the rule or the singular input, then apply again. A hidden stale result cannot count as evidence.
+    - article:
+      - heading "Where this helps" [level=3]
+      - paragraph: Third-person movement, tactical cursors and ground-plane camera controls.
+      - heading "Where to choose another approach" [level=3]
+      - paragraph: Ground projection becomes undefined when the view points exactly vertically. A game needs an explicit last-valid heading or authored fallback policy; this lesson rejects that case.
+    - generic "From this coordinate lesson to Unity"
+  - heading "Push it until the trade-off appears." [level=2]
+  - paragraph: Treat a local offset as a world position, forget a socket offset or use an unprojected camera direction. Correct arithmetic can still answer the wrong spatial question.
+  - navigation "Keep exploring":
+    - 'link "Next question: Make it responsive. Keep it under control."':
+      - /url: /projects/spring-physics-lab/
+    - link "Inspect the Unity source":
+      - /url: https://github.com/pritchoudhary/unity-engineering-lab
+- contentinfo:
+  - generic: PRITISH CHOUDHARY / Unity Engineering Lab
+  - link "GitHub":
+    - /url: https://github.com/pritchoudhary/unity-engineering-lab
+- alert

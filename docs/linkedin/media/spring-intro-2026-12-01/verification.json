@@ -1,0 +1,50 @@
+[
+  {
+    "file": "camera.gif",
+    "decode": "passed",
+    "programs": [],
+    "stream_groups": [],
+    "streams": [
+      {
+        "width": 1000,
+        "height": 592,
+        "nb_read_frames": "132"
+      }
+    ],
+    "format": {
+      "duration": "11.000000"
+    }
+  },
+  {
+    "file": "interface.gif",
+    "decode": "passed",
+    "programs": [],
+    "stream_groups": [],
+    "streams": [
+      {
+        "width": 1000,
+        "height": 592,
+        "nb_read_frames": "132"
+      }
+    ],
+    "format": {
+      "duration": "11.000000"
+    }
+  },
+  {
+    "file": "suspension.gif",
+    "decode": "passed",
+    "programs": [],
+    "stream_groups": [],
+    "streams": [
+      {
+        "width": 1000,
+        "height": 592,
+        "nb_read_frames": "228"
+      }
+    ],
+    "format": {
+      "duration": "19.000000"
+    }
+  }
+]

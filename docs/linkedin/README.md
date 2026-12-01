@@ -1,5 +1,7 @@
 # Copy-ready LinkedIn drafts
 
+Current introduction draft: [Spring Physics introduction](intro-spring-2026-12-01.md), with three planned GIF captions. This uses the growing-lab framing and supersedes the old launch wording. Actual capture status and paths must be added after recording.
+
 Prepared for manual posting. Nothing has been posted or scheduled, and no publishing plugin is required. The lab is live at https://pritishchoudhary.com/ through Portfoliobox. Project posts link to /engineeringlab; select the named study in the collection. Interactive assets are served from the free GitHub Pages mirror. The files contain plain text suitable for copying into LinkedIn.
 
 | Suggested order | Text | Existing visual |

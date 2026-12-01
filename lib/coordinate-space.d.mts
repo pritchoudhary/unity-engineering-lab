@@ -1,0 +1,17 @@
+export type Kind='offset'|'socket'|'camera';
+export type Vec={x:number;y:number};
+export type Options={parentX:number;parentY:number;angle:number;scaleX:number;scaleY:number;localX:number;localY:number;socketX:number;socketY:number;socketAngle:number;targetX:number;targetY:number;targetAngle:number;cameraYaw:number;cameraPitch:number;inputX:number;inputY:number;distance:number;method:string};
+export type Result={valid:boolean;error:string|null;actual:Vec;target:Vec;start:Vec;root:Vec;rootAngle:number;socketAxis:Vec;targetAxis:Vec;forward:Vec;right:Vec;displacement:Vec;expectedDisplacement:Vec;metrics:{positionError:number;headingError:number;roundTripError:number;speedRatio:number;travelDistance:number;inputMagnitude:number};accepted:boolean};
+export const kinds:Kind[];
+export function defaults(kind?:Kind):Options;
+export function stress(kind?:Kind):Options;
+export function rotate(v:Vec,a:number):Vec;
+export function vector(o:Options,v:Vec):Vec;
+export function direction(o:Options,v:Vec):Vec;
+export function point(o:Options,v:Vec):Vec;
+export function inverseVector(o:Options,v:Vec):Vec;
+export function inversePoint(o:Options,v:Vec):Vec;
+export function solveOffset(o:Options):Vec;
+export function solveSocket(o:Options):{root:Vec;rootAngle:number};
+export function cameraBasis(o:Options):{forward:Vec;right:Vec};
+export function evaluate(kind:Kind,o:Options):Result;

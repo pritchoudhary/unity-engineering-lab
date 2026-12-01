@@ -52,3 +52,8 @@ Before the controlled takes, record a short direct-input hook: drag the orange c
 Planned failure case: reset and type damping **0.00 N·s/m**, then inspect an eight-second interval. Explain that without damping this ideal model has no mechanism to settle; read the actual motion and never label a frame still as settled merely because it is near the center. Transfer from the cargo hook to UI, camera and impact studies using their own inputs/units. Viewer challenge: predict which of Critical and Heavy returns sooner, then compare their actual recorded offset/speed rather than judging only how much they bounce.
 
 Use one active Game view and retain readable units, initial conditions and pause state. At recording time save the exact commit, Unity version, resolution and actual outcome. Screen capture and a simple spring/damper diagram with captions are sufficient; optional voice-over, no face camera. The website's JavaScript lesson remains a separate published browser experience. No player/WebGL recording is implied by native Editor stills.
+
+
+## December1 — actual browser introduction assets
+
+Captioned browser GIF comparisons and MP4 derivatives now exist in `../linkedin/media/spring-intro-2026-12-01/`. They capture actual manual timeline states at matching times, with holds for readability. This is browser JavaScript footage derived from UI screenshots, not native Unity, WebGL or realtime video benchmarking. Read the capture manifest for actual settings, source hashes and limitations. These clips were prepared for the user's LinkedIn introduction; no upload/publication to LinkedIn or YouTube occurred.

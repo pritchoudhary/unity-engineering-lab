@@ -4,7 +4,7 @@ User direction: November 30, 2026. Target 25 total projects this week (November 
 
 ## Execution order and acceptance
 
-- Current: FSM native implementation and requested Editor validation passed; Utility AI also passes Editor/browser review; Navigation Cost Field Debugger now passes model/browser/Editor review; Noise & Field Explorer, Procedural Terrain Lab and Flood Fill & Regions now pass model/browser/Editor review. Existing projects retain individually recorded validation scopes. Sixteen projects and the discovery update are published after explicit approval; project 17 is reviewed and merged but unpublished. Project 18 passes browser/Editor review and is merged through PR14; project19/WFC is browser/Editor reviewed on its feature branch. The prepared18-project release was deferred by the user.
+- Current: twenty implementations have individually recorded browser/native review scopes. Nineteen are merged through WFC in PR15; eighteen are published after explicit approval of the prepared release. Coordinate Space Lab passes its actual acceptance scope and remains in review. Next: Quaternion Rotation Lab.
 - Next foundations: navigation costs; procedural fields/terrain; stateful interaction/abilities; collision/constraints. Build consumers after their dependencies exist.
 - Later batches: authoring/data, rendering/audio, performance, multiplayer, tooling. Order additions within these groups according to dependencies and user feedback.
 - Parallelize independent model/scenario work when authorized; serialize shared registry and native scene switching. Keep no more than two new integrations active to bound review cost.
@@ -14,7 +14,7 @@ User direction: November 30, 2026. Target 25 total projects this week (November 
 
 ## Active cadence and first-week target
 
-The target is **25 cumulative projects by Sunday, December 6, 2026**, including the now-published16 projects. Six further distinct projects remain to reach 25, starting with Coordinate Space Lab. Native Editor carryover must stay visible; publishing or a passing model test does not by itself make a project fully validated.
+The target is **25 cumulative projects by Sunday, December 6, 2026**, including the now-published18 projects. Five further distinct projects remain to reach 25, starting with Quaternion Rotation Lab. Native Editor carryover must stay visible; publishing or a passing model test does not by itself make a project fully validated.
 
 Planning assumption: “four months” means rolling monthly windows beginning November 30, rather than four named calendar months. This gives the following review checkpoints; confirm/revise these dates if the user chooses calendar-month reporting.
 
@@ -43,23 +43,23 @@ Numbers below are **catalog/sequence positions**, not the immutable proposal IDs
 | 8 | Flocking Lab | Implemented; neighbor behavior foundation |
 | 9 | Camera Composition Rig | Implemented; framing foundation |
 | 10 | Visibility & Occlusion Toolkit | Implemented; query/perception foundation |
-| 11 | Pathfinding Lab | Implemented; native review performed; player/WebGL carryover |
+| 11 | Pathfinding Lab | Implemented; native review performed; exported-player checks excluded |
 | 12 | Finite-State Machine Workbench | Editor/browser reviewed and published |
 | 13 | Utility AI Sandbox | Editor/browser reviewed and published |
 | 14 | Navigation Cost Field Debugger | Browser/Editor reviewed and published; movement classes and cost semantics |
 | 15 | Noise & Field Explorer | Browser/Editor reviewed and published; seeded scalar/vector fields before terrain consumers |
 | 16 | Procedural Terrain Lab | Browser/Editor reviewed and published; coastal sites, grading and connected storage |
-| 17 | Flood Fill & Regions | Browser/Editor reviewed; unpublished; paint selection, room repair and patch filtering |
-| 18 | Procedural Dungeon Builder | Browser/Editor reviewed; unpublished; rooms, cave survey and key–lock progression |
+| 17 | Flood Fill & Regions | Browser/Editor reviewed and published; paint selection, room repair and patch filtering |
+| 18 | Procedural Dungeon Builder | Browser/Editor reviewed and published; rooms, cave survey and key–lock progression |
 | 19 | Wave Function Collapse Lab | Browser/Editor reviewed; unpublished; hard pins, local sockets and separate access/material audits |
-| 20 | Coordinate Space Lab | Existing transforms; foundation for spatial animation |
+| 20 | Coordinate Space Lab | Browser/Editor reviewed; in review and unpublished; affine points, sockets and camera-relative movement |
 | 21 | Quaternion Rotation Lab | Coordinate spaces; robust orientation rules |
 | 22 | Inverse Kinematics Lab | Coordinate spaces and rotations |
 | 23 | Animation Blending Workbench | FSM and orientation; pose composition |
 | 24 | Rope & Cable Dynamics | Existing spring concepts; bounded constraint solver |
 | 25 | Collision Response Lab | Existing motion/query concepts; explicit contact response |
 
-This is an aggressive proposed queue, not a claim that sequence 13–25 is started or complete. Advance only after the preceding dependency is usable. Independent model work may run in parallel when authorized; native integration and review stay bounded. The remaining original concepts and all 48 expansion ideas remain in the same 100-project backlog.
+This is an aggressive queue; projects 21–25 remain proposed, and earlier rows retain their individually recorded scopes. Advance only after the preceding dependency is usable. Independent model work may run in parallel when authorized; native integration and review stay bounded. The remaining original concepts and all 48 expansion ideas remain in the same 100-project backlog.
 
 ## Additional 48 proposed systems
 

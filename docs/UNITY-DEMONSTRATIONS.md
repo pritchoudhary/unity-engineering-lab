@@ -69,3 +69,9 @@ Open `Assets/Scenes/ProceduralDungeonLab.unity` or Tools → Engineering Lab →
 ## Wave Function Collapse Lab — December 1
 
 Open `Assets/Scenes/WaveCollapseLab.unity` or Tools → Engineering Lab → Open Wave Function Collapse. R/N/G initialize, observe and finish. Probe modules, edit visible hard pins and run the interior access, manual street delivery or material sampling task. Actual scene/model/Play checks, physical controls, compact/desktop review and19-scene roundtrip are recorded in [acceptance evidence](validation/wfc-2026-12-01/results.md). The earlier37Playchecks were extended to39after final delivery controls; final39pass at both sizes. Exports excluded.
+
+## Coordinate Space Lab — December 1
+
+Open `Assets/Scenes/CoordinateSpaceLab.unity` or Tools → Engineering Lab → Open Coordinate Space. The crane uses I to express the world pad locally, R to apply, F to lower and Space to accept. Docking uses R → F → Space, with a pointer-movable world port and separate position/facing checks. The camera courier requires Apply, then three deliberate directional commands; WASD/arrows or the labelled command buttons work, and F issues the next brief command. Nothing moves automatically.
+
+Actual model validation passed 1,208 pure assertions and 378 Unity Transform comparisons. Saved scene has one controller and no missing saved scripts. Final 42 Play checks pass at both 900 × 650 and 1920 × 1080 after the compact courier label fix. Physical controls completed all three tasks; pointer docking, world-basis failure/retry and 20-scene selector roundtrip were reviewed. See [actual acceptance and capture history](validation/coordinate-space-2026-12-01/results.md). Scope is planar Unity Editor behavior; exported players are excluded.

@@ -86,3 +86,7 @@ The approved16-project artifact6f3290e was published fromf00050a and verified th
 
 
 User deferred18-project publication after reviewing the concrete release option. Prepared output remains sibling `lab-release-18-source/out`, with audit in `lab-release-18-2026-12-01/audit.json`. It is not deployed. Live mirror remains6f3290e/16projects.
+
+## December1 — eighteen-project release published with approval
+
+The user subsequently explicitly authorized publication. Audited18-project artifact61400cf173f89091e41951c68b0d891bf58172bc published; Pages reportedbuiltatthatcommit. Actual custom-domain browser showed18experiments and functioning Dungeon109/109floorcells,39steps. Evidence remains sibling `lab-release-18-2026-12-01/release.md`. This supersedes the deferred status above. PR15subsequently merged73ba60cwithspecificapproval; WFC and learning paths remain unpublished because the approved concrete artifact contains18projects. No DNS or Portfoliobox admin changes.
