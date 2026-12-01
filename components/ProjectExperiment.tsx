@@ -1,6 +1,7 @@
 'use client';
 import dynamic from 'next/dynamic';
 function Loading(){return <p className="experiment-loading" role="status">Opening this experiment…</p>;}
+const NavigationCost=dynamic(()=>import('./NavigationCostStudy'),{loading:Loading});
 const UtilityAI=dynamic(()=>import('./UtilityAIStudy'),{loading:Loading});
 const StateMachine=dynamic(()=>import('./StateMachineStudy'),{loading:Loading});
 const Pathfinding=dynamic(()=>import('./PathfindingStudy'),{loading:Loading});
@@ -13,6 +14,7 @@ const Ballistics=dynamic(()=>import('./BallisticsStudy'),{loading:Loading});
 const Steering=dynamic(()=>import('./SteeringStudy'),{loading:Loading});
 const Systems=dynamic(()=>import('./SystemStudies'),{loading:Loading});
 export default function ProjectExperiment({slug}:{slug:string}){
+ if(slug==='navigation-cost-field')return <NavigationCost/>;
  if(slug==='utility-ai-sandbox')return <UtilityAI/>;
  if(slug==='state-machine-workbench')return <StateMachine/>;
  if(slug==='pathfinding-lab')return <Pathfinding/>;
@@ -23,5 +25,5 @@ export default function ProjectExperiment({slug}:{slug:string}){
  if(slug==='scene-placement')return <Placement/>;
  if(slug==='ballistics-lab')return <Ballistics/>;
  if(slug==='steering-behaviors')return <Steering/>;
- return <><Systems key={slug} kind={slug==='flocking-lab'?'flock':slug==='camera-composition'?'camera':'visibility'}/><p className="systems-native-note">Three browser studies and corresponding native scenes are implemented. The three new system models passed 98 native Unity checks. Each saved scene also has a separate player-controlled mission; exported player and WebGL validation remain pending.</p></>;
+ return <><Systems key={slug} kind={slug==='flocking-lab'?'flock':slug==='camera-composition'?'camera':'visibility'}/><p className="systems-native-note">Three browser studies and corresponding native scenes are implemented. The three new system models passed 98 native Unity checks. Each saved scene also has a separate player-controlled mission; native validation is scoped to Unity Editor; exported-player checks are excluded.</p></>;
 }

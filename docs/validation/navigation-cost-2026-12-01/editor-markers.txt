@@ -1,0 +1,4 @@
+COST_SCENE_PASS one controller, no missing saved scripts
+COST_MODEL_PASS 436 checks
+COST_PLAY_PASS 59 scenario checks; Game=900x650; physical and visual review separate
+COST_PLAY_PASS 59 scenario checks; Game=1920x1080; physical and visual review separate
