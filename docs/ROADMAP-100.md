@@ -4,7 +4,7 @@ User direction: November 30, 2026. Target 25 total projects this week (November 
 
 ## Execution order and acceptance
 
-- Current: FSM native implementation and requested Editor validation passed; Utility AI also passes Editor/browser review; Navigation Cost Field Debugger now passes model/browser/Editor review; next is Noise & Field Explorer. Existing projects retain individually recorded validation scopes. Thirteen projects are now published after explicit approval; project14 is reviewed but unpublished.
+- Current: FSM native implementation and requested Editor validation passed; Utility AI also passes Editor/browser review; Navigation Cost Field Debugger now passes model/browser/Editor review; Noise & Field Explorer now passes model/browser/Editor review. Existing projects retain individually recorded validation scopes. Thirteen projects are now published after explicit approval; project 14 is reviewed and merged; projects 14–15 remain unpublished.
 - Next foundations: navigation costs; procedural fields/terrain; stateful interaction/abilities; collision/constraints. Build consumers after their dependencies exist.
 - Later batches: authoring/data, rendering/audio, performance, multiplayer, tooling. Order additions within these groups according to dependencies and user feedback.
 - Parallelize independent model/scenario work when authorized; serialize shared registry and native scene switching. Keep no more than two new integrations active to bound review cost.
@@ -14,7 +14,7 @@ User direction: November 30, 2026. Target 25 total projects this week (November 
 
 ## Active cadence and first-week target
 
-The target is **25 cumulative projects by Sunday, December 6, 2026**, including the now-published13 projects. Eleven further distinct projects remain to reach25, starting with Noise & Field Explorer. Native Editor carryover must stay visible; publishing or a passing model test does not by itself make a project fully validated.
+The target is **25 cumulative projects by Sunday, December 6, 2026**, including the now-published13 projects. Ten further distinct projects remain to reach 25, starting with Procedural Terrain Lab. Native Editor carryover must stay visible; publishing or a passing model test does not by itself make a project fully validated.
 
 Planning assumption: “four months” means rolling monthly windows beginning November 30, rather than four named calendar months. This gives the following review checkpoints; confirm/revise these dates if the user chooses calendar-month reporting.
 
@@ -47,7 +47,7 @@ Numbers below are **catalog/sequence positions**, not the immutable proposal IDs
 | 12 | Finite-State Machine Workbench | Editor/browser reviewed and published |
 | 13 | Utility AI Sandbox | Editor/browser reviewed and published |
 | 14 | Navigation Cost Field Debugger | Browser/Editor reviewed; unpublished; movement classes and cost semantics |
-| 15 | Noise & Field Explorer | Seeded scalar/vector fields before terrain consumers |
+| 15 | Noise & Field Explorer | Browser/Editor reviewed; unpublished; seeded scalar/vector fields before terrain consumers |
 | 16 | Procedural Terrain Lab | Noise/fields; three terrain constraints |
 | 17 | Flood Fill & Regions | Existing grid foundation; connectivity before dungeon consumers |
 | 18 | Procedural Dungeon Builder | Seeded layout and region checks |

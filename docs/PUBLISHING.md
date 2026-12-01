@@ -64,3 +64,7 @@ The user subsequently authorized changing unity-engineering-lab itself to public
 ## Current playable introduction release — November 24
 
 Source implementation 097d3ec passed GitHub validation. Generated artifact 65a61f4 was confirmed built by GitHub Pages, then checked on the actual Portfoliobox domain. The homepage now includes the playable spring introduction; the full spring suite opens on request and the three system studies calculate in a worker. The Contact source link and public-source copy were checked live. See validation/public-experience-2026-11-24/results.md for actual desktop/mobile results and screenshots. Temporary local preview servers were stopped. Earlier private-source statements above describe historical checkpoints; the source is now public.
+
+## December1 — approved13-project release
+
+PRs7/8 merged after passing checks with explicit user approval. Source merge a1ab220 produced audited static artifact a664cf0; GitHub Pages reported built. Actual custom-domain Chrome review showed13projects, working FSM and Utility AI inputs, and About education without the degree title. All13hosted routes returnedHTTP200. Release evidence is retained in sibling outputs/lab-release-2026-12-01. Navigation Cost Field Debugger subsequently merged through approved PR9 at6e862f2; this does not itself publish a14thproject.

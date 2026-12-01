@@ -1,0 +1,4 @@
+FIELD_SCENE_PASS one controller, no missing saved scripts
+FIELD_MODEL_PASS 4698 checks
+FIELD_PLAY_PASS 43 scenario checks; Game=1920x1080; physical and visual review separate
+FIELD_PLAY_PASS 43 scenario checks; Game=900x650; physical and visual review separate

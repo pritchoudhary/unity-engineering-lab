@@ -390,3 +390,17 @@ Project14 adds three distinct practical cases: terrain effort savings, congestio
 Actual118Node tests,436native model checks,108compiled parity cases/10,368field values, saved-scene validation and59Play assertions pass. Physical controls completed all3 native challenges; stale failure/retry, P-pointerpainting, compact/desktop review and NavigationCost→Utility→NavigationCost roundtrip pass. Browser painting, carrier/hazard guards, keyboardrepair and1280/768/390 layouts reviewed with no captured console errors/warnings. Production static/typechecked build passes. Fixed an initial type import mismatch, a possible domain-objective bypass, and hidden next-action controls. Evidence: validation/navigation-cost-2026-12-01/results.md.
 
 Fourteen implementations now have individually recorded review scopes; thirteen remain published. Eleven more implementations needed to reach25thisweek. Next dependency: Noise & Field Explorer, followed by Procedural Terrain. New project remains reviewable on feature branch; no merge/publication approval inferred. Server stopped, Unity leftEditmode, exports excluded, no video footage.
+
+
+## December1 — Navigation Cost PR merged; Noise & Field Explorer started
+
+User explicitly approved PR9 merge. Both GitHub web checks passed at4bfa877; PR9 squash merged at6e862f2. Project14 is merged but remains unpublished; prior website authorization covered the13-project release. Started project15 Noise & Field Explorer on feat/noise-field-explorer with terrain, wind and material-mask applications. Native/browser review and model evidence must be completed before advancing its reviewed count.
+
+
+## December 1 — Noise & Field Explorer reviewed
+
+Project 15 adds terrain survey, crosswind drone delivery and material-coating applications of reproducible value noise. Browser and native versions have useful tunables, same-seed references, explicit Apply, inspection, repeatable stress inputs and learning/use/avoid guidance. Native scene has three distinct stages, direct selection/heading controls, goals, meaningful rejection and retry. Fixed upward terrain mesh winding, field-to-flight arrow coordinates, binary mask rendering and stale-result presentation before acceptance.
+
+129 repository Node tests, 4,698 actual Unity model assertions, 36 compiled parity cases, saved-scene validation and 43 Play assertions at both 1920×1080 and 900×650 passed. Physical controls completed all three native challenges, checked steep-site/straight-flight rejection and retry, direct terrain/mask picking, single-step flight, and Noise → NavigationCost → Noise switching. Browser tuning, stress, same-seed reference updates, flight inspection and 1280/768/390 layouts reviewed with no captured console warnings/errors. Production static/typechecked build passed. Evidence: validation/noise-field-2026-12-01/results.md. Stills exist; no video footage recorded. Exported players excluded.
+
+Fifteen implementations now have individually recorded review scopes; thirteen remain published. Ten implementations remain toward 25 by December 6; this is a target, not a completion guarantee. Next: Procedural Terrain Lab, using the reviewed seeded field model. Temporary server stopped; Unity left in Edit mode. Project 15 prepared for a review PR, with no merge/publication approval inferred from PR9 authorization.
