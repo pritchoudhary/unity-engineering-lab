@@ -1,0 +1,143 @@
+- link "Skip to content":
+  - /url: "#main"
+- banner:
+  - link "pc. Pritish Choudhary UNITY ENGINEERING LAB":
+    - /url: /
+    - generic: pc.
+    - text: Pritish Choudhary
+    - generic: UNITY ENGINEERING LAB
+  - navigation "Main navigation":
+    - link "Lab":
+      - /url: /
+    - link "About":
+      - /url: /about/
+    - link "Experience & Skills":
+      - /url: /experience/
+    - link "Contact":
+      - /url: /contact/
+- main:
+  - link "All experiments":
+    - /url: /#experiments
+  - generic: Quaternion Rotation Lab / Motion
+  - heading "Choose the turn. Understand the route." [level=1]
+  - paragraph: A target, a craft and a camera each need a useful orientation—not just plausible angle values.
+  - link "Try the experiment":
+    - /url: "#workbench"
+  - link "Find its limits":
+    - /url: "#failure"
+  - img "A tracking barrel, banked airframe and two authored camera orientations expose different routes through 3D rotation."
+  - generic "Practical applications":
+    - generic: Rate-limited target acquisition
+    - generic: Banking about the craft’s own axis
+    - generic: Shortest-arc inspection-view handoff
+  - region "Your experiment briefing":
+    - article:
+      - heading "The question" [level=2]
+      - paragraph: Which way should an object turn, and whose axis defines the rotation?
+    - article:
+      - heading "Your first change" [level=2]
+      - paragraph: Keep the target or authored poses fixed. Change one turn budget, composition rule or handoff weight, then apply deliberately.
+    - article:
+      - heading "The evidence" [level=2]
+      - paragraph: Measure deadline miss angle, actual spatial turn rate and rotated basis differences against a fixed correct-rule reference.
+  - heading "Take the controls" [level=2]
+  - paragraph: Choose an application below. Use its named reference and repeatable inputs to judge your result.
+  - region "Quaternion rotation practical applications":
+    - navigation "Rotation scenarios":
+      - button "01 Acquire a target" [pressed]:
+        - generic: "01"
+        - text: Acquire a target
+      - button "02 Bank around the craft":
+        - generic: "02"
+        - text: Bank around the craft
+      - button "03 Hand off an inspection view":
+        - generic: "03"
+        - text: Hand off an inspection view
+    - paragraph: TRACKING / CHOOSE A USEFUL TURN
+    - heading "Acquire a target" [level=2]
+    - paragraph: A tracking station has one second to acquire a target across the ±180° boundary. Its motors have an angular-speed limit. Decide how to spend that turn budget.
+    - generic: TRACKING STATION
+    - generic: INSPECT 1.00 / 1.00 s
+    - button "Inspect turret orientation; arrow keys inspect the turn":
+      - img "A 3D tracking station compares the applied barrel direction with the target and shortest-turn reference":
+        - generic: 3D orientation / fixed isometric view
+        - generic: TARGET
+        - generic: Motor budget and target alignment are measured separately.
+    - generic: Applied orientation
+    - generic: Correct-rule reference
+    - generic: Target / authored pose
+    - paragraph: Apply builds a bounded turn trace. Scrub or use the stage’s arrow keys to inspect it. The target marker is a desired orientation, not a hit simulation.
+    - text: Inspect the completed attempt
+    - status "Inspect the completed attempt 1": 1.00 s
+    - slider "Turn inspection time": "1"
+    - button "Start of turn"
+    - button "Next 0.1 s"
+    - button "At deadline"
+    - text: SAME TASK / FIXED CORRECT RULE
+    - paragraph: The reference turns along the shortest orientation arc with exactly the same angular-speed budget and deadline.
+    - generic: Changing the tested rule does not change the reference rule. Changing a task input updates both sides of the same task.
+    - complementary:
+      - heading "Spend the turn budget" [level=3]
+      - paragraph: Change one input. Apply explicitly. Explain what changed.
+      - group "Rule to test":
+        - generic: Rule to test
+        - radio "Shortest orientation turn"
+        - generic: Shortest orientation turn
+        - radio "Step raw yaw / elevation / roll" [checked]
+        - generic: Step raw yaw / elevation / roll
+      - text: Starting yaw
+      - status "Starting yaw 170": 170 °
+      - slider "Starting yaw": "170"
+      - text: Target bearing
+      - status "Target bearing -170": "-170 °"
+      - slider "Target bearing": "-170"
+      - text: Target elevation
+      - status "Target elevation 10 At a vertical aim, the chosen world-up basis is ambiguous; repair the request.": 10 °
+      - slider "Target elevation": "10"
+      - generic: At a vertical aim, the chosen world-up basis is ambiguous; repair the request.
+      - text: Angular-speed limit
+      - status "Angular-speed limit 45": 45 °/s
+      - slider "Angular-speed limit": "45"
+      - text: Acquisition deadline
+      - status "Acquisition deadline 1": 1.00 s
+      - slider "Acquisition deadline": "1"
+      - button "Evaluate this turn" [active]
+      - button "Original setup"
+      - button "Stress case"
+      - button "Clear result"
+      - status: Task rejected. Compare the visible orientation and the measured evidence with the fixed correct-rule reference.
+    - generic "Full attempt evidence":
+      - article:
+        - generic: Miss angle at the deadline
+        - strong: 65.00°
+        - generic: Target tolerance ≤ 1°. The trace above may be scrubbed earlier than the deadline.
+      - article:
+        - generic: Peak spatial turn rate
+        - strong: 63.64°/s
+        - generic: Budget 45°/s. Independent angle-component limits are a different constraint.
+      - article:
+        - generic: Total orientation travel
+        - strong: 49.08°
+        - generic: Shortest endpoint separation 22.34°. This counts the actual stepped route.
+    - article:
+      - heading "Predict, apply, explain" [level=3]
+      - paragraph: Reach the target within one degree by the deadline while respecting the spatial angular-speed limit. Compare the shortest rotation with separate raw angle steps, then reduce the speed until the same request becomes impossible.
+      - paragraph: Keep the input fixed while comparing rules. A passed endpoint alone does not establish that the intermediate route or speed was useful.
+    - article:
+      - heading "Where this helps" [level=3]
+      - paragraph: Rate-limited aiming rigs, searchlights and orientation servos where a commanded turn must obey a declared speed budget.
+      - heading "Where to choose something else" [level=3]
+      - paragraph: This example has no projectile, collision, target prediction, mechanical joint limits or acceleration. A turret with separate yaw/pitch motors needs its own constrained solver.
+    - generic "From this rotation lesson to Unity"
+  - heading "Push it until the trade-off appears." [level=2]
+  - paragraph: Cross the angle boundary, swap multiplication order or blend opposite quaternion representations. Valid endpoints do not guarantee a useful intermediate route.
+  - navigation "Keep exploring":
+    - 'link "Next question: Make it responsive. Keep it under control."':
+      - /url: /projects/spring-physics-lab/
+    - link "Inspect the Unity source":
+      - /url: https://github.com/pritchoudhary/unity-engineering-lab
+- contentinfo:
+  - generic: PRITISH CHOUDHARY / Unity Engineering Lab
+  - link "GitHub":
+    - /url: https://github.com/pritchoudhary/unity-engineering-lab
+- alert

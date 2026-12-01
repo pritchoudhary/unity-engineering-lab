@@ -90,3 +90,10 @@ User deferred18-project publication after reviewing the concrete release option.
 ## December1 — eighteen-project release published with approval
 
 The user subsequently explicitly authorized publication. Audited18-project artifact61400cf173f89091e41951c68b0d891bf58172bc published; Pages reportedbuiltatthatcommit. Actual custom-domain browser showed18experiments and functioning Dungeon109/109floorcells,39steps. Evidence remains sibling `lab-release-18-2026-12-01/release.md`. This supersedes the deferred status above. PR15subsequently merged73ba60cwithspecificapproval; WFC and learning paths remain unpublished because the approved concrete artifact contains18projects. No DNS or Portfoliobox admin changes.
+
+
+## December1 — twenty-project publication
+
+Following explicit user approval, source24687f556cf8a387fd585fbf9f3eccb7bf487bcc produced the approved20-project mirror. Generated artifactcb798b2642545ab0509edf3aa2e933c63d87564f was pushed and GitHub Pages reported built. Actual custom-domain review showed20projects and working distinct landing actions: Show a bounce produced44.4% overshoot; Land without a bounce produced0%. All20 project routes returnedHTTP200. Mobile390px review found no horizontal overflow. No DNS or Portfoliobox admin migration occurred.
+
+Quaternion/project21 remains a separate review change and is excluded from that deployed build. Current totals21reviewed/20merged/20live do not authorize another deployment. No LinkedIn/YouTube upload occurred.

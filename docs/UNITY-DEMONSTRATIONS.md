@@ -75,3 +75,10 @@ Open `Assets/Scenes/WaveCollapseLab.unity` or Tools → Engineering Lab → Open
 Open `Assets/Scenes/CoordinateSpaceLab.unity` or Tools → Engineering Lab → Open Coordinate Space. The crane uses I to express the world pad locally, R to apply, F to lower and Space to accept. Docking uses R → F → Space, with a pointer-movable world port and separate position/facing checks. The camera courier requires Apply, then three deliberate directional commands; WASD/arrows or the labelled command buttons work, and F issues the next brief command. Nothing moves automatically.
 
 Actual model validation passed 1,208 pure assertions and 378 Unity Transform comparisons. Saved scene has one controller and no missing saved scripts. Final 42 Play checks pass at both 900 × 650 and 1920 × 1080 after the compact courier label fix. Physical controls completed all three tasks; pointer docking, world-basis failure/retry and 20-scene selector roundtrip were reviewed. See [actual acceptance and capture history](validation/coordinate-space-2026-12-01/results.md). Scope is planar Unity Editor behavior; exported players are excluded.
+
+
+## Quaternion Rotation Lab — December 1
+
+Open `Assets/Scenes/QuaternionLab.unity` or Tools → Engineering Lab → Open Quaternion Rotation. Enter Play; R applies without starting motion. Turret F advances one of ten turn increments; banking F exercises one of three orientation gates; handoff F samples0.25/0.50/0.75. Space accepts only an exercised, valid task. Arrows change turret bearing; S changes only the handoff endpoint's quaternion sign. Retry clears progress.
+
+Actual model validation passed1,259 pure assertions plus1,200 Unity Quaternion comparisons after narrowly qualifying an exact180° interpolation tie. Saved scene has one controller/no missing scripts;36 Play checks pass at900×650 and1920×1080. All three physical tasks, compact raw-handoff rejection/repair, bearing edits and Quaternion → Spring → Quaternion switching were reviewed. See [actual evidence](validation/quaternion-2026-12-01/results.md). Exported players remain excluded.

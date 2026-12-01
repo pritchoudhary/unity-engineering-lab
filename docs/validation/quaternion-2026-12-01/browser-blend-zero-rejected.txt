@@ -1,0 +1,134 @@
+- link "Skip to content":
+  - /url: "#main"
+- banner:
+  - link "pc. Pritish Choudhary UNITY ENGINEERING LAB":
+    - /url: /
+    - generic: pc.
+    - text: Pritish Choudhary
+    - generic: UNITY ENGINEERING LAB
+  - navigation "Main navigation":
+    - link "Lab":
+      - /url: /
+    - link "About":
+      - /url: /about/
+    - link "Experience & Skills":
+      - /url: /experience/
+    - link "Contact":
+      - /url: /contact/
+- main:
+  - link "All experiments":
+    - /url: /#experiments
+  - generic: Quaternion Rotation Lab / Motion
+  - heading "Choose the turn. Understand the route." [level=1]
+  - paragraph: A target, a craft and a camera each need a useful orientation—not just plausible angle values.
+  - link "Try the experiment":
+    - /url: "#workbench"
+  - link "Find its limits":
+    - /url: "#failure"
+  - img "A tracking barrel, banked airframe and two authored camera orientations expose different routes through 3D rotation."
+  - generic "Practical applications":
+    - generic: Rate-limited target acquisition
+    - generic: Banking about the craft’s own axis
+    - generic: Shortest-arc inspection-view handoff
+  - region "Your experiment briefing":
+    - article:
+      - heading "The question" [level=2]
+      - paragraph: Which way should an object turn, and whose axis defines the rotation?
+    - article:
+      - heading "Your first change" [level=2]
+      - paragraph: Keep the target or authored poses fixed. Change one turn budget, composition rule or handoff weight, then apply deliberately.
+    - article:
+      - heading "The evidence" [level=2]
+      - paragraph: Measure deadline miss angle, actual spatial turn rate and rotated basis differences against a fixed correct-rule reference.
+  - heading "Take the controls" [level=2]
+  - paragraph: Choose an application below. Use its named reference and repeatable inputs to judge your result.
+  - region "Quaternion rotation practical applications":
+    - navigation "Rotation scenarios":
+      - button "01 Acquire a target":
+        - generic: "01"
+        - text: Acquire a target
+      - button "02 Bank around the craft":
+        - generic: "02"
+        - text: Bank around the craft
+      - button "03 Hand off an inspection view" [pressed]:
+        - generic: "03"
+        - text: Hand off an inspection view
+    - paragraph: POSE BLENDING / ONE ORIENTATION, TWO SIGNS
+    - heading "Hand off an inspection view" [level=2]
+    - paragraph: Blend an inspection camera between two authored poses. The endpoints can be close in orientation even when their stored quaternion components have opposite signs.
+    - generic: INSPECTION VIEW HANDOFF
+    - generic: INVALID REQUEST
+    - button "Inspect handoff orientation; arrow keys change blend weight":
+      - img "Authored inspection-camera orientation cards A and B flank the applied quaternion handoff":
+        - generic: 3D orientation / fixed isometric view
+        - generic: POSE A / 0
+        - generic: APPLY TO INSPECT
+        - generic: POSE B / 1
+        - generic: Repair the ambiguous or invalid orientation request.
+    - generic: Applied orientation
+    - generic: Correct-rule reference
+    - generic: Target / authored pose
+    - paragraph: Pose A and B are orientation cards. The middle view blends rotation only; no camera-position movement is modeled.
+    - text: SAME TASK / FIXED CORRECT RULE
+    - paragraph: The reference always uses shortest-arc spherical interpolation between the same authored orientations at the same weight.
+    - generic: Changing the tested rule does not change the reference rule. Changing a task input updates both sides of the same task.
+    - complementary:
+      - heading "Choose the route between poses" [level=3]
+      - paragraph: Change one input. Apply explicitly. Explain what changed.
+      - group "Rule to test":
+        - generic: Rule to test
+        - radio "Shortest-arc handoff"
+        - generic: Shortest-arc handoff
+        - radio "Blend stored components directly" [checked]
+        - generic: Blend stored components directly
+      - text: Handoff weight
+      - status "Handoff weight 0.5 0 is pose A; 1 is pose B. Inspect the intermediate route.": "0.50"
+      - slider "Handoff weight": "0.5"
+      - generic: 0 is pose A; 1 is pose B. Inspect the intermediate route.
+      - text: Pose A yaw
+      - status "Pose A yaw 0": 0 °
+      - slider "Pose A yaw": "0"
+      - text: Pose B yaw
+      - status "Pose B yaw 0": 0 °
+      - slider "Pose B yaw": "0"
+      - text: Pose B elevation
+      - status "Pose B elevation 0": 0 °
+      - slider "Pose B elevation": "0"
+      - text: Pose B roll
+      - status "Pose B roll 0": 0 °
+      - slider "Pose B roll": "0"
+      - checkbox "Use the equivalent −q target representation This changes stored signs, not the target’s orientation." [checked]
+      - text: Use the equivalent −q target representation
+      - generic: This changes stored signs, not the target’s orientation.
+      - button "Apply this handoff" [active]
+      - button "Original setup"
+      - button "Stress case"
+      - button "Clear result"
+      - status: "Cannot apply: Quaternion blend collapsed to zero; no orientation can be normalized."
+    - generic "Full attempt evidence":
+      - article:
+        - generic: Operation rejected
+        - strong: Undefined
+        - generic: Quaternion blend collapsed to zero; no orientation can be normalized.
+    - article:
+      - heading "Predict, apply, explain" [level=3]
+      - paragraph: Inspect the handoff at several weights, especially the middle. Match the fixed shortest-arc reference to within one degree. Change only the target quaternion sign and check whether the visible orientation changes.
+      - paragraph: Keep the input fixed while comparing rules. A passed endpoint alone does not establish that the intermediate route or speed was useful.
+    - article:
+      - heading "Where this helps" [level=3]
+      - paragraph: Authored camera handoffs, orientation animation and pose interpolation where the intermediate route matters as much as the endpoints.
+      - heading "Where to choose something else" [level=3]
+      - paragraph: This two-pose handoff does not solve multi-way blend trees, animation timing, camera collision or continuous spin count. A quaternion orientation alone cannot remember completed revolutions.
+    - generic "From this rotation lesson to Unity"
+  - heading "Push it until the trade-off appears." [level=2]
+  - paragraph: Cross the angle boundary, swap multiplication order or blend opposite quaternion representations. Valid endpoints do not guarantee a useful intermediate route.
+  - navigation "Keep exploring":
+    - 'link "Next question: Make it responsive. Keep it under control."':
+      - /url: /projects/spring-physics-lab/
+    - link "Inspect the Unity source":
+      - /url: https://github.com/pritchoudhary/unity-engineering-lab
+- contentinfo:
+  - generic: PRITISH CHOUDHARY / Unity Engineering Lab
+  - link "GitHub":
+    - /url: https://github.com/pritchoudhary/unity-engineering-lab
+- alert
