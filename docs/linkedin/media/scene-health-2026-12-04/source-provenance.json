@@ -1,0 +1,31 @@
+{
+  "checkedOn": "2026-12-03",
+  "sources": [
+    {
+      "path": "lib/scene-health.mjs",
+      "sha256": "2b71324c2583aa0243703905b9c5a738d0e6328493ee74d9fc011b65548cb8d2"
+    },
+    {
+      "path": "lib/scene-health-fixtures.mjs",
+      "sha256": "4fff0fdc53e1c25954ea1d10c0184ebbc0383ae27aaee294cf32b0e1bbf483ee"
+    },
+    {
+      "path": "components/SceneHealthLab.tsx",
+      "sha256": "2921365660ddff71014fd98ec60f5d7f573cb53ea3ac86f842a884f55dd9ce59"
+    },
+    {
+      "path": "tests/scene-health.test.mjs",
+      "sha256": "1fdf1ca032f4e5da59018dee325917a64fb12907c56da329d28452bfc1c198b7"
+    }
+  ],
+  "focusedTest": {
+    "command": "node --test tests/scene-health.test.mjs",
+    "passed": 12,
+    "failed": 0
+  },
+  "captures": [],
+  "exports": [],
+  "workingCheckoutHead": "d034dae233f5638e4943453c027e42cdeb90e8ad",
+  "routeFeatureCheckoutHead": "d100be0c93b66db64dd2e00953d9cd7ab95ffedc",
+  "sameSceneHealthFilesAsRouteFeature": true
+}
