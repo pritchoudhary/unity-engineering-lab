@@ -39,3 +39,7 @@ Each native page embeds its existing browser experiment; no Unity installation o
 ## Verification — December 1, 2026
 
 All 21 native pages were saved and their public titles and exact iframe sources checked through the browser. Spring’s live interactive content was inspected separately. The command-line HTTP checker received 403 responses from Portfoliobox, so it is not recorded as a successful live check. This change does not validate Unity or WebGL builds.
+
+## Review work — December 3
+
+Inverse Kinematics Lab is explicitly listed in `pendingNativePages`. Its native Portfoliobox page is not provisioned yet, so links preserve the app path. During an approved release, create and browser-verify `/unityengineeringlab-inversekinematicslab`, move its slug from the pending list into `experimentRoutes`, and rerun the registry/navigation checks. Do not infer that a source project automatically creates a native page.

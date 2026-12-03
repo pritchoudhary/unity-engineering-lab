@@ -1,0 +1,117 @@
+- link "Skip to content":
+  - /url: "#main"
+- banner:
+  - link "pc. Pritish Choudhary UNITY ENGINEERING LAB":
+    - /url: /
+    - generic: pc.
+    - text: Pritish Choudhary
+    - generic: UNITY ENGINEERING LAB
+  - navigation "Main navigation":
+    - link "Lab":
+      - /url: /
+    - link "About":
+      - /url: /about/
+    - link "Experience & Skills":
+      - /url: /experience/
+    - link "Contact":
+      - /url: /contact/
+- main:
+  - link "All experiments":
+    - /url: /#experiments
+  - generic: Inverse Kinematics Lab / Motion
+  - heading "Reach the point. Make the contact work." [level=1]
+  - paragraph: An endpoint can be right while the elbow, sole or joint constraints still need attention.
+  - link "Try the experiment":
+    - /url: "#workbench"
+  - link "Find its limits":
+    - /url: "#failure"
+  - img "A guided elbow, planted sole and constrained tool chain expose three different inverse kinematics jobs."
+  - generic "Practical applications":
+    - generic: Hand reach with a marked elbow side
+    - generic: Foot position and slope contact
+    - generic: A tool arm with bounded local joints
+  - region "Your experiment briefing":
+    - article:
+      - heading "The question" [level=2]
+      - paragraph: Reaching a point is only the beginning. Does the contact actually work?
+    - article:
+      - heading "Your first change" [level=2]
+      - paragraph: Hold the task fixed while changing a bend guide, sole orientation or sweep budget.
+    - article:
+      - heading "The evidence" [level=2]
+      - paragraph: Use the analytic same-target pose or an identical-start 80-sweep CCD reference.
+  - heading "Take the controls" [level=2]
+  - paragraph: Choose an application below. Use its named reference and repeatable inputs to judge your result.
+  - region "Inverse kinematics practical applications":
+    - navigation "IK scenarios":
+      - button "01 Reach a handle"
+      - button "02 Plant on a slope"
+      - button "03 Position a tool" [pressed]
+    - paragraph: IK / WORK BACK FROM THE CONTACT
+    - heading "Position a tool" [level=2]
+    - paragraph: Does another solver sweep help—or is a joint stop in the way?
+    - button "Place the IK target; arrow keys move it by five centimetres":
+      - img "A three-link tool arm compares local-joint solver sweeps":
+        - generic: ASSEMBLY STATION / metres
+        - generic: tool work area
+        - generic: A fixed seed pose. Local stops. No collision simulation.
+        - generic: Click to place target / arrows for fine steps
+    - paragraph: "Solid copper: tested pose · dashed mint: same start and stops, 80 sweeps."
+    - text: Inspect solver sweep
+    - generic: 8 / 8
+    - slider "Inspect solver sweep": "8"
+    - complementary:
+      - heading "Set the brief" [level=3]
+      - paragraph: Position the tool tip within 2 cm. Compare the same constraints before spending more sweeps.
+      - text: Target horizontal
+      - generic: 1.3 m
+      - slider "Target horizontal": "1.3"
+      - text: Target vertical
+      - generic: 1.1 m
+      - slider "Target vertical": "1.1"
+      - text: Sweep budget
+      - generic: "8"
+      - slider "Sweep budget": "8"
+      - text: Local joint stop
+      - generic: 110 °
+      - slider "Local joint stop": "110"
+      - button "Solve this contact"
+      - button "Load failure case"
+      - button "Reset task"
+      - status: Contact accepted. Explain why this pose meets the brief.
+      - term: Final tip / ankle gap
+      - definition: 0.02 cm
+      - term: Reference gap
+      - definition: 0.00 cm
+      - term: Inspected tip gap
+      - definition: 0.02 cm
+      - term: Sweeps used
+      - definition: "8"
+      - term: Joints at a stop
+      - definition: "0"
+      - button "Inspect / accept contact" [active]
+    - article:
+      - heading "How and why" [level=3]
+      - paragraph: Forward kinematics gives the current joint positions. CCD rotates each joint toward the target, working tip to root and clamping its local angle. A sweep budget bounds work; it does not guarantee success.
+      - paragraph: Each sweep rotates distal joints before proximal ones. The 80-sweep comparison uses identical start and stops; it is a higher-budget local solver, not proof of a global optimum or reachability.
+    - article:
+      - heading "Use it for" [level=3]
+      - paragraph: Inspecting bounded iterative chains and local joint stops before choosing a solver budget.
+      - heading "Choose another approach when" [level=3]
+      - paragraph: No obstacle avoidance, torque or speed limits. CCD can settle in a local solution; 80 sweeps do not prove impossibility or global optimality.
+    - article:
+      - heading "Try it in Unity" [level=3]
+      - paragraph: Apply bounded local rotations to a Transform chain, recompute world positions after each joint, and cap sweeps. Evaluate collision and actuator constraints separately.
+      - paragraph: "Corresponding native scene: IKLab. Browser model validation and native Editor validation are recorded separately. This is not a Unity WebGL build."
+  - heading "Push it until the trade-off appears." [level=2]
+  - paragraph: Move outside the reach annulus, leave a foot horizontal on a slope or tighten a joint stop. More iterations cannot guarantee a usable pose.
+  - navigation "Keep exploring":
+    - 'link "Next question: Make it responsive. Keep it under control."':
+      - /url: /projects/spring-physics-lab/
+    - link "Inspect the Unity source":
+      - /url: https://github.com/pritchoudhary/unity-engineering-lab
+- contentinfo:
+  - generic: PRITISH CHOUDHARY / Unity Engineering Lab
+  - link "GitHub":
+    - /url: https://github.com/pritchoudhary/unity-engineering-lab
+- alert

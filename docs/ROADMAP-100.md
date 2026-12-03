@@ -119,3 +119,7 @@ All assets and narratives should remain original or attributed. These are bounde
 ## Native acceptance scope — November 30 user clarification
 
 The user explicitly opted out of exported-player checks for all projects. Do not build or launch macOS/WebGL players as a completion gate. Validate native projects in the Unity Editor: actual scene import/compilation, model and Play checks, physical controls, desktop/compact visual review, failure/retry and scene switching. Keep browser JavaScript checks separate. Previous export failures are historical evidence, not required carryover under this new scope. Publication and merge still require their own authorization.
+
+## December 3 checkpoint
+
+The December 1 Quaternion/source and direct-link releases are complete: 21 projects are merged and live. Inverse Kinematics Lab now has a reviewed browser/native implementation with its actual checks in `validation/ik-2026-12-03/results.md`; it remains a feature-branch review, without merge or publication approval inferred. Current counts: 22 reviewed implementations, 21 merged, 21 live. Three implementations remain toward 25 by December 6: Animation Blending Workbench, Rope & Cable Dynamics and Collision Response Lab. The date is a delivery target, not a reason to skip acceptance.
