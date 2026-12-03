@@ -229,7 +229,7 @@ MonoBehaviour:
   m_Enabled: 1
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: 8a5cf1e44dc3c4a5fa86360f2094712f, type: 3}
-  m_Name: 
+  m_Name:
   m_EditorClassIdentifier: Assembly-CSharp::EngineeringLab.IK.IKLab
   lesson: 0
   sample: 0
@@ -238,7 +238,7 @@ MonoBehaviour:
   failed: 0
   gameWidth: 0
   gameHeight: 0
-  status: 
+  status:
 --- !u!4 &1460721160
 Transform:
   m_ObjectHideFlags: 0
