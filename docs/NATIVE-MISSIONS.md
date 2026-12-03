@@ -1,5 +1,7 @@
 # Native playable scenarios
 
+**December 3 quality reset:** the user rejected the native presentation across the existing scenes. The historical checks below certify their recorded functionality, not the new aesthetic/interaction standard. Follow [NATIVE-QUALITY-RESET.md](NATIVE-QUALITY-RESET.md) for all 22 retrofit briefs. The first new 3D IK review scene is available through **Tools → Engineering Lab → Open IK Spatial Studio (Review)**. It is an unfinished prototype; default IKLab is retained until replacement acceptance.
+
 User direction, November 24: Unity should offer **polished playable scenarios** with distinct practical contexts and intuitive input. The previous generic studio missions, typography and sliders were rejected. The current branch adds scene-specific environments and feedback; final visual approval remains open.
 
 Keep the analytical application studies available. Each experiment still needs at least three distinct practical studies, useful tunables, repeatable stress cases, appropriate comparisons/evidence, learning tasks, use/avoid guidance and Unity mapping. The additional playable scenario does not replace that standard with a score overlay.

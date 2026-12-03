@@ -1,0 +1,40 @@
+# Native Unity quality reset
+
+December 3, 2026. Pritish rejected the native presentation across the portfolio: bland settings, weak controls and gamification that does not make the lesson intuitive. This is an implementation backlog, **not a completed visual audit**. The website stays outside this redesign. Existing tests retain their original scope; none certify the new standard.
+
+IK is the first replacement slice. Establish its actual scene interaction and visual quality before applying patterns elsewhere. Share input, accessibility and instrument components where useful; keep each environment and practical task distinct. Avoid twenty-two reskins of the same room or generic control panel. Animation Blending stays queued while this foundation is repaired. The 25-project target must not be met by lowering acceptance.
+
+| Existing project / saved scene | Native redesign brief | Engine work to investigate, not a claim of implementation | New-standard status |
+| --- | --- | --- | --- |
+| Inverse Kinematics / IKLab | Character grasps real props; feet adapt to terrain; industrial arm reaches workpieces. Drag destinations and bend hints, inspect reach limits. | 3D joint hierarchies, constrained rotations, collider picking, ground raycasts/normals, orbit camera. Evaluate Animation Rigging for character production workflows. | First replacement in progress; acceptance open |
+| Spring Physics / SpringLab | Operate a damped dock, interrupt a UI motion and direct a following camera. See retained velocity and recovery. | World dragging, actual UI selection, camera rig; identify custom spring integration explicitly. | Retrofit queued |
+| Scene Health / SceneHealth | Diagnose an actual small scene: broken connections, object-state faults and expensive configurations. Select the affected object and see the repair. | Serialized references, component inspection, scene highlighting, Editor selection and Undo. | Retrofit queued |
+| Vehicle Suspension / VehicleSuspension | Drive a test vehicle over controlled road fixtures; compare body comfort, travel and contact. | Wheel/body rig and same-input replay; retain model units. Any WheelCollider alternative needs separate evidence. | Retrofit queued |
+| Modern Spline / ModernSpline | Shape a camera rail, delivery route and motion path by editing the curve in the scene. | Transform control handles, mesh/line generation, tangent frames and distance markers. | Retrofit queued |
+| Scene Placement / ScenePlacement | Furnish a readable environment with surface placement, grid alignment and clearance previews. | Collider raycasts, oriented bounds, ghost previews, actual Undo for Editor actions. | Retrofit queued |
+| Ballistics / BallisticsLab | Operate a range with clear aiming, cover and closing-target intercept trials. | Aimed launcher, trajectory rendering, synchronized target motion and contact evidence. | Retrofit queued |
+| Steering / SteeringLab | Dispatch recognizable delivery agents; change arrival/braking and crowd behavior through direct commands. | World destinations, visible velocity/braking envelope; distinguish steering from pathfinding. | Retrofit queued |
+| Flocking / FlockingLab | Guide a drone swarm through collection and spacing tasks; place attractors and repulsors directly. | Instanced agents, neighborhood visualization, measured spacing and force overlays. | Retrofit queued |
+| Camera Composition / CameraCompositionLab | Rehearse a playable actor on a film stage and adjust the actual shot. | Camera viewport/safe frame, target motion, occlusion and dead-zone instruments. | Retrofit queued |
+| Visibility / VisibilityLab | Move through cover to inspect actual range, view cone and occlusion before activating objects. | Physics line queries, hit-point feedback and visible eligibility. | Retrofit queued |
+| Pathfinding / PathfindingLab | Direct a courier through a recognizable warehouse and edit its obstacles while inspecting the route. | Collider-backed picking, world route visualization and same-map algorithm comparison. | Retrofit queued |
+| FSM / StateMachineLab | Operate door, agent and equipment state transitions in visible environments. | Actual object/animation state changes, event timeline, interruption and invalid-transition feedback. | Retrofit queued |
+| Utility AI / UtilityLab | Manage competing needs and inspect why an agent changes its mind. | Agent actions on scene props, decision traces, hysteresis and observable interruptions. | Retrofit queued |
+| Navigation Cost / NavigationCostLab | Route different actors through a shared space with editable terrain/traffic costs. | Scene painting, cost overlays and synchronized same-map comparisons. | Retrofit queued |
+| Noise & Fields / NoiseFieldLab | Paint and sample fields that drive a material, moving agents and a generated surface. | Mesh/material/agent consumers with fixed seed and honest scalar/vector distinctions. | Retrofit queued |
+| Procedural Terrain / ProceduralTerrainLab | Sculpt and inspect navigable terrain, water clearance and traversability through concrete tasks. | Mesh generation, normals/colliders, height sampling and repeatable seed controls. | Retrofit queued |
+| Flood Fill / RegionsLab | Repair a leak, identify connected rooms and delimit paintable areas in real spatial layouts. | World cell selection, region overlays and boundary/connectivity feedback. | Retrofit queued |
+| Procedural Dungeon / ProceduralDungeonLab | Walk through generated rooms and inspect connectivity, entrances and constraints. | Modular geometry, navigable inspection camera and visibly failed constraints. | Retrofit queued |
+| Wave Function Collapse / WaveCollapseLab | Assemble a road/building patch; directly pin tiles and resolve visible contradictions. | Instanced tiles, sockets, backtracking visualization and repeatable seeds. | Retrofit queued |
+| Coordinate Space / CoordinateSpaceLab | Operate a crane, attach a prop and steer relative to the camera in an actual 3D setting. | TransformPoint/vector/direction, parenting, inverse transforms and axis handles. | Retrofit queued |
+| Quaternion Rotation / QuaternionLab | Aim a turret, bank a craft and hand off a camera through direct 3D manipulation. | Actual Quaternion/Transform rotations, arc/axis displays and sign-equivalent comparisons. | Retrofit queued |
+
+## Review gate for every replacement
+
+1. Build and save three practical applications with clear first actions and observable success/failure. Use native APIs appropriate to each task and document model/engine boundaries.
+2. Review the actual Game view at compact and desktop sizes. Capture the scene, primary action, important failure and diagnostic view. A capture is not a video recording or a performance measurement.
+3. Physically exercise world picking, drag/release, keyboard alternatives, reset, focus loss, repeated tuning and scene switching. Check no automatic progress or stale measurements.
+4. Run relevant model and actual Editor checks; inspect Console errors. Observe responsiveness and profile interaction/allocation hotspots before claiming performance results.
+5. Record exact source, settings, checks, outstanding issues and visual approval. Keep replacement scenes in review until this gate passes. Previously merged functionality is not newly approved aesthetics.
+
+No exported-player requirement, website change, merge or publication is implied by this ledger.
