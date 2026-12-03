@@ -27,3 +27,7 @@ Play mode must communicate the experiment clearly in the Game view. Provide fram
 ## November 24 — native play and presentation
 
 All ten native projects also need a distinct player-controlled mission: a clear goal, direct interaction, meaningful failure/retry and state-based completion. Start paused; do not auto-cycle content. Preserve the analytical application suite. Native presentation must use deliberate framing, readable custom controls and coherent scene art. Check actual Game-view sizes and pointer/keyboard mapping; a passing model test alone does not certify player experience. Website flair and performance must follow EXPERIENCE-REDESIGN.md, with observed results kept distinct from targets.
+
+## December 3 — explain the job before the solver
+
+User found IK unclear in both Unity and the website. Every first view must say what practical job is being done, what the person controls, what the system calculates, and what a useful result looks like. Use recognisable objects and directly labelled parts; an unexplained chain, empty chart or instrument panel is insufficient. Show a valid starting pose before an action and explain the visible result in plain language. Keep advanced tuning and mathematics available after the basic action rather than making them the first task. These requirements add clarity; they do not replace three applications, measurable references or honest limits.

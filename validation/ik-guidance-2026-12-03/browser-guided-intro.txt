@@ -1,0 +1,105 @@
+- link "Skip to content":
+  - /url: "#main"
+- banner:
+  - link "pc. Pritish Choudhary UNITY ENGINEERING LAB":
+    - /url: /
+    - generic: pc.
+    - text: Pritish Choudhary
+    - generic: UNITY ENGINEERING LAB
+  - navigation "Main navigation":
+    - link "Lab":
+      - /url: /
+    - link "About":
+      - /url: /about/
+    - link "Experience & Skills":
+      - /url: /experience/
+    - link "Contact":
+      - /url: /contact/
+- main:
+  - link "All experiments":
+    - /url: /#experiments
+  - generic: Inverse Kinematics Lab / Motion
+  - heading "You choose the destination. The joints find the pose." [level=1]
+  - paragraph: Move a handle, plant a foot or position a robot tool. See which joints must bend, and what happens when they cannot reach.
+  - link "Try the experiment":
+    - /url: "#workbench"
+  - link "Find its limits":
+    - /url: "#failure"
+  - img "A guided elbow, planted sole and constrained tool chain expose three different inverse kinematics jobs."
+  - generic "Practical applications":
+    - generic: Hand reach with a marked elbow side
+    - generic: Foot position and slope contact
+    - generic: A tool arm with bounded local joints
+  - region "Your experiment briefing":
+    - article:
+      - heading "The question" [level=2]
+      - paragraph: How does a character reach a handle without you posing every joint?
+    - article:
+      - heading "Your first change" [level=2]
+      - paragraph: Hold the task fixed while changing a bend guide, sole orientation or sweep budget.
+    - article:
+      - heading "The evidence" [level=2]
+      - paragraph: Use the analytic same-target pose or an identical-start 80-sweep CCD reference.
+  - heading "Take the controls" [level=2]
+  - paragraph: Choose an application below. Use its named reference and repeatable inputs to judge your result.
+  - region "Inverse kinematics practical applications":
+    - navigation "IK scenarios":
+      - button "01 Reach a handle" [active] [pressed]
+      - button "02 Plant on a slope"
+      - button "03 Position a tool"
+    - paragraph: INVERSE KINEMATICS / TELL THE HAND OR FOOT WHERE TO GO
+    - heading "Reach a handle" [level=2]
+    - paragraph: A character needs to grab a cupboard handle. You choose where the hand should go; IK calculates how the shoulder and elbow must bend.
+    - paragraph:
+      - strong: "That is inverse kinematics (IK):"
+      - text: start with the destination and calculate the joint bends. With forward kinematics, you choose the joint angles first and see where the hand or foot ends up.
+    - list:
+      - strong: You choose the destination.
+      - text: Click the scene to move the gold handle.
+      - strong: The computer bends the joints.
+      - text: Press “Move the hand to the handle”. Nothing starts on its own.
+      - strong: Check what happened.
+      - text: Move the handle farther away and try again. The arm cannot grow longer.
+    - button "Place the IK target; arrow keys move it by five centimetres":
+      - img "Two rigid arm segments reach a handle beside an elbow guide":
+        - generic: GRAB THE CUPBOARD HANDLE / metres
+        - generic: "Dashed ring: outer reach. Shaded centre: inner reach limit."
+        - generic: Shoulder
+        - generic: Elbow
+        - generic: Hand
+        - generic: Handle / your destination
+        - generic: Click to place target / arrows for fine steps
+    - paragraph: "Pale arm: starting pose · copper: reached pose · dashed mint: analytic target / marked bend side."
+    - complementary:
+      - heading "Try it yourself" [level=3]
+      - paragraph: Reach within 2 cm and match the marked elbow side. Both segment lengths stay fixed.
+      - button "Move the hand to the handle"
+      - button "Try an impossible / failed contact"
+      - button "Start again"
+      - status: The pale pose is the starting pose. Move the gold destination, then press the green action button.
+      - generic "Fine tuning and solver settings"
+    - article:
+      - heading "How and why" [level=3]
+      - paragraph: Two rigid lengths define an annulus of reachable points. The cosine rule locates the elbow; a bend guide chooses one of the two positions. Neither solution stretches the arm.
+      - paragraph: Change one input with the target fixed. Solve, inspect the named comparison, then test the failure case.
+    - article:
+      - heading "Use it for" [level=3]
+      - paragraph: Hand-to-handle contacts and planar limb prototypes. A bend guide chooses between two valid elbow positions.
+      - heading "Choose another approach when" [level=3]
+      - paragraph: No grasp orientation, joint limits, skinning or collision. This planar analytic solver is not a complete character rig.
+    - article:
+      - heading "Try it in Unity" [level=3]
+      - paragraph: Use a target and elbow Hint with Unity Animation Rigging Two Bone IK. Convert positions into a consistent rig frame and retain authored bone lengths. This analytic teaching solver is separate from that package.
+      - paragraph: "Corresponding native scene: IKLab. Browser model validation and native Editor validation are recorded separately. This is not a Unity WebGL build."
+  - heading "Push it until the trade-off appears." [level=2]
+  - paragraph: Move outside the reach annulus, leave a foot horizontal on a slope or tighten a joint stop. More iterations cannot guarantee a usable pose.
+  - navigation "Keep exploring":
+    - 'link "Next question: Make it responsive. Keep it under control."':
+      - /url: /projects/spring-physics-lab/
+    - link "Inspect the Unity source":
+      - /url: https://github.com/pritchoudhary/unity-engineering-lab
+- contentinfo:
+  - generic: PRITISH CHOUDHARY / Unity Engineering Lab
+  - link "GitHub":
+    - /url: https://github.com/pritchoudhary/unity-engineering-lab
+- alert

@@ -1,0 +1,17 @@
+IK_SCENE_CREATED Assets/Scenes/IKLab.unity
+IK_MODELS_PASS 4902 pure; 300 actual Unity quaternion chain comparisons
+IK_SCENE_PASS one controller; no missing saved scripts
+IK_PLAY_PASS 21 checks; Game=900x650; physical review separate
+IK_MODELS_PASS 4902 pure; 300 actual Unity quaternion chain comparisons
+IK_PLAY_PASS 21 checks; Game=900x650; physical review separate
+IK_MODELS_PASS 4902 pure; 300 actual Unity quaternion chain comparisons
+IK_PLAY_PASS 21 checks; Game=900x650; physical review separate
+IK_PLAY_PASS 21 checks; Game=1920x1080; physical review separate
+IK_SCENE_PASS one controller; no missing saved scripts
+IK_MODELS_PASS 4902 pure; 300 actual Unity quaternion chain comparisons
+IK_MODELS_PASS 4902 pure; 300 actual Unity quaternion chain comparisons
+IK_PLAY_PASS 21 checks; Game=900x650; physical review separate
+IK_PLAY_PASS 21 checks; Game=900x650; physical review separate
+IK_PLAY_PASS 21 checks; Game=1920x1080; physical review separate
+IK_MODELS_PASS 4909 pure; 300 actual Unity quaternion chain comparisons
+IK_PLAY_PASS 21 checks; Game=1920x1080; physical review separate
