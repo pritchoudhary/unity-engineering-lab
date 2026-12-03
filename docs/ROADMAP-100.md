@@ -4,7 +4,7 @@ User direction: November 30, 2026. Target 25 total projects this week (November 
 
 ## Execution order and acceptance
 
-- Current: twenty-one implementations have individually recorded browser/native review scopes. Twenty are merged through Coordinate Space in PR16 and published in the approved20-project release. Quaternion Rotation Lab has passed its actual acceptance scope and remains unmerged/unpublished. Next: Inverse Kinematics Lab.
+- Current: 22 implementations have individually recorded browser/native review scopes. Twenty-one are merged and live, through Quaternion Rotation and the direct-link release. Inverse Kinematics Lab has passed its Editor/browser acceptance scope and is prepared in PR #21. Next: Animation Blending Workbench.
 - Next foundations: navigation costs; procedural fields/terrain; stateful interaction/abilities; collision/constraints. Build consumers after their dependencies exist.
 - Later batches: authoring/data, rendering/audio, performance, multiplayer, tooling. Order additions within these groups according to dependencies and user feedback.
 - Parallelize independent model/scenario work when authorized; serialize shared registry and native scene switching. Keep no more than two new integrations active to bound review cost.
@@ -14,7 +14,7 @@ User direction: November 30, 2026. Target 25 total projects this week (November 
 
 ## Active cadence and first-week target
 
-The target is **25 cumulative projects by Sunday, December 6, 2026**, including the now-published20 projects. Four further distinct projects remain to reach25, starting with Inverse Kinematics Lab. Native Editor carryover must stay visible; publishing or a passing model test does not by itself make a project fully validated.
+The target is **25 cumulative projects by Sunday, December 6, 2026**, including the now-published 21 projects. Three further distinct implementations remain to reach 25 after the reviewed IK Lab, starting with Animation Blending Workbench. Native Editor carryover must stay visible; publishing or a passing model test does not by itself make a project fully validated.
 
 Planning assumption: “four months” means rolling monthly windows beginning November 30, rather than four named calendar months. This gives the following review checkpoints; confirm/revise these dates if the user chooses calendar-month reporting.
 
@@ -59,7 +59,7 @@ Numbers below are **catalog/sequence positions**, not the immutable proposal IDs
 | 24 | Rope & Cable Dynamics | Existing spring concepts; bounded constraint solver |
 | 25 | Collision Response Lab | Existing motion/query concepts; explicit contact response |
 
-This is an aggressive queue; projects22–25 remain proposed, and earlier rows retain their individually recorded scopes. Advance only after the preceding dependency is usable. Independent model work may run in parallel when authorized; native integration and review stay bounded. The remaining original concepts and all 48 expansion ideas remain in the same 100-project backlog.
+This is an aggressive queue; projects23–25 remain proposed, and earlier rows retain their individually recorded scopes. Advance only after the preceding dependency is usable. Independent model work may run in parallel when authorized; native integration and review stay bounded. The remaining original concepts and all 48 expansion ideas remain in the same 100-project backlog.
 
 ## Additional 48 proposed systems
 
@@ -119,3 +119,7 @@ All assets and narratives should remain original or attributed. These are bounde
 ## Native acceptance scope — November 30 user clarification
 
 The user explicitly opted out of exported-player checks for all projects. Do not build or launch macOS/WebGL players as a completion gate. Validate native projects in the Unity Editor: actual scene import/compilation, model and Play checks, physical controls, desktop/compact visual review, failure/retry and scene switching. Keep browser JavaScript checks separate. Previous export failures are historical evidence, not required carryover under this new scope. Publication and merge still require their own authorization.
+
+## December 3 checkpoint
+
+The December 1 Quaternion/source and direct-link releases are complete: 21 projects are merged and live. Inverse Kinematics Lab now has a reviewed browser/native implementation with its actual checks in `validation/ik-2026-12-03/results.md`; it remains a feature-branch review, without merge or publication approval inferred. Current counts: 22 reviewed implementations, 21 merged, 21 live. Three implementations remain toward 25 by December 6: Animation Blending Workbench, Rope & Cable Dynamics and Collision Response Lab. The date is a delivery target, not a reason to skip acceptance.

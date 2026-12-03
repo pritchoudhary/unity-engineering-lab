@@ -1,0 +1,112 @@
+- link "Skip to content":
+  - /url: "#main"
+- banner:
+  - link "pc. Pritish Choudhary UNITY ENGINEERING LAB":
+    - /url: /
+    - generic: pc.
+    - text: Pritish Choudhary
+    - generic: UNITY ENGINEERING LAB
+  - navigation "Main navigation":
+    - link "Lab":
+      - /url: /
+    - link "About":
+      - /url: /about/
+    - link "Experience & Skills":
+      - /url: /experience/
+    - link "Contact":
+      - /url: /contact/
+- main:
+  - link "All experiments":
+    - /url: /#experiments
+  - generic: Inverse Kinematics Lab / Motion
+  - heading "Reach the point. Make the contact work." [level=1]
+  - paragraph: An endpoint can be right while the elbow, sole or joint constraints still need attention.
+  - link "Try the experiment":
+    - /url: "#workbench"
+  - link "Find its limits":
+    - /url: "#failure"
+  - img "A guided elbow, planted sole and constrained tool chain expose three different inverse kinematics jobs."
+  - generic "Practical applications":
+    - generic: Hand reach with a marked elbow side
+    - generic: Foot position and slope contact
+    - generic: A tool arm with bounded local joints
+  - region "Your experiment briefing":
+    - article:
+      - heading "The question" [level=2]
+      - paragraph: Reaching a point is only the beginning. Does the contact actually work?
+    - article:
+      - heading "Your first change" [level=2]
+      - paragraph: Hold the task fixed while changing a bend guide, sole orientation or sweep budget.
+    - article:
+      - heading "The evidence" [level=2]
+      - paragraph: Use the analytic same-target pose or an identical-start 80-sweep CCD reference.
+  - heading "Take the controls" [level=2]
+  - paragraph: Choose an application below. Use its named reference and repeatable inputs to judge your result.
+  - region "Inverse kinematics practical applications":
+    - navigation "IK scenarios":
+      - button "01 Reach a handle"
+      - button "02 Plant on a slope" [pressed]
+      - button "03 Position a tool"
+    - paragraph: IK / WORK BACK FROM THE CONTACT
+    - heading "Plant on a slope" [level=2]
+    - paragraph: The ankle is in place. Is the sole actually on the ground?
+    - button "Place the IK target; arrow keys move it by five centimetres":
+      - img "A leg and a sole meet a sloped ground plane":
+        - generic: CONTACT STATION / metres
+        - generic: Green plane / toe and heel must both contact.
+        - generic: Click to place ground contact / arrows for fine steps
+    - paragraph: "Solid copper: tested pose · dashed mint: analytic target / marked bend side."
+    - complementary:
+      - heading "Set the brief" [level=3]
+      - paragraph: Keep ankle error and both perpendicular sole gaps within 2 cm. A flat foot can fail even when the ankle reaches.
+      - text: Target horizontal
+      - generic: 0.6 m
+      - slider "Target horizontal": "0.6"
+      - text: Ground height
+      - generic: 0 m
+      - slider "Ground height": "0"
+      - text: Hip height
+      - generic: 1.8 m
+      - slider "Hip height": "1.8"
+      - text: Ground slope
+      - generic: 30 °
+      - slider "Ground slope": "30"
+      - 'button "Sole orientation: keep horizontal"'
+      - button "Solve this contact"
+      - button "Load failure case"
+      - button "Reset task"
+      - status: Contact rejected. Inspect the gap and constraints, change one input and solve again.
+      - term: Final tip / ankle gap
+      - definition: 0.00 cm
+      - term: Reference gap
+      - definition: 0.00 cm
+      - term: Heel gap (signed)
+      - definition: 12.50 cm
+      - term: Toe gap (signed)
+      - definition: "-12.50 cm"
+      - button "Inspect / accept contact" [active]
+    - article:
+      - heading "How and why" [level=3]
+      - paragraph: Ground position supplies the contact point; its normal offsets the ankle and its tangent orients the sole. IK answers the positional question, while orientation decides heel and toe clearance.
+      - paragraph: Ankle position alone cannot plant a sole. Signed gaps are measured perpendicular to the infinite ground plane; negative means penetration. This is one static foot, not gait or balance.
+    - article:
+      - heading "Use it for" [level=3]
+      - paragraph: Static ground-contact pose correction, with separate ankle position and sole orientation.
+      - heading "Choose another approach when" [level=3]
+      - paragraph: No raycast, gait, pelvis balancing, terrain edges or contact forces. An infinite plane is not a staircase.
+    - article:
+      - heading "Try it in Unity" [level=3]
+      - paragraph: Sample ground position and normal with your own physics query, create ankle/foot targets, and blend into the animation pose. Contact orientation and pelvis reach need separate checks.
+      - paragraph: "Corresponding native scene: IKLab. Browser model validation and native Editor validation are recorded separately. This is not a Unity WebGL build."
+  - heading "Push it until the trade-off appears." [level=2]
+  - paragraph: Move outside the reach annulus, leave a foot horizontal on a slope or tighten a joint stop. More iterations cannot guarantee a usable pose.
+  - navigation "Keep exploring":
+    - 'link "Next question: Make it responsive. Keep it under control."':
+      - /url: /projects/spring-physics-lab/
+    - link "Inspect the Unity source":
+      - /url: https://github.com/pritchoudhary/unity-engineering-lab
+- contentinfo:
+  - generic: PRITISH CHOUDHARY / Unity Engineering Lab
+  - link "GitHub":
+    - /url: https://github.com/pritchoudhary/unity-engineering-lab
+- alert

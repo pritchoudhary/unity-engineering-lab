@@ -6,7 +6,7 @@ The original 52 concepts below remain the foundation backlog. The additional 48 
 
 Accelerate through dependency-based batches: reuse shared UI/testing/export infrastructure, implement independent projects in parallel when authorized, and validate integration in sequence. Keep at most two new projects actively integrating at once; carry native/player quality gaps explicitly rather than silently marking them complete. Review actual throughput and remaining validation work after each batch; carry missed work forward honestly against the four-month target.
 
-Current batch: **Inverse Kinematics Lab**, following the reviewed Quaternion Rotation Lab. Twenty-one projects have individually recorded review scopes; twenty are merged and twenty are published as of December1. Four implementations remain to reach25. Quaternion Rotation is prepared for review and is not merged or published. Exported-player checks are excluded by user instruction. The first-25 dependency queue and monthly checkpoints are in [ROADMAP-100.md](ROADMAP-100.md); the original dated table below is historical sequencing, not the active calendar.
+Current batch: **Animation Blending Workbench**, following the reviewed Inverse Kinematics Lab. Twenty-two projects have individually recorded review scopes; 21 are merged and published as of December 3. IK is prepared in PR #21 and is not merged or published. Three implementations remain to reach 25. Exported-player checks are excluded by user instruction. The first-25 dependency queue and monthly checkpoints are in [ROADMAP-100.md](ROADMAP-100.md); the original dated table below is historical sequencing, not the active calendar.
 
 This is a proposed working backlog, not a claim that all titles were previously agreed or completed. The first four preserve the established sequence; later titles expand it for the new cadence. Reorder based on dependencies and actual progress. A missed target carries forward explicitly; do not trade away the learning standard or count variants as separate finished projects.
 
@@ -71,3 +71,7 @@ Beginning in May 2027, turn completed experiments into simple visual explanation
 ## Native acceptance scope — November 30 user clarification
 
 The user explicitly opted out of exported-player checks for all projects. Do not build or launch macOS/WebGL players as a completion gate. Validate native projects in the Unity Editor: actual scene import/compilation, model and Play checks, physical controls, desktop/compact visual review, failure/retry and scene switching. Keep browser JavaScript checks separate. Previous export failures are historical evidence, not required carryover under this new scope. Publication and merge still require their own authorization.
+
+## December 3 checkpoint
+
+The December 1 Quaternion/source and direct-link releases are complete: 21 projects are merged and live. Inverse Kinematics Lab now has a reviewed browser/native implementation with its actual checks in `validation/ik-2026-12-03/results.md`; it remains a feature-branch review, without merge or publication approval inferred. Current counts: 22 reviewed implementations, 21 merged, 21 live. Three implementations remain toward 25 by December 6: Animation Blending Workbench, Rope & Cable Dynamics and Collision Response Lab. The date is a delivery target, not a reason to skip acceptance.

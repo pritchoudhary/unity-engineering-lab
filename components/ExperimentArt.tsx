@@ -3,6 +3,7 @@ import styles from './ExperimentArt.module.css';
 
 type Props = { slug: string; large?: boolean; className?: string; decorative?: boolean };
 const descriptions: Record<string, string> = {
+ 'inverse-kinematics-lab':'A guided elbow, planted sole and constrained tool chain expose three different inverse kinematics jobs.',
  'quaternion-rotation-lab':'A tracking barrel, banked airframe and two authored camera orientations expose different routes through 3D rotation.',
  'coordinate-space-lab':'A rotated tool frame, two facing sockets and camera-relative ground arrows distinguish three coordinate-space tasks.',
  'wave-function-collapse':'Unresolved tile domains narrow into matching door, road and material-edge modules beside one visible contradiction.',
@@ -38,6 +39,7 @@ function Robot({ x, y, rotate = 0 }: { x: number; y: number; rotate?: number }) 
 
 function Scene({ slug }: { slug: string }) {
   switch (slug) {
+    case 'inverse-kinematics-lab': return <Drawing><circle cx="85" cy="204" r="14"/><path d="M85 204l43-83 65 35" strokeWidth="9" className={styles.rustLine}/><circle cx="128" cy="121" r="10"/><circle cx="193" cy="156" r="13"/><path d="M177 156h32M193 140v32M236 202l73-29M267 96l-20 55 42 30 28-10" strokeWidth="7"/><path d="M350 215l-10-65 40-47 45 30" strokeWidth="9" className={styles.rustLine}/><circle cx="340" cy="150" r="8"/><circle cx="380" cy="103" r="8"/></Drawing>;
     case 'quaternion-rotation-lab': return <Drawing><path d="M54 214l52-13 30 17-52 14zM88 201l30-67 13 7-30 68M120 137l43-29" strokeWidth="4"/><circle cx="178" cy="99" r="17"/><path d="M160 99h36M178 81v36M216 176l52-34 56 9-49 10 28 54-26-18-32 11 13-33z" className={styles.rustLine}/><path d="M222 232l44-34M340 119l29-9 20 17-31 9zM358 136v28l31-9v-28M359 149l29-8M328 171q32 37 70 0"/><path d="m387 170 12 1-4 12"/></Drawing>;
     case 'coordinate-space-lab': return <Drawing><path d="M65 235h350M80 250V55" className={styles.faint}/><g transform="translate(170 170) rotate(-28)"><path d="M0 0h115M0 0v-100" className={styles.rustLine} strokeWidth="4"/><path d="m103-8 12 8-12 8m-8-96-8-12-8 12" className={styles.rustLine}/><rect x="40" y="-75" width="40" height="45" rx="6" className={styles.panelFill}/></g><path d="M313 90h55v47h-55m55-24h36m-13-9 13 9-13 9" strokeWidth="3"/><circle cx="170" cy="170" r="8" className={styles.creamFill}/><circle cx="360" cy="220" r="15" className={styles.rustFill}/><path d="M360 220l-55-55m7 0h-7v7"/></Drawing>;
     case 'wave-function-collapse': return <Drawing>{Array.from({length:18},(_,i)=><g key={i} transform={`translate(${60+i%6*61} ${42+Math.floor(i/6)*62})`}><rect width="53" height="53" rx="5" className={i===10?styles.rustFill:styles.panelFill}/>{i<7?<><circle cx="16" cy="17" r="3"/><circle cx="37" cy="17" r="3"/><circle cx="16" cy="37" r="3"/><circle cx="37" cy="37" r="3"/></>:i===10?<path d="m15 15 23 23m0-23L15 38"/>:<path d={i%3===0?'M0 27H53':i%3===1?'M27 0V27H53':'M27 0V53'} className={styles.rustLine} strokeWidth="6"/>}</g>)}</Drawing>;
