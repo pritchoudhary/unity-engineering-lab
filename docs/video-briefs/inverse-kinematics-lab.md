@@ -22,3 +22,6 @@ Unity mapping reference: [Unity Animation Rigging Two Bone IK](https://docs.unit
 
 
 December3 native redesign carryover: a separate IKStudio prototype now demonstrates actual3D Transform reaches, collider-normal foot placement and hinge-constrained tool reach. Plan future shots around moving the handle/bend hint, changing the ramp slope and relaxing a robot stop. Keep target/input fixed for comparisons. These are plans; the current validation folder contains stills only. No production character animation, Animation Rigging package, Unity player or WebGL footage is validated. Finish art, comparison instruments, physical review and the native quality gate before recording.
+
+
+Native polish checkpoint: IKStudio now includes the three directly operated3D contexts, fixed same-input x-ray comparisons and task evidence. Native stills/control/profiling evidence exists in validation/ik-native-polish-2026-12-03. Planned shots: handle + mint hint with fixed+Z reference; level/aligned sole on30° ramp; ±20°/±125° robot stops with identical target and32sweeps. No footage has been recorded. Keep original browser footage and this Unity Editor implementation clearly distinguished; no exported player/WebGL validation. Owner visual review remains open.

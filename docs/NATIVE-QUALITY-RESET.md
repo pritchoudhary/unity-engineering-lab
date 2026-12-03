@@ -6,8 +6,8 @@ IK is the first replacement slice. Establish its actual scene interaction and vi
 
 | Existing project / saved scene | Native redesign brief | Engine work to investigate, not a claim of implementation | New-standard status |
 | --- | --- | --- | --- |
-| Inverse Kinematics / IKLab | Character grasps real props; feet adapt to terrain; industrial arm reaches workpieces. Drag destinations and bend hints, inspect reach limits. | 3D joint hierarchies, constrained rotations, collider picking, ground raycasts/normals, orbit camera. Evaluate Animation Rigging for character production workflows. | First replacement in progress; acceptance open |
-| Spring Physics / SpringLab | Operate a damped dock, interrupt a UI motion and direct a following camera. See retained velocity and recovery. | World dragging, actual UI selection, camera rig; identify custom spring integration explicitly. | Retrofit queued |
+| Inverse Kinematics / IKLab | Character grasps real props; feet adapt to terrain; industrial arm reaches workpieces. Drag destinations and bend hints, inspect reach limits. | 3D joint hierarchies, constrained rotations, collider picking, ground raycasts/normals, orbit camera. Evaluate Animation Rigging for character production workflows. | 3D replacement implemented; Editor/control review complete; owner visual approval pending |
+| Spring Physics / SpringLab | Operate a damped dock, interrupt a UI motion and direct a following camera. See retained velocity and recovery. | World dragging, actual UI selection, camera rig; identify custom spring integration explicitly. | Existing scene/source inspected; next implementation slice |
 | Scene Health / SceneHealth | Diagnose an actual small scene: broken connections, object-state faults and expensive configurations. Select the affected object and see the repair. | Serialized references, component inspection, scene highlighting, Editor selection and Undo. | Retrofit queued |
 | Vehicle Suspension / VehicleSuspension | Drive a test vehicle over controlled road fixtures; compare body comfort, travel and contact. | Wheel/body rig and same-input replay; retain model units. Any WheelCollider alternative needs separate evidence. | Retrofit queued |
 | Modern Spline / ModernSpline | Shape a camera rail, delivery route and motion path by editing the curve in the scene. | Transform control handles, mesh/line generation, tangent frames and distance markers. | Retrofit queued |
@@ -38,3 +38,5 @@ IK is the first replacement slice. Establish its actual scene interaction and vi
 5. Record exact source, settings, checks, outstanding issues and visual approval. Keep replacement scenes in review until this gate passes. Previously merged functionality is not newly approved aesthetics.
 
 No exported-player requirement, website change, merge or publication is implied by this ledger.
+
+IK implementation and actual evidence: [native studio guide](IK-NATIVE.md), [Editor/control review](../validation/ik-native-polish-2026-12-03/results.md). Remaining scenes retain their original functionality while their redesign gates stay open.

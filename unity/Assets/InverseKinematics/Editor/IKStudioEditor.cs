@@ -7,7 +7,7 @@ using UnityEngine.Rendering;
 
 namespace EngineeringLab.IK.Editor
 {
-    public static class IKStudioEditor
+    public static partial class IKStudioEditor
     {
         const string ScenePath = "Assets/Scenes/IKStudio.unity";
         const string ArtPath = "Assets/InverseKinematics/StudioArt";
@@ -49,28 +49,29 @@ namespace EngineeringLab.IK.Editor
         {
             var rig = new IKStudio.Rig { stage = new GameObject(new[] { "01 Character reach", "02 Ground contact", "03 Assembly cell" }[job]) };
             var stage = rig.stage.transform;
-            Box("Raised demonstration deck", stage, new Vector3(0, -.13f, 0), new Vector3(5, .2f, 3), dark);
-            Box("Front edge / copper inlay", stage, new Vector3(0, -.02f, -1.45f), new Vector3(4.7f, .025f, .035f), orange);
-            for (int i = -4; i <= 4; i++) Box("Deck seam", stage, new Vector3(i * .5f, -.025f, 0), new Vector3(.008f, .008f, 2.8f), metal);
+            Box("Raised demonstration deck", stage, new Vector3(0, -.13f, 0), new Vector3(3.6f, .2f, 2.4f), dark);
+            Box("Front edge / copper inlay", stage, new Vector3(0, -.02f, -1.15f), new Vector3(3.35f, .025f, .035f), orange);
+            for (int i = -3; i <= 3; i++) Box("Deck seam", stage, new Vector3(i * .5f, -.025f, 0), new Vector3(.006f, .008f, 2.2f), metal);
             Label(stage, new[] { "01 / REACH", "02 / CONTACT", "03 / ASSEMBLY" }[job], new Vector3(0, .13f, 1.25f));
-            Vector3 root = job == 0 ? new Vector3(-.35f, 1.5f, 0) : job == 1 ? new Vector3(-.15f, 1.8f, 0) : new Vector3(-.65f, .45f, 0);
-            float[] lengths = job == 2 ? new[] { .8f, .7f, .5f } : job == 0 ? new[] { .52f, .46f } : new[] { .85f, .8f };
+            Vector3 root = job == 0 ? new Vector3(-.35f, 1.5f, 0) : job == 1 ? new Vector3(-.15f, 1.25f, 0) : new Vector3(-.65f, .45f, 0);
+            float[] lengths = job == 2 ? new[] { .8f, .7f, .5f } : job == 0 ? new[] { .52f, .46f } : new[] { .58f, .57f };
             rig.joints = new Transform[lengths.Length]; rig.rest = new Quaternion[lengths.Length]; rig.angles = new float[lengths.Length];
             for (int i = 0; i < lengths.Length; i++)
             {
-                rig.joints[i] = Joint(job == 2 ? "Hinge " + (i + 1) : i == 0 ? job == 0 ? "Shoulder" : "Hip" : job == 0 ? "Elbow" : "Knee", i == 0 ? stage : rig.joints[i - 1], i == 0 ? root : new Vector3(0, -lengths[i - 1], 0));
+                rig.joints[i] = Joint(job == 2 ? "Hinge " + (i + 1) : i == 0 ? job == 0 ? "Shoulder" : "Hip" : job == 0 ? "Elbow" : "Knee", i == 0 ? stage : rig.joints[i - 1], i == 0 ? root : new Vector3(0, (job == 2 ? 1 : -1) * lengths[i - 1], 0));
                 Link(rig.joints[i], lengths[i], i == 0 ? cream : orange, job == 2 ? .16f : .11f);
-                float angle = job == 2 ? new[] { 120f, -40f, -35f }[i] : job == 0 ? new[] { 65f, -65f }[i] : new[] { 8f, -16f }[i];
+                if (job == 2) rig.joints[i].Find("Rigid link").localPosition *= -1;
+                float angle = job == 2 ? new[] { -60f, -40f, -35f }[i] : job == 0 ? new[] { 65f, -65f }[i] : new[] { 8f, -16f }[i];
                 rig.joints[i].localRotation = rig.rest[i] = Quaternion.Euler(0, 0, angle); rig.angles[i] = angle;
             }
             rig.tip = new GameObject(job == 0 ? "Hand" : job == 1 ? "Sole frame" : "Tool centre").transform;
-            rig.tip.SetParent(rig.joints[lengths.Length - 1], false); rig.tip.localPosition = new Vector3(0, -lengths[lengths.Length - 1], 0);
+            rig.tip.SetParent(rig.joints[lengths.Length - 1], false); rig.tip.localPosition = new Vector3(0, (job == 2 ? 1 : -1) * lengths[lengths.Length - 1], 0);
             Box(job == 0 ? "Grasp pad" : job == 1 ? "Boot sole" : "Tool gripper", rig.tip, job == 1 ? new Vector3(0, -.07f, -.04f) : Vector3.zero, job == 1 ? new Vector3(.38f, .08f, .26f) : new Vector3(.16f, .14f, .16f), metal);
             rig.target = Shape(job == 0 ? "DRAG / cupboard handle" : job == 1 ? "DRAG / footprint" : "DRAG / workpiece", stage, PrimitiveType.Sphere, Vector3.zero, Vector3.one * .18f, orange, true);
             if (job < 2) rig.hint = Shape("DRAG / bend guide", stage, PrimitiveType.Sphere, Vector3.zero, Vector3.one * .13f, teal, true);
             if (job == 0)
             {
-                Shape("Torso / jacket", stage, PrimitiveType.Capsule, new Vector3(-.6f, 1.22f, .05f), new Vector3(.42f, .32f, .28f), dark);
+                Jacket(stage, new Vector3(-.6f, 1.22f, .05f));
                 Shape("Neck", stage, PrimitiveType.Cylinder, new Vector3(-.6f, 1.59f, 0), new Vector3(.12f, .09f, .12f), metal);
                 Shape("Head", stage, PrimitiveType.Sphere, new Vector3(-.6f, 1.82f, 0), new Vector3(.28f, .34f, .28f), cream);
                 Box("Visor", stage, new Vector3(-.6f, 1.85f, -.14f), new Vector3(.2f, .06f, .04f), metal);
@@ -86,11 +87,11 @@ namespace EngineeringLab.IK.Editor
             }
             else if (job == 1)
             {
-                Box("Pelvis", stage, new Vector3(-.15f, 1.89f, .08f), new Vector3(.45f, .22f, .35f), dark);
-                Shape("Torso", stage, PrimitiveType.Capsule, new Vector3(-.15f, 2.2f, .08f), new Vector3(.4f, .26f, .28f), cream);
-                Shape("Neck", stage, PrimitiveType.Cylinder, new Vector3(-.15f, 2.48f, .08f), new Vector3(.12f, .07f, .12f), metal);
-                Shape("Head", stage, PrimitiveType.Sphere, new Vector3(-.15f, 2.65f, .08f), new Vector3(.27f, .32f, .27f), cream);
-                rig.ground = Box("Queryable ramp / actual collider", stage, new Vector3(.2f, .18f, 0), new Vector3(2.6f, .16f, 1.6f), dark, true).GetComponent<Collider>();
+                Box("Pelvis", stage, new Vector3(-.32f, 1.3f, .08f), new Vector3(.42f, .2f, .3f), dark);
+                Jacket(stage, new Vector3(-.32f, 1.59f, .08f));
+                Shape("Neck", stage, PrimitiveType.Cylinder, new Vector3(-.32f, 1.92f, .08f), new Vector3(.12f, .07f, .12f), metal);
+                Shape("Head", stage, PrimitiveType.Sphere, new Vector3(-.32f, 2.08f, .08f), new Vector3(.27f, .32f, .27f), cream);
+                rig.ground = Box("Queryable ramp / actual collider", stage, new Vector3(.2f, .75f, .35f), new Vector3(2.6f, .16f, .9f), dark, true).GetComponent<Collider>();
                 Box("Ramp centre stripe", rig.ground.transform, new Vector3(0, .505f, 0), new Vector3(.9f, .01f, .04f), teal);
             }
             else
@@ -100,8 +101,16 @@ namespace EngineeringLab.IK.Editor
                 Box("Fixture top", stage, new Vector3(1, .73f, .45f), new Vector3(.95f, .06f, .8f), metal);
                 for (int side = -1; side <= 1; side += 2) Box("Safety post", stage, new Vector3(1 + side * .5f, .55f, .85f), new Vector3(.035f, 1.1f, .035f), orange);
             }
+            Detail(rig, job);
+            Reference(rig, root, lengths);
             return rig;
         }
+
+        [MenuItem("Tools/Engineering Lab/Create IK Practice Scene")]
+        public static void CreatePractice() { Create(); }
+
+        [MenuItem("Tools/Engineering Lab/Open IK Practice Scene")]
+        public static void OpenPractice() { Open(); }
 
         [MenuItem("Tools/Engineering Lab/Create IK Spatial Studio (Review)")]
         public static void Create()
@@ -127,7 +136,7 @@ namespace EngineeringLab.IK.Editor
             var list = new List<EditorBuildSettingsScene>(EditorBuildSettings.scenes);
             if (!list.Exists(s => s.path == ScenePath)) list.Add(new EditorBuildSettingsScene(ScenePath, true));
             EditorBuildSettings.scenes = list.ToArray();
-            Debug.Log("IK_STUDIO_CREATED review scene / authored geometry and references saved. Not yet visual acceptance.");
+            Debug.Log("IK_STUDIO_CREATED saved 3D contexts, original geometry, comparisons and references.");
         }
 
         [MenuItem("Tools/Engineering Lab/Validate IK Spatial Studio Play")]
@@ -135,23 +144,88 @@ namespace EngineeringLab.IK.Editor
         {
             if (!EditorApplication.isPlaying) throw new Exception("Enter IKStudio Play first.");
             var studio = UnityEngine.Object.FindAnyObjectByType<IKStudio>();
-            if (!studio) throw new Exception("Open the IKStudio review scene.");
+            if (!studio) throw new Exception("Open IKStudio.");
             int count = 0; Action<bool, string> check = (ok, why) => { if (!ok) throw new Exception(why); count++; };
+            studio.liveDrag = studio.showReference = true;
             for (int job = 0; job < 3; job++)
             {
                 studio.Select(job); Physics.SyncTransforms();
-                check(!studio.solved, "No automatic solve");
-                var r = studio.Active; var lengths = new float[r.joints.Length];
+                var r = studio.Active;
+                check(!studio.solved && !r.comparison.enabled, "Deliberate start / no stale comparison");
+                var lengths = new float[r.joints.Length];
                 for (int i = 0; i < lengths.Length; i++) lengths[i] = Vector3.Distance(r.joints[i].position, i + 1 < lengths.Length ? r.joints[i + 1].position : r.tip.position);
-                studio.Solve(); check(studio.solved && studio.gap < .02f, "Reach default " + job + ": " + studio.gap);
-                for (int i = 0; i < lengths.Length; i++) check(Mathf.Abs(Vector3.Distance(r.joints[i].position, i + 1 < lengths.Length ? r.joints[i + 1].position : r.tip.position) - lengths[i]) < 1e-4f, "Rigid length");
-                if (job == 1) check(studio.soleAngle < .01f, "Actual queried normal alignment");
+                studio.CheckTask(); check(!studio.taskChecked, "No unsolved task acceptance");
+                studio.Solve(); check(studio.Accepted, "Default accepted geometry " + job + ": " + studio.gap);
+                for (int i = 0; i < lengths.Length; i++) check(Mathf.Abs(Vector3.Distance(r.joints[i].position, i + 1 < lengths.Length ? r.joints[i + 1].position : r.tip.position) - lengths[i]) < 1e-4f, "Rigid link length");
+                check(r.comparison.enabled, "Visible reference after solve");
+                if (job == 0) check(Vector3.Distance(r.joints[1].position, r.referenceJoints[1].position) > .02f && studio.referenceGap < .02f, "Distinct elbow solution / same target");
+                if (job == 1) check(studio.soleAngle < .01f && Mathf.Min(studio.edgeA, studio.edgeB) > -.0001f, "Queried normal / both sole edges clear");
                 if (job == 2) foreach (float angle in r.angles) check(Mathf.Abs(angle) <= studio.jointLimit + .001f, "Hinge stop");
-                studio.Failure(); Physics.SyncTransforms(); studio.Solve();
-                check(job == 1 ? studio.soleAngle > 20 : studio.gap > .02f, "Controlled failure " + job);
-                studio.Select(job); check(!studio.solved, "Reset clears measured evidence");
+                studio.CheckTask(); check(studio.taskChecked, "Measured task acceptance");
+                studio.MoveTarget(Vector3.right * .02f); check(studio.solved && !studio.taskChecked, "Live edit updates pose / clears task evidence");
+                studio.liveDrag = false; studio.MoveTarget(Vector3.left * .02f); check(!studio.solved && !r.comparison.enabled, "Manual edit hides stale reference");
+                Vector3 target = r.target.position; studio.SetMenu(true); studio.MoveTarget(Vector3.right); studio.Solve();
+                check(!studio.solved && r.target.position == target, "Menu gates movement and solve"); studio.SetMenu(false);
+                studio.Select(job); studio.Failure(); check(job == 1 ? studio.soleAngle > 20 && Mathf.Min(studio.edgeA, studio.edgeB) < -.02f : studio.gap > .02f, "Controlled failure " + job);
+                if (job == 2) check(studio.referenceGap < .02f && studio.jointLimit == 20, "Fixed 125-degree reference reaches same constrained target");
+                studio.CheckTask(); check(!studio.taskChecked, "Failure not accepted");
+                studio.Select(job); check(!studio.solved && !studio.PointerCaptured, "Reset clears measurement / capture");
+                var home = studio.ViewAngles; studio.OrbitView(500, 500); studio.ZoomView(-500);
+                check(studio.ViewAngles.x <= 65 && studio.ViewAngles.y <= 45 && studio.ViewAngles.z >= 3, "Camera bounded");
+                studio.HomeView(); check(studio.ViewAngles == home, "Reproducible framing");
+                studio.liveDrag = true;
             }
-            studio.Select(0); Debug.Log("IK_STUDIO_PLAY_PASS " + count + " native transform/contact checks; physical and visual review separate.");
+            studio.Select(1);
+            foreach (float slope in new[] { 0f, 15f, 30f })
+            { studio.slope = slope; studio.Active.ground.transform.rotation = Quaternion.Euler(0, 0, slope); studio.Solve(); check(studio.Accepted, "Plant on actual " + slope + " degree collider"); }
+            studio.Select(2); studio.MoveTarget(Vector3.forward); check(studio.Active.target.position.z == 0, "Hinge target depth constraint");
+            studio.Select(0); studio.SendMessage("OnApplicationFocus", false); check(!studio.PointerCaptured, "Focus loss cancels capture"); studio.SendMessage("OnApplicationFocus", true);
+            Debug.Log("IK_STUDIO_PLAY_PASS " + count + " native interaction/transform/contact checks; Game=" + studio.gameWidth + "x" + studio.gameHeight + "; physical review separate.");
+        }
+
+        [MenuItem("Tools/Engineering Lab/Profile IK Spatial Solves")]
+        public static void ProfileSolves()
+        {
+            if (!EditorApplication.isPlaying) throw new Exception("Enter IKStudio Play first.");
+            var studio = UnityEngine.Object.FindAnyObjectByType<IKStudio>();
+            for (int job = 0; job < 3; job++)
+            {
+                studio.Select(job); for (int i = 0; i < 30; i++) studio.Solve();
+                var timer = new System.Diagnostics.Stopwatch(); long before = GC.GetAllocatedBytesForCurrentThread(); timer.Start();
+                for (int i = 0; i < 1000; i++) studio.Solve();
+                timer.Stop(); long allocated = GC.GetAllocatedBytesForCurrentThread() - before;
+                Debug.Log("IK_STUDIO_PROFILE job=" + job + " solves=1000 elapsed_ms=" + timer.Elapsed.TotalMilliseconds.ToString("F3", System.Globalization.CultureInfo.InvariantCulture) + " thread_allocated_bytes=" + allocated + " includes_controller_reference_and_queries; excludes_frame_render_and_GUI; not_FPS");
+            }
+            studio.Select(0);
+        }
+
+        [MenuItem("Tools/Engineering Lab/Log IK Spatial Input State")]
+        public static void InputState()
+        {
+            var s = UnityEngine.Object.FindAnyObjectByType<IKStudio>(); if (!s) throw new Exception("Open IKStudio.");
+            Debug.Log("IK_STUDIO_INPUT job=" + s.job + " target=" + s.Active.target.position.ToString("F3") + " hint=" + (s.Active.hint ? s.Active.hint.position.ToString("F3") : "none") + " tip=" + s.Active.tip.position.ToString("F3") + " view=" + s.ViewAngles.ToString("F3") + " solved=" + s.solved + " gap=" + s.gap.ToString("F4") + " sole=" + s.soleAngle.ToString("F2") + " accepted=" + s.Accepted + " checked=" + s.taskChecked + " captured=" + s.PointerCaptured + " live=" + s.liveDrag + " focus_losses=" + s.focusLossCount);
+        }
+
+        [MenuItem("Tools/Engineering Lab/Validate Saved IK Spatial Scene")]
+        public static void SavedScene()
+        {
+            if (EditorApplication.isPlaying) throw new Exception("Stop Play first.");
+            Open(); var scene = UnityEngine.SceneManagement.SceneManager.GetActiveScene();
+            var controllers = UnityEngine.Object.FindObjectsByType<IKStudio>(FindObjectsSortMode.None);
+            if (scene.path != ScenePath || controllers.Length != 1) throw new Exception("Expected one saved studio controller.");
+            int components = 0, renderers = 0;
+            foreach (var root in scene.GetRootGameObjects())
+            {
+                foreach (var component in root.GetComponentsInChildren<Component>(true)) { if (!component) throw new Exception("Missing script reference."); components++; }
+                foreach (var renderer in root.GetComponentsInChildren<Renderer>(true))
+                { if (!renderer.sharedMaterial || !renderer.sharedMaterial.shader || !renderer.sharedMaterial.shader.isSupported) throw new Exception("Missing/unsupported saved material."); renderers++; }
+            }
+            foreach (var rig in controllers[0].rigs)
+            {
+                if (!rig.stage || !rig.target || !rig.tip || !rig.comparison || !rig.referenceTip || rig.referenceJoints.Length != rig.joints.Length) throw new Exception("Missing saved rig references.");
+                foreach (var joint in rig.joints) if (!joint) throw new Exception("Missing saved joint.");
+            }
+            Debug.Log("IK_STUDIO_SAVED_PASS components=" + components + " renderers=" + renderers + " saved references/materials/shader supported.");
         }
 
         [MenuItem("Tools/Engineering Lab/Open IK Spatial Studio (Review)")]
