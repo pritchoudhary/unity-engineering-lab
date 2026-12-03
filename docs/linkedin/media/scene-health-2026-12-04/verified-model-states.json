@@ -1,0 +1,210 @@
+{
+  "checkedOn": "2026-12-03",
+  "scope": "Node model fact check; no browser/native capture",
+  "cases": [
+    {
+      "lesson": "prefab-migration",
+      "baseline": {
+        "findings": 1,
+        "scanned": 3,
+        "total": 3,
+        "excluded": 0,
+        "hiddenBySeverity": 0,
+        "counts": {
+          "error": 1,
+          "warning": 0,
+          "info": 0
+        },
+        "rules": [
+          {
+            "rule": "missing-script",
+            "field": null,
+            "object": "door",
+            "severity": "error"
+          }
+        ]
+      },
+      "comparisonOptions": {
+        "rootId": "player"
+      },
+      "filtered": {
+        "findings": 0,
+        "scanned": 1,
+        "total": 3,
+        "excluded": 0,
+        "hiddenBySeverity": 0,
+        "counts": {
+          "error": 0,
+          "warning": 0,
+          "info": 0
+        },
+        "rules": []
+      },
+      "fullSceneErrorsAfterFiltering": 1,
+      "documentedRepair": {
+        "findings": 0,
+        "scanned": 3,
+        "total": 3,
+        "excluded": 0,
+        "hiddenBySeverity": 0,
+        "counts": {
+          "error": 0,
+          "warning": 0,
+          "info": 0
+        },
+        "rules": []
+      }
+    },
+    {
+      "lesson": "dependency-handoff",
+      "baseline": {
+        "findings": 2,
+        "scanned": 3,
+        "total": 3,
+        "excluded": 0,
+        "hiddenBySeverity": 0,
+        "counts": {
+          "error": 1,
+          "warning": 1,
+          "info": 0
+        },
+        "rules": [
+          {
+            "rule": "unresolved-reference",
+            "field": "spawn",
+            "object": "player",
+            "severity": "error"
+          },
+          {
+            "rule": "unresolved-reference",
+            "field": "optionalSound",
+            "object": "player",
+            "severity": "warning"
+          }
+        ]
+      },
+      "comparisonOptions": {
+        "minimumSeverity": "error"
+      },
+      "filtered": {
+        "findings": 1,
+        "scanned": 3,
+        "total": 3,
+        "excluded": 0,
+        "hiddenBySeverity": 1,
+        "counts": {
+          "error": 1,
+          "warning": 1,
+          "info": 0
+        },
+        "rules": [
+          {
+            "rule": "unresolved-reference",
+            "field": "spawn",
+            "object": "player",
+            "severity": "error"
+          }
+        ]
+      },
+      "fullSceneErrorsAfterFiltering": 1,
+      "documentedRepair": {
+        "findings": 1,
+        "scanned": 4,
+        "total": 4,
+        "excluded": 0,
+        "hiddenBySeverity": 0,
+        "counts": {
+          "error": 0,
+          "warning": 1,
+          "info": 0
+        },
+        "rules": [
+          {
+            "rule": "unresolved-reference",
+            "field": "optionalSound",
+            "object": "player",
+            "severity": "warning"
+          }
+        ]
+      }
+    },
+    {
+      "lesson": "inactive-hierarchy",
+      "baseline": {
+        "findings": 3,
+        "scanned": 4,
+        "total": 4,
+        "excluded": 0,
+        "hiddenBySeverity": 0,
+        "counts": {
+          "error": 1,
+          "warning": 0,
+          "info": 2
+        },
+        "rules": [
+          {
+            "rule": "required-reference",
+            "field": "patrolRoute",
+            "object": "enemy",
+            "severity": "error"
+          },
+          {
+            "rule": "inactive-object",
+            "field": null,
+            "object": "enemy",
+            "severity": "info"
+          },
+          {
+            "rule": "inactive-object",
+            "field": null,
+            "object": "pool",
+            "severity": "info"
+          }
+        ]
+      },
+      "comparisonOptions": {
+        "includeInactive": false
+      },
+      "filtered": {
+        "findings": 0,
+        "scanned": 2,
+        "total": 4,
+        "excluded": 2,
+        "hiddenBySeverity": 0,
+        "counts": {
+          "error": 0,
+          "warning": 0,
+          "info": 0
+        },
+        "rules": []
+      },
+      "fullSceneErrorsAfterFiltering": 1,
+      "documentedRepair": {
+        "findings": 2,
+        "scanned": 5,
+        "total": 5,
+        "excluded": 0,
+        "hiddenBySeverity": 0,
+        "counts": {
+          "error": 0,
+          "warning": 0,
+          "info": 2
+        },
+        "rules": [
+          {
+            "rule": "inactive-object",
+            "field": null,
+            "object": "enemy",
+            "severity": "info"
+          },
+          {
+            "rule": "inactive-object",
+            "field": null,
+            "object": "pool",
+            "severity": "info"
+          }
+        ]
+      }
+    }
+  ]
+}
