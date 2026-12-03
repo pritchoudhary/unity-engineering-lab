@@ -1,0 +1,206 @@
+{
+  "unity": "6000.5.2f1",
+  "editor_project": "/Users/pritishchoudhary/Documents/Codex/2026-10-29/le/outputs/inverse-kinematics-source/unity",
+  "source": [
+    {
+      "file": "unity/Assets/InverseKinematics/IKLab.cs.meta",
+      "sha256": "49744121f3ac9d1cf125db424be883ddf370fc052a776fb0fc81ae7961710850",
+      "matches_editor_project": true
+    },
+    {
+      "file": "unity/Assets/InverseKinematics/IKStudio.Presentation.cs.meta",
+      "sha256": "5bd0077aec2ace2d1ffaee6ccd3e09d728a8f85a7f48a465eee0a5945cbf5346",
+      "matches_editor_project": true
+    },
+    {
+      "file": "unity/Assets/InverseKinematics/IKModel.cs",
+      "sha256": "6ceff6559a0af28d0fb7ecd802132dc8bdd28cbedce3c6a5ae4c484d5dea4ab2",
+      "matches_editor_project": true
+    },
+    {
+      "file": "unity/Assets/InverseKinematics/IKComparison.shader.meta",
+      "sha256": "80e691cbc9eec031c4bdf498568543fb2ddb3eb63d177972f5070f1e7942f0c5",
+      "matches_editor_project": true
+    },
+    {
+      "file": "unity/Assets/InverseKinematics/Editor.meta",
+      "sha256": "95b7fd50f66bd55743bcfe719afc5b2c3bc49ccee1e63c90fe9970d6bf8b4de9",
+      "matches_editor_project": true
+    },
+    {
+      "file": "unity/Assets/InverseKinematics/IKSpatial.cs.meta",
+      "sha256": "7e1d709767339942582085045ea390ccb91f2a4be95b1c8cd83c61644080d4bf",
+      "matches_editor_project": true
+    },
+    {
+      "file": "unity/Assets/InverseKinematics/IKStudio.Presentation.cs",
+      "sha256": "443a9c8044d45ecf7143130f4448edb701dec54c7823c530fdc5ca2f7e2cfa4a",
+      "matches_editor_project": true
+    },
+    {
+      "file": "unity/Assets/InverseKinematics/IKLab.cs",
+      "sha256": "ed3772eecf171c63de9e93d3ec6f8d1d6809d76deeddad881febdebf2a83c4dd",
+      "matches_editor_project": true
+    },
+    {
+      "file": "unity/Assets/InverseKinematics/IKStudio.cs.meta",
+      "sha256": "1c326f290a41aa36320742a6e4824cfc81a42a27a448ab1ccc501d6b76aa4a24",
+      "matches_editor_project": true
+    },
+    {
+      "file": "unity/Assets/InverseKinematics/StudioArt.meta",
+      "sha256": "25f62d3c3ab2e35d7742d018a4458fad777cca1857bac7675f6c093aea45569c",
+      "matches_editor_project": true
+    },
+    {
+      "file": "unity/Assets/InverseKinematics/IKModel.cs.meta",
+      "sha256": "8e484ca34e588b8c2e97bf34acb2c523ba3ef0fffd2590ec88eb1a9ed968bf50",
+      "matches_editor_project": true
+    },
+    {
+      "file": "unity/Assets/InverseKinematics/IKComparison.shader",
+      "sha256": "2bef03f7a30dd3de74ad7a181772a2ef3644cdfdedeca854c82026a3d408205c",
+      "matches_editor_project": true
+    },
+    {
+      "file": "unity/Assets/InverseKinematics/IKSpatial.cs",
+      "sha256": "239143f99136b60cea9220d14f27a4d46e0702016ffa9d80c120bb926584a631",
+      "matches_editor_project": true
+    },
+    {
+      "file": "unity/Assets/InverseKinematics/IKStudio.cs",
+      "sha256": "398c4e626b2cb2157b1b413f3bd92cd93c9848d3b7a287f0452da95bce5eeba0",
+      "matches_editor_project": true
+    },
+    {
+      "file": "unity/Assets/InverseKinematics/StudioArt/Mint.mat",
+      "sha256": "84061af92c89e4de45cbc55fe4046f7a172cf4eae9eb6e7003d6af053113efea",
+      "matches_editor_project": true
+    },
+    {
+      "file": "unity/Assets/InverseKinematics/StudioArt/Petrol.mat",
+      "sha256": "11e0527a262db503cacff8eaac9e04a2eeaa4e0903e692c4875d5188e216c6a8",
+      "matches_editor_project": true
+    },
+    {
+      "file": "unity/Assets/InverseKinematics/StudioArt/TailoredTorso.asset",
+      "sha256": "09a54ba01a3f461d328f28b65db96f2d7594c4de213539961ada1fe86c238d20",
+      "matches_editor_project": true
+    },
+    {
+      "file": "unity/Assets/InverseKinematics/StudioArt/Ceramic.mat",
+      "sha256": "becf9b6e3fd0713331df69c8360f52745917c1a792599d5601a647904ff21ec9",
+      "matches_editor_project": true
+    },
+    {
+      "file": "unity/Assets/InverseKinematics/StudioArt/Ceramic.mat.meta",
+      "sha256": "e7e3fd53a602caee4748ec3716a6875e039ba2d6cc866498f21b247682097ea0",
+      "matches_editor_project": true
+    },
+    {
+      "file": "unity/Assets/InverseKinematics/StudioArt/Queriednormal.mat",
+      "sha256": "2137dd3f6757fa0551daa26bcf90a925e9b73cb1ccccff9d00a18126f19c14b7",
+      "matches_editor_project": true
+    },
+    {
+      "file": "unity/Assets/InverseKinematics/StudioArt/TailoredTorso.asset.meta",
+      "sha256": "140f1570d3b6e457394c559581b65629ccafb89d1ae76bc1f14ef0dfb3aa97de",
+      "matches_editor_project": true
+    },
+    {
+      "file": "unity/Assets/InverseKinematics/StudioArt/Graphite.mat.meta",
+      "sha256": "1760c8d4f8fe696b527c1235336df5b5c767f843648df59d23252e2150cf711e",
+      "matches_editor_project": true
+    },
+    {
+      "file": "unity/Assets/InverseKinematics/StudioArt/Queriednormal.mat.meta",
+      "sha256": "32902b23ebedeec89c7055ee25df9d367e62688c1469c3ff4902e6f27f35396b",
+      "matches_editor_project": true
+    },
+    {
+      "file": "unity/Assets/InverseKinematics/StudioArt/Mint.mat.meta",
+      "sha256": "53ca26b0ca4cf9913c7513894587e9fd2d75f2943f2beca5d181bccbacd85fc8",
+      "matches_editor_project": true
+    },
+    {
+      "file": "unity/Assets/InverseKinematics/StudioArt/Copper.mat.meta",
+      "sha256": "d4f1154f5ebfd8dda3ab0be1403f4a8fcf89ab47f138263c644a842b2260fc29",
+      "matches_editor_project": true
+    },
+    {
+      "file": "unity/Assets/InverseKinematics/StudioArt/Fixedcomparison.mat",
+      "sha256": "6fc0e5e06a92d20530943eade26eab50c6768aea6c49415fd9ac78611f21e891",
+      "matches_editor_project": true
+    },
+    {
+      "file": "unity/Assets/InverseKinematics/StudioArt/Petrol.mat.meta",
+      "sha256": "3ee4d2759524114ef6f393d7a97f996b7ed0d3a5cff4138f59599a631e6d06eb",
+      "matches_editor_project": true
+    },
+    {
+      "file": "unity/Assets/InverseKinematics/StudioArt/Copper.mat",
+      "sha256": "6eb6dd2074fe574ed84ef30ab6935371cef0f850ffa907bad42346977895f79f",
+      "matches_editor_project": true
+    },
+    {
+      "file": "unity/Assets/InverseKinematics/StudioArt/Graphite.mat",
+      "sha256": "4106a6e217a00bab977c040aefa3312ef3339684aad33159b87568791251ce40",
+      "matches_editor_project": true
+    },
+    {
+      "file": "unity/Assets/InverseKinematics/StudioArt/Fixedcomparison.mat.meta",
+      "sha256": "5ce37bd640198681cd14a6726092a8844cf0e74f8d70b46d538a289415034436",
+      "matches_editor_project": true
+    },
+    {
+      "file": "unity/Assets/InverseKinematics/Editor/IKEditor.cs",
+      "sha256": "9b87842d3a084d43432c9343c238a7be4b0f049407693bab6e29f881c02be204",
+      "matches_editor_project": true
+    },
+    {
+      "file": "unity/Assets/InverseKinematics/Editor/IKStudioArt.cs.meta",
+      "sha256": "b81fcd6964967ee11661e223c88c73d44de8db408b8ac9d8c99248cc6559c90b",
+      "matches_editor_project": true
+    },
+    {
+      "file": "unity/Assets/InverseKinematics/Editor/IKStudioEditor.cs.meta",
+      "sha256": "a6d5b39c587a69226e275b0d0cac82fd2a37cb4b56af32f793a1588970e96633",
+      "matches_editor_project": true
+    },
+    {
+      "file": "unity/Assets/InverseKinematics/Editor/IKEditor.cs.meta",
+      "sha256": "a02d777b8d107c9e39751dc9d6ffaf8671dbc8d5f6968387eb2db17d335553ac",
+      "matches_editor_project": true
+    },
+    {
+      "file": "unity/Assets/InverseKinematics/Editor/IKStudioArt.cs",
+      "sha256": "fed925c7e0b85aff1014c8af8204d2b41ec9969f98ff87b1ee412a7be50e209f",
+      "matches_editor_project": true
+    },
+    {
+      "file": "unity/Assets/InverseKinematics/Editor/IKStudioEditor.cs",
+      "sha256": "f35c2517d37d46e1eb1c7e54749041dcebbf3c081ae126081cc481f7aacb1272",
+      "matches_editor_project": true
+    },
+    {
+      "file": "unity/Assets/Missions/LabScenes.cs",
+      "sha256": "bd35dff34972503686a4a486409be9682bf221dcc836227d3cd9f0f64a715e3d",
+      "matches_editor_project": true
+    },
+    {
+      "file": "unity/Assets/Scenes/IKStudio.unity",
+      "sha256": "a2fbb31737013ede5b56ed0f5fff535a67425b6656cac232498bc8028a014621",
+      "matches_editor_project": true
+    },
+    {
+      "file": "unity/Assets/Scenes/IKStudio.unity.meta",
+      "sha256": "65057e4f2896d649d5c1001c361eb7b7e0e5e94bd523bb03fcf019b24fa16e81",
+      "matches_editor_project": true
+    },
+    {
+      "file": "unity/ProjectSettings/EditorBuildSettings.asset",
+      "sha256": "590aa12e346f8bba8a16862bc31b13450ece4de6dc56b49a4bffb17ad3f41632",
+      "matches_editor_project": true
+    }
+  ]
+}
