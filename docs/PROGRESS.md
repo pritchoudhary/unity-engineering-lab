@@ -526,3 +526,11 @@ Project 22 provides handle reach with a bend guide, foot position plus slope con
 Twenty-two implementations are reviewed; 21 are merged and live. IK’s native Portfoliobox URL remains explicitly pending until an approved release provisions and verifies it. Next: Animation Blending Workbench; three remain toward this week’s 25 target. A separate agent prepared the December 4 Scene Health LinkedIn draft and three 4-second GIF shot plans; actual GIF capture and manual posting remain pending.
 
 Temporary IK preview server stopped after checks; Unity left in Edit mode on IKLab. Source branch feat/inverse-kinematics-lab is prepared for review. The separate Scene Health content draft is PR #20; actual GIF capture remains pending.
+
+## December 3 — Animation Blending core milestone
+
+PR #21 is merged with explicit approval at a986695. Counts are 22 reviewed/merged and 21 live. User feedback that IK was unclear in both versions triggered a separate practical-guidance repair in PR #22; it is not included in this branch.
+
+Started project 23 on feat/animation-blending-workbench: authored pose-channel clips, matched-phase versus independent-clock gait blending, masked upper-body aiming and additive versus overriding hit reaction. The implementation contract and honest native validation plan are in docs/design/animation-blending-workbench.md. All 12 focused model tests pass (211 repository tests at this branch’s pre-guidance base); production static build passes. Exact zero/full blend endpoints are preserved.
+
+This is a model milestone only: browser UI, native C#/PlayableGraph implementation, saved scene, engine parity and physical/visual review remain pending. No new project route is registered and project 23 is not counted completed or reviewed. No merge, publication, export or social posting occurred.
