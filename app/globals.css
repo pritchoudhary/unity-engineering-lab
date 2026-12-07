@@ -153,3 +153,7 @@ body{font-size:16px}.nav nav{font-size:15px;line-height:1.6;flex-wrap:wrap}.bran
 @media(min-width:901px){.in-portfolio #workbench .spatial-study .mix-preview>svg{height:clamp(240px,42svh,340px)}}
 @media(max-width:900px){.in-portfolio #workbench .spatial-study .mix-preview>svg{height:auto;min-height:180px;max-height:260px}.spatial-study .mix-transport{display:block}.spatial-study .mix-transport .experiment-timeline{display:grid;grid-template-columns:1fr 1fr}.spatial-clock{display:none}}
 @media(max-width:700px){.spatial-study .spatial-instruction{display:none}.in-portfolio #workbench .spatial-study .mix-preview>svg{height:160px;min-height:0;max-height:160px}.spatial-study .path-legend{font-size:10px!important;line-height:1.2;gap:3px 10px}.spatial-study .mix-preview{padding-top:8px;padding-bottom:8px}}
+
+/* Option 04: outlined editorial pc; fixed geometry avoids font/layout changes. */
+.brandmark{display:block;flex:none;width:62px;height:53px;object-fit:contain}
+@media(max-width:750px){.brandmark{width:52px;height:45px}}
