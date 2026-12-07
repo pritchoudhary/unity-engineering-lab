@@ -1,0 +1,8 @@
+IK_STUDIO_CREATED review scene / authored geometry and references saved. Not yet visual acceptance.
+IK_STUDIO_PLAY_PASS 23 native transform/contact checks; physical and visual review separate.
+IK_SPATIAL_GEOMETRY_PASS 240 actual Transform checks / 120 rotated, coincident, collinear-hint, inner and outer reach cases.
+IK_STUDIO_CREATED review scene / authored geometry and references saved. Not yet visual acceptance.
+IK_STUDIO_PLAY_PASS 23 native transform/contact checks; physical and visual review separate.
+IK_STUDIO_CREATED review scene / authored geometry and references saved. Not yet visual acceptance.
+IK_STUDIO_PLAY_PASS 23 native transform/contact checks; physical and visual review separate.
+IK_STUDIO_PLAY_PASS 23 native transform/contact checks; physical and visual review separate.

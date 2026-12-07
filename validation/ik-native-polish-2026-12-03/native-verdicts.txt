@@ -1,0 +1,49 @@
+IK_STUDIO_CREATED review scene / authored geometry and references saved. Not yet visual acceptance.
+IK_STUDIO_PLAY_PASS 23 native transform/contact checks; physical and visual review separate.
+IK_SPATIAL_GEOMETRY_PASS 240 actual Transform checks / 120 rotated, coincident, collinear-hint, inner and outer reach cases.
+IK_STUDIO_CREATED review scene / authored geometry and references saved. Not yet visual acceptance.
+IK_STUDIO_PLAY_PASS 23 native transform/contact checks; physical and visual review separate.
+IK_STUDIO_CREATED review scene / authored geometry and references saved. Not yet visual acceptance.
+IK_STUDIO_PLAY_PASS 23 native transform/contact checks; physical and visual review separate.
+IK_STUDIO_PLAY_PASS 23 native transform/contact checks; physical and visual review separate.
+IK_STUDIO_CREATED saved 3D contexts, original geometry, comparisons and references.
+IK_STUDIO_CREATED saved 3D contexts, original geometry, comparisons and references.
+IK_STUDIO_SAVED_PASS components=480 renderers=149 saved references/materials/shader supported.
+IK_STUDIO_PLAY_PASS 57 native interaction/transform/contact checks; Game=1744x927; physical review separate.
+IK_STUDIO_INPUT job=0 target=(0.520, 1.400, 0.320) hint=(-0.650, 0.900, -0.850) tip=(0.121, 0.820, 0.000) view=(-18.000, 15.000, 4.300) solved=False gap=0.0000 sole=0.00 accepted=False checked=False captured=False live=True
+IK_STUDIO_INPUT job=0 target=(0.250, 1.344, 0.216) hint=(-0.650, 0.900, -0.850) tip=(0.250, 1.344, 0.216) view=(-18.000, 15.000, 4.300) solved=True gap=0.0000 sole=0.00 accepted=True checked=False captured=False live=True
+IK_STUDIO_INPUT job=0 target=(0.250, 1.344, 0.216) hint=(-0.875, 1.140, -0.855) tip=(0.250, 1.344, 0.216) view=(-18.000, 15.000, 4.300) solved=True gap=0.0000 sole=0.00 accepted=True checked=False captured=False live=True
+IK_STUDIO_INPUT job=0 target=(0.250, 1.344, 0.216) hint=(-0.875, 1.140, -0.855) tip=(0.250, 1.344, 0.216) view=(-18.000, 15.000, 4.300) solved=True gap=0.0000 sole=0.00 accepted=True checked=False captured=False live=True
+IK_STUDIO_INPUT job=0 target=(0.250, 1.344, 0.216) hint=(-0.875, 1.140, -0.855) tip=(0.250, 1.344, 0.216) view=(-18.000, 15.000, 3.000) solved=True gap=0.0000 sole=0.00 accepted=True checked=False captured=False live=True
+IK_STUDIO_INPUT job=0 target=(0.300, 1.344, 0.266) hint=(-0.875, 1.140, -0.855) tip=(0.300, 1.344, 0.266) view=(-18.000, 15.000, 4.300) solved=True gap=0.0000 sole=0.00 accepted=True checked=False captured=False live=True
+IK_STUDIO_INPUT job=0 target=(0.069, 1.457, 0.223) hint=(-0.875, 1.140, -0.855) tip=(0.300, 1.344, 0.266) view=(-18.000, 15.000, 4.300) solved=False gap=0.0000 sole=0.00 accepted=False checked=False captured=False live=False
+IK_STUDIO_INPUT job=0 target=(0.069, 1.457, 0.223) hint=(-0.875, 1.140, -0.855) tip=(0.069, 1.457, 0.223) view=(-18.000, 15.000, 4.300) solved=True gap=0.0000 sole=0.00 accepted=True checked=False captured=False live=False
+IK_STUDIO_CREATED saved 3D contexts, original geometry, comparisons and references.
+IK_STUDIO_PLAY_PASS 57 native interaction/transform/contact checks; Game=900x650; physical review separate.
+IK_STUDIO_INPUT job=0 target=(0.520, 1.400, 0.320) hint=(-0.650, 0.900, -0.850) tip=(0.121, 0.820, 0.000) view=(-4.000, 19.800, 4.300) solved=False gap=0.0000 sole=0.00 accepted=False checked=False captured=False live=True focus_losses=1
+IK_STUDIO_INPUT job=0 target=(0.250, 1.344, 0.216) hint=(-0.650, 0.900, -0.850) tip=(0.250, 1.344, 0.216) view=(-18.000, 15.000, 4.300) solved=True gap=0.0000 sole=0.00 accepted=True checked=False captured=False live=True focus_losses=1
+IK_STUDIO_INPUT job=0 target=(0.250, 1.344, 0.216) hint=(-0.650, 0.900, -0.850) tip=(0.250, 1.344, 0.216) view=(-18.000, 15.000, 4.300) solved=True gap=0.0000 sole=0.00 accepted=True checked=False captured=False live=True focus_losses=1
+IK_STUDIO_INPUT job=1 target=(0.963, 1.151, -0.049) hint=(0.500, 0.900, -0.800) tip=(0.963, 1.151, -0.049) view=(-18.000, 15.000, 4.500) solved=True gap=0.0000 sole=0.00 accepted=True checked=False captured=False live=False focus_losses=1
+IK_STUDIO_INPUT job=1 target=(0.302, 0.974, 0.300) hint=(0.500, 0.900, -0.800) tip=(0.302, 0.974, 0.300) view=(-18.000, 15.000, 4.500) solved=True gap=0.0000 sole=0.00 accepted=True checked=False captured=False live=True focus_losses=1
+IK_STUDIO_INPUT job=1 target=(0.273, 0.966, 0.350) hint=(0.500, 0.900, -0.800) tip=(0.273, 0.966, 0.350) view=(-18.000, 15.000, 4.500) solved=True gap=0.0000 sole=0.00 accepted=True checked=False captured=False live=True focus_losses=1
+IK_STUDIO_INPUT job=2 target=(0.622, 1.315, 0.000) hint=none tip=(0.622, 1.314, 0.000) view=(-18.000, 15.000, 4.300) solved=True gap=0.0007 sole=0.00 accepted=True checked=False captured=False live=True focus_losses=1
+IK_STUDIO_INPUT job=2 target=(0.622, 1.315, 0.000) hint=none tip=(0.622, 1.314, 0.000) view=(-18.000, 15.000, 4.300) solved=True gap=0.0007 sole=0.00 accepted=True checked=True captured=False live=True focus_losses=1
+IK_STUDIO_CREATED saved 3D contexts, original geometry, comparisons and references.
+IK_STUDIO_SAVED_PASS components=480 renderers=149 saved references/materials/shader supported.
+IK_STUDIO_PLAY_PASS 57 native interaction/transform/contact checks; Game=900x650; physical review separate.
+IK_STUDIO_PROFILE job=0 solves=1000 elapsed_ms=2.003 thread_allocated_bytes=0 includes_controller_reference_and_queries; excludes_frame_render_and_GUI; not_FPS
+IK_STUDIO_PROFILE job=1 solves=1000 elapsed_ms=0.589 thread_allocated_bytes=0 includes_controller_reference_and_queries; excludes_frame_render_and_GUI; not_FPS
+IK_STUDIO_PROFILE job=2 solves=1000 elapsed_ms=10.309 thread_allocated_bytes=0 includes_controller_reference_and_queries; excludes_frame_render_and_GUI; not_FPS
+IK_STUDIO_INPUT job=2 target=(0.678, 1.282, 0.000) hint=none tip=(0.678, 1.281, 0.000) view=(-18.000, 15.000, 4.300) solved=True gap=0.0006 sole=0.00 accepted=True checked=False captured=False live=True focus_losses=1
+IK_STUDIO_INPUT job=2 target=(0.678, 1.282, 0.000) hint=none tip=(0.678, 1.281, 0.000) view=(-18.000, 15.000, 4.300) solved=True gap=0.0006 sole=0.00 accepted=True checked=False captured=False live=True focus_losses=1
+IK_STUDIO_PLAY_PASS 57 native interaction/transform/contact checks; Game=1920x1080; physical review separate.
+IK_STUDIO_INPUT job=0 target=(0.357, 1.308, 0.275) hint=(-0.795, 1.036, -0.859) tip=(0.357, 1.308, 0.275) view=(-18.000, 15.000, 4.300) solved=True gap=0.0000 sole=0.00 accepted=True checked=True captured=False live=True focus_losses=3
+IK_STUDIO_INPUT job=0 target=(0.520, 1.400, 0.320) hint=(-0.650, 0.900, -0.850) tip=(0.121, 0.820, 0.000) view=(-18.000, 15.000, 4.300) solved=False gap=0.0000 sole=0.00 accepted=False checked=False captured=False live=True focus_losses=0
+IK_STUDIO_INPUT job=0 target=(0.520, 1.400, 0.320) hint=(-0.650, 0.900, -0.850) tip=(0.121, 0.820, 0.000) view=(-18.000, 15.000, 4.300) solved=False gap=0.0000 sole=0.00 accepted=False checked=False captured=False live=True focus_losses=0
+IK_STUDIO_SAVED_PASS components=480 renderers=149 saved references/materials/shader supported.
+IK_SPATIAL_GEOMETRY_PASS 240 actual Transform checks / 120 rotated, coincident, collinear-hint, inner and outer reach cases.
+IK_STUDIO_PLAY_PASS 57 native interaction/transform/contact checks; Game=1920x1080; physical review separate.
+IK_STUDIO_INPUT job=1 target=(0.302, 0.974, 0.300) hint=(0.500, 0.900, -0.800) tip=(0.302, 0.974, 0.300) view=(-18.000, 15.000, 4.500) solved=True gap=0.0000 sole=0.00 accepted=True checked=False captured=False live=True focus_losses=1
+IK_STUDIO_PLAY_PASS 57 native interaction/transform/contact checks; Game=900x650; physical review separate.
+IK_STUDIO_INPUT job=0 target=(0.520, 1.400, 0.320) hint=(-0.650, 0.900, -0.850) tip=(0.121, 0.820, 0.000) view=(-18.000, 15.000, 4.300) solved=False gap=0.0000 sole=0.00 accepted=False checked=False captured=False live=True focus_losses=0
+IK_STUDIO_SAVED_PASS components=480 renderers=149 saved references/materials/shader supported.

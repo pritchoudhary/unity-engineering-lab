@@ -1,0 +1,17 @@
+[
+  {
+    "path": "unity/Assets/SpringLab/SpringStudio.cs",
+    "sha256": "74c4084959b34f3bfd848f21d2a830e943b89151876846e25b147f1b7d55498f",
+    "copiedToReviewProject": true
+  },
+  {
+    "path": "unity/Assets/SpringLab/SpringStudio.Presentation.cs",
+    "sha256": "3ee2c08f23094886be45a6d8a19d577358ecac002cbaefa0a11012e5d26f99a7",
+    "copiedToReviewProject": true
+  },
+  {
+    "path": "unity/Assets/SpringLab/Editor/SpringStudioValidation.cs",
+    "sha256": "f260cc746bfef7786338a282bbe91cc451db40a853c8af3faa395edfa5b3af6d",
+    "copiedToReviewProject": true
+  }
+]

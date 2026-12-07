@@ -71,4 +71,10 @@ EditorBuildSettings:
   - enabled: 1
     path: Assets/Scenes/IKLab.unity
     guid: f750c55e61808429c98ac7f583bb3f8b
+  - enabled: 1
+    path: Assets/Scenes/IKStudio.unity
+    guid: 055a0981f494541998dc94d4122e7cbd
+  - enabled: 1
+    path: Assets/Scenes/SpringStudio.unity
+    guid: 4575cac9580794f6294493d9df61cde5
   m_configObjects: {}

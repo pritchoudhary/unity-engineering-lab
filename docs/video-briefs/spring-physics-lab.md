@@ -57,3 +57,10 @@ Use one active Game view and retain readable units, initial conditions and pause
 ## December1 — actual browser introduction assets
 
 Captioned browser GIF comparisons and MP4 derivatives now exist in `../linkedin/media/spring-intro-2026-12-01/`. They capture actual manual timeline states at matching times, with holds for readability. This is browser JavaScript footage derived from UI screenshots, not native Unity, WebGL or realtime video benchmarking. Read the capture manifest for actual settings, source hashes and limitations. These clips were prepared for the user's LinkedIn introduction; no upload/publication to LinkedIn or YouTube occurred.
+
+
+## December3 — native response studio capture plan (not footage)
+
+Viewer question: why does the same damping choice help one motion and hurt another? Visual hook: cargo crosses its dock while the mint critical reference settles. Explain spring pull and velocity resistance using the actual scene. Record the dock at identical1.5m release,1kg,stiffness30, comparing damping ratios0.25 /1 /1.8. Then record station commands at0 /0.35 /0.70s (Model/Lighting/Audio destinations from Replay) to show selection happens immediately and velocity survives interruption. Finally record the actual two-camera fixed actor reversal: reverse1.5s, stop3s, finish4s; right stays1kg/stiffness25/critical. Change one actual control per take.
+
+Failure: zero damping does not settle; camera lag/framing must be assessed together. Challenge: choose a response that passes each actual task, then explain the different tradeoffs. Include the custom-integrator/Transform and no-collision-avoidance limits. Screen recordings and simple labelled diagrams, optional voice-over, no face camera. Native physical review is incomplete; no new native video/GIF or capture path exists. The cargo PNG in validation is a review still, not footage or a validated exported build. Browser footage above remains separate.

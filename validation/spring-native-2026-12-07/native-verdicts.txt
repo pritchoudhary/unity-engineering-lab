@@ -1,0 +1,10 @@
+SPRING_STUDIO_CREATED three saved native settings / original art / separate actual cameras.
+SPRING_STUDIO_CREATED three saved native settings / original art / separate actual cameras.
+SPRING_STUDIO_SAVED_PASS components=307 renderers=96 references/materials supported.
+SPRING_STUDIO_PLAY_PASS 24 checks; Game=900x650; physical review separate.
+SPRING_STUDIO_INPUT job=0 t=0.0000 running=False x=0.9805 v=0.0000 reference=0.9805 selected=0 commands=0 interrupted_v=0.0000 actor=(-1.329, 0.000, 0.071) camera=(3.800, 3.500, -5.200) accepted=False checked=False captured=False
+SPRING_STUDIO_INPUT job=1 t=2.6875 running=True x=0.0093 v=0.1181 reference=0.0000 selected=1 commands=3 interrupted_v=-11.2164 actor=(-1.329, 0.000, 0.071) camera=(0.000, 2.300, -5.000) accepted=False checked=False captured=False
+SPRING_STUDIO_PLAY_PASS 25 checks; Game=900x650; physical review separate.
+SPRING_STUDIO_SAVED_PASS components=307 renderers=96 references/materials supported.
+SPRING_STUDIO_INPUT job=0 t=1.6875 running=True x=0.0050 v=-0.0164 reference=0.0050 selected=0 commands=0 interrupted_v=0.0000 actor=(-1.400, 0.000, 0.000) camera=(3.800, 3.500, -5.200) accepted=False checked=False captured=False
+SPRING_STUDIO_PLAY_PASS 25 checks; Game=900x650; physical review separate.

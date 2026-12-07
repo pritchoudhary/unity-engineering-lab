@@ -6,3 +6,5 @@ export function ccd(target:number[],budget?:number,limit?:number):any;
 export function defaults(job:string):any;
 export function stress(job:string):any;
 export function evaluate(job:string,input?:any):any;
+
+export function previewPose(job:string,input?:any):number[][];

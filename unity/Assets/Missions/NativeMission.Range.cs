@@ -45,16 +45,16 @@ namespace EngineeringLab.Missions
   {
    if(kind!=5)return;
    string trialName=trial==0?"Clear shot":trial==1?"Clear the cover":"Closing target";
-   GUI.Label(new Rect(x,y,width,26),trialName,hudNumber);y+=36;
+   HUDLabel(new Rect(x,y,width,26),trialName,hudNumber);y+=36;
    string brief=trial==0?"Two arcs can reach the same point. Compare their height and flight time."
     :trial==1?"The path must cross the 2.5 m cover before the fuse expires."
     :"The target closes at 1 m/s. Aim at the future interception point, not its starting position.";
-   GUI.Label(new Rect(x,y,width,78),brief,hudSmall);y+=88;
+   HUDLabel(new Rect(x,y,width,78),brief,hudSmall);y+=88;
    var solution=shotActive||shotHit?shot:previewShot;
    string prediction=solution.Found?"Predicted flight  "+solution.Time.ToString("F2")+" s":"No feasible solution at this setting.";
    if(solution.Found&&trial==1)prediction+="\nCover clearance  "+EngineeringLab.Ballistics.BallisticModel.Clearance(solution,9.81,6,2.5).ToString("F2")+" m";
    if(solution.Found&&trial==2)prediction+="\nTarget travel  "+solution.Time.ToString("F2")+" m toward launcher";
-   GUI.Label(new Rect(x,y,width,66),prediction,hudBody);y+=78;
+   HUDLabel(new Rect(x,y,width,66),prediction,hudBody);y+=78;
   }
 
   void DrawRangeLabels(float scale)
