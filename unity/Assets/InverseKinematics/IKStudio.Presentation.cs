@@ -7,6 +7,9 @@ namespace EngineeringLab.IK
     {
         bool help, menu;
         Vector2 menuScroll;
+        float styledScale;
+        readonly Rect[] labelRects = new Rect[3];
+        int labelCount;
         static readonly string[] Context = {
             "CHARACTER REACH   /   You place the hand. IK bends the shoulder and elbow.",
             "STEP ONTO A RAMP   /   You pick the contact. IK reaches and orients the sole.",
@@ -22,7 +25,8 @@ namespace EngineeringLab.IK
         public void SetMenu(bool value) { menu = value; help = false; CancelPointer(); }
         void Styles()
         {
-            if (heading != null) return;
+            if (heading == null)
+            {
             heading = new GUIStyle(GUI.skin.label) { fontSize = 23, fontStyle = FontStyle.Bold };
             text = new GUIStyle(GUI.skin.label) { fontSize = 15, wordWrap = true };
             muted = new GUIStyle(text) { fontSize = 12 };
@@ -32,21 +36,29 @@ namespace EngineeringLab.IK
             action.normal.background = flat; action.hover.background = hover; action.active.background = hover; action.focused.background = hover;
             action.border = new RectOffset(); action.normal.textColor = action.hover.textColor = action.active.textColor = action.focused.textColor = Color.white;
             heading.normal.textColor = text.normal.textColor = new Color(.93f, .95f, .94f);
-            muted.normal.textColor = new Color(.65f, .76f, .77f);
+            muted.normal.textColor = new Color(.74f, .82f, .82f);
+            }
+            if (Mathf.Abs(styledScale - UIScale) < .001f) return;
+            styledScale = UIScale;
+            heading.fontSize = Mathf.RoundToInt(24 * UIScale);
+            text.fontSize = Mathf.RoundToInt(16 * UIScale);
+            muted.fontSize = Mathf.RoundToInt(14 * UIScale);
+            action.fontSize = Mathf.RoundToInt(15 * UIScale);
+            action.fixedHeight = Mathf.Round(34 * UIScale);
+            action.padding = new RectOffset(Mathf.RoundToInt(9 * UIScale), Mathf.RoundToInt(9 * UIScale), Mathf.RoundToInt(3 * UIScale), Mathf.RoundToInt(3 * UIScale));
         }
         bool Button(string label, float width = 0)
         {
-            return width == 0 ? GUILayout.Button(label, action) : GUILayout.Button(label, action, GUILayout.Width(width));
+            return width == 0 ? GUILayout.Button(label, action) : GUILayout.Button(label, action, GUILayout.Width(Mathf.Round(width * UIScale)));
         }
         void OnGUI()
         {
             if (rigs == null || rigs.Length != 3 || !sceneCamera) return;
             gameWidth = Screen.width; gameHeight = Screen.height;
             Styles(); if (!menu && !help && focused) Pointer(Event.current);
-            var previous = GUI.matrix; GUI.matrix = Matrix4x4.Scale(Vector3.one * UIScale);
             float width = Screen.width / UIScale, height = Screen.height / UIScale;
             Panel(new Rect(12, 12, width - 24, 126));
-            GUILayout.BeginArea(new Rect(30, 21, width - 60, 112));
+            GUILayout.BeginArea(Pixels(new Rect(30, 21, width - 60, 112)));
             GUILayout.BeginHorizontal(); GUILayout.Label("IK / SPATIAL STUDIO", heading); GUILayout.FlexibleSpace();
             if (Button("How / why", 110)) { help = !help; menu = false; CancelPointer(); }
             if (Button("All labs", 90)) SetMenu(!menu);
@@ -56,7 +68,7 @@ namespace EngineeringLab.IK
             GUI.color = Color.white; GUILayout.EndHorizontal(); GUILayout.Label(Context[job], text); GUILayout.EndArea();
             if (!help && !menu) WorldLabels();
             Panel(new Rect(12, height - Footer + 4, width - 24, Footer - 16));
-            GUILayout.BeginArea(new Rect(30, height - Footer + 13, width - 60, Footer - 30));
+            GUILayout.BeginArea(Pixels(new Rect(30, height - Footer + 13, width - 60, Footer - 30)));
             GUILayout.BeginHorizontal(); GUI.backgroundColor = new Color(.25f, .75f, .64f);
             if (Button(job == 1 ? "Plant foot [R]" : "Solve once [R]", 140)) Solve(); GUI.backgroundColor = Color.white;
             if (Button("Reset", 70)) Select(job);
@@ -79,14 +91,14 @@ namespace EngineeringLab.IK
             GUILayout.EndHorizontal();
             GUILayout.Label(feedback, text);
             GUILayout.Label(solved && showReference ? job == 1 ? "PINK X-RAY: level sole, same ankle  /  edge clearance " + (edgeA * 100).ToString("F1") + " / " + (edgeB * 100).ToString("F1") + " cm (negative = penetration)" : job == 0 ? "PINK: fixed +Z guide / x-ray, same target and lengths" : "PINK X-RAY: fixed ±125° stops / 32 sweeps / gap " + (referenceGap * 100).ToString("F1") + " cm" : Task[job], muted);
-            GUILayout.Label("Drag orange / mint handles · Drag empty space or Q/E to orbit · Wheel or +/- zoom · Arrows move · PgUp/PgDn depth", muted);
+            GUILayout.Label("Drag handles · Empty drag / Q/E: orbit · Wheel / +/-: zoom · Arrows / PgUp/PgDn: move", muted);
             GUILayout.EndArea();
             if (help || menu)
             {
                 float cardWidth = Mathf.Min(width - 60, 640); Panel(new Rect((width - cardWidth) / 2, 150, cardWidth, height - Footer - 160));
-                GUILayout.BeginArea(new Rect((width - cardWidth) / 2 + 18, 160, cardWidth - 36, height - Footer - 180));
+                GUILayout.BeginArea(Pixels(new Rect((width - cardWidth) / 2 + 18, 160, cardWidth - 36, height - Footer - 180)));
                 menuScroll = GUILayout.BeginScrollView(menuScroll);
-                if (help) { GUILayout.Label("UNDERSTAND THE TASK", heading); GUILayout.Label(Task[job], text); GUILayout.Space(10); GUILayout.Label(Why[job], text); }
+                if (help) { GUILayout.Label("UNDERSTAND THE TASK", heading); GUILayout.Label(Task[job], text); GUILayout.Space(10 * UIScale); GUILayout.Label(Why[job], text); }
                 else
                 {
                     GUILayout.Label("CHOOSE A LAB", heading);
@@ -95,24 +107,37 @@ namespace EngineeringLab.IK
                 }
                 GUILayout.EndScrollView(); GUILayout.EndArea();
             }
-            GUI.matrix = previous;
         }
         void Tag(Vector3 p, string label, float dx, float dy, Color color)
         {
             var v = sceneCamera.WorldToScreenPoint(p); if (v.z <= 0) return;
-            float x = Mathf.Clamp(v.x / UIScale + dx, 24, Screen.width / UIScale - 195);
-            float y = Mathf.Clamp((Screen.height - v.y) / UIScale + dy, 148, Screen.height / UIScale - Footer - 28);
-            var rect = new Rect(x, y, 176, 24); Panel(rect); var old = GUI.color; GUI.color = color; GUI.Label(new Rect(x + 6, y + 2, 164, 20), label, muted); GUI.color = old;
+            float x = Mathf.Clamp(v.x / UIScale + dx, 24, Screen.width / UIScale - 220);
+            float y = Mathf.Clamp((Screen.height - v.y) / UIScale + dy, 148, Screen.height / UIScale - Footer - 34);
+            var rect = new Rect(x, y, 204, 30);
+            float originalY = y;
+            for (int attempt = 0; attempt < 7; attempt++)
+            {
+                bool overlap = false; for (int i = 0; i < labelCount; i++) overlap |= rect.Overlaps(labelRects[i]);
+                if (!overlap) break;
+                int offset = (attempt / 2 + 1) * (attempt % 2 == 0 ? 34 : -34);
+                rect.y = Mathf.Clamp(originalY + offset, 148, Screen.height / UIScale - Footer - 34);
+            }
+            if (labelCount < labelRects.Length) labelRects[labelCount++] = rect;
+            Panel(rect); var old = GUI.color; GUI.color = color;
+            GUI.Label(Pixels(new Rect(rect.x + 7, rect.y + 4, rect.width - 14, 24)), label, muted); GUI.color = old;
         }
         void WorldLabels()
         {
+            labelCount = 0;
             var mint = new Color(.5f, .95f, .82f); var copper = new Color(1, .67f, .44f);
             Tag(Active.target.position, job == 0 ? "DRAG / HANDLE" : job == 1 ? "DRAG / CONTACT" : "DRAG / PART (XY)", 18, -28, copper);
             if (Active.hint) Tag(Active.hint.position, job == 0 ? "DRAG / ELBOW GUIDE" : "DRAG / KNEE GUIDE", -182, 10, mint);
             if (job == 1 && solved && showReference) Tag(contactPoint + contactNormal * .45f, "RAYCAST NORMAL", 12, -25, mint);
         }
+        Rect Pixels(Rect rect) => new Rect(Mathf.Round(rect.x * UIScale), Mathf.Round(rect.y * UIScale), Mathf.Round(rect.width * UIScale), Mathf.Round(rect.height * UIScale));
         void Panel(Rect rect)
         {
+            rect = Pixels(rect);
             var color = GUI.color; GUI.color = new Color(.22f, .32f, .37f, .96f); GUI.DrawTexture(rect, Texture2D.whiteTexture);
             rect.x += 1; rect.y += 1; rect.width -= 2; rect.height -= 2;
             GUI.color = new Color(.035f, .07f, .09f, .97f); GUI.DrawTexture(rect, Texture2D.whiteTexture); GUI.color = color;

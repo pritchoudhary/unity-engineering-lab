@@ -141,7 +141,7 @@ namespace EngineeringLab.Missions
         {
             if (kind == 6)
             {
-                GUI.Label(new Rect(x, y, width, 22), "DELIVERY DISPATCH", hudKicker); y += 30;
+                HUDLabel(new Rect(x, y, width, 22), "DELIVERY DISPATCH", hudKicker); y += 30;
                 if (progress < markers.Count)
                 {
                     if (Action(new Rect(x, y, width, 42), "Set destination: dock " + (progress + 1), true))
@@ -152,19 +152,19 @@ namespace EngineeringLab.Missions
                     y += 54;
                 }
                 var delta = destination - actor.position; delta.y = 0;
-                GUI.Label(new Rect(x, y, width, 78), "Distance to destination  " + delta.magnitude.ToString("F2") + " m\nRobot speed  " + velocity.magnitude.ToString("F2") + " m/s", hudBody); y += 88;
-                GUI.Label(new Rect(x, y, width, 96), "The amber ring is the braking distance. The thin line points to your selected destination. This is an open-floor arrival test; shelves are non-colliding scenery.", hudSmall); y += 108;
+                HUDLabel(new Rect(x, y, width, 78), "Distance to destination  " + delta.magnitude.ToString("F2") + " m\nRobot speed  " + velocity.magnitude.ToString("F2") + " m/s", hudBody); y += 88;
+                HUDLabel(new Rect(x, y, width, 96), "The amber ring is the braking distance. The thin line points to your selected destination. This is an open-floor arrival test; shelves are non-colliding scenery.", hudSmall); y += 108;
             }
             if (kind == 7)
             {
-                GUI.Label(new Rect(x, y, width, 22), "LEFT-CLICK TOOL", hudKicker); y += 30;
+                HUDLabel(new Rect(x, y, width, 22), "LEFT-CLICK TOOL", hudKicker); y += 30;
                 float cell = (width - 8) / 2;
                 if (Action(new Rect(x, y, cell, 42), "Guide", false, !navigationRepulsorSelected)) { navigationRepulsorSelected = false; feedback = "Guide selected. Click the field to attract the group."; }
                 if (Action(new Rect(x + cell + 8, y, cell, 42), "Repulsor", false, navigationRepulsorSelected)) { navigationRepulsorSelected = true; feedback = "Repulsor selected. Click the field to push nearby drones away."; }
                 y += 54;
-                GUI.Label(new Rect(x, y, width, 104), navigationRepulsorSelected ? "Click to place the orange repulsor. Its ring shows the actual 2.5 m force radius. Right-click also places it." : "Click to place the teal guide. It pulls the group toward a point; the agents still respond to their neighbors. Right-click places the repulsor.", hudSmall); y += 116;
-                GUI.Label(new Rect(x, y, width, 80), "Nearest pair  " + navigationNearestDrone.ToString("F2") + " m\nMean drone speed  " + navigationMeanSpeed.ToString("F2") + " m/s", hudBody); y += 90;
-                GUI.Label(new Rect(x, y, width, 72), "Collect at least 18 drones inside the lit landing zone. A guide point does not promise an obstacle-free route.", hudSmall); y += 84;
+                HUDLabel(new Rect(x, y, width, 104), navigationRepulsorSelected ? "Click to place the orange repulsor. Its ring shows the actual 2.5 m force radius. Right-click also places it." : "Click to place the teal guide. It pulls the group toward a point; the agents still respond to their neighbors. Right-click places the repulsor.", hudSmall); y += 116;
+                HUDLabel(new Rect(x, y, width, 80), "Nearest pair  " + navigationNearestDrone.ToString("F2") + " m\nMean drone speed  " + navigationMeanSpeed.ToString("F2") + " m/s", hudBody); y += 90;
+                HUDLabel(new Rect(x, y, width, 72), "Collect at least 18 drones inside the lit landing zone. A guide point does not promise an obstacle-free route.", hudSmall); y += 84;
             }
         }
 

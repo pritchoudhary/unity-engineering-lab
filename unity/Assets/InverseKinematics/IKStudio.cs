@@ -40,7 +40,7 @@ namespace EngineeringLab.IK
         public Vector3 ViewAngles => new Vector3(yaw, pitch, distance);
         GUIStyle heading, text, muted, action;
         Texture2D flat, hover;
-        const float Footer = 195;
+        const float Footer = 218;
         float ViewWidth => gameWidth > 0 ? gameWidth : Screen.width;
         float ViewHeight => gameHeight > 0 ? gameHeight : Screen.height;
         float UIScale => Mathf.Max(1, ViewWidth / 1280f);

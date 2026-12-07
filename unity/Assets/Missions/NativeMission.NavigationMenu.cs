@@ -73,7 +73,7 @@ namespace EngineeringLab.Missions
             }
             GUI.FocusControl(null);
             GUI.depth = -10000;
-            GUI.ModalWindow(GetEntityId().GetHashCode(), new Rect(0, 0, width, height), _ => DrawNavigationContents(width, height), GUIContent.none, GUIStyle.none);
+            GUI.ModalWindow(GetEntityId().GetHashCode(), HUDPixels(new Rect(0, 0, width, height)), _ => DrawNavigationContents(width, height), GUIContent.none, GUIStyle.none);
             return true;
         }
 
@@ -83,20 +83,20 @@ namespace EngineeringLab.Missions
             float panelWidth = Mathf.Min(620, Mathf.Max(240, width - 32));
             float left = Mathf.Max(8, (width - panelWidth) / 2), top = 16;
             Card(new Rect(left, top, panelWidth, Mathf.Max(160, height - 32)), Surface);
-            GUI.Label(new Rect(left + 20, top + 18, panelWidth - 130, 36), "Choose a lab", hudTitle);
+            HUDLabel(new Rect(left + 20, top + 18, panelWidth - 130, 36), "Choose a lab", hudTitle);
             bool oldEnabled = GUI.enabled;
             GUI.enabled = navigationLoad == null;
             if (Action(new Rect(left + panelWidth - 100, top + 16, 80, 40), "Close")) CloseNavigationMenu();
-            GUI.Label(new Rect(left + 20, top + 65, panelWidth - 40, 42), "Playable scenarios and navigation lessons. Each opens paused; your current run stays paused when you close this menu.", hudSmall);
+            HUDLabel(new Rect(left + 20, top + 65, panelWidth - 40, 42), "Playable scenarios and navigation lessons. Each opens paused; your current run stays paused when you close this menu.", hudSmall);
             var viewport = new Rect(left + 20, top + 118, panelWidth - 40, Mathf.Max(60, height - 218));
             float rowWidth = Mathf.Max(160, viewport.width - 20);
-            navigationScroll = GUI.BeginScrollView(viewport, navigationScroll, new Rect(0, 0, rowWidth, LabScenes.Names.Length * 62), false, false);
+            navigationScroll = HUDScroll(viewport, navigationScroll, new Rect(0, 0, rowWidth, LabScenes.Names.Length * 62));
             for (int i = 0; i < LabScenes.Names.Length; i++)
                 if (Action(new Rect(0, i * 62, rowWidth, 52), (i + 1).ToString("00") + "   " + LabScenes.Titles[i] + (i == kind ? "   · current" : ""), false, i == kind)) LoadMissionScene(i);
             GUI.EndScrollView();
             GUI.enabled = oldEnabled;
             string status = navigationLoad != null ? "Opening lab…" : navigationError;
-            GUI.Label(new Rect(left + 20, height - 72, panelWidth - 40, 44), status, hudSmall);
+            HUDLabel(new Rect(left + 20, height - 72, panelWidth - 40, 44), status, hudSmall);
         }
     }
 }
