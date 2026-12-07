@@ -29,6 +29,16 @@ namespace EngineeringLab.AnimationBlending  {
                 mix.SetInputWeight(1,s.weight);
                 graph.Connect(mix,0,layers,0);
             }
+            else if(s.job==BlendJob.Reaction) {
+                // Lean is an authored animated base pose, not a second additive delta.
+                // Mix matching-phase absolute walk clips before applying the hit layer.
+                var basePose=AnimationMixerPlayable.Create(graph,2);
+                graph.Connect(walk,0,basePose,0);
+                graph.Connect(lean,0,basePose,1);
+                basePose.SetInputWeight(0,1-Mathf.Abs(s.lean)/40);
+                basePose.SetInputWeight(1,Mathf.Abs(s.lean)/40);
+                graph.Connect(basePose,0,layers,0);
+            }
             else {
                 graph.Connect(walk,0,layers,0);
             }
@@ -38,10 +48,6 @@ namespace EngineeringLab.AnimationBlending  {
                 if(s.safe||fixedReference)layers.SetLayerMaskFromAvatarMask(1,upper);
             }
             if(s.job==BlendJob.Reaction) {
-                graph.Connect(lean,0,layers,1);
-                layers.SetInputWeight(1,Mathf.Abs(s.lean)/40);
-                layers.SetLayerAdditive(1,true);
-                layers.SetLayerMaskFromAvatarMask(1,torso);
                 var delta=AnimationMixerPlayable.Create(graph,2);
                 var zero=AnimationClipPlayable.Create(graph,clips[7]);
                 graph.Connect(zero,0,delta,0);
@@ -61,7 +67,7 @@ namespace EngineeringLab.AnimationBlending  {
             walk.SetTime(Mathf.Repeat(t,1));
             run.SetTime(Mathf.Repeat(settings.safe||reference?t:t/.6f,1)*.6f);
             aim.SetTime((settings.angle+60)/120);
-            lean.SetTime(0);
+            lean.SetTime(Mathf.Repeat(t,1));
             reaction.SetTime(t);
             graph.Evaluate(0);
             var a=new float[7];

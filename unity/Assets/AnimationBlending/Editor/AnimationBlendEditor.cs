@@ -81,6 +81,11 @@ namespace EngineeringLab.AnimationBlending.Editor  {
             EditorUtility.SetDirty(m);
             return m;
         }
+        static float[] LeaningWalk(float t,float lean) {
+            var pose=BlendModel.Clip(t);
+            pose[5]+=lean;
+            return pose;
+        }
         [MenuItem("Engineering Lab/Animation Blending/Create or Rebuild Scene")]
         public static void CreateScene() {
             Directory.CreateDirectory(Folder);
@@ -93,19 +98,7 @@ namespace EngineeringLab.AnimationBlending.Editor  {
                 Clip("Walk",1,t=>BlendModel.Clip(t)),Clip("Run",.6f,t=>BlendModel.Clip(t,true)),Clip("Aim",1,t=>new[] {
                     -.2f,0,.2f,0,1.2f,0,Mathf.Lerp(-60,60,t)
                 }
-                ),Clip("LeanPositive",1,t=>new[] {
-                    0f,0,0,0,0,40,0
-                }
-                ,new[] {
-                    5
-                }
-                ),Clip("LeanNegative",1,t=>new[] {
-                    0f,0,0,0,0,-40,0
-                }
-                ,new[] {
-                    5
-                }
-                ),Clip("HitPositive",1,t=>new[] {
+                ),Clip("LeanPositive",1,t=>LeaningWalk(t,40)),Clip("LeanNegative",1,t=>LeaningWalk(t,-40)),Clip("HitPositive",1,t=>new[] {
                     0f,0,0,0,0,40*BlendModel.Envelope(t),0
                 }
                 ,new[] {
