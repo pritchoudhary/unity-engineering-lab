@@ -20,7 +20,6 @@ namespace EngineeringLab.AnimationBlending  {
             lean=AnimationClipPlayable.Create(graph,clips[s.lean>=0?3:4]);
             reaction=AnimationClipPlayable.Create(graph,clips[s.kick>=0?5:6]);
             var layers=AnimationLayerMixerPlayable.Create(graph,3);
-            graph.Connect(walk,0,layers,0);
             layers.SetInputWeight(0,1);
             if(s.job==BlendJob.Gait) {
                 var mix=AnimationMixerPlayable.Create(graph,2);
@@ -28,8 +27,10 @@ namespace EngineeringLab.AnimationBlending  {
                 graph.Connect(run,0,mix,1);
                 mix.SetInputWeight(0,1-s.weight);
                 mix.SetInputWeight(1,s.weight);
-                graph.Disconnect(layers,0);
                 graph.Connect(mix,0,layers,0);
+            }
+            else {
+                graph.Connect(walk,0,layers,0);
             }
             if(s.job==BlendJob.Aim) {
                 graph.Connect(aim,0,layers,1);
@@ -51,7 +52,7 @@ namespace EngineeringLab.AnimationBlending  {
                 layers.SetInputWeight(2,s.weight);
                 layers.SetLayerAdditive(2,s.safe||fixedReference);
                 layers.SetLayerMaskFromAvatarMask(2,torso);
-                // Override uses the full authored kick pose, with its amplitude authored by clip time-independent scaling below.
+                // Scale the authored delta first, then apply the same layer weight in both rules.
             }
             AnimationPlayableOutput.Create(graph,"Measured transform channels",animator).SetSourcePlayable(layers);
             graph.Play();
