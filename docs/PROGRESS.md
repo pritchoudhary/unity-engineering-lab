@@ -527,6 +527,12 @@ Twenty-two implementations are reviewed; 21 are merged and live. IK’s native P
 
 Temporary IK preview server stopped after checks; Unity left in Edit mode on IKLab. Source branch feat/inverse-kinematics-lab is prepared for review. The separate Scene Health content draft is PR #20; actual GIF capture remains pending.
 
+
+## December7 — Portfoliobox card briefing candidate (unpublished)
+
+Prepared an isolated website improvement:each gallery card now has Try a change /Read the evidence /Find the limit, using its real project guidance with independent accessible disclosures. Distinct artwork and existing career/contact/route work are preserved. Mirror22-route static build, TypeScript,199Node tests and DOM/routing audit pass. Actual native Chrome desktop and390×844/1280×800 card controls reviewed, including keyboard toggle and mobile stacking. Same-source static homepage HTML+referencedJS/CSS gzip238248→239990bytes (+1742); not measured network latency or FPS. Nonfatal existing Career CSS unused-preload warning observed.
+
+Read-only Portfoliobox admin confirms four navigation items and21live projects. No admin save/publication, source merge, domain change or Unity action. Candidate source includes22projects; do not publish the whole mirror without approval for that scope and an IK wrapper, or apply the bounded card change to verified21-project release source. Temporary3091preview stopped; Chrome returned to untouchedadmin. Evidence:validation/portfolio-notebooks-2026-12-07/results.md.
 ## December 3 — Animation Blending core milestone
 
 PR #21 is merged with explicit approval at a986695. Counts are 22 reviewed/merged and 21 live. User feedback that IK was unclear in both versions triggered a separate practical-guidance repair in PR #22; it is not included in this branch.

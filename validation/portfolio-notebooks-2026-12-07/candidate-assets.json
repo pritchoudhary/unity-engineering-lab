@@ -1,0 +1,66 @@
+{
+  "scope": "Same statically referenced homepage JS/CSS+HTML scope as baseline. Not browser transfer, FPS or latency.",
+  "projectsInPreparedSource": 22,
+  "liveProjectsLastRecorded": 21,
+  "notebookButtons": 66,
+  "uniqueIds": 97,
+  "ariaControlsResolve": true,
+  "contactSourceLinkPreserved": true,
+  "degreeFreeAboutPreserved": true,
+  "htmlBytes": 225653,
+  "htmlGzipBytes": 38088,
+  "assets": [
+    {
+      "url": "/_next/static/chunks/3514-41d9bd6f050bdecd.js",
+      "bytes": 242237,
+      "gzipBytes": 67566
+    },
+    {
+      "url": "/_next/static/chunks/5478-6900db878285247b.js",
+      "bytes": 7648,
+      "gzipBytes": 3235
+    },
+    {
+      "url": "/_next/static/chunks/8c570809-4aabde8727439c70.js",
+      "bytes": 203721,
+      "gzipBytes": 64114
+    },
+    {
+      "url": "/_next/static/chunks/app/layout-2cf2cd2cffe12aa5.js",
+      "bytes": 2136,
+      "gzipBytes": 1096
+    },
+    {
+      "url": "/_next/static/chunks/app/page-b3dd12f46bddfaad.js",
+      "bytes": 15512,
+      "gzipBytes": 5813
+    },
+    {
+      "url": "/_next/static/chunks/main-app-82c4c930b3014b1c.js",
+      "bytes": 516,
+      "gzipBytes": 224
+    },
+    {
+      "url": "/_next/static/chunks/polyfills-42372ed130431b0a.js",
+      "bytes": 112594,
+      "gzipBytes": 39473
+    },
+    {
+      "url": "/_next/static/chunks/webpack-55407cef7215b92b.js",
+      "bytes": 5560,
+      "gzipBytes": 2794
+    },
+    {
+      "url": "/_next/static/css/69412c47baf043cf.css",
+      "bytes": 18398,
+      "gzipBytes": 4244
+    },
+    {
+      "url": "/_next/static/css/89effb30422d02b8.css",
+      "bytes": 65822,
+      "gzipBytes": 13343
+    }
+  ],
+  "totalGzipBytes": 239990,
+  "totalGzipDeltaBytes": 1742
+}
