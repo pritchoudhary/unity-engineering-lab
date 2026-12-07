@@ -1,0 +1,38 @@
+{
+  "avoidance-4k.gif": {
+    "probe": {
+      "width": 3840,
+      "height": 1440,
+      "r_frame_rate": "20/1",
+      "duration": "4.000000",
+      "nb_read_frames": "80"
+    },
+    "fullyDecoded": true,
+    "mp4FullyDecoded": true,
+    "bytes": 563552
+  },
+  "arrival-4k.gif": {
+    "probe": {
+      "width": 3840,
+      "height": 1440,
+      "r_frame_rate": "20/1",
+      "duration": "4.000000",
+      "nb_read_frames": "80"
+    },
+    "fullyDecoded": true,
+    "mp4FullyDecoded": true,
+    "bytes": 485939
+  },
+  "pursuit-4k.gif": {
+    "probe": {
+      "width": 3840,
+      "height": 1440,
+      "r_frame_rate": "20/1",
+      "duration": "4.000000",
+      "nb_read_frames": "80"
+    },
+    "fullyDecoded": true,
+    "mp4FullyDecoded": true,
+    "bytes": 1348812
+  }
+}
