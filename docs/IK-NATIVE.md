@@ -27,3 +27,10 @@ Original articulated mannequin/robot geometry, a saved generated torso mesh, nat
 This is an original solver demonstration. It does not use an installed Animation Rigging package, Animator, skinned humanoid, balance simulation, walking animation, collision-aware grasp planner or global robot optimizer. Body position stays fixed. The single foot contact is a planar-ramp sample; irregular/narrow supports need more samples and support tests. The staged grasp is visual articulation, not finger collision/contact simulation.
 
 Actual import, saved references, geometry, Play checks, physical inputs, visual captures and profiling are recorded separately in [the native review](../validation/ik-native-polish-2026-12-03/results.md). The implementation is prepared for owner review; execution tests do not establish the owner's aesthetic approval.
+
+
+## December 7: composition and artwork revision
+
+Pritish rejected the full-floor framing result. The replacement uses a large actor-focused viewport and compact right inspector, with one primary action, explicit live-solve/comparison states, scrollable guidance and a visible Fit view control. Three scenarios retain different practical interactions. The procedural mannequin has connected limbs and refined original meshes; cabinet, ramp and arm use beveled industrial props and a cohesive material palette. The background platform can crop; primary interaction geometry must fit.
+
+Clearing pixels outside the camera viewport fixes accumulated hint glyphs and stale margins after switching or resizing. Failure presets and joint-limit buttons deliberately reframe the failed pose; normal dragging preserves the chosen view. Desktop and compact views were inspected in the actual Editor. Final 57 Play checks, 920 primary-corner framing checks at both sizes and saved-scene reference validation pass. This revision is reviewable; aesthetic acceptance remains Pritish’s decision. Broader scene navigation/profile checks are still tracked in the quality ledger. Evidence: [December 7 Editor review](../validation/native-visual-2026-12-07/results.md).

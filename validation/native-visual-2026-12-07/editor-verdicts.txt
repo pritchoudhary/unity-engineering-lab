@@ -17,3 +17,12 @@ REGIONS_PLAY_PASS 40 scenario checks; Game=900x650; physical and visual review s
 DUNGEON_PLAY_PASS 41 scenario checks; Game=900x650; physical and visual review separate
 IK_STUDIO_PLAY_PASS 57 native interaction/transform/contact checks; Game=900x650; physical review separate.
 IK_STUDIO_HOME_FRAME_PASS 1128 actual mesh corners / 3 decorative label renderers disabled; Game=900x650; physical review separate.
+DUNGEON_PLAY_PASS 41 scenario checks; Game=900x650; physical and visual review separate
+IK_STUDIO_INTERACTION_FRAME_PASS 920 primary interaction mesh corners / 3 decorative label renderers disabled; Game=1920x1080; decorative platform may crop; physical review separate.
+IK_STUDIO_PLAY_PASS 57 native interaction/transform/contact checks; Game=1920x1080; physical review separate.
+IK_STUDIO_INTERACTION_FRAME_PASS 920 primary interaction mesh corners / 3 decorative label renderers disabled; Game=1920x1080; decorative platform may crop; physical review separate.
+IK_STUDIO_PLAY_PASS 57 native interaction/transform/contact checks; Game=900x650; physical review separate.
+IK_STUDIO_INTERACTION_FRAME_PASS 920 primary interaction mesh corners / 3 decorative label renderers disabled; Game=900x650; decorative platform may crop; physical review separate.
+IK_STUDIO_PLAY_PASS 57 native interaction/transform/contact checks; Game=1920x1080; physical review separate.
+IK_STUDIO_INTERACTION_FRAME_PASS 920 primary interaction mesh corners / 3 decorative label renderers disabled; Game=1920x1080; decorative platform may crop; physical review separate.
+IK_STUDIO_SAVED_PASS components=498 renderers=155 saved references/materials/shader supported.

@@ -610,3 +610,8 @@ Portfoliobox source/design milestone pushed as568bb32, draftPR24, in portfoliobo
 - FSM26Playchecks pass atboth; observedWarehouse/Interlock controls, compactPulseearlyreleasefailure, scrolling evidence and scenario navigation.
 - Sixfield/generation presentation paths now use rounded native pixels, actual-size fonts and aligned layouts. All115scripts compile. Actual compactfirst-scenario UI/control slices imported/reviewed, with39/59/43/42/40/41Playchecks respectively; all-scenario/desktop/stress visual review remains.
 - Evidence:validation/native-visual-2026-12-07/results.md and sanitizedEditorverdicts. Noexportedplayer/WebGL/deployment/server/merge. AllUnitychanges stay inPR22.
+
+
+### December 7 — IK composition revised after user rejection
+
+Replaced the rejected tiny stage/footer layout with an actor-focused canvas and right inspector. Added draggable labels, explicit ON/OFF controls and visible refitting. Generated and saved original refined artwork in the actual Editor, including meshes, materials and references. Fixed accumulated glyphs in the hint strip and stale pixels outside resized camera viewports. Compact slope/sole failure and repair, assembly stops and restoration, direct reach dragging, guidance and inspector scrolling were physically checked. Final 57 Play and 920 primary-corner framing checks pass at both sizes; saved-scene validation passes 498 components/155 renderers. Full runtime/Editor compilation and diff check pass. All changes remain in PR #22, unmerged; no aesthetic approval is implied and remaining scene work stays open.

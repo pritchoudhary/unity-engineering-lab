@@ -183,6 +183,46 @@ namespace EngineeringLab.IK.Editor
             Debug.Log("IK_STUDIO_PLAY_PASS " + count + " native interaction/transform/contact checks; Game=" + studio.gameWidth + "x" + studio.gameHeight + "; physical review separate.");
         }
 
+        [MenuItem("Tools/Engineering Lab/Validate IK Studio Home Framing")]
+        public static void ValidateHomeFraming()
+        {
+            if (!EditorApplication.isPlaying) throw new Exception("Enter IKStudio Play first.");
+            var studio = UnityEngine.Object.FindAnyObjectByType<IKStudio>();
+            if (!studio) throw new Exception("Open IKStudio.");
+            int corners = 0, labels = 0;
+            for (int job = 0; job < 3; job++)
+            {
+                studio.Select(job); studio.HomeView();
+                var minimum = Vector2.one * float.PositiveInfinity; var maximum = Vector2.one * float.NegativeInfinity;
+                foreach (var renderer in studio.Active.stage.GetComponentsInChildren<MeshRenderer>(true))
+                {
+                    if (!studio.IsPrimaryInteractionRenderer(renderer)) continue;
+                    var bounds = renderer.bounds;
+                    for (int i = 0; i < 8; i++)
+                    {
+                        var p = studio.sceneCamera.WorldToViewportPoint(new Vector3((i & 1) == 0 ? bounds.min.x : bounds.max.x,
+                            (i & 2) == 0 ? bounds.min.y : bounds.max.y, (i & 4) == 0 ? bounds.min.z : bounds.max.z));
+                        if (p.z <= 0 || p.x < .07f || p.x > .93f || p.y < .07f || p.y > .93f)
+                            throw new Exception("IK home frame clips " + job + "/" + renderer.name + ": " + p);
+                        minimum = Vector2.Min(minimum, new Vector2(p.x, p.y)); maximum = Vector2.Max(maximum, new Vector2(p.x, p.y));
+                        corners++;
+                    }
+                }
+                if (Mathf.Max(maximum.x - minimum.x, maximum.y - minimum.y) < .60f)
+                    throw new Exception("IK primary interaction is too small in the canvas: " + job);
+                if (studio.InteractionPixelRect.height < studio.gameHeight * .65f)
+                    throw new Exception("IK interaction canvas lost its vertical space.");
+                foreach (var label in studio.Active.stage.GetComponentsInChildren<TextMesh>(true))
+                {
+                    if (label.GetComponent<Renderer>().enabled || !label.gameObject.activeSelf)
+                        throw new Exception("IK decorative label must retain its object but disable its renderer.");
+                    labels++;
+                }
+            }
+            studio.Select(0);
+            Debug.Log("IK_STUDIO_INTERACTION_FRAME_PASS " + corners + " primary interaction mesh corners / " + labels + " decorative label renderers disabled; Game=" + studio.gameWidth + "x" + studio.gameHeight + "; decorative platform may crop; physical review separate.");
+        }
+
         [MenuItem("Tools/Engineering Lab/Profile IK Spatial Solves")]
         public static void ProfileSolves()
         {
