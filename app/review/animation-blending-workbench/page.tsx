@@ -1,0 +1,4 @@
+import type {Metadata} from 'next';
+import AnimationBlendingStudy from '../../../components/AnimationBlendingStudy';
+export const metadata:Metadata={title:'Animation Blending Workbench — browser review',robots:{index:false,follow:false}};
+export default function AnimationBlendingReview(){return <main id="main" className="wrap" style={{paddingTop:45,paddingBottom:60}}><p className="eyebrow">PROJECT 23 / REVIEW MILESTONE</p><h1 style={{fontSize:'clamp(34px,5vw,58px)',lineHeight:1.1}}>One pose can carry several jobs.</h1><p style={{fontSize:18,lineHeight:1.8,maxWidth:850,margin:'22px 0 32px'}}>Explore how sampling time, layer masks and composition rules change locomotion, aiming and hit recovery. This browser review is not registered in the public experiment index and is not a completed native Unity project.</p><AnimationBlendingStudy/></main>}
