@@ -19,3 +19,9 @@ Planned format: screen recordings and close diagrams, captions and optional voic
 Actual material: validation/ik-2026-12-03 contains browser/native stills and test evidence. No animated footage has been recorded. Any future LinkedIn GIF must follow the saved 3840×1440, 20 fps, 3–5 second standard with #UnityEngineeringLab and no bottom explanation panel.
 
 Unity mapping reference: [Unity Animation Rigging Two Bone IK](https://docs.unity.cn/Packages/com.unity.animation.rigging@1.3/manual/constraints/TwoBoneIKConstraint.html). The package mapping is guidance; this lab uses an original planar analytic/CCD solver and does not claim package equivalence or an installed Animation Rigging constraint.
+
+
+December3 native redesign carryover: a separate IKStudio prototype now demonstrates actual3D Transform reaches, collider-normal foot placement and hinge-constrained tool reach. Plan future shots around moving the handle/bend hint, changing the ramp slope and relaxing a robot stop. Keep target/input fixed for comparisons. These are plans; the current validation folder contains stills only. No production character animation, Animation Rigging package, Unity player or WebGL footage is validated. Finish art, comparison instruments, physical review and the native quality gate before recording.
+
+
+Native polish checkpoint: IKStudio now includes the three directly operated3D contexts, fixed same-input x-ray comparisons and task evidence. Native stills/control/profiling evidence exists in validation/ik-native-polish-2026-12-03. Planned shots: handle + mint hint with fixed+Z reference; level/aligned sole on30° ramp; ±20°/±125° robot stops with identical target and32sweeps. No footage has been recorded. Keep original browser footage and this Unity Editor implementation clearly distinguished; no exported player/WebGL validation. Owner visual review remains open.

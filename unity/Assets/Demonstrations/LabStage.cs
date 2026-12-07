@@ -36,8 +36,8 @@ namespace EngineeringLab.Demonstrations
         float previousK, previousC;
         int previousStudy = -1;
         CubicRail rail;
-        Vector2 scroll;
-        GUIStyle heading, body, small, metric, selectedCase, idleCase;
+        Vector2 scroll, resultScroll;
+        GUIStyle heading, body, small, metric, selectedCase, idleCase, resultStyle, darkLabel, transportHint, worldLabelStyle, toggle;
         Texture2D activeTexture, idleTexture;
         string evidence = "";
         readonly Color dark = new Color(.055f, .12f, .14f);
@@ -392,21 +392,25 @@ namespace EngineeringLab.Demonstrations
         void Styles()
         {
             if (heading != null) return;
-            heading = new GUIStyle(GUI.skin.label) { fontSize = 26, fontStyle = FontStyle.Bold, wordWrap = true };
-            body = new GUIStyle(GUI.skin.label) { fontSize = 15, wordWrap = true };
-            small = new GUIStyle(body) { fontSize = 12 };
+            heading = new GUIStyle(GUI.skin.label) { fontSize = 28, fontStyle = FontStyle.Bold, wordWrap = true };
+            body = new GUIStyle(GUI.skin.label) { fontSize = 16, wordWrap = true };
+            small = new GUIStyle(body) { fontSize = 14 };
             metric = new GUIStyle(body) { fontSize = 15 };
             foreach (var style in new[] { heading, body, small, metric }) style.normal.textColor = Color.white;
             activeTexture = ButtonTexture(accent);
             idleTexture = ButtonTexture(new Color(.12f, .22f, .24f));
-            selectedCase = new GUIStyle(GUI.skin.button) { fontSize = 14, fixedHeight = 34 };
+            selectedCase = new GUIStyle(GUI.skin.button) { fontSize = 15, fixedHeight = 0, wordWrap = true, padding = new RectOffset(8, 8, 7, 7) };
             idleCase = new GUIStyle(selectedCase);
             selectedCase.normal.background = selectedCase.hover.background = activeTexture;
             selectedCase.normal.textColor = selectedCase.hover.textColor = dark;
             idleCase.normal.background = idleCase.hover.background = idleTexture;
             idleCase.normal.textColor = idleCase.hover.textColor = Color.white;
-            GUI.skin.button.fontSize = 14;
-            GUI.skin.button.fixedHeight = 34;
+            // Never mutate the shared GUI.skin: another lab can draw later in this frame.
+            resultStyle = new GUIStyle(metric) { fontSize = 14 };
+            darkLabel = new GUIStyle(small); darkLabel.normal.textColor = dark;
+            transportHint = new GUIStyle(small); transportHint.normal.textColor = dark;
+            worldLabelStyle = new GUIStyle(body) { alignment = TextAnchor.MiddleCenter }; worldLabelStyle.normal.textColor = dark;
+            toggle = new GUIStyle(GUI.skin.toggle) { fontSize = 16, wordWrap = true };
         }
 
         void OnGUI()
@@ -423,7 +427,7 @@ namespace EngineeringLab.Demonstrations
             for (int i = 0; i < 3; i++)
             {
                 GUI.backgroundColor = Color.white;
-                if (GUILayout.Button(cases[(int)tool][i], study == i ? selectedCase : idleCase) && study != i)
+                if (GUILayout.Button(cases[(int)tool][i], study == i ? selectedCase : idleCase, GUILayout.MinHeight(36)) && study != i)
                 {
                     SelectStudy(i);
                 }
@@ -446,9 +450,9 @@ namespace EngineeringLab.Demonstrations
                 stiffness = Slider("Stiffness", stiffness, 12000, 40000, "N/m");
                 damping = Slider("Damping", damping, 600, 4000, "N·s/m");
                 GUILayout.BeginHorizontal();
-                if (GUILayout.Button("Soft")) ApplyVehiclePreset(0);
-                if (GUILayout.Button("Standard")) ApplyVehiclePreset(1);
-                if (GUILayout.Button("Firm")) ApplyVehiclePreset(2);
+                if (GUILayout.Button("Soft", idleCase, GUILayout.MinHeight(36))) ApplyVehiclePreset(0);
+                if (GUILayout.Button("Standard", idleCase, GUILayout.MinHeight(36))) ApplyVehiclePreset(1);
+                if (GUILayout.Button("Firm", idleCase, GUILayout.MinHeight(36))) ApplyVehiclePreset(2);
                 GUILayout.EndHorizontal();
             }
             if (tool == DemoLesson.Tool.Placement)
@@ -458,7 +462,7 @@ namespace EngineeringLab.Demonstrations
                 if (study == 2)
                 {
                     width = Slider("Square width", width, 2, 20, "m");
-                    if (GUILayout.Button("Next seed")) { seed++; GUI.changed = true; }
+                    if (GUILayout.Button("Next seed", idleCase, GUILayout.MinHeight(36))) { seed++; GUI.changed = true; }
                 }
             }
             if (tool == DemoLesson.Tool.Spline)
@@ -468,24 +472,24 @@ namespace EngineeringLab.Demonstrations
                 {
                     bend = nextBend; firstHandle.y = bend; secondHandle.y = bend;
                 }
-                if (GUILayout.Button("Restore curve"))
+                if (GUILayout.Button("Restore curve", idleCase, GUILayout.MinHeight(36)))
                 {
                     firstHandle = new Vector2(1, 4); secondHandle = new Vector2(8, 4);
                     bend = 4; GUI.changed = true;
                 }
-                if (study == 0) constantSpeed = GUILayout.Toggle(constantSpeed, "Constant speed");
+                if (study == 0) constantSpeed = GUILayout.Toggle(constantSpeed, "Constant speed", toggle);
                 if (study == 1) roadWidth = Slider("Road width", roadWidth, .5f, 3, "m");
                 if (study == 2) wait = Slider("Endpoint wait", wait, 0, 2, "s");
             }
             if (tool == DemoLesson.Tool.SceneHealth)
             {
-                includeInactive = GUILayout.Toggle(includeInactive, "Include inactive pool");
+                includeInactive = GUILayout.Toggle(includeInactive, "Include inactive pool", toggle);
 #if UNITY_EDITOR
-                if (GUILayout.Button("Resolve selected exercise")) { ResolveHealth(); GUI.changed = true; }
+                if (GUILayout.Button("Resolve selected exercise", idleCase, GUILayout.MinHeight(36))) { ResolveHealth(); GUI.changed = true; }
 #else
                 bool canRepair = GUI.enabled;
                 GUI.enabled = canRepair && study != 0;
-                if (GUILayout.Button(study == 0 ? "Missing-script repair · Editor only" : "Resolve selected exercise")) { ResolveHealth(); GUI.changed = true; }
+                if (GUILayout.Button(study == 0 ? "Missing-script repair · Editor only" : "Resolve selected exercise", idleCase, GUILayout.MinHeight(36))) { ResolveHealth(); GUI.changed = true; }
                 GUI.enabled = canRepair;
 #endif
             }
@@ -505,18 +509,17 @@ namespace EngineeringLab.Demonstrations
             DrawTransport(panel);
             DrawResults(panel);
             HandleWorldInput(panel, Event.current);
-            var labelStyle = new GUIStyle(body) { alignment = TextAnchor.MiddleCenter };
-            labelStyle.normal.textColor = dark;
+
             if (tool == DemoLesson.Tool.SceneHealth)
             {
                 string[] labels = { "Migration component", "Required dependency", "Inactive pool" };
                 for (int i = 0; i < 3; i++)
-                    WorldLabel(new Vector3((i - 1) * 2.5f, -.25f, 0), labels[i], labelStyle);
+                    WorldLabel(new Vector3((i - 1) * 2.5f, -.25f, 0), labels[i], worldLabelStyle);
             }
             if (tool == DemoLesson.Tool.Vehicle)
             {
-                WorldLabel(new Vector3(-1.2f, -.25f, 0), "Rear axle", labelStyle);
-                WorldLabel(new Vector3(1.2f, -.25f, 0), "Front axle", labelStyle);
+                WorldLabel(new Vector3(-1.2f, -.25f, 0), "Rear axle", worldLabelStyle);
+                WorldLabel(new Vector3(1.2f, -.25f, 0), "Front axle", worldLabelStyle);
             }
         }
 
@@ -556,24 +559,22 @@ namespace EngineeringLab.Demonstrations
             GUILayout.BeginHorizontal();
             if (tool != DemoLesson.Tool.SceneHealth && tool != DemoLesson.Tool.Placement)
             {
-                if (GUILayout.Button(playing ? "Pause" : "Play", idleCase)) playing = !playing;
-                if (GUILayout.Button("Reset time", idleCase)) ResetTime();
+                if (GUILayout.Button(playing ? "Pause" : "Play", idleCase, GUILayout.MinHeight(36))) playing = !playing;
+                if (GUILayout.Button("Reset time", idleCase, GUILayout.MinHeight(36))) ResetTime();
             }
-            if (GUILayout.Button("Reset view", idleCase)) ResetView();
+            if (GUILayout.Button("Reset view", idleCase, GUILayout.MinHeight(36))) ResetView();
             GUILayout.EndHorizontal();
             if (tool == DemoLesson.Tool.Vehicle || tool == DemoLesson.Tool.Spline)
             {
                 GUILayout.BeginHorizontal();
-                var darkLabel = new GUIStyle(small); darkLabel.normal.textColor = dark;
                 GUILayout.Label($"{time:F2} s", darkLabel, GUILayout.Width(55));
                 float next = GUILayout.HorizontalSlider(time, 0, 4);
                 if (next != time) { time = next; playing = false; }
                 GUILayout.EndHorizontal();
             }
-            var hint = new GUIStyle(small); hint.normal.textColor = dark;
             string action = tool == DemoLesson.Tool.Spline ? "Drag orange handles" :
                 tool == DemoLesson.Tool.Spring ? "Drag the mass, then press Play" : "Use the controls to compare";
-            GUILayout.Label(action + " · Right-drag to orbit · Scroll to zoom", hint);
+            GUILayout.Label(action + " · Right-drag: orbit · Wheel: zoom", transportHint);
             GUILayout.EndArea();
         }
 
@@ -584,8 +585,9 @@ namespace EngineeringLab.Demonstrations
             GUI.color = Color.white;
             GUILayout.BeginArea(new Rect(panel + 18, Screen.height - ResultsHeight + 10,
                 Screen.width - panel - 36, ResultsHeight - 16));
-            var resultStyle = new GUIStyle(metric) { fontSize = 13 };
+            resultScroll = GUILayout.BeginScrollView(resultScroll);
             GUILayout.Label(evidence.Replace("\n\n", "\n"), resultStyle);
+            GUILayout.EndScrollView();
             GUILayout.EndArea();
         }
 

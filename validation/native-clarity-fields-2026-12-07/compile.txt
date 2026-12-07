@@ -1,0 +1,5 @@
+runtime (75 files) exit 0
+
+editor (40 files) exit 0
+unity/Assets/InverseKinematics/Editor/IKStudioEditor.cs(214,78): warning CS0618: 'FindObjectsSortMode' is obsolete: 'FindObjectsSortMode has been deprecated. Use the FindObjectsByType overloads that do not take a FindObjectsSortMode parameter.'
+unity/Assets/InverseKinematics/Editor/IKStudioEditor.cs(214,31): warning CS0618: 'Object.FindObjectsByType<T>(FindObjectsSortMode)' is obsolete: 'FindObjectsByType with FindObjectsSortMode parameter has been deprecated. Use FindObjectsByType<T>() or FindObjectsByType<T>(FindObjectsInactive) instead. InstanceID will be replaced in the future with EntityId and previous sort order cannot be maintained.'

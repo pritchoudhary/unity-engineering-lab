@@ -1,0 +1,112 @@
+[
+  {
+    "path": "unity/Assets/SpringLab/SpringStudio.cs.meta",
+    "sha256": "97aa0d1346b7380dea0580c2d10588fb26c782597cfcde2484eb8e4f8238ddce",
+    "reviewProjectBytesMatch": true
+  },
+  {
+    "path": "unity/Assets/SpringLab/SpringStudio.Presentation.cs",
+    "sha256": "8b30d03a6ac17a5f1ce1a146b3b255f9ff5bddc6fbdebdc0c277404181c6b26c",
+    "reviewProjectBytesMatch": true
+  },
+  {
+    "path": "unity/Assets/SpringLab/SpringStudio.Presentation.cs.meta",
+    "sha256": "946445b3f5905355c2a3a61a6ed70d525a02431b14b2a170baab77725901e6f2",
+    "reviewProjectBytesMatch": true
+  },
+  {
+    "path": "unity/Assets/SpringLab/SpringStudio.cs",
+    "sha256": "76d02847ae2931d0efed8a3080523935c941c03b723b3a39a539113ddbc8504e",
+    "reviewProjectBytesMatch": true
+  },
+  {
+    "path": "unity/Assets/SpringLab/StudioArt/Mint.mat",
+    "sha256": "e306b7aa18e1bcc2566a27793fa0c743d84660d78bfaa37654053f8431a42341",
+    "reviewProjectBytesMatch": true
+  },
+  {
+    "path": "unity/Assets/SpringLab/StudioArt/Petrol.mat",
+    "sha256": "4acbae899858eca50df85f8e9c01828ffb10be3151108ae6a7f21939f956981b",
+    "reviewProjectBytesMatch": true
+  },
+  {
+    "path": "unity/Assets/SpringLab/StudioArt/Ceramic.mat",
+    "sha256": "159cc3d530c84ebb7fa956ae0cc705ac0864db360351265f8788c5f1221caa5a",
+    "reviewProjectBytesMatch": true
+  },
+  {
+    "path": "unity/Assets/SpringLab/StudioArt/Ceramic.mat.meta",
+    "sha256": "8fffa5740d918acb5eb35f4fb6b1a4f24fd0765072820f34cbb2eb6823f57ed2",
+    "reviewProjectBytesMatch": true
+  },
+  {
+    "path": "unity/Assets/SpringLab/StudioArt/Graphite.mat.meta",
+    "sha256": "a46b82bf3a2abfc9e5201b7dbecfada030dabdde9eb9406c9f6fa4b19ab29cc4",
+    "reviewProjectBytesMatch": true
+  },
+  {
+    "path": "unity/Assets/SpringLab/StudioArt/Mint.mat.meta",
+    "sha256": "c577d2e67e03e95a04332097276e438dea2595c6441ff290693a75cc73a91c1f",
+    "reviewProjectBytesMatch": true
+  },
+  {
+    "path": "unity/Assets/SpringLab/StudioArt/Copper.mat.meta",
+    "sha256": "22e8aa4c1ed9b1721f0c383cc729d1726bb4251df51e18ad05a56492c87878a5",
+    "reviewProjectBytesMatch": true
+  },
+  {
+    "path": "unity/Assets/SpringLab/StudioArt/Petrol.mat.meta",
+    "sha256": "64a1eb1ef067b30a295ff0018af3f434b6637691ba51bcdd82373e40d1a6387f",
+    "reviewProjectBytesMatch": true
+  },
+  {
+    "path": "unity/Assets/SpringLab/StudioArt/Copper.mat",
+    "sha256": "af7637f49a4c538fe146e0d0a3367f7cffb066a09679de385d6eccc5d276c94c",
+    "reviewProjectBytesMatch": true
+  },
+  {
+    "path": "unity/Assets/SpringLab/StudioArt/Graphite.mat",
+    "sha256": "c40b82b75beb60d9cc59e12a487a444b4cca017df7876fa48f646e51c847494b",
+    "reviewProjectBytesMatch": true
+  },
+  {
+    "path": "unity/Assets/SpringLab/Editor/SpringStudioEditor.cs",
+    "sha256": "3e0b2278c94b361c7763b2731c1f658aa449dd308d40b20c52ec28336feba885",
+    "reviewProjectBytesMatch": true
+  },
+  {
+    "path": "unity/Assets/SpringLab/Editor/SpringStudioValidation.cs",
+    "sha256": "4d438ca4a4063b9ff815d0a878586d786481934866fc9e12ade6798f8970f71a",
+    "reviewProjectBytesMatch": true
+  },
+  {
+    "path": "unity/Assets/SpringLab/Editor/SpringStudioEditor.cs.meta",
+    "sha256": "92a9538ecaaddb3f479b3126d20bd42843d8ef044239f03cc86c1e187d2964be",
+    "reviewProjectBytesMatch": true
+  },
+  {
+    "path": "unity/Assets/SpringLab/Editor/SpringStudioValidation.cs.meta",
+    "sha256": "d017059d36432edddbeba8dd215352b8380b8b3bef70d92b93150026f658dec8",
+    "reviewProjectBytesMatch": true
+  },
+  {
+    "path": "unity/Assets/SpringLab/StudioArt.meta",
+    "sha256": "a0bdd4534e9f194aeea0a6a2eee2de84cccfb8f9060d21be34dfcb281707d572",
+    "reviewProjectBytesMatch": true
+  },
+  {
+    "path": "unity/Assets/Scenes/SpringStudio.unity",
+    "sha256": "8b86a42337fcec5befaefd819a0a401a1e06e4e2261a304fdd1da53caad00c4d",
+    "reviewProjectBytesMatch": true
+  },
+  {
+    "path": "unity/Assets/Scenes/SpringStudio.unity.meta",
+    "sha256": "cfc4e9e8cd767fcadbe72a4e76b76c0d89329786ff4e1259d0de413becca9c72",
+    "reviewProjectBytesMatch": true
+  },
+  {
+    "path": "unity/ProjectSettings/EditorBuildSettings.asset",
+    "sha256": "6b415f0285e239d4d1d67ce9867f7f39a81727f08f450423a6e29e72e2253b76",
+    "reviewProjectBytesMatch": true
+  }
+]

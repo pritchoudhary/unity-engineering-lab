@@ -75,3 +75,5 @@ The user explicitly opted out of exported-player checks for all projects. Do not
 ## December 3 checkpoint
 
 The December 1 Quaternion/source and direct-link releases are complete: 21 projects are merged and live. Inverse Kinematics Lab now has a reviewed browser/native implementation with its actual checks in `validation/ik-2026-12-03/results.md`; it remains a feature-branch review, without merge or publication approval inferred. Current counts: 22 reviewed implementations, 21 merged, 21 live. Three implementations remain toward 25 by December 6: Animation Blending Workbench, Rope & Cable Dynamics and Collision Response Lab. The date is a delivery target, not a reason to skip acceptance.
+
+December 3 merge update: PR #21 is now merged at a986695. Current count is 22 reviewed/merged and 21 live. IK remains unpublished. Practical onboarding repairs are in review after user feedback; Animation Blending Workbench remains the next new implementation.

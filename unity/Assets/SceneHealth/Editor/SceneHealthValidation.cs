@@ -41,6 +41,28 @@ namespace EngineeringLab.SceneHealth.Editor
                 var migrationReport=SceneHealthScanner.Scan(scene,migration);
                 Check(migrationReport.Findings.Count(f=>f.Rule=="missing-script")==1,"real missing-script slot detected");
                 Check(GameObjectUtility.GetMonoBehavioursWithMissingScriptCount(migration)==1,"read-only scan preserves missing slot");
+                example.RequiredTarget=null;
+                var dependency=SceneHealthScanner.Scan(scene,player).Findings.Single(f=>f.Rule=="required-reference");
+                Check(!SceneHealthRepairs.CanAssign(dependency,null),"repair needs an explicit target");
+                Check(SceneHealthRepairs.CanAssign(dependency,root),"inactive same-scene dependency can be repaired");
+                SceneHealthRepairs.Assign(dependency,root);
+                Check(example.RequiredTarget==root && !root.activeSelf,"repair assigns actual field without enabling pool");
+                Check(SceneHealthScanner.Scan(scene,player).Findings.All(f=>f.Rule!="required-reference"),"repair evidence comes from a new scan");
+                Check(!SceneHealthRepairs.CanAssign(dependency,player),"old finding cannot overwrite a repaired reference");
+                example.RequiredTarget=null;
+                var fake=new HealthFinding{Owner=player,Component=example,Rule="required-reference",Property="OptionalTarget"};
+                Check(!SceneHealthRepairs.CanAssign(fake,root),"repair does not infer optional fields");
+                fake.Property=nameof(SceneHealthExample.RequiredTarget);fake.Rule="missing-script";
+                Check(!SceneHealthRepairs.CanAssign(fake,root),"missing-script data never removed by dependency repair");
+                fake.Rule="required-reference";fake.Owner=root;
+                Check(!SceneHealthRepairs.CanAssign(fake,root),"mismatched finding owner rejected");
+                var foreign=EditorSceneManager.NewPreviewScene();
+                try
+                {
+                    var other=new GameObject("Other scene target");SceneManager.MoveGameObjectToScene(other,foreign);
+                    Check(!SceneHealthRepairs.CanAssign(dependency,other),"cross-scene target rejected");
+                }
+                finally { EditorSceneManager.ClosePreviewScene(foreign); }
                 Debug.Log("SCENE_HEALTH_VALIDATION_PASSED: "+checks+" checks. Stale-identity asset reference detection remains best-effort, not exhaustive.");
             }
             finally{EditorSceneManager.ClosePreviewScene(scene);}

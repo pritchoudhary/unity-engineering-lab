@@ -1,0 +1,81 @@
+{
+  "unity": "6000.5.2f1",
+  "editor_project": "/Users/pritishchoudhary/Documents/Codex/2026-10-29/le/outputs/inverse-kinematics-source/unity",
+  "source": [
+    {
+      "file": "unity/Assets/InverseKinematics/IKSpatial.cs",
+      "sha256": "239143f99136b60cea9220d14f27a4d46e0702016ffa9d80c120bb926584a631",
+      "matches_editor_project": true
+    },
+    {
+      "file": "unity/Assets/InverseKinematics/IKStudio.cs",
+      "sha256": "a579806146706912b2dc405be8c8f4d27e3f18697e5423efb0ead80f1c1b4006",
+      "matches_editor_project": true
+    },
+    {
+      "file": "unity/Assets/InverseKinematics/Editor/IKStudioEditor.cs",
+      "sha256": "d02577b28d908acd83a99600354318d97a2bbd2a0528d8c6730d8fa1d5f224d9",
+      "matches_editor_project": true
+    },
+    {
+      "file": "unity/Assets/Scenes/IKStudio.unity",
+      "sha256": "d60f44900d9e6220b91e3c28c6539d3745db0d8f17b1f536d815cb90d5b3a16c",
+      "matches_editor_project": true
+    },
+    {
+      "file": "unity/ProjectSettings/EditorBuildSettings.asset",
+      "sha256": "590aa12e346f8bba8a16862bc31b13450ece4de6dc56b49a4bffb17ad3f41632",
+      "matches_editor_project": true
+    },
+    {
+      "file": "unity/Assets/InverseKinematics/StudioArt/Mint.mat",
+      "sha256": "84061af92c89e4de45cbc55fe4046f7a172cf4eae9eb6e7003d6af053113efea",
+      "matches_editor_project": true
+    },
+    {
+      "file": "unity/Assets/InverseKinematics/StudioArt/Petrol.mat",
+      "sha256": "11e0527a262db503cacff8eaac9e04a2eeaa4e0903e692c4875d5188e216c6a8",
+      "matches_editor_project": true
+    },
+    {
+      "file": "unity/Assets/InverseKinematics/StudioArt/Ceramic.mat",
+      "sha256": "becf9b6e3fd0713331df69c8360f52745917c1a792599d5601a647904ff21ec9",
+      "matches_editor_project": true
+    },
+    {
+      "file": "unity/Assets/InverseKinematics/StudioArt/Ceramic.mat.meta",
+      "sha256": "e7e3fd53a602caee4748ec3716a6875e039ba2d6cc866498f21b247682097ea0",
+      "matches_editor_project": true
+    },
+    {
+      "file": "unity/Assets/InverseKinematics/StudioArt/Graphite.mat.meta",
+      "sha256": "1760c8d4f8fe696b527c1235336df5b5c767f843648df59d23252e2150cf711e",
+      "matches_editor_project": true
+    },
+    {
+      "file": "unity/Assets/InverseKinematics/StudioArt/Mint.mat.meta",
+      "sha256": "53ca26b0ca4cf9913c7513894587e9fd2d75f2943f2beca5d181bccbacd85fc8",
+      "matches_editor_project": true
+    },
+    {
+      "file": "unity/Assets/InverseKinematics/StudioArt/Copper.mat.meta",
+      "sha256": "d4f1154f5ebfd8dda3ab0be1403f4a8fcf89ab47f138263c644a842b2260fc29",
+      "matches_editor_project": true
+    },
+    {
+      "file": "unity/Assets/InverseKinematics/StudioArt/Petrol.mat.meta",
+      "sha256": "3ee4d2759524114ef6f393d7a97f996b7ed0d3a5cff4138f59599a631e6d06eb",
+      "matches_editor_project": true
+    },
+    {
+      "file": "unity/Assets/InverseKinematics/StudioArt/Copper.mat",
+      "sha256": "6eb6dd2074fe574ed84ef30ab6935371cef0f850ffa907bad42346977895f79f",
+      "matches_editor_project": true
+    },
+    {
+      "file": "unity/Assets/InverseKinematics/StudioArt/Graphite.mat",
+      "sha256": "4106a6e217a00bab977c040aefa3312ef3339684aad33159b87568791251ce40",
+      "matches_editor_project": true
+    }
+  ]
+}

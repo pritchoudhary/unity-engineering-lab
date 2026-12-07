@@ -47,6 +47,7 @@ namespace EngineeringLab.Missions
 
         void FieldDirectionControl(Rect rect, string label, Vector2 direction)
         {
+            rect = HUDPixels(rect);
             int control = GUIUtility.GetControlID(label.GetHashCode() ^ 0x465044, FocusType.Passive, rect);
             var input = Event.current;
             bool hover = rect.Contains(input.mousePosition);
@@ -257,7 +258,7 @@ namespace EngineeringLab.Missions
             if (kind != 8 && kind != 9) return;
             ClearFieldCaptureIfRequested();
             if (!running || complete) { ResetFieldInput(); ClearFieldCaptureIfRequested(); }
-            GUI.Label(new Rect(x, y, width, 40), "Move with WASD / arrows, or hold a direction.", hudSmall); y += 46;
+            HUDLabel(new Rect(x, y, width, 40), "Move with WASD / arrows, or hold a direction.", hudSmall); y += 46;
             bool wasEnabled = GUI.enabled;
             GUI.enabled = wasEnabled && running && !complete;
             float key = (width - 18) / 4;
@@ -269,27 +270,27 @@ namespace EngineeringLab.Missions
             y += 52;
             if (!running && !complete)
             {
-                GUI.Label(new Rect(x, y, width, 22), "Movement waits for Run.", hudSmall); y += 28;
+                HUDLabel(new Rect(x, y, width, 22), "Movement waits for Run.", hudSmall); y += 28;
             }
             if (kind == 8)
             {
                 if (Action(new Rect(x, y, width, 38), fieldFramingGuides ? "Hide framing guides" : "Show framing guides")) fieldFramingGuides = !fieldFramingGuides;
                 y += 48;
-                GUI.Label(new Rect(x, y, width, 65), "White: a 5% safe margin for the actor pivot. Teal: the camera dead zone in world metres.", hudSmall); y += 76;
+                HUDLabel(new Rect(x, y, width, 65), "White: a 5% safe margin for the actor pivot. Teal: the camera dead zone in world metres.", hudSmall); y += 76;
             }
             else
             {
-                GUI.Label(new Rect(x, y, width, 24), complete ? "ALL RELAYS ACTIVE" : "NEXT RELAY " + (progress + 1), hudKicker); y += 30;
+                HUDLabel(new Rect(x, y, width, 24), complete ? "ALL RELAYS ACTIVE" : "NEXT RELAY " + (progress + 1), hudKicker); y += 30;
                 if (!complete && progress < markers.Count)
                 {
-                    GUI.Label(new Rect(x, y, width, 24), "Distance: " + fieldRelayDistance.ToString("F2") + " m / 1.50 m", hudBody); y += 30;
-                    GUI.Label(new Rect(x, y, width, 44), fieldSightClear ? "Sight: clear. The teal query reaches the relay." : "Sight: blocked. The red query stops at cover.", hudSmall); y += 50;
+                    HUDLabel(new Rect(x, y, width, 24), "Distance: " + fieldRelayDistance.ToString("F2") + " m / 1.50 m", hudBody); y += 30;
+                    HUDLabel(new Rect(x, y, width, 44), fieldSightClear ? "Sight: clear. The teal query reaches the relay." : "Sight: blocked. The red query stops at cover.", hudSmall); y += 50;
                     GUI.enabled = wasEnabled && running && fieldInRange && fieldSightClear;
                     if (Action(new Rect(x, y, width, 42), "Activate relay  [E]", true)) Interact();
                     GUI.enabled = wasEnabled; y += 52;
                     if (running && (!fieldInRange || !fieldSightClear))
                     {
-                        GUI.Label(new Rect(x, y, width, 44), !fieldSightClear ? "Walk around the solid cover, then check range." : "Move the next relay inside your interaction ring.", hudSmall); y += 50;
+                        HUDLabel(new Rect(x, y, width, 44), !fieldSightClear ? "Walk around the solid cover, then check range." : "Move the next relay inside your interaction ring.", hudSmall); y += 50;
                     }
                 }
             }
@@ -321,20 +322,20 @@ namespace EngineeringLab.Missions
         void DrawFieldOverlays(float scale)
         {
             if ((kind != 8 && kind != 9) || !view || !actor) return;
-            if (fieldGuideLabel == null) fieldGuideLabel = LabelStyle(13, new Color(.84f, .88f, .88f));
+            if (fieldGuideLabel == null) fieldGuideLabel = LabelStyle(14, new Color(.84f, .88f, .88f));
             Rect stage = FieldViewportRect(scale);
             if (kind == 8 && fieldFramingGuides)
             {
                 var safe = new Rect(stage.x + stage.width * .05f, stage.y + stage.height * .05f, stage.width * .90f, stage.height * .90f);
                 FieldOutline(safe, new Color(.76f, .80f, .78f));
-                GUI.Label(new Rect(safe.xMax - 218, safe.yMax - 27, 210, 22), "SAFE FRAME  /  5% MARGIN", fieldGuideLabel);
+                HUDLabel(new Rect(safe.xMax - 218, safe.yMax - 27, 210, 22), "SAFE FRAME  /  5% MARGIN", fieldGuideLabel);
                 Vector2 a = FieldWorldToCanvas(cameraCenter + new Vector3(-tuning, 0, -tuning), scale);
                 Vector2 b = FieldWorldToCanvas(cameraCenter + new Vector3(tuning, 0, tuning), scale);
                 Rect dead = Rect.MinMaxRect(Mathf.Max(stage.x, Mathf.Min(a.x, b.x)), Mathf.Max(stage.y, Mathf.Min(a.y, b.y)),
                     Mathf.Min(stage.xMax, Mathf.Max(a.x, b.x)), Mathf.Min(stage.yMax, Mathf.Max(a.y, b.y)));
                 FieldOutline(dead, Teal, 2);
                 if (dead.width > 120 && dead.height > 45)
-                    GUI.Label(new Rect(dead.x + 7, dead.y + 7, Mathf.Min(210, dead.width - 14), 22), "DEAD ZONE  /  " + tuning.ToString("F1") + " m", fieldGuideLabel);
+                    HUDLabel(new Rect(dead.x + 7, dead.y + 7, Mathf.Min(210, dead.width - 14), 22), "DEAD ZONE  /  " + tuning.ToString("F1") + " m", fieldGuideLabel);
             }
             if (progress < markers.Count)
             {
@@ -344,7 +345,7 @@ namespace EngineeringLab.Missions
                     + new Vector2(delta.x, delta.z).magnitude.ToString("F1") + " m";
                 float width = Mathf.Min(stage.width - 24, 420);
                 Card(new Rect(stage.x + 12, stage.y + 10, width, 35), Surface);
-                GUI.Label(new Rect(stage.x + 22, stage.y + 19, width - 20, 22), label, hudSmall);
+                HUDLabel(new Rect(stage.x + 22, stage.y + 19, width - 20, 22), label, hudSmall);
             }
         }
 
