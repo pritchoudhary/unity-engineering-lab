@@ -1,3 +1,7 @@
+# LinkedIn drafts and continuity
+
+Read [POST-HISTORY.md](POST-HISTORY.md) before preparing each new post. Latest user-confirmed published topic: **Ballistics Lab** (confirmed December 7, 2026). The historical draft queue below is not publication history.
+
 # Copy-ready LinkedIn drafts
 
 Current introduction draft: [Spring Physics introduction](intro-spring-2026-12-01.md), with three planned GIF captions. This uses the growing-lab framing and supersedes the old launch wording. Actual capture status and paths must be added after recording.
