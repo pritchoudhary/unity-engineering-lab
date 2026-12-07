@@ -29,3 +29,14 @@ Choose based on the job: PBD for inexpensive visual cables; XPBD when controllab
 - Actual native All labs navigation completed Rope → Collision → Animation → Rope. Compact review of the final method controls and broader older-scene visual acceptance remain separate carryover.
 
 Use **Tools → Engineering Lab → Validate Rope Cable Models**, then **Validate Rope Cable Play** in the saved scene. The native inspector retains RUN [SPACE], adds the mode selector and per-link compliance controls, and includes an All labs menu with Escape dismissal.
+
+
+## Selectable three-method browser presentation
+
+The primary browser view now allows independent selection of semi-implicit Euler/PBD, position Verlet/PBD and position Verlet/XPBD, including all three at once. Separate color-coded panels share world bounds, inputs, fixed step and solver budget; all clocks remain synchronized when a view is hidden. Run, pause, step, reset, impulse, presets and tuning update all models. The original two-rope overlay remains expandable for pass-budget inspection.
+
+The prepared stretch comparison sets 24 passes, slack1.00, 8kg attached load where applicable, no center support and XPBD per-link compliance1E−4m/N; it pauses until Run. After four model seconds: winch total lengths3.32119m(PBD) versus3.45068m(XPBD), maximum node gap0.12953m; bridge maximum node gap0.53227m. These are differing material responses, not an integrator-accuracy ranking. Actual browser playback observed approximately0.18m versus0.05m winch clearance and1.50m versus0.96m bridge clearance.
+
+All three case selectors, method visibility, select-all, no-selection message, run/pause, reset and stepping were exercised in the production browser. 1280px and390px views had no horizontal overflow; all panels used identical viewBox bounds. Browser error/warning log was empty during review. No native changes or native validation are claimed for this browser-presentation revision.
+
+The word Euler must be qualified: the current implementation is symplectic/semi-implicit prediction with projected-position velocity reconstruction, not forward Euler integrating stiff Hookean spring forces. The original [PBD paper](https://matthias-research.github.io/pages/publications/posBasedDyn.pdf) describes this correspondence with Verlet; the [position-based simulation survey](https://matthias-research.github.io/pages/publications/EG2015PBD.pdf) distinguishes symplectic from forward Euler. A separate force-based explicit-Euler/Verlet stability benchmark is not implemented by this presentation change.
