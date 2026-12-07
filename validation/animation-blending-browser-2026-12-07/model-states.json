@@ -1,0 +1,101 @@
+[
+  {
+    "job": "gait",
+    "defaultSettings": {
+      "weight": 0.5,
+      "policy": "phase",
+      "time": 0.25
+    },
+    "failureSettings": {
+      "weight": 0.5,
+      "policy": "clock",
+      "time": 0.25
+    },
+    "defaultResult": {
+      "accepted": true,
+      "metrics": {
+        "maxFootGap": 0,
+        "maxAimError": 0,
+        "maxTorsoError": 0,
+        "recoveryBias": 0
+      }
+    },
+    "failureResult": {
+      "accepted": false,
+      "metrics": {
+        "maxFootGap": 0.3944058823090751,
+        "maxAimError": 0,
+        "maxTorsoError": 7,
+        "recoveryBias": 2.3333333333333344
+      }
+    }
+  },
+  {
+    "job": "aim",
+    "defaultSettings": {
+      "weight": 1,
+      "mask": true,
+      "angle": 40,
+      "time": 0.25
+    },
+    "failureSettings": {
+      "weight": 1,
+      "mask": false,
+      "angle": 40,
+      "time": 0.25
+    },
+    "defaultResult": {
+      "accepted": true,
+      "metrics": {
+        "maxFootGap": 0,
+        "maxAimError": 0,
+        "maxTorsoError": 0,
+        "recoveryBias": 0
+      }
+    },
+    "failureResult": {
+      "accepted": false,
+      "metrics": {
+        "maxFootGap": 0.5,
+        "maxAimError": 0,
+        "maxTorsoError": 0,
+        "recoveryBias": 0
+      }
+    }
+  },
+  {
+    "job": "reaction",
+    "defaultSettings": {
+      "weight": 0.8,
+      "mode": "additive",
+      "lean": 20,
+      "kick": -30,
+      "time": 0.25
+    },
+    "failureSettings": {
+      "weight": 0.8,
+      "mode": "override",
+      "lean": 20,
+      "kick": -30,
+      "time": 0.25
+    },
+    "defaultResult": {
+      "accepted": true,
+      "metrics": {
+        "maxFootGap": 0,
+        "maxAimError": 0,
+        "maxTorsoError": 0,
+        "recoveryBias": 0
+      }
+    },
+    "failureResult": {
+      "accepted": false,
+      "metrics": {
+        "maxFootGap": 0,
+        "maxAimError": 0,
+        "maxTorsoError": 20,
+        "recoveryBias": 16
+      }
+    }
+  }
+]

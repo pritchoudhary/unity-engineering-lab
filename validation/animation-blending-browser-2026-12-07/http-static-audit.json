@@ -1,0 +1,9 @@
+{
+  "httpStatus": 200,
+  "reviewTitle": true,
+  "robotsNoindex": true,
+  "nativePendingNotice": true,
+  "threeScenarios": true,
+  "publicRegistryUnchanged": true,
+  "customDomainRouteUnchanged": true
+}

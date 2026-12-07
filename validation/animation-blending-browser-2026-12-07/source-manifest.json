@@ -1,0 +1,22 @@
+[
+  {
+    "path": "lib/animation-blending.mjs",
+    "sha256": "d30d4cda1b8809517abb89e80cae04442a226a0b5d38e9ffa8d95d32aa97f3ad"
+  },
+  {
+    "path": "tests/animation-blending.test.mjs",
+    "sha256": "6e6e8dfdd903f1751446697b641c4082deba81069d60d11838bfaab256c5e451"
+  },
+  {
+    "path": "components/AnimationBlendingStudy.tsx",
+    "sha256": "384c3705a9f78c0709df02758e076a74c5b1f4da6f52438291fb2220db78a417"
+  },
+  {
+    "path": "components/AnimationBlendingStudy.module.css",
+    "sha256": "e501cfb05fa644e01ff6621ea8f1a525af7c92f647d4a749dd350b76a8ab7952"
+  },
+  {
+    "path": "app/review/animation-blending-workbench/page.tsx",
+    "sha256": "2c0f4c58859466b4bbddb24afdaf56135334c68bcfcb4e733cc4ba95643cb083"
+  }
+]

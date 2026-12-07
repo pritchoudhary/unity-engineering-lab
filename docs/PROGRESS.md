@@ -533,6 +533,21 @@ Temporary IK preview server stopped after checks; Unity left in Edit mode on IKL
 Prepared an isolated website improvement:each gallery card now has Try a change /Read the evidence /Find the limit, using its real project guidance with independent accessible disclosures. Distinct artwork and existing career/contact/route work are preserved. Mirror22-route static build, TypeScript,199Node tests and DOM/routing audit pass. Actual native Chrome desktop and390×844/1280×800 card controls reviewed, including keyboard toggle and mobile stacking. Same-source static homepage HTML+referencedJS/CSS gzip238248→239990bytes (+1742); not measured network latency or FPS. Nonfatal existing Career CSS unused-preload warning observed.
 
 Read-only Portfoliobox admin confirms four navigation items and21live projects. No admin save/publication, source merge, domain change or Unity action. Candidate source includes22projects; do not publish the whole mirror without approval for that scope and an IK wrapper, or apply the bounded card change to verified21-project release source. Temporary3091preview stopped; Chrome returned to untouchedadmin. Evidence:validation/portfolio-notebooks-2026-12-07/results.md.
+## December 3 — Animation Blending core milestone
+
+PR #21 is merged with explicit approval at a986695. Counts are 22 reviewed/merged and 21 live. User feedback that IK was unclear in both versions triggered a separate practical-guidance repair in PR #22; it is not included in this branch.
+
+Started project 23 on feat/animation-blending-workbench: authored pose-channel clips, matched-phase versus independent-clock gait blending, masked upper-body aiming and additive versus overriding hit reaction. The implementation contract and honest native validation plan are in docs/design/animation-blending-workbench.md. All 12 focused model tests pass (211 repository tests at this branch’s pre-guidance base); production static build passes. Exact zero/full blend endpoints are preserved.
+
+This is a model milestone only: browser UI, native C#/PlayableGraph implementation, saved scene, engine parity and physical/visual review remain pending. No new project route is registered and project 23 is not counted completed or reviewed. No merge, publication, export or social posting occurred.
+
+## December7 — Animation Blending browser learning interface
+
+At the user's request for a separate new-experiments agent, continued the existing PR23branch while native polish remains separately in PR22. Added a dedicated noindex `/review/animation-blending-workbench/` route with walk/run phase matching, protected-upper-body aim and additive hit recovery. Each has explicit evaluation, same-time side-by-side reference poses, manual timeline, meaningful tunables, repeatable failure/recovery, full-rehearsal evidence, contextual tasks, how/why/use/avoid guidance and planned Unity mapping. No-op reaction settings no longer bypass the visible-reaction task. Added the faceless video brief; no footage.
+
+All214Node tests pass, including15focused blending tests; production static build and TypeScript pass. Local review route returnedHTTP200; static audit confirmed noindex/native-pending notices and unchanged public project/custom-domain registries. Browser providers are unavailable in the child-agent session, so physical controls, responsive screenshots and console QA remain open. Preview3291stopped; no listener remains. Evidence/settings/hashes:validation/animation-blending-browser-2026-12-07/results.md.
+
+Counts remain22merged/21live; project23is still a review milestone, not a completed/native-reviewed project. C#/actualPlayableGraph parity, saved native scene and Editor physical/visual acceptance remain pending. No Unity session, export, merge, publication or social upload. Next:available-browser review of all three tasks atdesktop/mobile sizes, then the planned bounded native clip/graph implementation. Keep native polish inPR22 and new experiment integration inPR23.
 
 ## December 3 — approved IK merge and practical guidance repair
 
