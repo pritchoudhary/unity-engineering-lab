@@ -150,7 +150,7 @@ namespace EngineeringLab
         {
             var p = view.WorldToScreenPoint(point);
             if (p.z <= 0) return false;
-            float w = Mathf.Max(130 * Scale, button.CalcSize(new GUIContent(label)).x + 18 * Scale), h = 34 * Scale;
+            float w = Mathf.Max((selectable ? 105 : 130) * Scale, button.CalcSize(new GUIContent(label)).x + 18 * Scale), h = 34 * Scale;
             var r = new Rect(Mathf.Round(Mathf.Clamp(p.x - w / 2 + dx * Scale, 18 * Scale, Screen.width - w - 18 * Scale)),
                 Mathf.Round(Mathf.Clamp(Screen.height - p.y - h / 2, (Header + 12) * Scale, Screen.height - (Footer + 12) * Scale - h)), Mathf.Round(w), Mathf.Round(h));
             if (selectable) return GUI.Button(r, label, button);
