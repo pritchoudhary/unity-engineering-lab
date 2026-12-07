@@ -1,0 +1,12 @@
+export type RopeKind = 'winch'|'routing'|'bridge';
+export type RopeSettings = {kind:RopeKind;passes:number;slack:number;load:number;support:boolean;anchorX:number};
+export type RopeNode = {x:number;y:number;px:number;py:number;inv:number};
+export type RopeState = {settings:RopeSettings;nodes:RopeNode[];rest:number;steps:number};
+export const ROPE_DT:number; export const ROPE_SEGMENTS:number; export const ROPE_CASES:RopeKind[];
+export function ropeSettings(kind?:RopeKind,options?:Partial<RopeSettings>):RopeSettings;
+export function createRope(kind?:RopeKind,options?:Partial<RopeSettings>):RopeState;
+export function stepRope(state:RopeState,count?:number):RopeState;
+export function kickRope(state:RopeState):RopeState;
+export function moveRopeAnchor(state:RopeState,x:number):void;
+export function ropeMetrics(state:RopeState):{residual:number;length:number;minY:number;cargoY:number;time:number;clearance:number;sag:number};
+export function runRope(kind:RopeKind,options?:Partial<RopeSettings>,seconds?:number,stress?:boolean):RopeState;

@@ -1,0 +1,64 @@
+TAP version 13
+# Subtest: C\# solver fixture matches all 18 four-second application/pass/impulse sequences
+ok 1 - C\# solver fixture matches all 18 four-second application/pass/impulse sequences
+  ---
+  duration_ms: 57.941541
+  type: 'test'
+  ...
+# Subtest: rope starts deliberately without advancing, pins and number of links differ by job
+ok 2 - rope starts deliberately without advancing, pins and number of links differ by job
+  ---
+  duration_ms: 1.129292
+  type: 'test'
+  ...
+# Subtest: fixed-step replay and stress are deterministic for each application
+ok 3 - fixed-step replay and stress are deterministic for each application
+  ---
+  duration_ms: 26.056875
+  type: 'test'
+  ...
+# Subtest: finite bounded fixtures preserve pin coordinates under ten second kick
+ok 4 - finite bounded fixtures preserve pin coordinates under ten second kick
+  ---
+  duration_ms: 63.064833
+  type: 'test'
+  ...
+# Subtest: 24-pass reference reduces residual relative to 1-pass approximation
+ok 5 - 24-pass reference reduces residual relative to 1-pass approximation
+  ---
+  duration_ms: 18.574541
+  type: 'test'
+  ...
+# Subtest: winch slack lowers payload; anchor control clamps without teleporting dynamic cargo
+ok 6 - winch slack lowers payload; anchor control clamps without teleporting dynamic cargo
+  ---
+  duration_ms: 4.682416
+  type: 'test'
+  ...
+# Subtest: routing support removes underpass obstruction; bridge slack increases deflection
+ok 7 - routing support removes underpass obstruction; bridge slack increases deflection
+  ---
+  duration_ms: 8.112958
+  type: 'test'
+  ...
+# Subtest: stress changes motion; reset rebuilds identical unloaded history; invalid kind rejected
+ok 8 - stress changes motion; reset rebuilds identical unloaded history; invalid kind rejected
+  ---
+  duration_ms: 1.232833
+  type: 'test'
+  ...
+# Subtest: every named failure crosses its envelope and repair restores positive clearance
+ok 9 - every named failure crosses its envelope and repair restores positive clearance
+  ---
+  duration_ms: 6.896458
+  type: 'test'
+  ...
+1..9
+# tests 9
+# suites 0
+# pass 9
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 679.714958
