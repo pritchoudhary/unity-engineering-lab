@@ -1,6 +1,6 @@
 # Animation Blending Workbench — project 23 implementation contract
 
-Status: browser learning milestone in review; not a native-reviewed or completed project. A dedicated `/review/animation-blending-workbench/` route is available locally. It is deliberately absent from the public project registry and Portfoliobox route table; no publication.
+Status: browser learning milestone and native source implementation in review; native Editor checks are pending. A dedicated `/review/animation-blending-workbench/` route is available locally. It is deliberately absent from the public project registry and Portfoliobox route table; no publication.
 
 Three distinct jobs:
 
@@ -10,13 +10,13 @@ Three distinct jobs:
 
 The source poses are explicitly authored, piecewise linear planar teaching channels: left/right foot x/y, hip height, torso angle and arm angle. They are not imported humanoid clips or a root-motion/foot-contact simulation. No sliding, balance or collision claim is inferred from a pose comparison. Angles stay in a small bounded range; this is not a replacement for general quaternion interpolation.
 
-Native implementation next: create real AnimationClips from the same authored keyframes, drive generic scalar Transform channels through AnimationMixerPlayable and AnimationLayerMixerPlayable, test upper-body AvatarMask behavior and additive versus override evaluation in the actual Editor, and render recognisable task-specific characters/props from those outputs. Verify engine channels against this model before claiming Unity parity. No imported AnimatorController, humanoid retargeting or package equivalence is implied.
+Native implementation now authors real AnimationClips from the same keyframes, drives generic scalar Transform channels through AnimationMixerPlayable and AnimationLayerMixerPlayable, and renders task-specific performers/props from those outputs. Next, execute upper-body AvatarMask and additive-versus-override validation in the actual Editor. Verify engine channels against this model before claiming Unity parity. No imported AnimatorController, humanoid retargeting or package equivalence is implied.
 
 The browser and Unity first views must answer: what practical job is being done, what the person changes, what the mixer calculates, and what a useful result looks like. Use named figures and visible starting poses, contextual actions and result messages; keep blend equations and fine tuning secondary. The IK feedback from December 3 applies here before UI implementation.
 
 Browser UI implements deliberate evaluation, a shared manually controlled timeline, side-by-side actual/reference poses, meaningful controls, named failure presets, measured full-rehearsal outcomes, input-change evidence invalidation, learning tasks and how/why/use/avoid/native-mapping guidance. Authored planar figure geometry is explicitly not a humanoid rig, IK, root motion or foot-contact simulation. Three jobs receive separate practical context; the aim guide shows a direction rather than promising a point contact.
 
-Remaining acceptance: responsive browser physical review and final browser evidence; C# model/parity; saved scene and real PlayableGraph comparison; Editor Play tests and physical tasks, failure/retry, compact/desktop visual review and scene switching. A planned video brief exists; no footage. Existing draft PR23 remains the review vehicle. Exported-player checks remain excluded.
+Remaining acceptance: responsive browser physical review and final browser evidence; generate and inspect the saved scene; execute the real PlayableGraph comparison; Editor Play tests and physical tasks, failure/retry, compact/desktop visual review and scene switching. A planned video brief exists; no footage. Existing draft PR23 remains the review vehicle. Exported-player checks remain excluded.
 
 ## Native implementation — December 7
 
