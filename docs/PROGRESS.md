@@ -533,3 +533,92 @@ Temporary IK preview server stopped after checks; Unity left in Edit mode on IKL
 Prepared an isolated website improvement:each gallery card now has Try a change /Read the evidence /Find the limit, using its real project guidance with independent accessible disclosures. Distinct artwork and existing career/contact/route work are preserved. Mirror22-route static build, TypeScript,199Node tests and DOM/routing audit pass. Actual native Chrome desktop and390×844/1280×800 card controls reviewed, including keyboard toggle and mobile stacking. Same-source static homepage HTML+referencedJS/CSS gzip238248→239990bytes (+1742); not measured network latency or FPS. Nonfatal existing Career CSS unused-preload warning observed.
 
 Read-only Portfoliobox admin confirms four navigation items and21live projects. No admin save/publication, source merge, domain change or Unity action. Candidate source includes22projects; do not publish the whole mirror without approval for that scope and an IK wrapper, or apply the bounded card change to verified21-project release source. Temporary3091preview stopped; Chrome returned to untouchedadmin. Evidence:validation/portfolio-notebooks-2026-12-07/results.md.
+
+## December 3 — approved IK merge and practical guidance repair
+
+User explicitly authorized PR #21. Both final checks were successful; PR #21 squash-merged as a9866958ae6c818ace56c7022a39dbe692de9a8e. Counts: 22 reviewed and merged, 21 live. No project22 publication approval was inferred. Animation Blending branch/worktree is created from that merged source.
+
+User then said IK made no sense in both Unity and the website. Prioritized its entry experience: a recognisable character and cupboard handle, shoulder/elbow/hand labels, an always-visible starting pose, explicit move→reach→inspect instructions, contextual action names and plain-language success/failure. Fine tuning and geometry are disclosed after the basic task. Added a visible foot and a supported robot workpiece; fixed starting poses to preserve the same bone lengths and bounded robot seed as the solve. Unity hotkeys now ignore modifier shortcuts after actual Shift+Space review caught unintended contact acceptance. The general clarity requirement is saved in EXPERIMENT-STANDARD.
+
+All 200 Node tests pass, including starting-pose length/seed checks. Actual Unity models pass 4,909 pure checks plus 300 Unity comparisons; 21 Play checks pass at compact/desktop sizes. Physically checked the visible reach, far-handle explanation (91.55 cm remaining), shortcut isolation and collapsed fine tuning. Browser checked contextual actions/results for all three jobs, expanded controls, before/after visibility and 390px layout without observed horizontal overflow; captured warning/error log empty. Evidence and exact native source hashes are in validation/ik-guidance-2026-12-03. Native review reused the existing isolated Editor project with byte-identical copied scripts; no hand-edited scene or export. Guidance repair is a separate review change, unmerged and unpublished.
+
+
+## December 3 — quality reset for all native scenes; first 3D IK prototype
+
+Pritish extended the redesign requirement to all existing/future native scenes and said the website is acceptable. Added the mandatory native quality gate to EXPERIMENT-STANDARD and a project-specific retrofit ledger for all22 saved labs in NATIVE-QUALITY-RESET. Prior model/Play checks remain valid for their original scope; the user has not accepted the new visual direction. Keep quality ahead of the25-project target. Animation Blending remains queued.
+
+Implemented a separate saved IKStudio review scene with original3D rig geometry, actual Transform/Quaternion two-bone solving, a hinge-limited CCD arm, actual collider ground raycasts/normals, target/hint picking, camera orbit/zoom, keyboard alternatives and compact instruments. Editor created/saved the scene, material assets and scene registration. It remains an unfinished prototype, not the default IKLab replacement. No Animation Rigging/Animator or production humanoid animation is claimed.
+
+Actual Unity6000.5.2f1 import succeeded;240 actual Transform geometry checks and23 Play checks at1920x1080/900x650 pass. Physically exercised all three actions, an earlier-revision target drag and the compact return to analytical IKLab. Corrected text scaling, mirrored signage and HUD framing after actual visual review. Exact reviewed-source hashes, verdicts, final stills and limitations are in validation/ik-spatial-prototype-2026-12-03/results.md. Final drag/orbit/focus/keyboard review, reference comparison/challenges, stronger scene/character art and profiling remain open. No performance result or final aesthetic acceptance is claimed.
+
+The implementation count stays22, merged22, live21. All22 new-standard native acceptance gates remain open; a prototype scene is not an additional project. Changes remain local on the existing PR22 branch; no merge, publication or exported-player check. No server started. Unity left in Edit mode on IKStudio in the existing review project.
+
+
+## December 3 — IK native polish and actual controls reviewed
+
+Completed a bounded replacement pass on the existing PR22 branch: original3D articulated character/cupboard setting, hiker/ramp contact and industrial hinge arm; actual Transform/Quaternion solving, collider picking/ground queries, live/manual world manipulation, compact instruments, visible x-ray references, measured tasks and scrollable how/why/use/avoid guidance. Main saved-scene menu and shared selector now enter IKStudio; the planar IKLab remains separately accessible. User aesthetic approval remains open.
+
+Actual200 Node tests,240 actual Transform geometry checks and57 Editor Play checks at900×650/1920×1080 pass. Saved-scene reopen validates480components/149renderers with supported saved materials/shader and no missing references. Physically checked target/guide dragging, live off→edit→R, camera orbit/zoom/framing, target arrow/depth keys, ramp picking, failure/repair, reference visibility, guidance/Escape and runtime scene-switch returns at both sizes. Fixed a physical camera-drag defect (zero event delta), Editor-surface dimension reporting, stale evidence and a constrained robot pose passing through the deck. Right-drag-through-OS-focus-change was not physically held; alternative orbit inputs and controlled focus cancellation are separately documented. Actual source hashes, captures, verdicts, physical matrix and profiling limits: validation/ik-native-polish-2026-12-03/results.md.
+
+Warm microbenchmarks of1000controller solves measured2.003ms character,0.589ms foot,10.309ms robot, each0allocated bytes on the calling managed thread. These exclude rendering/IMGUI and are not FPS or whole-frame profiling. No exports, server, website publication or merge. Implementation count stays22merged/21live; native quality reset has one bounded implementation/Editor review, with owner approval pending. Remaining21 scenes still need their own retrofit gates. Spring's current scene/source has been inspected next: one cargo interaction plus cosmetic analytical presets does not fulfill the intended three distinct native jobs, so its next slice must address dock, interrupted selection and actual camera follow. Animation Blending remains queued while native carryover is addressed.
+
+
+## December 3 — three practical native Spring settings prepared in PR22
+
+Continued after the completed IK review with a separate saved SpringStudio: draggable cargo dock, interrupted station selection and two actual camera views following one driven actor. Original native props/materials, fixed references, manual inputs, repeatable four-second scripts, measured tasks and how/why/use/avoid guidance replace cosmetic analytical variants. Both responses now pause after manual settling; no automatic case cycling. Existing SpringLab remains the selector entry while physical review is incomplete.
+
+Actual Unity25 controlled Play checks pass at900×650 after final import; saved-scene reopening validates307components/96renderers with required references and supported materials. All200 Node tests pass. Physical cargo dragging/replay and rapid selection interruption were observed. Pointer actions then failed with Computer Use noWindowsAvailable; AX menus remained usable for import/tests/save. Requested user foreground/unlock; no inferred cause or completed camera input review. Desktop layout, physical camera/floor/station picking, remaining controls and scene-switch returns are open. Detailed evidence/hashes: validation/spring-native-2026-12-03/results.md.
+
+All fixes remain on PR22, draft and unmerged; no publication, exports or temporary server. Unity left in Edit mode. Counts remain22 merged/21live; these replacement scenes are not new projects. Next: finish Spring physical matrix when native input is available, then Scene Health's distinct native retrofit; remaining quality gates remain open.
+
+
+## December7 — compact Spring controls and Scene Health repair foundation
+
+Resumed actual SpringStudio900×650 review with recovered pointer input. Physically exercised actor keyboard movement/floor picking, native station collider selection, cargo dragging/load/damping/impulse controls, guidance/Escape and camera zero-damping failure→critical recovery. Camera failure at4seconds had.48m/s residual speed; critical recovery passed at.08m/s with100% safe-frame samples and1 replay reversal. Re-ran25actual Editor Play checks successfully. Source remains byte-matched to the22-file December3 manifest. Actual stills/verdicts and honest scope: validation/spring-native-2026-12-07/results.md.
+
+Computer Use stalled in the Game-view resolution popup. User reported dismissing it, foregrounding Unity and stopping Play, but repeated bindings and tool reset continued timing out. Desktop layout and runtime scene-switch returns remain unverified; no new final Editor-state observation. Spring remains a review scene, not the shared selector replacement. No exports or server.
+
+Prepared Scene Health's explicit same-scene example-dependency repair, actual object framing, independent target choices, Undo/prefab/dirty-state handling and stale snapshot invalidation. Scanner stays read-only; missing-script data is not removed. Full75runtime/40Editor scripts compile against installed Unity6000.5.2f1 APIs with zero errors, two existing IK API deprecation warnings. Nine additional Editor validation cases are prepared but not run; actual import/UI/Undo and3D redesign remain open. Evidence: validation/scene-health-repair-2026-12-07/results.md. Do not promote standalone compilation to Editor validation.
+
+All work stays on fix/ik-practical-guidance /PR22. No merge or release authorization inferred. Counts remain22merged/21live; December6's25-project target was not met and replacement work does not increase the count. Prioritize physical/visual quality carryover before Animation Blending/new integrations. Next:recover native tool connection, finish Spring desktop/switching checks, import/review Scene Health repair workflow and build its distinct workshop settings.
+
+
+## December7 — user screenshot: Spring legibility and scene clarity
+
+User confirmed the grainy/unclear view is native Unity and supplied the900×650Spring screenshot. Implemented native-pixel font/layout sizing instead of fractional GUI.matrix magnification; larger measurements, upright cargo tags, clickable screen-space station names, shorter metrics, orthographic cargo/selection framing fitted to cached real mesh bounds and241-point wider round-joined coils. The two follow cameras stay perspective. Saved scene/art retained; no global quality change.
+
+All75runtime/40Editor scripts compile against installed Unity APIs with zero errors/two existing IK warnings. Copied three byte-matched Spring scripts into the existing review project. Computer Use binding still times out; new clarity framing menu is not run, and there is no new visual/physical validation. Earlier25checks/captures describe the preceding layout. Do not claim the screenshot problem resolved or generalize this implementation to all scenes. Exact hashes, checks and remaining review:validation/spring-clarity-2026-12-07/results.md. Keep fixes in PR22, draft/unmerged; no export/server/publication.
+
+
+## December7 — user-authorized parallel workstreams and native clarity integration
+
+User explicitly requested multiple agents for native scene fixes, new experiments and Portfoliobox. Started separate native clarity, Animation Blending and Portfoliobox source/design workstreams; root retains Spring and Unity integration. New-experiment work remains its own existingPR23; all native repair fixes remainPR22. No merge/publication is implied.
+
+Native agent prepared a10-file batch covering IKStudio, FSM, shared NativeMission GUI paths and legacy LabStage. Replaced fractional text magnification with actual-size fonts/rounded pixel GUI boundaries, improved tag placement and local wrapped styles, made results scrollable, and stopped mutating global GUI.skin. Full75runtime/40Editor compilation passes with two existing IK warnings. Root copied all10files into the existing Editor review project and verified SHA hashes; evidence:validation/native-scene-clarity-2026-12-07. Actual text/click/scroll/framing review is still pending, including renewed checks for previously reviewed IK. Do not count generic infrastructure as distinct completed scene redesigns.
+
+Root tried to restore native review after user quit Editors. Two sandboxed CLI startup attempts stalled; Hub then successfully loaded the exact inverse-kinematics-source project/Spring scene, as recorded by the Editor log. Closed only the two failed task-owned launches by verifiedPID through Activity Monitor; the working Editor was retained. Exact Editor CUA binding still times out. Selecting Unity by display name briefly opened a historical FSM development player; quit was sent immediately and no result was counted. No player was built or tested. The user's overlap screenshot is from that historical development overlay; its exact text does not exist in current source, so no invented source-overlay removal is claimed.
+
+Other agents continue isolated work; source/model/build evidence and pending native/browser/admin review must remain distinct. All counts remain22merged/21live until separately verified.
+
+
+## December7 — parallel milestone handoff
+
+Native typography/layout batch pushed as e28bc34 to existing draftPR22; both GitHub web checks pass. Current native visual/control gates remain open; these checks do not certify Unity sharpness. Ten native files were copied and byte-matched into the review project. No merge or publication.
+
+Animation Blending browser milestone pushed as ba348d0 to existing draftPR23 in animation-blending-source:walk/run phase blending, masked upper-body aiming and additive/override hit reactions.214Node tests, TypeScript, static build andHTTP/static audit pass. Browser physical/responsive/console review and real Unity implementation/validation remain pending. The review route stays out of public project registry; no new completed-project count. Server3291stopped. Evidence is that worktree's validation/animation-blending-browser-2026-12-07/results.md.
+
+Portfoliobox source/design milestone pushed as568bb32, draftPR24, in portfoliobox-polish-source. Project cards add independently operated Try/Read evidence/Find limit briefs, preserving project-specific artwork and guidance.199tests, TypeScript and mirror build pass; native Chrome mouse/keyboard and1280×800/390×844 card-region reviews completed. Existing Career CSS preload warning recorded. Same-static-file-set gzip payload238248→239990bytes(+1742); not a latency/FPS guarantee. Admin read-only check retained21liveexperiments and existing combinedcareer/contact/degree-freeAbout. No live write or release; prepared22-project candidate must not be deployed as an implicitly approved21-project release. Server3091stopped, previewtabclosed, temporarydependency symlink removed. Evidence in thatworktree's validation/portfolio-notebooks-2026-12-07/results.md; actual browser stills kept local outsidepublicsource.
+
+
+### December7 — actual native visual review resumed; IK rejected
+
+- Client restart restored exact Unity Editor connection. Spring current UI physically inspected at900×650/1920×1080, station-label spacing repaired;25Play and480mesh-corner checks pass atboth.
+- IK57checks pass atboth; compactdrag/contact/constraintfailure exercised. Fullfloor framing and decorative-label suppression exposed a too-small composition; Pritish rejected the visual result. UI/art redesign is active inPR22, not accepted or complete.
+- FSM26Playchecks pass atboth; observedWarehouse/Interlock controls, compactPulseearlyreleasefailure, scrolling evidence and scenario navigation.
+- Sixfield/generation presentation paths now use rounded native pixels, actual-size fonts and aligned layouts. All115scripts compile. Actual compactfirst-scenario UI/control slices imported/reviewed, with39/59/43/42/40/41Playchecks respectively; all-scenario/desktop/stress visual review remains.
+- Evidence:validation/native-visual-2026-12-07/results.md and sanitizedEditorverdicts. Noexportedplayer/WebGL/deployment/server/merge. AllUnitychanges stay inPR22.
+
+
+### December 7 — IK composition revised after user rejection
+
+Replaced the rejected tiny stage/footer layout with an actor-focused canvas and right inspector. Added draggable labels, explicit ON/OFF controls and visible refitting. Generated and saved original refined artwork in the actual Editor, including meshes, materials and references. Fixed accumulated glyphs in the hint strip and stale pixels outside resized camera viewports. Compact slope/sole failure and repair, assembly stops and restoration, direct reach dragging, guidance and inspector scrolling were physically checked. Final 57 Play and 920 primary-corner framing checks pass at both sizes; saved-scene validation passes 498 components/155 renderers. Full runtime/Editor compilation and diff check pass. All changes remain in PR #22, unmerged; no aesthetic approval is implied and remaining scene work stays open.

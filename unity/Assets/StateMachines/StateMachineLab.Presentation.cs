@@ -5,6 +5,7 @@ namespace EngineeringLab.StateMachines {
  public sealed partial class StateMachineLab {
   readonly List<Material> materials=new List<Material>();readonly List<Texture2D> uiTextures=new List<Texture2D>();
   GameObject stage;Camera cameraView;Transform actor,gate,beacon,chargeCore,pulse;Material statusMat;
+  float styledScale;
   Vector2 scroll;bool menu;int pointerControl;GUIStyle body,title,eyebrow,button,primary,panel,chip;
   readonly Color Ink=new Color(.045f,.075f,.095f),Deck=new Color(.13f,.21f,.24f),Teal=new Color(.34f,.84f,.75f),Amber=new Color(.98f,.62f,.3f),Cream=new Color(.87f,.92f,.91f);
   float UiScale=>Mathf.Clamp(Screen.height/850f,1,1.5f);
@@ -44,13 +45,22 @@ namespace EngineeringLab.StateMachines {
    if(lesson==2&&chargeCore){float q=model.state=="Charging"?Mathf.Clamp01((float)model.age/timing):0;chargeCore.localScale=Vector3.one*(.85f+q*.45f);chargeCore.GetComponent<Renderer>().sharedMaterial.color=q>=1?Amber:Teal;pulse.gameObject.SetActive(model.shots>0);pulse.position=new Vector3(3.5f,1.8f,0);}
   }
   Texture2D Swatch(Color c){var t=new Texture2D(1,1);t.SetPixel(0,0,c);t.Apply();uiTextures.Add(t);return t;}
-  void Styles(){if(body!=null)return;var font=Resources.GetBuiltinResource<Font>("LegacyRuntime.ttf");body=new GUIStyle(GUI.skin.label){font=font,fontSize=16,wordWrap=true,padding=new RectOffset(0,0,3,5)};body.normal.textColor=Cream;
+  void Styles(){if(body==null){var font=Resources.GetBuiltinResource<Font>("LegacyRuntime.ttf");body=new GUIStyle(GUI.skin.label){font=font,fontSize=16,wordWrap=true,padding=new RectOffset(0,0,3,5)};body.normal.textColor=Cream;
    title=new GUIStyle(body){fontSize=27,fontStyle=FontStyle.Bold};eyebrow=new GUIStyle(body){fontSize=12};eyebrow.normal.textColor=Teal;
    button=new GUIStyle(GUI.skin.button){font=font,fontSize=16,wordWrap=true,padding=new RectOffset(12,12,12,12),margin=new RectOffset(0,0,4,4),border=new RectOffset(0,0,0,0)};
    button.normal.background=Swatch(new Color(.16f,.25f,.29f));button.normal.textColor=Cream;button.hover.background=Swatch(new Color(.23f,.36f,.4f));button.hover.textColor=Color.white;button.active.background=Swatch(new Color(.28f,.5f,.48f));button.active.textColor=Color.white;button.focused.background=button.hover.background;button.focused.textColor=Color.white;
    primary=new GUIStyle(button);primary.normal.background=Swatch(Teal);primary.normal.textColor=Ink;
    panel=new GUIStyle(GUI.skin.box){padding=new RectOffset(20,20,16,20)};panel.normal.background=Swatch(new Color(.065f,.105f,.13f));chip=new GUIStyle(body){fontSize=20,fontStyle=FontStyle.Bold};chip.normal.textColor=Amber;
+   }
+   if(Mathf.Abs(styledScale-UiScale)<.001f)return;styledScale=UiScale;
+   body.fontSize=Mathf.RoundToInt(17*UiScale);body.padding=new RectOffset(0,0,Mathf.RoundToInt(3*UiScale),Mathf.RoundToInt(5*UiScale));
+   title.fontSize=Mathf.RoundToInt(28*UiScale);eyebrow.fontSize=Mathf.RoundToInt(14*UiScale);chip.fontSize=Mathf.RoundToInt(20*UiScale);
+   button.fontSize=primary.fontSize=Mathf.RoundToInt(16*UiScale);
+   button.padding=primary.padding=new RectOffset(Mathf.RoundToInt(12*UiScale),Mathf.RoundToInt(12*UiScale),Mathf.RoundToInt(12*UiScale),Mathf.RoundToInt(12*UiScale));
+   button.margin=primary.margin=new RectOffset(0,0,Mathf.RoundToInt(4*UiScale),Mathf.RoundToInt(4*UiScale));
+   panel.padding=new RectOffset(Mathf.RoundToInt(20*UiScale),Mathf.RoundToInt(20*UiScale),Mathf.RoundToInt(16*UiScale),Mathf.RoundToInt(20*UiScale));
   }
+  Rect Pixels(Rect r)=>new Rect(Mathf.Round(r.x*UiScale),Mathf.Round(r.y*UiScale),Mathf.Round(r.width*UiScale),Mathf.Round(r.height*UiScale));
   void HandlePointer(){var e=Event.current;pointerControl=GUIUtility.GetControlID(793322,FocusType.Passive);if(e.type==EventType.MouseDown&&e.button==0&&!menu&&e.mousePosition.x<Screen.width-PanelPixels){
     var ray=cameraView.ScreenPointToRay(new Vector2(e.mousePosition.x,Screen.height-e.mousePosition.y));if(Physics.Raycast(ray,out var hit,100)&&IsTarget(hit.transform)){
      if(lesson==2){if(BeginCharge())GUIUtility.hotControl=pointerControl;}else ContextAction();e.Use();}
@@ -58,37 +68,37 @@ namespace EngineeringLab.StateMachines {
    if(e.type==EventType.MouseUp&&e.button==0&&GUIUtility.hotControl==pointerControl){GUIUtility.hotControl=0;EndCharge();e.Use();}
   }
   bool IsTarget(Transform t){return lesson==2?chargeCore&&(t==chargeCore||t.IsChildOf(chargeCore)):beacon&&(t==beacon||t.IsChildOf(beacon));}
-  void WorldLabel(Vector3 position,string value){var p=cameraView.WorldToScreenPoint(position);float width=Mathf.Min(245,(Screen.width-PanelPixels)/UiScale-20);var rect=new Rect(Mathf.Clamp(p.x/UiScale-width/2,8,(Screen.width-PanelPixels)/UiScale-width-8),Mathf.Clamp((Screen.height-p.y)/UiScale-100,110,Screen.height/UiScale-150),width,62);GUI.Box(rect,GUIContent.none,panel);GUI.Label(new Rect(rect.x+8,rect.y+4,rect.width-16,rect.height-8),value,body);}
-  void OnGUI(){if(model==null||!cameraView)return;gameWidth=Screen.width;gameHeight=Screen.height;Styles();HandlePointer();float scale=UiScale,w=Screen.width/scale,h=Screen.height/scale,pw=PanelPixels/scale;var previous=GUI.matrix;GUI.matrix=Matrix4x4.Scale(new Vector3(scale,scale,1));
-   GUI.Label(new Rect(22,18,w-pw-44,25),"ENGINEERING LAB  /  STATE MACHINES",eyebrow);GUI.Label(new Rect(22,47,w-pw-44,46),Titles[lesson],title);
+  void WorldLabel(Vector3 position,string value){var p=cameraView.WorldToScreenPoint(position);float width=Mathf.Min(245,(Screen.width-PanelPixels)/UiScale-20);var rect=new Rect(Mathf.Clamp(p.x/UiScale-width/2,8,(Screen.width-PanelPixels)/UiScale-width-8),Mathf.Clamp((Screen.height-p.y)/UiScale-100,110,Screen.height/UiScale-150),width,62);GUI.Box(Pixels(rect),GUIContent.none,panel);GUI.Label(Pixels(new Rect(rect.x+8,rect.y+4,rect.width-16,rect.height-8)),value,body);}
+  void OnGUI(){if(model==null||!cameraView)return;gameWidth=Screen.width;gameHeight=Screen.height;Styles();HandlePointer();float scale=UiScale,w=Screen.width/scale,h=Screen.height/scale,pw=PanelPixels/scale;
+   GUI.Label(Pixels(new Rect(22,18,w-pw-44,25)),"ENGINEERING LAB  /  STATE MACHINES",eyebrow);GUI.Label(Pixels(new Rect(22,47,w-pw-44,46)),Titles[lesson],title);
    if(lesson==0)WorldLabel(beacon.position+Vector3.up,"CLICK BEACON / E\n"+(sight?"Hide sighting":"Reveal sighting"));
    if(lesson==1)WorldLabel(beacon.position+Vector3.up,"CLICK CARGO / E\n"+(model.blocked?"Clear sensor":"Block sensor"));
    if(lesson==2)WorldLabel(chargeCore.position+Vector3.up,"HOLD CORE / F\nRelease when charged");
-   GUI.Label(new Rect(22,h-62,w-pw-44,52),lesson==0?"Observation events drive this staged patrol; no hidden sight query.":lesson==1?"The sensor guards closure. Time and commands remain separate.":"Charge is input policy. The pulse marker records a successful shot.",body);
-   GUILayout.BeginArea(new Rect(w-pw,0,pw,h),panel);scroll=GUILayout.BeginScrollView(scroll);
+   GUI.Label(Pixels(new Rect(22,h-62,w-pw-44,52)),lesson==0?"Observation events drive this staged patrol; no hidden sight query.":lesson==1?"The sensor guards closure. Time and commands remain separate.":"Charge is input policy. The pulse marker records a successful shot.",body);
+   GUILayout.BeginArea(Pixels(new Rect(w-pw,0,pw,h)),panel);scroll=GUILayout.BeginScrollView(scroll);
    GUILayout.Label("12 / FINITE-STATE MACHINES",eyebrow);GUILayout.Label(model.state,title);GUILayout.Label((running?"RUNNING":"PAUSED")+"  ·  "+model.time.ToString("F2")+" s  /  age "+model.age.ToString("F2")+" s",body);
    if(menu){
     GUILayout.Label("CHOOSE A SCENARIO",eyebrow);if(GUILayout.Button("Back to paused scenario",primary))SetMenu(false);
     for(int i=0;i<3;i++)if(GUILayout.Button(Titles[i],button)){SetMenu(false);Select(i);}
-    GUILayout.Space(12);GUILayout.Label("OTHER ENGINEERING LABS",eyebrow);
+    GUILayout.Space(12*UiScale);GUILayout.Label("OTHER ENGINEERING LABS",eyebrow);
     for(int i=0;i<Missions.LabScenes.Names.Length;i++)if(GUILayout.Button(Missions.LabScenes.Titles[i],button)&&Application.CanStreamedLevelBeLoaded("Assets/Scenes/"+Missions.LabScenes.Names[i]+".unity"))SceneManager.LoadScene("Assets/Scenes/"+Missions.LabScenes.Names[i]+".unity");
-    GUILayout.EndScrollView();GUILayout.EndArea();GUI.matrix=previous;return;
+    GUILayout.EndScrollView();GUILayout.EndArea();return;
    }
-   GUILayout.Label(completed?"VERIFIED":failed?"RETRY":"OBJECTIVE "+(goalPhase+1)+" / "+Goals[lesson].Length,eyebrow);GUILayout.Label(Goal,chip);GUILayout.Space(8);
+   GUILayout.Label(completed?"VERIFIED":failed?"RETRY":"OBJECTIVE "+(goalPhase+1)+" / "+Goals[lesson].Length,eyebrow);GUILayout.Label(Goal,chip);GUILayout.Space(8*UiScale);
    GUI.enabled=!completed&&!failed;if(GUILayout.Button(running?"Pause clock  [Space]":"Start clock  [Space]",primary))ToggleClock();GUI.enabled=!completed&&!failed;
    GUILayout.BeginHorizontal();if(GUILayout.Button("+0.25 s",button))Advance(.25);if(GUILayout.Button("+1 s",button))Advance(1);GUILayout.EndHorizontal();
    if(lesson==0){if(GUILayout.Button(sight?"Hide intruder  [E]":"Reveal intruder  [E]",button))ContextAction();}
    if(lesson==1){GUILayout.BeginHorizontal();if(GUILayout.Button("Open bay",button))Send("Request open");if(GUILayout.Button("Close bay",button))Send("Request close");GUILayout.EndHorizontal();if(GUILayout.Button(model.blocked?"Clear sensor  [E]":"Block sensor  [E]",button))ContextAction();}
    if(lesson==2){GUILayout.Label("Charge "+(model.state=="Charging"?Mathf.Clamp01((float)model.age/timing)*100f:0)+"% (only while Charging)",body);if(GUILayout.Button(model.state=="Charging"?"Release pulse":"Begin charge",button)){if(model.state=="Charging")Send("Release trigger");else Send("Press trigger");}if(GUILayout.Button("Interrupt charge  [X]",button)){holding=false;Send("Interrupt");}}
    GUI.enabled=true;if(GUILayout.Button("Retry challenge",button))Retry();GUILayout.Label(status,body);
-   GUILayout.Space(12);if(GUILayout.Button("Switch scenario / lab",button))SetMenu(true);
+   GUILayout.Space(12*UiScale);if(GUILayout.Button("Switch scenario / lab",button))SetMenu(true);
    {
     GUILayout.Label("TIMING POLICY / SECONDS",eyebrow);GUILayout.BeginHorizontal();foreach(float t in new[]{.5f,1.5f,3})if(GUILayout.Button(t.ToString("F1")+" s",button))SetTiming(t);GUILayout.EndHorizontal();GUILayout.Label("Current "+timing.ToString("F2")+" s. Changes reset the challenge.",body);
     GUILayout.Label("FIXED REFERENCE / 1.50 s",eyebrow);GUILayout.Label(reference.state+"  ·  "+reference.transitions+" transitions / "+reference.rejected+" rejected",body);GUILayout.Label("Your policy: "+model.transitions+" transitions / "+model.rejected+" rejected / "+model.shots+" shots",body);
     if(GUILayout.Button("Run analytical stress recipe",button))Stress();GUILayout.Label("TRANSITION EVIDENCE",eyebrow);for(int i=Mathf.Max(0,model.log.Count-8);i<model.log.Count;i++)GUILayout.Label(model.log[i],body);
     GUILayout.Label(lesson==0?"Use: small explicit AI phases. Avoid: competing needs and deeply nested behavior.":lesson==1?"Use: game-object lifecycles. Avoid: real safety control; no physical clearance guarantee.":"Use: charge and cooldown rules. Avoid: concurrent ability/animation orchestration without a richer model.",body);GUILayout.Label("One input, at most one transition. Exact timer boundaries retain elapsed remainder. No NavMesh, physical safety, animation blending or energy simulation is claimed.",body);
    }
-   GUILayout.EndScrollView();GUILayout.EndArea();GUI.matrix=previous;
+   GUILayout.EndScrollView();GUILayout.EndArea();
   }
  }
 }

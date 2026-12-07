@@ -248,23 +248,23 @@ namespace EngineeringLab.Missions
         {
             if (kind == 1)
             {
-                GUI.Label(new Rect(x, y, width, 22), "CHOOSE A SERVICE BAY", hudKicker); y += 29;
+                HUDLabel(new Rect(x, y, width, 22), "CHOOSE A SERVICE BAY", hudKicker); y += 29;
                 float cell = (width - 12) / 3;
                 for (int i = 0; i < 3; i++)
                     if (Action(new Rect(x + i * (cell + 6), y, cell, 38), "Bay " + (i + 1), false, selected == i, hudPreset))
                     { selected = i; scanned = false; feedback = "Bay " + (i + 1) + " selected. Inspect its object state."; }
                 y += 51;
-                GUI.Label(new Rect(x, y, width, 58), "Amber = not inspected. After inspection, each lamp shows reference, power and sensor state.", hudSmall); y += 72;
+                HUDLabel(new Rect(x, y, width, 58), "Amber = not inspected. After inspection, each lamp shows reference, power and sensor state.", hudSmall); y += 72;
             }
             if (kind == 2)
             {
                 DrawBodyTrace(new Rect(x, y + 26, width, 105));
-                GUI.Label(new Rect(x, y, width, 22), "PREDICTED BODY HEIGHT · m", hudKicker); y += 141;
-                GUI.Label(new Rect(x, y, width, 76), "Orange: your damper\nTeal: fixed 600 N·s/m\nSame road and height scale, 0–4 s.", hudSmall); y += 90;
+                HUDLabel(new Rect(x, y, width, 22), "PREDICTED BODY HEIGHT · m", hudKicker); y += 141;
+                HUDLabel(new Rect(x, y, width, 76), "Orange: your damper\nTeal: fixed 600 N·s/m\nSame road and height scale, 0–4 s.", hudSmall); y += 90;
             }
             if (kind == 4)
             {
-                GUI.Label(new Rect(x, y, width, 22), "PLACE THE NEXT OBJECT", hudKicker); y += 29;
+                HUDLabel(new Rect(x, y, width, 22), "PLACE THE NEXT OBJECT", hudKicker); y += 29;
                 for (int i = 0; i < GalleryBrushNames.Length; i++)
                 {
                     if (Action(new Rect(x, y, width, 38), GalleryBrushNames[i], false, galleryBrush == i)) galleryBrush = i;
@@ -274,7 +274,7 @@ namespace EngineeringLab.Missions
                 y += 48;
                 if (Action(new Rect(x, y, width, 38), galleryShowGrid ? "Hide placement rings" : "Show placement rings")) galleryShowGrid = !galleryShowGrid;
                 y += 49;
-                GUI.Label(new Rect(x, y, width, 62), "Brush and orientation affect new objects. Undo removes the last placement; occupied slots stay protected.", hudSmall); y += 75;
+                HUDLabel(new Rect(x, y, width, 62), "Brush and orientation affect new objects. Undo removes the last placement; occupied slots stay protected.", hudSmall); y += 75;
             }
         }
 
@@ -287,9 +287,9 @@ namespace EngineeringLab.Missions
             // One bounded image draw preserves the scroll-view clip and never alters GUI.matrix.
             Color previousColor = GUI.color;
             GUI.color = Color.white;
-            GUI.DrawTexture(plot, workspaceTraceTexture, ScaleMode.StretchToFill, true);
+            GUI.DrawTexture(HUDPixels(plot), workspaceTraceTexture, ScaleMode.StretchToFill, true);
             GUI.color = previousColor;
-            GUI.Label(new Rect(r.x + 8, r.y + 4, r.width - 16, 20), "±" + workspaceTraceRange.ToString("F3") + " m", hudSmall);
+            HUDLabel(new Rect(r.x + 8, r.y + 4, r.width - 16, 20), "±" + workspaceTraceRange.ToString("F3") + " m", hudSmall);
             float cursor = Mathf.Min(plot.xMax - 1, plot.x + plot.width * Mathf.Clamp01(elapsed / 4));
             Card(new Rect(cursor, plot.y, 1, plot.height), Paper);
         }

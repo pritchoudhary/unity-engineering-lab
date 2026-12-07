@@ -48,3 +48,8 @@ This is a recording recipe, not a footage claim. Open `unity/Assets/Scenes/Scene
 **Failure/limit shot.** Before inspection, show the disabled repair controls. After inspection, show that already-healthy rows do not offer irrelevant repairs. Explain that this deliberately seeded service bay cannot establish that every inactive object or optional empty field in a production scene is a defect. Use the separate application studies for prefab migration, dependency handoff and inactive hierarchy; the three service stations supplement those cases.
 
 **Viewer challenge.** Before inspecting Bay 2, ask which evidence would distinguish a missing connection from an inactive power unit. Let the viewer inspect and justify the one repair they choose. Pair a simple connection diagram with captions; a face camera is unnecessary. Planned video paths remain unset because no footage has been recorded.
+
+
+## December7 — repair workflow preparation
+
+Planned native sequence:scan an annotated missing dependency, frame its actual object, select the intended same-scene target, apply the explicit assignment, then rescan. Show Undo restoring the unresolved dependency and redo restoring the assignment. Repeat with the inactive pool; the reference repair must not activate the pooled objects. Compare same scene with inactive coverage on/off. Missing-script recovery remains an investigation, never an indiscriminate delete button. The larger3D-workshop redesign and these physical demonstrations are pending. No new footage or capture path exists.

@@ -1,0 +1,52 @@
+[
+  {
+    "path": "unity/Assets/InverseKinematics/IKStudio.cs",
+    "sha256": "b6b4a53e274c61380ac6603a5ca4ca3fb2544110aa28c4ab38c46f584b500563",
+    "copiedToReviewProject": true
+  },
+  {
+    "path": "unity/Assets/InverseKinematics/IKStudio.Presentation.cs",
+    "sha256": "2aaf1133b381e2d7ff95a6a49c30ae15074c9c4ea78fda64425ab5e257e18360",
+    "copiedToReviewProject": true
+  },
+  {
+    "path": "unity/Assets/StateMachines/StateMachineLab.Presentation.cs",
+    "sha256": "724356b3b5c37d40e01d5fe8e58ceceb14cffdeda661572412b0ae28d08d6358",
+    "copiedToReviewProject": true
+  },
+  {
+    "path": "unity/Assets/Missions/NativeMission.HUD.cs",
+    "sha256": "dcfe0320a38a824ee0a041ac0a6679ef83de47b1470079893e8f151ecc470b98",
+    "copiedToReviewProject": true
+  },
+  {
+    "path": "unity/Assets/Missions/NativeMission.NavigationMenu.cs",
+    "sha256": "c3bef5a276071c416fe5a608e76a8a511cf882f1b874c10760933d337e4678d6",
+    "copiedToReviewProject": true
+  },
+  {
+    "path": "unity/Assets/Missions/NativeMission.Navigation.cs",
+    "sha256": "d409145c0a40e75fc205bc1c08aa850f7159fc3b2b85ad04ba4f00829e933fa5",
+    "copiedToReviewProject": true
+  },
+  {
+    "path": "unity/Assets/Missions/NativeMission.Range.cs",
+    "sha256": "9b77315f11b78f2bd1ec45c336b740574edb37e3c07ea7fa34f2b8ade1241481",
+    "copiedToReviewProject": true
+  },
+  {
+    "path": "unity/Assets/Missions/NativeMission.Workspaces.cs",
+    "sha256": "b17ececca9290c46d98a363a7492b8a4c5fe0bbc90e8580b77852b763b741292",
+    "copiedToReviewProject": true
+  },
+  {
+    "path": "unity/Assets/Missions/NativeMission.FieldScenarios.cs",
+    "sha256": "5b0bf7d967016c0a7253acb15f5ddc32bc905ff966e2db792970e68ea9d4e65d",
+    "copiedToReviewProject": true
+  },
+  {
+    "path": "unity/Assets/Demonstrations/LabStage.cs",
+    "sha256": "b11bf3850cfe896ece7cc65cfe0b453e5945c6c33d0614a177e19252cfb1d93a",
+    "copiedToReviewProject": true
+  }
+]

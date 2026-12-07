@@ -1,0 +1,9 @@
+# Editorial pc identity — December 1, 2026
+
+User selected typographic option04, then requested better spacing and preservation of Pritish Choudhary. The lowercase pc mark is hand-authored outlined SVG, with an extra4viewBox units of optical space between the letters. It has no font download or animation. Standalone dark/light marks, full-name lockup and transparent PNG exports are included. Source app header retains the adjacent accessible personal name; favicon and Apple icon use the same mark.
+
+Actual local browser checks:1280px desktop mark62×53;390px mobile mark52×45, no horizontal overflow. Empty warning/error logs during bounded review. Favicon rendering inspected at16/24/32/48/64px. Production static build passed before refinement and rerun after the final spacing/full-name assets. No behavior changes and no new tests required for these visual assets.
+
+Portfoliobox native desktop and mobile logos were updated through its logged-in Chrome editor. The initial mark-only upload replaced the former text name; this was corrected after user feedback by uploading pc-name-lockup.png to both logo slots. The complete image contains pc, Pritish Choudhary and UNITY ENGINEERING LAB. Final desktop logo44px high/214px wide; mobile55px high/about267px wide. After replacement, the platform needed a slider save and reload to persist/recalculate the image reference/proportions. Final public-site review verified the full name and logo at1280px and390px; content width matched viewport. Actual public stills are retained here. No social post/share actions were taken.
+
+Native Portfoliobox logo changes are live. The matching browser app header/favicon source is prepared in a separate feature PR; source main and its generated mirror have not been changed by this logo work. The site's21projects remain available. No domain changes. The temporary local preview server is stopped at teardown.

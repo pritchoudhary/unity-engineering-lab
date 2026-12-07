@@ -1,0 +1,26 @@
+[
+  {
+    "path": "unity/Assets/UtilityAI/UtilityLab.Presentation.cs",
+    "sha256": "f46067cef946fc0201e9e41894c3cfc8cbb62933ab2a79d51d4ee84b114eb980"
+  },
+  {
+    "path": "unity/Assets/NavigationCost/CostLab.Presentation.cs",
+    "sha256": "75dc462540aad8baf0882b41ffd4c8824556c402c62de5910713ce62a93f1a00"
+  },
+  {
+    "path": "unity/Assets/NoiseField/FieldLab.Presentation.cs",
+    "sha256": "53d8909b1d322b4318ff9507435cf7cd63da7b4839f458383da968b7ddaf0e5d"
+  },
+  {
+    "path": "unity/Assets/TerrainLab/TerrainLab.Presentation.cs",
+    "sha256": "019bfb90dded8790b5ccdf513c00a3f21627a4b29ee9e57485d1dc5342b64b89"
+  },
+  {
+    "path": "unity/Assets/Regions/RegionsLab.Presentation.cs",
+    "sha256": "0fb8c3b7df194d2e8a585e4fbf14d17a92b44d623fb44751c373ac193ef0daa9"
+  },
+  {
+    "path": "unity/Assets/Dungeon/DungeonLab.Presentation.cs",
+    "sha256": "9719aa83c62c0852a78f4a9f47b8ada775d7fec0209c36ea58d6fc897625b773"
+  }
+]

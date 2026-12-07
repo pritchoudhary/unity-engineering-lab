@@ -1,0 +1,26 @@
+[
+  {
+    "path": "unity/Assets/SceneHealth/Editor/SceneHealthScanner.cs",
+    "sha256": "217a920bbcbb9c09c1e149db93eb4a865a8a9c031d5c95dafd9cbe8ffc2abcaa"
+  },
+  {
+    "path": "unity/Assets/SceneHealth/Editor/SceneHealthRepairs.cs",
+    "sha256": "e7169ce50748da1248bc8a3d939f391a8eeda89778c1cd137e9feb234d61d446"
+  },
+  {
+    "path": "unity/Assets/SceneHealth/Editor/SceneHealthWindow.cs",
+    "sha256": "c059bedd8f340f0d4fbc08257fe6853205dcde5462545c8dabb3cf351212003a"
+  },
+  {
+    "path": "unity/Assets/SceneHealth/Editor/SceneHealthValidation.cs",
+    "sha256": "42aa067027022eb33529dd83a4e65cfa2e3a76ffb9266b325b2044165d5f9c79"
+  },
+  {
+    "path": "unity/Assets/SceneHealth/SceneHealthExample.cs",
+    "sha256": "7fc0ea98dbc4b6429231ee0e3f0c83a31d3ca9f7ac2a817380f323deb0cb61d0"
+  },
+  {
+    "path": "unity/Assets/SceneHealth/RequiredSceneReferenceAttribute.cs",
+    "sha256": "dcf27f5811d8a0b09d1fd42448afa21ee970aa2f0729c656c1759695492b6b3c"
+  }
+]
