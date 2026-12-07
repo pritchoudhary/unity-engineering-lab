@@ -76,7 +76,7 @@ namespace EngineeringLab.AnimationBlending.Editor  {
             for(int i=0;i<paths.Length;i++) {
                 string path=paths[i];
                 m.SetTransformPath(i,path);
-                m.SetTransformActive(i,torsoOnly?path=="UpperBody/torso":path=="UpperBody"||path.StartsWith("UpperBody/"));
+                m.SetTransformActive(i,torsoOnly?(path=="UpperBody"||path=="UpperBody/torso"):path=="UpperBody"||path.StartsWith("UpperBody/"));
             }
             EditorUtility.SetDirty(m);
             return m;
