@@ -12,6 +12,7 @@ namespace EngineeringLab.AnimationBlending  {
         public bool running;
         public string evidence="Not checked. Choose a setup, then run a measured comparison.";
         BlendGraph[] graphs;
+        int gameWidth=1280,gameHeight=800;
         Vector2 scroll;
         GUIStyle title,body,small;
         float[] actual,reference;
@@ -59,8 +60,8 @@ namespace EngineeringLab.AnimationBlending  {
         }
         void LayoutCamera() {
             if(!stageCamera)return;
-            float right=Mathf.Min(390,Screen.width*.36f);
-            stageCamera.rect=new Rect(0,90f/Screen.height,(Screen.width-right)/Screen.width,Mathf.Max(.1f,(Screen.height-200f)/Screen.height));
+            float right=Mathf.Min(390,gameWidth*.36f);
+            stageCamera.rect=new Rect(0,90f/gameHeight,(gameWidth-right)/gameWidth,Mathf.Max(.1f,(gameHeight-200f)/gameHeight));
             stageCamera.orthographicSize=Mathf.Max(1.95f,3.9f/stageCamera.aspect);
         }
         static void Bone(Transform b,Vector3 from,Vector3 to,float width) {
@@ -127,6 +128,9 @@ namespace EngineeringLab.AnimationBlending  {
             GUI.skin.button.wordWrap=true;
         }
         void OnGUI() {
+            gameWidth=Mathf.Max(1,Screen.width);
+            gameHeight=Mathf.Max(1,Screen.height);
+            LayoutCamera();
             Styles();
             float panelWidth=Mathf.Min(390,Screen.width*.36f);
             var previous=GUI.color;
