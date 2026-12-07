@@ -1,6 +1,6 @@
 # Animation Blending Workbench — planned video brief
 
-Status:browser review implementation; no video/GIF, narration or native footage exists. No capture paths are claimed.
+Status: browser review and native source implementation; native Editor controls/visual review still pending. No video/GIF, narration or native footage exists. No capture paths are claimed.
 
 Viewer question:why can a layer point the arm correctly while making the character’s legs stop walking?
 
@@ -22,4 +22,4 @@ Failure cases:independent gait clocks, unmasked aim and absolute reaction overri
 
 Screen recordings, simple channel/mask diagrams and optional voice-over; no face camera. Start each shot paused. Show the actual UI and controls used, retain input settings and commit identity in the future capture manifest, and identify the footage as browser teaching-model output. No realtime performance claim follows from encoded playback.
 
-Native episode material must wait for authored Unity AnimationClips, AnimationMixerPlayable /AnimationLayerMixerPlayable, actual AvatarMask/additive comparison, saved scene and executed Editor parity/control/visual review. Do not label the current browser channel mask as validated Unity behavior. No player exports, uploads or publication are authorized.
+Native source now provides authored Unity AnimationClips, AnimationMixerPlayable /AnimationLayerMixerPlayable, actual AvatarMask/additive comparison and a saved-scene generator. Native episode material must wait for executed Editor parity/control/visual review. Do not label the current browser channel mask as validated Unity behavior. No player exports, uploads or publication are authorized.

@@ -1,0 +1,3 @@
+import RopeCableStudy from '../../../components/RopeCableStudy';
+export const metadata={title:'Rope & Cable Dynamics | Unity Engineering Lab',description:'Lift cargo, route supported cables and inspect a loaded bridge using one original distance-constraint solver.'};
+export default function RopeCableReview(){return <main id="main" className="wrap" style={{paddingTop:48,paddingBottom:60}}><a href="/#experiments">← Engineering Lab</a><h1>Rope &amp; Cable Dynamics</h1><p>A cable is a chain of small promises: keep neighboring points a fixed distance apart. What changes when you pin different points or attach a load?</p><RopeCableStudy/></main>;}

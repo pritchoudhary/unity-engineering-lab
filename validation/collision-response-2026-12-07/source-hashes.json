@@ -1,0 +1,7 @@
+{
+  "unity/Assets/CollisionResponse/CollisionLab.cs": "a15ab95de444d422126c920d228bb2417a791c41a1153e4885430e89191024ad",
+  "unity/Assets/CollisionResponse/CollisionModel.cs": "1b83ed94d06f35b2df34f813be05f7d8e82ab987044b0a05b825d6c49cc301ec",
+  "unity/Assets/CollisionResponse/Editor/CollisionEditor.cs": "38915b7c8f08f8a0b926b2c60b2cc5be896e06b79f8f933af23a64b854cc0849",
+  "lib/collision-response.mjs": "f81033d414052063b3dde106ed820676e0f8caa16983929d82bf3f407ea04325",
+  "components/CollisionResponseStudy.tsx": "3f97d036909568ba7b08da21cadf3575ecb27ef0df25df6618db66e49cc83a38"
+}

@@ -77,4 +77,13 @@ EditorBuildSettings:
   - enabled: 1
     path: Assets/Scenes/SpringStudio.unity
     guid: 4575cac9580794f6294493d9df61cde5
+  - enabled: 1
+    path: Assets/Scenes/AnimationBlendingLab.unity
+    guid: 198cd9efaf1fa4619b80ad5eb1ceeee1
+  - enabled: 1
+    path: Assets/Scenes/RopeCableLab.unity
+    guid: ac4d944d3eed24c28b531f067e1a9637
+  - enabled: 1
+    path: Assets/Scenes/CollisionResponseLab.unity
+    guid: b072b3fc5dbcd43bd881b16cee8514a8
   m_configObjects: {}

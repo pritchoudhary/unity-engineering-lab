@@ -1,0 +1,155 @@
+{
+  "date": "2026-12-07",
+  "status": "four native pages saved and public wrapper destinations browser-verified; mirror content awaits release",
+  "admin_url": "https://account.portfoliobox.com/admin/#/",
+  "observed_page_snapshots": [
+    {
+      "slug": "inverse-kinematics-lab",
+      "source": "actual native Chrome AX observations from public route, irrelevant browser chrome omitted",
+      "snapshot": "standard window Inverse Kinematics Lab - Google Chrome - Pritish, URL: pritishchoudhary.com/unityengineeringlab-inversekinematicslab\nHTML content Inverse Kinematics Lab, URL: pritishchoudhary.com/unityengineeringlab-inversekinematicslab\nHTML content Pritish Choudhary / Engineering Lab, URL: pritchoudhary.github.io/projects/inverse-kinematics-lab/\nheading404\nheading This page could not be found.\nlink All experiments, Value: pritishchoudhary.com/engineeringlab\nlink Open Inverse Kinematics Lab in a full window, Value: pritchoudhary.github.io/projects/inverse-kinematics-lab/"
+    },
+    {
+      "slug": "animation-blending-workbench",
+      "source": "actual native Chrome AX observations from public route, irrelevant browser chrome omitted",
+      "snapshot": "standard window Animation Blending Workbench - Google Chrome - Pritish, URL: pritishchoudhary.com/unityengineeringlab-animationblendingworkbench\nHTML content Animation Blending Workbench, URL: pritishchoudhary.com/unityengineeringlab-animationblendingworkbench\nHTML content Pritish Choudhary / Engineering Lab, URL: pritchoudhary.github.io/projects/animation-blending-workbench/\nheading404\nheading This page could not be found.\nlink All experiments, Value: pritishchoudhary.com/engineeringlab\nlink Open Animation Blending Workbench in a full window, Value: pritchoudhary.github.io/projects/animation-blending-workbench/"
+    },
+    {
+      "slug": "rope-cable-dynamics",
+      "source": "actual native Chrome AX observations from public route, irrelevant browser chrome omitted",
+      "snapshot": "standard window Rope & Cable Dynamics - Google Chrome - Pritish, URL: pritishchoudhary.com/unityengineeringlab-ropecabledynamics\nHTML content Rope & Cable Dynamics, URL: pritishchoudhary.com/unityengineeringlab-ropecabledynamics\nHTML content Pritish Choudhary / Engineering Lab, URL: pritchoudhary.github.io/projects/rope-cable-dynamics/\nheading404\nheading This page could not be found.\nlink All experiments, Value: pritishchoudhary.com/engineeringlab\nlink Open Rope & Cable Dynamics in a full window, Value: pritchoudhary.github.io/projects/rope-cable-dynamics/"
+    },
+    {
+      "slug": "collision-response-lab",
+      "source": "actual native Chrome AX observations from public route, irrelevant browser chrome omitted",
+      "snapshot": "standard window Collision Response Lab - Google Chrome - Pritish, URL: pritishchoudhary.com/unityengineeringlab-collisionresponselab\nHTML content Collision Response Lab, URL: pritishchoudhary.com/unityengineeringlab-collisionresponselab\nHTML content Pritish Choudhary / Engineering Lab, URL: pritchoudhary.github.io/projects/collision-response-lab/\nheading404\nheading This page could not be found.\nlink All experiments, Value: pritishchoudhary.com/engineeringlab\nlink Open Collision Response Lab in a full window, Value: pritchoudhary.github.io/projects/collision-response-lab/"
+    }
+  ],
+  "changes_performed": [
+    {
+      "action": "create native Text/Plain page, enter title, disable Add to menu, set URL, paste prepared Source HTML and Save",
+      "route": "/unityengineeringlab-inversekinematicslab"
+    },
+    {
+      "action": "create native Text/Plain page, enter title, disable Add to menu, set URL, paste prepared Source HTML and Save",
+      "route": "/unityengineeringlab-animationblendingworkbench"
+    },
+    {
+      "action": "create native Text/Plain page, enter title, disable Add to menu, set URL, paste prepared Source HTML and Save",
+      "route": "/unityengineeringlab-ropecabledynamics"
+    },
+    {
+      "action": "create native Text/Plain page, enter title, disable Add to menu, set URL, paste prepared Source HTML and Save",
+      "route": "/unityengineeringlab-collisionresponselab"
+    }
+  ],
+  "pages": [
+    {
+      "slug": "inverse-kinematics-lab",
+      "title": "Inverse Kinematics Lab",
+      "route": "/unityengineeringlab-inversekinematicslab",
+      "url": "https://www.pritishchoudhary.com/unityengineeringlab-inversekinematicslab",
+      "embed": "https://pritchoudhary.github.io/projects/inverse-kinematics-lab/",
+      "wrapper": "<div class=\"row\"><div class=\"column\"><div class=\"block\"><iframe src=\"https://pritchoudhary.github.io/projects/inverse-kinematics-lab/\" title=\"Inverse Kinematics Lab — Pritish Choudhary\" width=\"100%\" height=\"1100\" style=\"display:block;width:100%;height:85vh;min-height:640px;border:0;background:#f7f6f0\" loading=\"eager\"></iframe><p><a href=\"/engineeringlab\" target=\"_top\">All experiments</a> · <a href=\"https://pritchoudhary.github.io/projects/inverse-kinematics-lab/\" target=\"_blank\" rel=\"noopener noreferrer\">Open Inverse Kinematics Lab in a full window</a></p></div></div></div>",
+      "add_to_menu": false,
+      "status": "saved through native Portfoliobox Source editor; public wrapper verified",
+      "public_verified": true,
+      "prepared_html_file": "outputs/lab-release-25-source/validation/release-25-2026-12-07/wrapper-inverse-kinematics-lab.html",
+      "public_verification_scope": "Exact native page title, custom-domain route, matching nested HTML/iframe URL, All experiments and full-window fallback. Embedded experiment currently returns404 pending mirror release; no functionality claim.",
+      "embedded_content_status": "404: This page could not be found.",
+      "observed_public_title": "Inverse Kinematics Lab",
+      "observed_public_url": "https://pritishchoudhary.com/unityengineeringlab-inversekinematicslab",
+      "observed_iframe_url": "https://pritchoudhary.github.io/projects/inverse-kinematics-lab/",
+      "observed_full_window_link": "https://pritchoudhary.github.io/projects/inverse-kinematics-lab/",
+      "observed_menu_entries": [
+        "Engineering Lab",
+        "About",
+        "Experience & Skills",
+        "Contact"
+      ]
+    },
+    {
+      "slug": "animation-blending-workbench",
+      "title": "Animation Blending Workbench",
+      "route": "/unityengineeringlab-animationblendingworkbench",
+      "url": "https://www.pritishchoudhary.com/unityengineeringlab-animationblendingworkbench",
+      "embed": "https://pritchoudhary.github.io/projects/animation-blending-workbench/",
+      "wrapper": "<div class=\"row\"><div class=\"column\"><div class=\"block\"><iframe src=\"https://pritchoudhary.github.io/projects/animation-blending-workbench/\" title=\"Animation Blending Workbench — Pritish Choudhary\" width=\"100%\" height=\"1100\" style=\"display:block;width:100%;height:85vh;min-height:640px;border:0;background:#f7f6f0\" loading=\"eager\"></iframe><p><a href=\"/engineeringlab\" target=\"_top\">All experiments</a> · <a href=\"https://pritchoudhary.github.io/projects/animation-blending-workbench/\" target=\"_blank\" rel=\"noopener noreferrer\">Open Animation Blending Workbench in a full window</a></p></div></div></div>",
+      "add_to_menu": false,
+      "status": "saved through native Portfoliobox Source editor; public wrapper verified",
+      "public_verified": true,
+      "prepared_html_file": "outputs/lab-release-25-source/validation/release-25-2026-12-07/wrapper-animation-blending-workbench.html",
+      "public_verification_scope": "Exact native page title, custom-domain route, matching nested HTML/iframe URL, All experiments and full-window fallback. Embedded experiment currently returns404 pending mirror release; no functionality claim.",
+      "embedded_content_status": "404: This page could not be found.",
+      "observed_public_title": "Animation Blending Workbench",
+      "observed_public_url": "https://pritishchoudhary.com/unityengineeringlab-animationblendingworkbench",
+      "observed_iframe_url": "https://pritchoudhary.github.io/projects/animation-blending-workbench/",
+      "observed_full_window_link": "https://pritchoudhary.github.io/projects/animation-blending-workbench/",
+      "observed_menu_entries": [
+        "Engineering Lab",
+        "About",
+        "Experience & Skills",
+        "Contact"
+      ]
+    },
+    {
+      "slug": "rope-cable-dynamics",
+      "title": "Rope & Cable Dynamics",
+      "route": "/unityengineeringlab-ropecabledynamics",
+      "url": "https://www.pritishchoudhary.com/unityengineeringlab-ropecabledynamics",
+      "embed": "https://pritchoudhary.github.io/projects/rope-cable-dynamics/",
+      "wrapper": "<div class=\"row\"><div class=\"column\"><div class=\"block\"><iframe src=\"https://pritchoudhary.github.io/projects/rope-cable-dynamics/\" title=\"Rope &amp; Cable Dynamics — Pritish Choudhary\" width=\"100%\" height=\"1100\" style=\"display:block;width:100%;height:85vh;min-height:640px;border:0;background:#f7f6f0\" loading=\"eager\"></iframe><p><a href=\"/engineeringlab\" target=\"_top\">All experiments</a> · <a href=\"https://pritchoudhary.github.io/projects/rope-cable-dynamics/\" target=\"_blank\" rel=\"noopener noreferrer\">Open Rope &amp; Cable Dynamics in a full window</a></p></div></div></div>",
+      "add_to_menu": false,
+      "status": "saved through native Portfoliobox Source editor; public wrapper verified",
+      "public_verified": true,
+      "prepared_html_file": "outputs/lab-release-25-source/validation/release-25-2026-12-07/wrapper-rope-cable-dynamics.html",
+      "public_verification_scope": "Exact native page title, custom-domain route, matching nested HTML/iframe URL, All experiments and full-window fallback. Embedded experiment currently returns404 pending mirror release; no functionality claim.",
+      "embedded_content_status": "404: This page could not be found.",
+      "observed_public_title": "Rope & Cable Dynamics",
+      "observed_public_url": "https://pritishchoudhary.com/unityengineeringlab-ropecabledynamics",
+      "observed_iframe_url": "https://pritchoudhary.github.io/projects/rope-cable-dynamics/",
+      "observed_full_window_link": "https://pritchoudhary.github.io/projects/rope-cable-dynamics/",
+      "observed_menu_entries": [
+        "Engineering Lab",
+        "About",
+        "Experience & Skills",
+        "Contact"
+      ]
+    },
+    {
+      "slug": "collision-response-lab",
+      "title": "Collision Response Lab",
+      "route": "/unityengineeringlab-collisionresponselab",
+      "url": "https://www.pritishchoudhary.com/unityengineeringlab-collisionresponselab",
+      "embed": "https://pritchoudhary.github.io/projects/collision-response-lab/",
+      "wrapper": "<div class=\"row\"><div class=\"column\"><div class=\"block\"><iframe src=\"https://pritchoudhary.github.io/projects/collision-response-lab/\" title=\"Collision Response Lab — Pritish Choudhary\" width=\"100%\" height=\"1100\" style=\"display:block;width:100%;height:85vh;min-height:640px;border:0;background:#f7f6f0\" loading=\"eager\"></iframe><p><a href=\"/engineeringlab\" target=\"_top\">All experiments</a> · <a href=\"https://pritchoudhary.github.io/projects/collision-response-lab/\" target=\"_blank\" rel=\"noopener noreferrer\">Open Collision Response Lab in a full window</a></p></div></div></div>",
+      "add_to_menu": false,
+      "status": "saved through native Portfoliobox Source editor; public wrapper verified",
+      "public_verified": true,
+      "prepared_html_file": "outputs/lab-release-25-source/validation/release-25-2026-12-07/wrapper-collision-response-lab.html",
+      "public_verification_scope": "Exact native page title, custom-domain route, matching nested HTML/iframe URL, All experiments and full-window fallback. Embedded experiment currently returns404 pending mirror release; no functionality claim.",
+      "embedded_content_status": "404: This page could not be found.",
+      "observed_public_title": "Collision Response Lab",
+      "observed_public_url": "https://pritishchoudhary.com/unityengineeringlab-collisionresponselab",
+      "observed_iframe_url": "https://pritchoudhary.github.io/projects/collision-response-lab/",
+      "observed_full_window_link": "https://pritchoudhary.github.io/projects/collision-response-lab/",
+      "observed_menu_entries": [
+        "Engineering Lab",
+        "About",
+        "Experience & Skills",
+        "Contact"
+      ]
+    }
+  ],
+  "initial_blocker": "CUA inventory browsers: []; getTab admin URL with browser chrome returned 'Browser is not available: chrome'. Native Chrome input not used while root owns Unity.",
+  "access_method": "CUA native Google Chrome AX; personal Pritish window selected from Window menu. Chrome DOM provider remained unavailable.",
+  "not_changed": [
+    "homepage content",
+    "homepage project count",
+    "global publish controls",
+    "existing pages",
+    "existing VERIFY markers",
+    "DNS",
+    "mirror deployment"
+  ],
+  "final_browser_state": "QA tab closed; pre-existing personal Chrome admin tab left on collision wrapper, content editor closed. No further native input; slot returned to root."
+}

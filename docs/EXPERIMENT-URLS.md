@@ -43,3 +43,17 @@ All 21 native pages were saved and their public titles and exact iframe sources 
 ## Review work — December 3
 
 Inverse Kinematics Lab is explicitly listed in `pendingNativePages`. Its native Portfoliobox page is not provisioned yet, so links preserve the app path. During an approved release, create and browser-verify `/unityengineeringlab-inversekinematicslab`, move its slug from the pending list into `experimentRoutes`, and rerun the registry/navigation checks. Do not infer that a source project automatically creates a native page.
+
+
+## December 7 — four additional wrappers provisioned
+
+The IK, Animation Blending, Rope & Cable and Collision Response Portfoliobox pages were created, saved and browser-verified with their matching titles, iframe destinations and full-window links. All four remain hidden from the main menu, which retains its existing four links.
+
+| Experiment | Custom-domain route |
+|---|---|
+| Inverse Kinematics Lab | /unityengineeringlab-inversekinematicslab |
+| Animation Blending Workbench | /unityengineeringlab-animationblendingworkbench |
+| Rope & Cable Dynamics | /unityengineeringlab-ropecabledynamics |
+| Collision Response Lab | /unityengineeringlab-collisionresponselab |
+
+This supersedes the December 3 unprovisioned-wrapper status. At creation, their embedded project content returned 404 because the deployed mirror still contained 21 projects. Wrapper verification alone is not publication of the four lessons. Release evidence: `validation/release-25-2026-12-07/portfoliobox-wrappers.json`. Registering these actual pages is permitted; the updated mirror still needs its final validation and release.

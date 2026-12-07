@@ -4,7 +4,7 @@ User direction: November 30, 2026. Target 25 total projects this week (November 
 
 ## Execution order and acceptance
 
-- Current: 22 implementations have individually recorded browser/native review scopes. Twenty-one are merged and live, through Quaternion Rotation and the direct-link release. Inverse Kinematics Lab has passed its Editor/browser acceptance scope and is prepared in PR #21. Next: Animation Blending Workbench.
+- Current, December7: 25 implementations are integrated locally, 22 projects merged, 21 browser lessons live. Animation Blending, Rope & Cable and Collision Response are in final integration/validation; Rope's new integrator/XPBD comparison remains in progress. Four additional Portfoliobox wrappers exist; their lesson content awaits mirror publication. See PROGRESS.md for actual checks and remaining native quality carryover.
 - Next foundations: navigation costs; procedural fields/terrain; stateful interaction/abilities; collision/constraints. Build consumers after their dependencies exist.
 - Later batches: authoring/data, rendering/audio, performance, multiplayer, tooling. Order additions within these groups according to dependencies and user feedback.
 - Parallelize independent model/scenario work when authorized; serialize shared registry and native scene switching. Keep no more than two new integrations active to bound review cost.
@@ -125,3 +125,6 @@ The user explicitly opted out of exported-player checks for all projects. Do not
 The December 1 Quaternion/source and direct-link releases are complete: 21 projects are merged and live. Inverse Kinematics Lab now has a reviewed browser/native implementation with its actual checks in `validation/ik-2026-12-03/results.md`; it remains a feature-branch review, without merge or publication approval inferred. Current counts: 22 reviewed implementations, 21 merged, 21 live. Three implementations remain toward 25 by December 6: Animation Blending Workbench, Rope & Cable Dynamics and Collision Response Lab. The date is a delivery target, not a reason to skip acceptance.
 
 December 3 merge update: PR #21 is now merged at a986695. Current count is 22 reviewed/merged and 21 live. IK remains unpublished. Practical onboarding repairs are in review after user feedback; Animation Blending Workbench remains the next new implementation.
+
+
+December7 carryover: the December6 first-25 delivery target was not achieved. The user explicitly requested 25 merged/live today. Keep the monthly target and quality standard; record actual source merges, live lessons and native review scopes separately. New rope comparison modes add depth to project24 and do not increase the project count. Do not describe the four new wrappers as four live lessons until their embedded content is actually deployed and checked.

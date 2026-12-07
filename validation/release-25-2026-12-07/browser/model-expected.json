@@ -1,0 +1,545 @@
+{
+  "animation": {
+    "gait": {
+      "defaults": {
+        "weight": 0.5,
+        "policy": "phase",
+        "time": 0.25
+      },
+      "stress": {
+        "weight": 0.5,
+        "policy": "clock",
+        "time": 0.25
+      },
+      "defaultEvidence": {
+        "time": 0.25,
+        "base": {
+          "leftX": 0,
+          "leftY": 0.25,
+          "rightX": 0,
+          "rightY": 0,
+          "hipY": 1.25,
+          "torso": -5,
+          "arm": 15
+        },
+        "actual": {
+          "leftX": 0,
+          "leftY": 0.35,
+          "rightX": 0,
+          "rightY": 0,
+          "hipY": 1.275,
+          "torso": -6,
+          "arm": 18
+        },
+        "reference": {
+          "leftX": 0,
+          "leftY": 0.35,
+          "rightX": 0,
+          "rightY": 0,
+          "hipY": 1.275,
+          "torso": -6,
+          "arm": 18
+        },
+        "phaseGap": 0,
+        "footGap": 0,
+        "aimError": 0,
+        "torsoError": 0,
+        "accepted": true,
+        "metrics": {
+          "maxFootGap": 0,
+          "maxAimError": 0,
+          "maxTorsoError": 0,
+          "recoveryBias": 0
+        },
+        "referencePolicy": "Same walk/run poses and weight; share normalized cycle phase. Different source durations are 1.0 s and 0.6 s."
+      },
+      "stressEvidence": {
+        "time": 0.25,
+        "base": {
+          "leftX": 0,
+          "leftY": 0.25,
+          "rightX": 0,
+          "rightY": 0,
+          "hipY": 1.25,
+          "torso": -5,
+          "arm": 15
+        },
+        "actual": {
+          "leftX": 0.1600000000000001,
+          "leftY": 0.19999999999999996,
+          "rightX": -0.1600000000000001,
+          "rightY": 0,
+          "hipY": 1.2416666666666667,
+          "torso": -3.6666666666666656,
+          "arm": 15.666666666666664
+        },
+        "reference": {
+          "leftX": 0,
+          "leftY": 0.35,
+          "rightX": 0,
+          "rightY": 0,
+          "hipY": 1.275,
+          "torso": -6,
+          "arm": 18
+        },
+        "phaseGap": 0.16666666666666674,
+        "footGap": 0.21931712199461317,
+        "aimError": 0,
+        "torsoError": 2.3333333333333344,
+        "accepted": false,
+        "metrics": {
+          "maxFootGap": 0.3944058823090751,
+          "maxAimError": 0,
+          "maxTorsoError": 7,
+          "recoveryBias": 2.3333333333333344
+        },
+        "referencePolicy": "Same walk/run poses and weight; share normalized cycle phase. Different source durations are 1.0 s and 0.6 s."
+      }
+    },
+    "aim": {
+      "defaults": {
+        "weight": 1,
+        "mask": true,
+        "angle": 40,
+        "time": 0.25
+      },
+      "stress": {
+        "weight": 1,
+        "mask": false,
+        "angle": 40,
+        "time": 0.25
+      },
+      "defaultEvidence": {
+        "time": 0.25,
+        "base": {
+          "leftX": 0,
+          "leftY": 0.25,
+          "rightX": 0,
+          "rightY": 0,
+          "hipY": 1.25,
+          "torso": -5,
+          "arm": 15
+        },
+        "actual": {
+          "leftX": 0,
+          "leftY": 0.25,
+          "rightX": 0,
+          "rightY": 0,
+          "hipY": 1.25,
+          "torso": 0,
+          "arm": 40
+        },
+        "reference": {
+          "leftX": 0,
+          "leftY": 0.25,
+          "rightX": 0,
+          "rightY": 0,
+          "hipY": 1.25,
+          "torso": 0,
+          "arm": 40
+        },
+        "phaseGap": 0,
+        "footGap": 0,
+        "aimError": 0,
+        "torsoError": 0,
+        "accepted": true,
+        "metrics": {
+          "maxFootGap": 0,
+          "maxAimError": 0,
+          "maxTorsoError": 0,
+          "recoveryBias": 0
+        },
+        "referencePolicy": "Same walking base and aim target; full-weight upper-body-only override. Lower-body channels remain unchanged."
+      },
+      "stressEvidence": {
+        "time": 0.25,
+        "base": {
+          "leftX": 0,
+          "leftY": 0.25,
+          "rightX": 0,
+          "rightY": 0,
+          "hipY": 1.25,
+          "torso": -5,
+          "arm": 15
+        },
+        "actual": {
+          "leftX": -0.2,
+          "leftY": 0,
+          "rightX": 0.2,
+          "rightY": 0,
+          "hipY": 1.2,
+          "torso": 0,
+          "arm": 40
+        },
+        "reference": {
+          "leftX": 0,
+          "leftY": 0.25,
+          "rightX": 0,
+          "rightY": 0,
+          "hipY": 1.25,
+          "torso": 0,
+          "arm": 40
+        },
+        "phaseGap": 0,
+        "footGap": 0.32015621187164245,
+        "aimError": 0,
+        "torsoError": 0,
+        "accepted": false,
+        "metrics": {
+          "maxFootGap": 0.5,
+          "maxAimError": 0,
+          "maxTorsoError": 0,
+          "recoveryBias": 0
+        },
+        "referencePolicy": "Same walking base and aim target; full-weight upper-body-only override. Lower-body channels remain unchanged."
+      }
+    },
+    "reaction": {
+      "defaults": {
+        "weight": 0.8,
+        "mode": "additive",
+        "lean": 20,
+        "kick": -30,
+        "time": 0.25
+      },
+      "stress": {
+        "weight": 0.8,
+        "mode": "override",
+        "lean": 20,
+        "kick": -30,
+        "time": 0.25
+      },
+      "defaultEvidence": {
+        "time": 0.25,
+        "base": {
+          "leftX": 0,
+          "leftY": 0.25,
+          "rightX": 0,
+          "rightY": 0,
+          "hipY": 1.25,
+          "torso": 15,
+          "arm": 15
+        },
+        "actual": {
+          "leftX": 0,
+          "leftY": 0.25,
+          "rightX": 0,
+          "rightY": 0,
+          "hipY": 1.25,
+          "torso": -5,
+          "arm": 15
+        },
+        "reference": {
+          "leftX": 0,
+          "leftY": 0.25,
+          "rightX": 0,
+          "rightY": 0,
+          "hipY": 1.25,
+          "torso": -5,
+          "arm": 15
+        },
+        "phaseGap": 0,
+        "footGap": 0,
+        "aimError": 0,
+        "torsoError": 0,
+        "accepted": true,
+        "metrics": {
+          "maxFootGap": 0,
+          "maxAimError": 0,
+          "maxTorsoError": 0,
+          "recoveryBias": 0
+        },
+        "referencePolicy": "Same base lean, kick and weight; add the zero-centred reaction delta. Recovery returns to the moving base pose."
+      },
+      "stressEvidence": {
+        "time": 0.25,
+        "base": {
+          "leftX": 0,
+          "leftY": 0.25,
+          "rightX": 0,
+          "rightY": 0,
+          "hipY": 1.25,
+          "torso": 15,
+          "arm": 15
+        },
+        "actual": {
+          "leftX": 0,
+          "leftY": 0.25,
+          "rightX": 0,
+          "rightY": 0,
+          "hipY": 1.25,
+          "torso": -17,
+          "arm": 15
+        },
+        "reference": {
+          "leftX": 0,
+          "leftY": 0.25,
+          "rightX": 0,
+          "rightY": 0,
+          "hipY": 1.25,
+          "torso": -5,
+          "arm": 15
+        },
+        "phaseGap": 0,
+        "footGap": 0,
+        "aimError": 0,
+        "torsoError": 12,
+        "accepted": false,
+        "metrics": {
+          "maxFootGap": 0,
+          "maxAimError": 0,
+          "maxTorsoError": 20,
+          "recoveryBias": 16
+        },
+        "referencePolicy": "Same base lean, kick and weight; add the zero-centred reaction delta. Recovery returns to the moving base pose."
+      }
+    }
+  },
+  "rope": {
+    "winch": {
+      "failureSettings": {
+        "passes": 1,
+        "slack": 1.4,
+        "load": 8,
+        "support": false
+      },
+      "repairSettings": {
+        "passes": 8,
+        "slack": 1,
+        "load": 3,
+        "support": true
+      },
+      "failure4s": {
+        "residual": 0.14679464182084845,
+        "length": 5.178473638690615,
+        "minY": -0.8784286415747009,
+        "cargoY": -0.8784286415747009,
+        "time": 4,
+        "clearance": -1.678428641574701,
+        "sag": 4.3784286415747005
+      },
+      "repair4s": {
+        "residual": 0.02321204193809939,
+        "length": 3.3304413958988275,
+        "minY": 0.9695667493176968,
+        "cargoY": 0.9695667493176968,
+        "time": 4,
+        "clearance": 0.16956674931769677,
+        "sag": 2.5304332506823033
+      }
+    },
+    "routing": {
+      "failureSettings": {
+        "passes": 1,
+        "slack": 1.4,
+        "load": 8,
+        "support": false
+      },
+      "repairSettings": {
+        "passes": 8,
+        "slack": 1.12,
+        "load": 3,
+        "support": true
+      },
+      "failure4s": {
+        "residual": 0.008280355750032165,
+        "length": 11.25731609205141,
+        "minY": -0.11755770833666325,
+        "cargoY": -0.11755770833666325,
+        "time": 4,
+        "clearance": -1.8675577083366632,
+        "sag": 3.6175577083366632
+      },
+      "repair4s": {
+        "residual": 0.0012355269519212112,
+        "length": 8.96551401814608,
+        "minY": 2.6970099082891545,
+        "cargoY": 3.65,
+        "time": 4,
+        "clearance": 0.9470099082891545,
+        "sag": 0.8029900917108455
+      }
+    },
+    "bridge": {
+      "failureSettings": {
+        "passes": 1,
+        "slack": 1.4,
+        "load": 8,
+        "support": false
+      },
+      "repairSettings": {
+        "passes": 8,
+        "slack": 1.05,
+        "load": 3,
+        "support": true
+      },
+      "failure4s": {
+        "residual": 0.023505904450650896,
+        "length": 11.395418947274422,
+        "minY": -1.2012814345427787,
+        "cargoY": -1.2012814345427787,
+        "time": 4,
+        "clearance": -1.9512814345427787,
+        "sag": 4.001281434542778
+      },
+      "repair4s": {
+        "residual": 0.01118935996079241,
+        "length": 8.445904017020043,
+        "minY": 1.4722153166852203,
+        "cargoY": 1.4722153166852203,
+        "time": 4,
+        "clearance": 0.7222153166852203,
+        "sag": 1.3277846833147795
+      }
+    }
+  },
+  "collision": {
+    "drop": {
+      "defaults": {
+        "height": 1.6,
+        "restitution": 0.4,
+        "friction": 0.35,
+        "angle": 8,
+        "speed": 3,
+        "massA": 2,
+        "massB": 2
+      },
+      "stress": {
+        "height": 1.6,
+        "restitution": 0.95,
+        "friction": 0.35,
+        "angle": 8,
+        "speed": 3,
+        "massA": 2,
+        "massB": 2
+      },
+      "defaultEvidence": {
+        "accepted": true,
+        "metrics": {
+          "impactTime": 0.5711372491708258,
+          "impactSpeed": 5.602856414365801,
+          "reboundHeight": 0.25600000000000006,
+          "energyFraction": 0.16000000000000003
+        }
+      },
+      "stressEvidence": {
+        "accepted": false,
+        "metrics": {
+          "impactTime": 0.5711372491708258,
+          "impactSpeed": 5.602856414365801,
+          "reboundHeight": 1.444,
+          "energyFraction": 0.9025
+        }
+      },
+      "fixedReference": {
+        "height": 1.6,
+        "restitution": 0.4,
+        "friction": 0.35,
+        "angle": 8,
+        "speed": 3,
+        "massA": 2,
+        "massB": 2
+      }
+    },
+    "slide": {
+      "defaults": {
+        "height": 1.6,
+        "restitution": 0.4,
+        "friction": 0.35,
+        "angle": 8,
+        "speed": 3,
+        "massA": 2,
+        "massB": 2
+      },
+      "stress": {
+        "height": 1.6,
+        "restitution": 0.4,
+        "friction": 0.05,
+        "angle": 8,
+        "speed": 3,
+        "massA": 2,
+        "massB": 2
+      },
+      "defaultEvidence": {
+        "accepted": true,
+        "metrics": {
+          "acceleration": -2.0347972936059397,
+          "stopTime": 1.4743483340709524,
+          "stopDistance": 2.211522501106429,
+          "distanceAtFour": 2.211522501106429
+        }
+      },
+      "stressEvidence": {
+        "accepted": false,
+        "metrics": {
+          "acceleration": 0.8795616327005017,
+          "stopTime": null,
+          "stopDistance": null,
+          "distanceAtFour": 19.036493061604013
+        }
+      },
+      "fixedReference": {
+        "height": 1.6,
+        "restitution": 0.4,
+        "friction": 0.35,
+        "angle": 8,
+        "speed": 3,
+        "massA": 2,
+        "massB": 2
+      }
+    },
+    "impact": {
+      "defaults": {
+        "height": 1.6,
+        "restitution": 0.4,
+        "friction": 0.35,
+        "angle": 8,
+        "speed": 3,
+        "massA": 2,
+        "massB": 2
+      },
+      "stress": {
+        "height": 1.6,
+        "restitution": 0.9,
+        "friction": 0.35,
+        "angle": 8,
+        "speed": 3,
+        "massA": 2,
+        "massB": 8
+      },
+      "defaultEvidence": {
+        "accepted": true,
+        "metrics": {
+          "velocityA": 0.8999999999999999,
+          "velocityB": 2.0999999999999996,
+          "momentumBefore": 6,
+          "momentumAfter": 5.999999999999999,
+          "momentumResidual": -8.881784197001252e-16,
+          "kineticBefore": 9,
+          "kineticAfter": 5.219999999999998
+        }
+      },
+      "stressEvidence": {
+        "accepted": false,
+        "metrics": {
+          "velocityA": -1.56,
+          "velocityB": 1.14,
+          "momentumBefore": 6,
+          "momentumAfter": 5.999999999999999,
+          "momentumResidual": -8.881784197001252e-16,
+          "kineticBefore": 9,
+          "kineticAfter": 7.632
+        }
+      },
+      "fixedReference": {
+        "height": 1.6,
+        "restitution": 0.4,
+        "friction": 0.35,
+        "angle": 8,
+        "speed": 3,
+        "massA": 2,
+        "massB": 2
+      }
+    }
+  }
+}

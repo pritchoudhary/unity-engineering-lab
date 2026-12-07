@@ -1,0 +1,15 @@
+ROPE_MODEL_PASS 221 checks
+ROPE_SCENE_PASS three saved applications, complete references
+ROPE_MODEL_PASS 221 checks
+ROPE_PLAY_PASS 80 checks; physical controls/visual acceptance separate; Game=3024x1558
+COLLISION_MODEL_PASS 1513 event-time, momentum, energy and finite-trace checks; no PhysX validation.
+COLLISION_SCENE_PASS saved references / 91 renderers; visual review separate.
+COLLISION_PLAY_PASS 24 native Transform/control contract checks; physical/visual review separate; Game=3024x1558
+COLLISION_PLAY_PASS 24 native Transform/control contract checks; physical/visual review separate; Game=3024x1558
+ROPE_MODEL_PASS 221 checks
+ROPE_SCENE_PASS three saved applications, complete references
+ROPE_PLAY_PASS 80 checks; physical controls/visual acceptance separate; Game=3024x1558
+PASS Animation Blending: 30502 engine/model assertions; max channel error 1.33514E-05. All three defaults/stress/repair tested. Native graph only; no exported player.
+ROPE_MODEL_PASS 227 checks
+ROPE_SCENE_PASS three saved applications, complete references
+ROPE_PLAY_PASS 80 checks; physical controls/visual acceptance separate; Game=3024x1558
