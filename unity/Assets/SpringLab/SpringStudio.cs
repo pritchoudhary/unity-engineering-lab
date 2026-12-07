@@ -22,7 +22,8 @@ namespace EngineeringLab
         bool menu, help, dragging, resumeAfterDrag, focused = true;
         Vector3 dragOffset;
         Renderer[] actorRenderers;
-        readonly Vector3[] coilPoints = new Vector3[65];
+        readonly Vector3[][] framingPoints = new Vector3[2][];
+        readonly Vector3[] coilPoints = new Vector3[241];
         public float Damping => 2 * ratio * Mathf.Sqrt(mass * stiffness);
         public double ReferenceK => job == 2 ? 25 : stiffness;
         public double ReferenceMass => job == 2 ? 1 : mass;
@@ -33,7 +34,18 @@ namespace EngineeringLab
         public bool Accepted => job == 0 ? stable >= .5 : job == 1 ? commands >= 2 && stable >= .3 : samples > 0 && reversals > 0 && VisibleFraction >= .95 && Lag < .15 && Math.Sqrt(velocity * velocity + vz * vz) < .1;
         public bool PointerCaptured => dragging;
 
-        void Start() { actorRenderers = runner.GetComponentsInChildren<Renderer>(true); Select(0); }
+        void Start()
+        {
+            actorRenderers = runner.GetComponentsInChildren<Renderer>(true);
+            SuppressLegacyLabels(); Select(0);
+        }
+        void OnEnable() { SuppressLegacyLabels(); }
+        void SuppressLegacyLabels()
+        {
+            if (stages == null) return;
+            // Keep the saved art, but replace its oblique raster lettering with native-pixel HUD labels.
+            foreach (var stage in stages) if (stage) foreach (var label in stage.GetComponentsInChildren<TextMesh>(true)) label.GetComponent<Renderer>().enabled = false;
+        }
         public void Select(int next)
         {
             job = Mathf.Clamp(next, 0, 2); mass = 1; stiffness = job == 0 ? 30 : job == 1 ? 55 : 25; ratio = job == 2 ? .7f : .25f;
@@ -173,9 +185,10 @@ namespace EngineeringLab
         }
         void Coil(LineRenderer line, Vector3 end)
         {
+            if (line.positionCount != coilPoints.Length) { line.positionCount = coilPoints.Length; line.numCornerVertices = 2; line.numCapVertices = 4; line.startWidth = line.endWidth = .035f; }
             for (int i = 0; i < coilPoints.Length; i++)
             {
-                float u = i / 64f, radius = i == 0 || i == 64 ? 0 : .08f;
+                float u = i / (float)(coilPoints.Length - 1), radius = i == 0 || i == coilPoints.Length - 1 ? 0 : .08f;
                 coilPoints[i] = Vector3.Lerp(new Vector3(-2.65f, .57f, end.z), end, u) + new Vector3(0, Mathf.Cos(u * Mathf.PI * 20) * radius, Mathf.Sin(u * Mathf.PI * 20) * radius);
             }
             line.SetPositions(coilPoints);
@@ -183,19 +196,44 @@ namespace EngineeringLab
         void Frame()
         {
             float width = gameWidth > 0 ? gameWidth : Screen.width, height = gameHeight > 0 ? gameHeight : Screen.height;
-            float scale = Mathf.Max(1, width / 1280f), bottom = 190 * scale / height, top = 140 * scale / height;
+            float scale = Mathf.Max(1, width / 1280f), bottom = (Footer + 8) * scale / height, top = (Header + 8) * scale / height;
             var rect = new Rect(0, bottom, job == 2 ? .5f : 1, Mathf.Max(.1f, 1 - top - bottom)); view.rect = rect; view.aspect = width * rect.width / (height * rect.height);
             referenceView.gameObject.SetActive(job == 2);
             if (job == 2)
             {
                 referenceView.rect = new Rect(.5f, bottom, .5f, rect.height); referenceView.aspect = view.aspect;
+                view.orthographic = referenceView.orthographic = false;
                 view.transform.position = new Vector3((float)x, 3, (float)z - 6); view.transform.LookAt(new Vector3((float)x, .6f, (float)z));
                 referenceView.transform.position = new Vector3((float)referenceX, 3, (float)referenceZ - 6); referenceView.transform.LookAt(new Vector3((float)referenceX, .6f, (float)referenceZ));
             }
             else
             {
-                view.transform.position = job == 0 ? new Vector3(3.8f, 3.5f, -5.2f) : new Vector3(0, 2.3f, -5);
-                view.transform.LookAt(new Vector3(0, job == 0 ? .45f : .65f, 0));
+                // Stable orthographic instruments: keep the full illustrated travel visible without perspective shrinking the reference rail.
+                var center = new Vector3(0, .55f, 0);
+                view.orthographic = true; view.transform.position = center + new Vector3(1.2f, 3.3f, -6.5f); view.transform.LookAt(center);
+                if (framingPoints[job] == null)
+                {
+                    var corners = new System.Collections.Generic.List<Vector3>();
+                    foreach (var renderer in stages[job].GetComponentsInChildren<MeshRenderer>(true))
+                    {
+                        if (renderer.GetComponent<TextMesh>()) continue;
+                        var bounds = renderer.bounds;
+                        for (int i = 0; i < 8; i++) corners.Add(new Vector3((i & 1) == 0 ? bounds.min.x : bounds.max.x,
+                            (i & 2) == 0 ? bounds.min.y : bounds.max.y, (i & 4) == 0 ? bounds.min.z : bounds.max.z));
+                    }
+                    framingPoints[job] = corners.ToArray();
+                }
+                float left = float.PositiveInfinity, right = float.NegativeInfinity, low = float.PositiveInfinity, high = float.NegativeInfinity;
+                foreach (var corner in framingPoints[job])
+                {
+                    var local = view.transform.InverseTransformPoint(corner);
+                    left = Mathf.Min(left, local.x); right = Mathf.Max(right, local.x); low = Mathf.Min(low, local.y); high = Mathf.Max(high, local.y);
+                }
+                if (framingPoints[job].Length > 0)
+                {
+                    view.transform.position += view.transform.right * ((left + right) * .5f) + view.transform.up * ((low + high) * .5f);
+                    view.orthographicSize = Mathf.Max((high - low) * .5f / .84f, (right - left + .4f) * .5f / (view.aspect * .84f));
+                }
             }
         }
         void CancelPointer() { dragging = resumeAfterDrag = false; }

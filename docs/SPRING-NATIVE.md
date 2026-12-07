@@ -11,3 +11,5 @@ Choose a practical task:
 Run/Pause holds motion; Reset rewinds the current setup. Settled manual responses pause to avoid unnecessary updates. How/why explains the model, useful applications and limitations. Menus, help and lost focus pause motion. The cameras have no collision avoidance, the actor moves through Transform, and the custom spring model is not a Unity physics joint. Whole-frame performance is not yet profiled.
 
 Actual checks and remaining physical review: [results](../validation/spring-native-2026-12-03/results.md). Native capture recipes are planning material; no new video footage exists.
+
+December7 clarity revision replaces oblique world text with upright native-pixel labels, anchors clickable station names over props, fits cargo/selection with orthographic views and smooths the coil geometry. This revision is copied into the review project and compiles; physical/visual acceptance is pending because computer control is unavailable. Previous screenshots/Play results precede this layout. See [clarity evidence and required checks](../validation/spring-clarity-2026-12-07/results.md).

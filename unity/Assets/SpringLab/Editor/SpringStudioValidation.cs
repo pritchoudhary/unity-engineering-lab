@@ -8,6 +8,31 @@ namespace EngineeringLab.Editor
     public static class SpringStudioValidation
     {
         static void FourSeconds(SpringStudio s) { for (int i = 0; i < 80; i++) s.Advance(.05, Vector2.zero); }
+        [MenuItem("Tools/Engineering Lab/Validate Spring Clarity Framing")]
+        public static void Clarity()
+        {
+            if (!Application.isPlaying) throw new Exception("Enter SpringStudio Play first.");
+            var s=UnityEngine.Object.FindAnyObjectByType<SpringStudio>(); if(!s) throw new Exception("Open SpringStudio.");
+            int corners=0;
+            for(int job=0;job<2;job++)
+            {
+                s.Select(job);
+                foreach(var renderer in s.stages[job].GetComponentsInChildren<MeshRenderer>(true))
+                {
+                    if(renderer.GetComponent<TextMesh>()) continue;
+                    var b=renderer.bounds;
+                    for(int i=0;i<8;i++)
+                    {
+                        var p=s.view.WorldToViewportPoint(new Vector3((i&1)==0?b.min.x:b.max.x,(i&2)==0?b.min.y:b.max.y,(i&4)==0?b.min.z:b.max.z));
+                        if(p.z<=0||p.x<.02f||p.x>.98f||p.y<.02f||p.y>.98f) throw new Exception("Clipped Spring illustration: "+renderer.name);
+                        corners++;
+                    }
+                }
+            }
+            s.Select(2); if(s.view.orthographic||s.referenceView.orthographic) throw new Exception("Follow comparison must retain actual perspective cameras.");
+            s.Select(0);
+            Debug.Log("SPRING_CLARITY_FRAME_PASS "+corners+" native mesh corners; Game="+s.gameWidth+"x"+s.gameHeight+". Text readability still needs physical review.");
+        }
         [MenuItem("Tools/Engineering Lab/Validate Spring Response Play")]
         public static void Play()
         {
