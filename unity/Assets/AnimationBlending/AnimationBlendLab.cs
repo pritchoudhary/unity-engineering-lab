@@ -1,4 +1,5 @@
 using UnityEngine;
+using UnityEngine.SceneManagement;
 namespace EngineeringLab.AnimationBlending  {
     public sealed class AnimationBlendLab:MonoBehaviour  {
         public AnimationClip[] clips;
@@ -13,13 +14,17 @@ namespace EngineeringLab.AnimationBlending  {
         public string evidence="Not checked. Choose a setup, then run a measured comparison.";
         BlendGraph[] graphs;
         int gameWidth=1280,gameHeight=800;
-        Vector2 scroll;
+        Vector2 scroll,navigationScroll;
+        bool navigationOpen,focused=true;
         GUIStyle title,body,small;
         float[] actual,reference;
         void OnEnable() {
+            navigationOpen=false;
             Rebuild();
         }
         void OnDisable() {
+            running=false;
+            navigationOpen=false;
             Dispose();
         }
         void Dispose() {
@@ -50,8 +55,22 @@ namespace EngineeringLab.AnimationBlending  {
             Pose(actors[1],reference);
             if(environments!=null)for(int i=0;i<environments.Length;i++)environments[i].SetActive(i==(int)settings.job);
         }
+        void OnApplicationFocus(bool value) {
+            focused=value;
+            if(!value)running=false;
+        }
+        void SetNavigation(bool open) {
+            navigationOpen=open;
+            running=false;
+            if(open) {
+                time=0;
+                navigationScroll=Vector2.zero;
+                Evaluate();
+            }
+        }
         void Update() {
-            if(running) {
+            if(focused&&Input.GetKeyDown(KeyCode.Escape))SetNavigation(false);
+            if(running&&!navigationOpen&&focused) {
                 time=Mathf.Min(1,time+Time.deltaTime);
                 Evaluate();
                 if(time>=1)running=false;
@@ -141,7 +160,10 @@ namespace EngineeringLab.AnimationBlending  {
             GUI.color=previous;
             GUI.backgroundColor=new Color(.12f,.22f,.27f);
             GUI.Box(new Rect(0,0,Screen.width,110),GUIContent.none);
-            GUI.Label(new Rect(24,12,Screen.width-40,36),"ANIMATION / MOTION DIRECTOR",title);
+            GUI.Label(new Rect(24,12,Screen.width-190,36),"ANIMATION / MOTION DIRECTOR",title);
+            if(GUI.Button(new Rect(Screen.width-138,12,114,36),navigationOpen?"Close labs":"All labs"))SetNavigation(!navigationOpen);
+            bool previousEnabled=GUI.enabled;
+            GUI.enabled=previousEnabled&&!navigationOpen;
             string[] names= {
                 "01 / WALK → RUN","02 / AIM WHILE MOVING","03 / ABSORB A HIT"
             }
@@ -212,7 +234,8 @@ namespace EngineeringLab.AnimationBlending  {
             GUILayout.EndScrollView();
             GUILayout.EndArea();
             GUI.Box(new Rect(0,Screen.height-90,x,90),GUIContent.none);
-            GUI.Label(new Rect(24,115,x-40,30),"ORANGE · YOUR MIX                                      MINT · FIXED POLICY",body);
+            GUI.Label(new Rect(24,115,x*.5f-36,30),"ORANGE · YOUR MIX",body);
+            GUI.Label(new Rect(x*.5f+12,115,x*.5f-36,30),"MINT · FIXED POLICY",body);
             float bx=20;
             string[] buttons= {
                 running?"Pause":"Replay","Step +1/30","Reset"
@@ -230,6 +253,37 @@ namespace EngineeringLab.AnimationBlending  {
                 }
             }
             GUI.Label(new Rect(24,Screen.height-32,x-40,28),time.ToString("F2")+" s / "+(running?"RUNNING":"HELD · controls never auto-cycle"),small);
+            GUI.enabled=previousEnabled;
+            if(navigationOpen)DrawNavigation();
+        }
+        void DrawNavigation() {
+            float width=Mathf.Min(760,Screen.width-48),height=Mathf.Max(120,Screen.height-150);
+            var card=new Rect((Screen.width-width)*.5f,125,width,height);
+            var previous=GUI.color;
+            GUI.color=new Color(.035f,.065f,.085f,1);
+            GUI.DrawTexture(card,Texture2D.whiteTexture);
+            GUI.color=previous;
+            GUILayout.BeginArea(new Rect(card.x+18,card.y+14,card.width-36,card.height-28));
+            GUILayout.BeginHorizontal();
+            GUILayout.Label("CHOOSE A LAB",title);
+            if(GUILayout.Button("Back / Esc",GUILayout.Width(114),GUILayout.Height(36)))SetNavigation(false);
+            GUILayout.EndHorizontal();
+            GUILayout.Label("Rehearsal reset and held. Choose a lab or return to this paused setup.",small);
+            navigationScroll=GUILayout.BeginScrollView(navigationScroll);
+            var names=EngineeringLab.Missions.LabScenes.Names;
+            var labels=EngineeringLab.Missions.LabScenes.Titles;
+            bool enabled=GUI.enabled;
+            for(int i=0;i<Mathf.Min(names.Length,labels.Length);i++) {
+                bool current=names[i]==gameObject.scene.name;
+                GUI.enabled=enabled&&!current;
+                if(GUILayout.Button((current?"Current · ":"")+labels[i],GUILayout.Height(38))) {
+                    running=false;
+                    SceneManager.LoadScene(names[i]);
+                }
+            }
+            GUI.enabled=enabled;
+            GUILayout.EndScrollView();
+            GUILayout.EndArea();
         }
     }
 }
