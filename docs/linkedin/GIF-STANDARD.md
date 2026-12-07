@@ -37,3 +37,8 @@ The existing Spring introduction GIFs establish the visual format. Their high-re
 - Local provenance: `media/spring-intro-2026-12-01/hires/capture-manifest.json`.
 
 For discrete inspection lessons, use an accurately labelled presentation/replay clock rather than inventing simulated time or implying measured scan performance.
+
+
+## Clarity revision — December 7, 2026
+
+User rejected the first Steering set because the mechanism/outcome was unclear and the 0s/2s pursuit looked the same. High resolution alone is insufficient. Every future comparison must show the changed decision explicitly (braking zone, sensing horizon or steering aim), keep important event markers readable, and include a short final hold for interpretation. Use a matched close-up when a full-journey view hides the useful difference. Choose revealing settings from the actual model; if a measured difference is small, disclose it and do not invent motion or a universal winner. Sparse in-scene status/evidence badges and diagram labels are allowed for this clarity revision; explanatory footer paragraphs remain excluded. Label playback windows/rates and holds accurately. Do not call a run that intercepts later a failed pursuit. Keep 3–5second duration, 4K delivery, hashtag, same-input comparisons, provenance and full decode checks.
