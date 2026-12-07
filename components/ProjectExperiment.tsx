@@ -1,6 +1,9 @@
 'use client';
 import dynamic from 'next/dynamic';
 function Loading(){return <p className="experiment-loading" role="status">Opening this experiment…</p>;}
+const AnimationBlend=dynamic(()=>import('./AnimationBlendingStudy'),{loading:Loading});
+const RopeCable=dynamic(()=>import('./RopeCableStudy'),{loading:Loading});
+const CollisionResponse=dynamic(()=>import('./CollisionResponseStudy'),{loading:Loading});
 const IK=dynamic(()=>import('./InverseKinematicsStudy'),{loading:Loading});
 const Quaternion=dynamic(()=>import('./QuaternionStudy'),{loading:Loading});
 const CoordinateSpace=dynamic(()=>import('./CoordinateSpaceStudy'),{loading:Loading});
@@ -22,6 +25,9 @@ const Ballistics=dynamic(()=>import('./BallisticsStudy'),{loading:Loading});
 const Steering=dynamic(()=>import('./SteeringStudy'),{loading:Loading});
 const Systems=dynamic(()=>import('./SystemStudies'),{loading:Loading});
 export default function ProjectExperiment({slug}:{slug:string}){
+ if(slug==='animation-blending-workbench')return <AnimationBlend/>;
+ if(slug==='rope-cable-dynamics')return <RopeCable/>;
+ if(slug==='collision-response-lab')return <CollisionResponse/>;
  if(slug==='inverse-kinematics-lab')return <IK/>;
  if(slug==='quaternion-rotation-lab')return <Quaternion/>;
  if(slug==='coordinate-space-lab')return <CoordinateSpace/>;
