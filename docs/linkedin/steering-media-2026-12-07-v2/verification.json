@@ -1,0 +1,38 @@
+{
+  "avoidance-4k.gif": {
+    "probe": {
+      "width": 3840,
+      "height": 1440,
+      "r_frame_rate": "20/1",
+      "duration": "4.000000",
+      "nb_read_frames": "80"
+    },
+    "gifAndMp4FullyDecoded": true,
+    "sha256": "8ad18980b2bb5009c98ff47cdf76ad36f49bfc0602ba1836412d6a9c4a1407d2",
+    "bytes": 501092
+  },
+  "arrival-4k.gif": {
+    "probe": {
+      "width": 3840,
+      "height": 1440,
+      "r_frame_rate": "20/1",
+      "duration": "4.000000",
+      "nb_read_frames": "80"
+    },
+    "gifAndMp4FullyDecoded": true,
+    "sha256": "31b53a33417245120eb02690b11d6db26fdda3088755f1d422c7100176149aad",
+    "bytes": 807521
+  },
+  "pursuit-4k.gif": {
+    "probe": {
+      "width": 3840,
+      "height": 1440,
+      "r_frame_rate": "20/1",
+      "duration": "4.000000",
+      "nb_read_frames": "80"
+    },
+    "gifAndMp4FullyDecoded": true,
+    "sha256": "6957deff75131ca1810a9127c389f0112acfae5e8cfbc4a8ff1df8f1f5f832ad",
+    "bytes": 1828725
+  }
+}

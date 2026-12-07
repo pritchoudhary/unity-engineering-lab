@@ -1,0 +1,469 @@
+{
+  "revision": 2,
+  "format": {
+    "width": 3840,
+    "height": 1440,
+    "fps": 20,
+    "frames": 80,
+    "durationSeconds": 4,
+    "activeSeconds": 3,
+    "finalHoldSeconds": 1,
+    "hashtag": "#UnityEngineeringLab",
+    "type": "vector-rendered browser teaching model; not Unity footage"
+  },
+  "source": {
+    "model": "lib/steering.mjs",
+    "sha256": "79df65dc703c9ce69f8c9e1f2bb6749d17a6698667ff57e684e4522bde7048bb",
+    "rendererSha256": "bd9788f53708cf3f012a6fc7726adbff15a5256180ec6ae40212dc9b0058e595"
+  },
+  "clips": [
+    {
+      "slug": "arrival",
+      "title": "WHEN SHOULD THE ROBOT START BRAKING?",
+      "mode": 0,
+      "values": [
+        {
+          "slowRadius": 0.5
+        },
+        {
+          "slowRadius": 2
+        }
+      ],
+      "labels": [
+        "Brake in the last 0.5 m",
+        "Brake in the last 2.0 m"
+      ],
+      "condition": "Dock close-up · same speed 3 m/s · acceleration limit 4 m/s²",
+      "start": 3.4,
+      "end": 5.4,
+      "files": {
+        "/Users/pritishchoudhary/Documents/Codex/2026-10-29/le/steering-linkedin-2026-12-07-v2/arrival-4k.gif": {
+          "sha256": "31b53a33417245120eb02690b11d6db26fdda3088755f1d422c7100176149aad"
+        },
+        "/Users/pritishchoudhary/Documents/Codex/2026-10-29/le/steering-linkedin-2026-12-07-v2/arrival-4k.mp4": {
+          "sha256": "db54f73dd0d573f7053f43db5b5f4c5bd68463f14aad43e41527937255318e9c"
+        }
+      },
+      "simulationSampleTimes": [
+        3.4,
+        3.433333333333333,
+        3.466666666666667,
+        3.5,
+        3.533333333333333,
+        3.5666666666666664,
+        3.6,
+        3.6333333333333333,
+        3.6666666666666665,
+        3.7,
+        3.7333333333333334,
+        3.7666666666666666,
+        3.8,
+        3.8333333333333335,
+        3.8666666666666667,
+        3.9,
+        3.9333333333333336,
+        3.966666666666667,
+        4,
+        4.033333333333333,
+        4.066666666666666,
+        4.1,
+        4.133333333333333,
+        4.166666666666667,
+        4.2,
+        4.233333333333333,
+        4.266666666666667,
+        4.3,
+        4.333333333333334,
+        4.366666666666667,
+        4.4,
+        4.433333333333334,
+        4.466666666666667,
+        4.5,
+        4.533333333333333,
+        4.566666666666666,
+        4.6,
+        4.633333333333334,
+        4.666666666666667,
+        4.7,
+        4.733333333333333,
+        4.766666666666667,
+        4.8,
+        4.833333333333334,
+        4.866666666666667,
+        4.9,
+        4.933333333333334,
+        4.966666666666667,
+        5,
+        5.033333333333333,
+        5.066666666666667,
+        5.1000000000000005,
+        5.133333333333334,
+        5.166666666666667,
+        5.2,
+        5.233333333333333,
+        5.2666666666666675,
+        5.300000000000001,
+        5.333333333333334,
+        5.366666666666667,
+        5.4,
+        5.4,
+        5.4,
+        5.4,
+        5.4,
+        5.4,
+        5.4,
+        5.4,
+        5.4,
+        5.4,
+        5.4,
+        5.4,
+        5.4,
+        5.4,
+        5.4,
+        5.4,
+        5.4,
+        5.4,
+        5.4,
+        5.4
+      ],
+      "notes": [
+        "Three seconds of model playback, then one second holding both panels at the same comparison time.",
+        "Each completed run holds its actual event state; unfinished runs stop only at the shared comparison endpoint.",
+        "Pursuit scene is rotated for readability; both panels use the same uniform 35px/metre mapping.",
+        "Arrival is a matched close-up; motion is not exaggerated."
+      ],
+      "runs": [
+        {
+          "parameters": {
+            "speed": 3,
+            "acceleration": 4,
+            "slowRadius": 0.5,
+            "lookAhead": 0.2,
+            "prediction": 0
+          },
+          "completed": true,
+          "collision": false,
+          "duration": 6.591666666666667,
+          "overshoot": 0.7138009024959828,
+          "closest": null,
+          "path": 13.811884698474925
+        },
+        {
+          "parameters": {
+            "speed": 3,
+            "acceleration": 4,
+            "slowRadius": 2,
+            "lookAhead": 0.2,
+            "prediction": 0
+          },
+          "completed": true,
+          "collision": false,
+          "duration": 5.266666666666667,
+          "overshoot": 0.01913014048462358,
+          "closest": null,
+          "path": 12.019130140484624
+        }
+      ]
+    },
+    {
+      "slug": "avoidance",
+      "title": "CAN IT SEE THE OBSTACLE SOON ENOUGH?",
+      "mode": 1,
+      "values": [
+        {
+          "lookAhead": 0.2
+        },
+        {
+          "lookAhead": 1.5
+        }
+      ],
+      "labels": [
+        "See 0.2 s ahead",
+        "See 1.5 s ahead"
+      ],
+      "condition": "Same drum and detour rule · speed 3 m/s · acceleration limit 4 m/s²",
+      "start": 1.3,
+      "end": 8.2,
+      "files": {
+        "/Users/pritishchoudhary/Documents/Codex/2026-10-29/le/steering-linkedin-2026-12-07-v2/avoidance-4k.gif": {
+          "sha256": "8ad18980b2bb5009c98ff47cdf76ad36f49bfc0602ba1836412d6a9c4a1407d2"
+        },
+        "/Users/pritishchoudhary/Documents/Codex/2026-10-29/le/steering-linkedin-2026-12-07-v2/avoidance-4k.mp4": {
+          "sha256": "9a118fa0e495321850bb372d3db9ca13de3c7bf7d1c0712f4280638cda26a452"
+        }
+      },
+      "simulationSampleTimes": [
+        1.3,
+        1.415,
+        1.53,
+        1.645,
+        1.76,
+        1.875,
+        1.99,
+        2.105,
+        2.2199999999999998,
+        2.335,
+        2.45,
+        2.565,
+        2.6799999999999997,
+        2.795,
+        2.91,
+        3.025,
+        3.1399999999999997,
+        3.255,
+        3.37,
+        3.4849999999999994,
+        3.5999999999999996,
+        3.715,
+        3.83,
+        3.9450000000000003,
+        4.06,
+        4.175,
+        4.29,
+        4.405,
+        4.52,
+        4.635,
+        4.75,
+        4.865,
+        4.9799999999999995,
+        5.095,
+        5.21,
+        5.325,
+        5.4399999999999995,
+        5.555,
+        5.669999999999999,
+        5.784999999999999,
+        5.8999999999999995,
+        6.015,
+        6.129999999999999,
+        6.244999999999999,
+        6.359999999999999,
+        6.475,
+        6.59,
+        6.704999999999999,
+        6.819999999999999,
+        6.935,
+        7.05,
+        7.164999999999999,
+        7.279999999999999,
+        7.395,
+        7.51,
+        7.624999999999999,
+        7.739999999999999,
+        7.854999999999999,
+        7.97,
+        8.084999999999999,
+        8.2,
+        8.2,
+        8.2,
+        8.2,
+        8.2,
+        8.2,
+        8.2,
+        8.2,
+        8.2,
+        8.2,
+        8.2,
+        8.2,
+        8.2,
+        8.2,
+        8.2,
+        8.2,
+        8.2,
+        8.2,
+        8.2,
+        8.2
+      ],
+      "notes": [
+        "Three seconds of model playback, then one second holding both panels at the same comparison time.",
+        "Each completed run holds its actual event state; unfinished runs stop only at the shared comparison endpoint.",
+        "Pursuit scene is rotated for readability; both panels use the same uniform 35px/metre mapping.",
+        "Arrival is a matched close-up; motion is not exaggerated."
+      ],
+      "runs": [
+        {
+          "parameters": {
+            "speed": 3,
+            "acceleration": 4,
+            "slowRadius": 0.5,
+            "lookAhead": 0.2,
+            "prediction": 0
+          },
+          "completed": false,
+          "collision": true,
+          "duration": 2.574790693364958,
+          "overshoot": 0,
+          "closest": -1.6653345369377348e-16,
+          "path": 6.456088729366516
+        },
+        {
+          "parameters": {
+            "speed": 3,
+            "acceleration": 4,
+            "slowRadius": 0.5,
+            "lookAhead": 1.5,
+            "prediction": 0
+          },
+          "completed": true,
+          "collision": false,
+          "duration": 8.066666666666666,
+          "overshoot": 0,
+          "closest": 0.3237710111238317,
+          "path": 17.123949622360424
+        }
+      ]
+    },
+    {
+      "slug": "pursuit",
+      "title": "WHICH POINT SHOULD THE ROBOT AIM FOR?",
+      "mode": 2,
+      "values": [
+        {
+          "speed": 2,
+          "acceleration": 2,
+          "prediction": 0
+        },
+        {
+          "speed": 2,
+          "acceleration": 2,
+          "prediction": 2
+        }
+      ],
+      "labels": [
+        "Aim at the target now · 0 s",
+        "Aim ahead of the target · 2 s"
+      ],
+      "condition": "Courier 1.2 m/s · pursuer speed 2 m/s · acceleration limit 2 m/s²",
+      "start": 0,
+      "end": 6.9,
+      "files": {
+        "/Users/pritishchoudhary/Documents/Codex/2026-10-29/le/steering-linkedin-2026-12-07-v2/pursuit-4k.gif": {
+          "sha256": "6957deff75131ca1810a9127c389f0112acfae5e8cfbc4a8ff1df8f1f5f832ad"
+        },
+        "/Users/pritishchoudhary/Documents/Codex/2026-10-29/le/steering-linkedin-2026-12-07-v2/pursuit-4k.mp4": {
+          "sha256": "198f477d40370ee813bf3ab6b86c031f1cb0422c5e6969b4174ac95779c5fb2a"
+        }
+      },
+      "simulationSampleTimes": [
+        0,
+        0.115,
+        0.23,
+        0.34500000000000003,
+        0.46,
+        0.575,
+        0.6900000000000001,
+        0.805,
+        0.92,
+        1.035,
+        1.15,
+        1.265,
+        1.3800000000000001,
+        1.495,
+        1.61,
+        1.725,
+        1.84,
+        1.955,
+        2.07,
+        2.185,
+        2.3,
+        2.415,
+        2.53,
+        2.6450000000000005,
+        2.7600000000000002,
+        2.8750000000000004,
+        2.99,
+        3.1050000000000004,
+        3.22,
+        3.3350000000000004,
+        3.45,
+        3.5650000000000004,
+        3.68,
+        3.7950000000000004,
+        3.91,
+        4.025,
+        4.14,
+        4.255000000000001,
+        4.37,
+        4.485,
+        4.6,
+        4.715000000000001,
+        4.83,
+        4.945,
+        5.06,
+        5.175000000000001,
+        5.290000000000001,
+        5.405,
+        5.5200000000000005,
+        5.635,
+        5.750000000000001,
+        5.865,
+        5.98,
+        6.095,
+        6.210000000000001,
+        6.325,
+        6.44,
+        6.555,
+        6.670000000000001,
+        6.785,
+        6.9,
+        6.9,
+        6.9,
+        6.9,
+        6.9,
+        6.9,
+        6.9,
+        6.9,
+        6.9,
+        6.9,
+        6.9,
+        6.9,
+        6.9,
+        6.9,
+        6.9,
+        6.9,
+        6.9,
+        6.9,
+        6.9,
+        6.9
+      ],
+      "notes": [
+        "Three seconds of model playback, then one second holding both panels at the same comparison time.",
+        "Each completed run holds its actual event state; unfinished runs stop only at the shared comparison endpoint.",
+        "Pursuit scene is rotated for readability; both panels use the same uniform 35px/metre mapping.",
+        "Arrival is a matched close-up; motion is not exaggerated."
+      ],
+      "runs": [
+        {
+          "parameters": {
+            "speed": 2,
+            "acceleration": 2,
+            "slowRadius": 0.5,
+            "lookAhead": 0.2,
+            "prediction": 0
+          },
+          "completed": true,
+          "collision": false,
+          "duration": 7.345219711039976,
+          "overshoot": 0,
+          "closest": null,
+          "path": 13.62746488269046
+        },
+        {
+          "parameters": {
+            "speed": 2,
+            "acceleration": 2,
+            "slowRadius": 0.5,
+            "lookAhead": 0.2,
+            "prediction": 2
+          },
+          "completed": true,
+          "collision": false,
+          "duration": 6.708515383293643,
+          "overshoot": 0,
+          "closest": null,
+          "path": 12.36094378199141
+        }
+      ]
+    }
+  ]
+}

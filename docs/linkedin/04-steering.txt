@@ -1,17 +1,38 @@
-A robot that starts slowing down too late can overshoot its destination even when its top speed seems reasonable.
+An agent can know exactly where to go—and still overshoot, hit an obstacle, or spend its time chasing the wrong point.
 
-In my Steering Behaviors study, I kept the speed limit at 3 m/s and acceleration at 4 m/s², then changed only the slowing radius:
+My previous Unity Engineering Lab post explored Ballistics: predicting where a moving target will be when a projectile arrives.
 
-• 0.5 m radius: 0.71 m overshoot, settling in 6.59 s
-• 2 m radius: 0.02 m overshoot, settling in 5.27 s
-• 6 m radius: no overshoot, but settling takes 9.86 s
+Steering Behaviors takes that idea further: the moving agent can keep adjusting its motion.
 
-That last comparison is useful: removing overshoot can still make arrival unnecessarily slow.
+The mechanism is simple: choose a desired velocity, compare it with the current velocity, then change only as quickly as the acceleration limit allows.
 
-The lab transfers the same desired-velocity idea to avoiding a storage drum and pursuing a moving courier. Each study has a fixed comparison, a small challenge and a repeatable stress case.
+The three GIFs show why those details matter:
 
-Try it: https://pritishchoudhary.com/engineeringlab
+🚚 Arriving at a dock
 
-The avoidance example uses one known obstacle and a fixed free-lane marker. It’s a bounded learning model; global navigation and production collision handling remain separate work.
+Both robots have the same speed and acceleration limits. Only the slowing radius changes: 0.5 m versus 2 m.
 
-#Unity #GameAI #GameDevelopment
+The close-up marks the braking zone and dock. The 0.5 m setting overshoots by 0.71 m and has to recover; the 2 m setting settles with about 0.02 m overshoot. The acceleration limit determines how quickly the robot can shed its existing velocity.
+
+🛢️ Avoiding an obstacle
+
+Both robots face the same storage drum. Only look-ahead changes: 0.2 s versus 1.5 s.
+
+The purple arrow shows how far along its motion the robot checks. Short look-ahead leaves too little room to turn before contact. Looking farther ahead triggers the same detour rule earlier and clears the drum.
+
+🎯 Pursuing a moving courier
+
+Both pursuers follow the same moving target. Only the prediction horizon changes: 0 s versus 2 s.
+
+The green dot is the target; the purple ring is where the robot aims. With a 2 m/s pursuer and a 2 m/s² acceleration limit, aiming ahead intercepts at 6.71 s versus 7.35 s without prediction. The GIF holds at 6.90 s: one has intercepted while the other is still closing the gap. Both can eventually intercept in this setup.
+
+The lab lets you change these values, compare the same inputs and inspect where each approach stops helping. The avoidance example covers one known obstacle and a fixed detour; full navigation is a separate problem.
+
+I’ll keep building more studies around questions like these.
+
+Try Steering Behaviors:
+https://www.pritishchoudhary.com/unityengineeringlab-steeringbehaviors
+
+Which movement problem has taken you the longest to make feel right?
+
+#UnityEngineeringLab #Unity #GameAI #GameDevelopment
