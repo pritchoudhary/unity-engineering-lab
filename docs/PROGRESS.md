@@ -526,3 +526,10 @@ Project 22 provides handle reach with a bend guide, foot position plus slope con
 Twenty-two implementations are reviewed; 21 are merged and live. IK’s native Portfoliobox URL remains explicitly pending until an approved release provisions and verifies it. Next: Animation Blending Workbench; three remain toward this week’s 25 target. A separate agent prepared the December 4 Scene Health LinkedIn draft and three 4-second GIF shot plans; actual GIF capture and manual posting remain pending.
 
 Temporary IK preview server stopped after checks; Unity left in Edit mode on IKLab. Source branch feat/inverse-kinematics-lab is prepared for review. The separate Scene Health content draft is PR #20; actual GIF capture remains pending.
+
+
+## December7 — Portfoliobox card briefing candidate (unpublished)
+
+Prepared an isolated website improvement:each gallery card now has Try a change /Read the evidence /Find the limit, using its real project guidance with independent accessible disclosures. Distinct artwork and existing career/contact/route work are preserved. Mirror22-route static build, TypeScript,199Node tests and DOM/routing audit pass. Actual native Chrome desktop and390×844/1280×800 card controls reviewed, including keyboard toggle and mobile stacking. Same-source static homepage HTML+referencedJS/CSS gzip238248→239990bytes (+1742); not measured network latency or FPS. Nonfatal existing Career CSS unused-preload warning observed.
+
+Read-only Portfoliobox admin confirms four navigation items and21live projects. No admin save/publication, source merge, domain change or Unity action. Candidate source includes22projects; do not publish the whole mirror without approval for that scope and an IK wrapper, or apply the bounded card change to verified21-project release source. Temporary3091preview stopped; Chrome returned to untouchedadmin. Evidence:validation/portfolio-notebooks-2026-12-07/results.md.

@@ -3,6 +3,7 @@ import Link from '../components/PortfolioLink';
 import SpringIntro from '../components/SpringIntro';
 import ExperimentArt from '../components/ExperimentArt';
 import ExperimentCollection from '../components/ExperimentCollection';
+import ExperimentNotebook from '../components/ExperimentNotebook';
 import PracticePaths from '../components/PracticePaths';
 import styles from '../components/LabExperience.module.css';
 import { projects } from '../lib/projects';
@@ -11,7 +12,7 @@ export const metadata:Metadata={alternates:{canonical:'/'}};
 export default function Home(){
  const entries=projects.map(p=>{const guide=experimentGuides[p.slug];return {slug:p.slug,title:p.title,group:guide.group,searchText:[guide.hook,guide.payoff,...guide.applications,guide.tune,guide.compare,guide.failure,p.description].join(' '),content:<>
   <Link className={styles.artLink} prefetch={false} href={`/projects/${p.slug}/`} aria-label={`Explore ${p.title}`}><ExperimentArt slug={p.slug}/></Link>
-  <div className={styles.copy}><span className={styles.category}>{p.title}</span><h3><Link prefetch={false} href={`/projects/${p.slug}/`}>{guide.hook}</Link></h3><p>{guide.payoff}</p><div className={styles.applications}>{guide.applications.map(a=><span key={a}>{a}</span>)}</div><Link prefetch={false} className={styles.open} href={`/projects/${p.slug}/`}>Try {p.title}</Link><details className={styles.fieldNote}><summary>What will I learn?</summary><p>{guide.tune}</p><p>{guide.compare}</p></details></div>
+  <div className={styles.copy}><span className={styles.category}>{p.title}</span><h3><Link prefetch={false} href={`/projects/${p.slug}/`}>{guide.hook}</Link></h3><p>{guide.payoff}</p><div className={styles.applications}>{guide.applications.map(a=><span key={a}>{a}</span>)}</div><Link prefetch={false} className={styles.open} href={`/projects/${p.slug}/`}>Try {p.title}</Link><ExperimentNotebook title={p.title} tune={guide.tune} compare={guide.compare} failure={guide.failure}/></div>
  </>};});
  return <main id="main" className={styles.home}>
   <section className={`wrap ${styles.hero}`}><div><span className={styles.introLabel}>Unity Engineering Lab / Pritish Choudhary</span><h1>What happens<br/><span>if you change it?</span></h1><p className={styles.lead}>Get into the details of Unity through experiments you can actually use. Take a practical problem, change one input, and discover why the outcome changes.</p><div className={styles.heroActions}><a href="#experiments" className="button dark">Find an experiment</a><Link href="/experience/" className="text-link">Meet the engineer</Link></div><p className={styles.heroNote}>An expanding collection of physics, motion, AI, camera and authoring studies. More questions to explore, more experiments to build.</p></div><SpringIntro/></section>

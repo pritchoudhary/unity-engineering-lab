@@ -1,0 +1,6 @@
+Mirror production static build: exit0;22 project routes
+TypeScript: exit0
+Node:199passed,0failed;3387.418ms
+Static DOM/routing audit: passed
+Actual native Chrome desktop/390x844/1280x800 review: recorded in results.md
+Nonfatal unused Career CSS preload warning observed; not a clean-console claim.
