@@ -77,3 +77,8 @@ The user explicitly opted out of exported-player checks for all projects. Do not
 The December 1 Quaternion/source and direct-link releases are complete: 21 projects are merged and live. Inverse Kinematics Lab now has a reviewed browser/native implementation with its actual checks in `validation/ik-2026-12-03/results.md`; it remains a feature-branch review, without merge or publication approval inferred. Current counts: 22 reviewed implementations, 21 merged, 21 live. Three implementations remain toward 25 by December 6: Animation Blending Workbench, Rope & Cable Dynamics and Collision Response Lab. The date is a delivery target, not a reason to skip acceptance.
 
 December 3 merge update: PR #21 is now merged at a986695. Current count is 22 reviewed/merged and 21 live. IK remains unpublished. Practical onboarding repairs are in review after user feedback; Animation Blending Workbench remains the next new implementation.
+
+
+## December 8 — Knowledge Store candidate
+
+Blackboard & Knowledge Store (existing proposal ID55) now has three implemented applications: last-seen expiry, delayed squad-report ordering and abandoned resource leases with authoritative collection. It is the second unmerged review candidate alongside Behavior Tree Debugger (PR28); 25 projects remain merged/live. Together these are implementation candidates26–27, not approved releases. The Knowledge branch is independently based on main; preserve both new scene registry/build-settings entries when integrating the two PRs. Actual Editor/browser evidence and remaining native acceptance scope are in PROGRESS.md and validation/blackboard-2026-12-08. GOAP Planner (ID54) is the next proposed new system after this bounded review milestone.

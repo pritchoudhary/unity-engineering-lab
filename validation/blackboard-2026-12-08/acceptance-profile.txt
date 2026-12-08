@@ -1,0 +1,2 @@
+KNOWLEDGE_ACCEPTANCE_PASS 360 native parameter/state checks
+KNOWLEDGE_PROFILE samples=180 mainValid=True gcValid=True editorMainMeanMs=2.5852 editorGcMeanBytes=21075 editorGcPeakBytes=76761 scope=Editor-global-not-lab-exclusive

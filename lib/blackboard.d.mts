@@ -1,0 +1,11 @@
+export type KnowledgeKind='sighting'|'relay'|'resource';
+export interface KnowledgeSettings{memory:number;relayDelay:number;latest:boolean;lease:number}
+export interface KnowledgeReport{x:number;observedAt:number;revision:number;source:string;receivedAt:number;expiredLogged?:boolean}
+export interface KnowledgeState{kind:KnowledgeKind;settings:KnowledgeSettings;tick:number;truth:number;entry:KnowledgeReport|null;queue:KnowledgeReport[];serial:number;x:number;decision:string;accepted:number;rejected:number;expired:number;staleSteps:number;waitTicks:number;blocked:number;collected:number;stock:number;leaseOwner:string;leaseUntil:number;abandoned:boolean;events:string[]}
+export const defaults:KnowledgeSettings;
+export function createKnowledge(kind?:KnowledgeKind,settings?:Partial<KnowledgeSettings>):KnowledgeState;
+export function readKnowledge(s:KnowledgeState):{valid:boolean;reason:string;x:number|null;age:number|null};
+export function reportKnowledge(s:KnowledgeState,x:number,observedAt?:number,delay?:number,source?:string):void;
+export function knowledgeInput(s:KnowledgeState,event:string):void;
+export function stepKnowledge(s:KnowledgeState):void;
+export function knowledgePair(kind:KnowledgeKind,settings?:Partial<KnowledgeSettings>):{user:KnowledgeState;reference:KnowledgeState};

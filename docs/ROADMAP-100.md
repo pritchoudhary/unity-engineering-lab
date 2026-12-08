@@ -128,3 +128,8 @@ December 3 merge update: PR #21 is now merged at a986695. Current count is 22 re
 
 
 December7 carryover: the December6 first-25 delivery target was not achieved. The user explicitly requested 25 merged/live today. Keep the monthly target and quality standard; record actual source merges, live lessons and native review scopes separately. New rope comparison modes add depth to project24 and do not increase the project count. Do not describe the four new wrappers as four live lessons until their embedded content is actually deployed and checked.
+
+
+## December 8 — Knowledge Store candidate
+
+Blackboard & Knowledge Store (existing proposal ID55) now has three implemented applications: last-seen expiry, delayed squad-report ordering and abandoned resource leases with authoritative collection. It is the second unmerged review candidate alongside Behavior Tree Debugger (PR28); 25 projects remain merged/live. Together these are implementation candidates26–27, not approved releases. The Knowledge branch is independently based on main; preserve both new scene registry/build-settings entries when integrating the two PRs. Actual Editor/browser evidence and remaining native acceptance scope are in PROGRESS.md and validation/blackboard-2026-12-08. GOAP Planner (ID54) is the next proposed new system after this bounded review milestone.

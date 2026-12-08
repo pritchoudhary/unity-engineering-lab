@@ -1,0 +1,5 @@
+KNOWLEDGE_SCENE_CREATED three saved settings and direct inputs
+KNOWLEDGE_MODEL_PASS 14 checks
+KNOWLEDGE_SCENE_PASS 99 references / 85 renderers
+KNOWLEDGE_PLAY_PASS 15 checks; physical review separate
+KNOWLEDGE_REVIEW_COMPLETE actual Editor checks
