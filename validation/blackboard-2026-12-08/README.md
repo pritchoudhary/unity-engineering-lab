@@ -23,3 +23,9 @@ Physical review:
 Some pointer attempts after changing Game presets lost effective Editor focus and produced negative Game coordinates. Re-raising/refocusing the actual Editor restored input; keyboard alternatives were added and physically checked. Temporary pointer logging was confined to the review project and removed before the final source check. Task-local auto-review bridge removed afterward. Review project includes both independent candidates in its registry; source branch includes only this new entry, so preserve both when integrating PR28 and this PR.
 
 Limits: native all-policy-corner visual acceptance and quantitative CPU/GC profiling remain open; no aesthetic approval, zero-allocation, FPS or production-readiness claim. Existing Rope navigation emits the known disabled-Audio-module warning. Historical unrelated module errors in the long-lived Editor log predate this test window. No exported-player/WebGL build, video recording, publication or merge. Preview stopped after QA.
+
+## Authorized merge acceptance follow-up
+
+User explicitly requested reaching30merged projects on December8. Additional actual Editor sweep passed360parameter/state checks (3jobs×10parameter settings×12ticks). A task-local ProfilerRecorder probe sampled180rendered Editor frames while cycling jobs and stepping. Both counters valid: Editor-global main-thread mean2.5852ms, GC mean21,075bytes/frame, peak76,761bytes/frame. These include the Editor and probe; they are not isolated lab CPU cost, an FPS guarantee or zero-allocation claim. Raw values: acceptance-profile.txt. Temporary probe removed.
+
+Previously reviewed default/failure/repair and layout slices remain the visual evidence; no exhaustive visual sweep or aesthetic approval is claimed. This closes the named bounded acceptance/profiling milestone, while older native polish remains ongoing. Merge is now explicitly authorized by the user; publication is still separate.
