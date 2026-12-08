@@ -1,0 +1,5 @@
+BT_SCENE_CREATED three saved original stages and manual controls
+BT_MODEL_PASS 37 checks
+BT_SCENE_PASS references / 108 renderers
+BT_PLAY_PASS 21 checks; physical controls/visual review separate
+BT_REVIEW_BRIDGE_COMPLETE actual Editor model/scene/Play checks
