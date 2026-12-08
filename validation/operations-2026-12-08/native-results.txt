@@ -1,0 +1,13 @@
+Unity 6000.5.2f1, actual Editor scene imports and Play runs. Final acceptance run:
+OPS_SAVED_PASS kind=0 checks=227 renderers=177
+OPS_SAVED_PASS kind=1 checks=245 renderers=195
+OPS_SAVED_PASS kind=2 checks=203 renderers=153
+OPS_MODEL_PASS 114 checks
+OPS_PLAY_PASS kind=2 checks=14
+OPS_PROFILE kind=2 samples=120 cpuValid=True gcValid=True editorMainMeanMs=1.9372 editorGcMeanBytes=22231 scope=Editor-global
+OPS_PLAY_PASS kind=0 checks=18
+OPS_PROFILE kind=0 samples=120 cpuValid=True gcValid=True editorMainMeanMs=0.7741 editorGcMeanBytes=22362 scope=Editor-global
+OPS_PLAY_PASS kind=1 checks=15
+OPS_PROFILE kind=1 samples=120 cpuValid=True gcValid=True editorMainMeanMs=0.7744 editorGcMeanBytes=20949 scope=Editor-global
+OPS_REVIEW_COMPLETE three actual scenes
+Profiler counters are Editor-global, not isolated lab costs or FPS.

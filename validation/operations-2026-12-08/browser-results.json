@@ -1,0 +1,160 @@
+[
+  {
+    "job": "Workshop crafting",
+    "failure": [
+      "Your policy · fewest actionsTimber: noSaw: noPlank: noCrate ready: noBuy ready crate effort 10Planned effort 10 · 1 actions · 3 states expandedGoal: pending · Blocked execution attempts: 0",
+      "Fixed reference · least effortTimber: noSaw: noPlank: noCrate ready: noGather timber effort 1Borrow saw effort 2Cut plank effort 1Assemble crate effort 2Planned effort 6 · 4 actions · 6 states expandedGoal: pending · Blocked execution attempts: 0"
+    ]
+  },
+  {
+    "job": "Workshop crafting",
+    "blocked": [
+      "Your policy · least effortTimber: noSaw: yesPlank: noCrate ready: no✓ Gather timber effort 1✓ Borrow saw effort 2Cut plank effort 1Assemble crate effort 2Planned effort 6 · 4 actions · 6 states expandedGoal: pending · Blocked execution attempts: 1",
+      "Fixed reference · least effortTimber: noSaw: yesPlank: noCrate ready: no✓ Gather timber effort 1✓ Borrow saw effort 2Cut plank effort 1Assemble crate effort 2Planned effort 6 · 4 actions · 6 states expandedGoal: pending · Blocked execution attempts: 1"
+    ]
+  },
+  {
+    "job": "Workshop crafting",
+    "repaired": [
+      "Your policy · least effortTimber: noSaw: yesPlank: noCrate ready: yes✓ Gather timber effort 1✓ Cut plank effort 1✓ Assemble crate effort 2Planned effort 4 · 3 actions · 4 states expandedGoal: complete · Blocked execution attempts: 1",
+      "Fixed reference · least effortTimber: noSaw: yesPlank: noCrate ready: yes✓ Gather timber effort 1✓ Cut plank effort 1✓ Assemble crate effort 2Planned effort 4 · 3 actions · 4 states expandedGoal: complete · Blocked execution attempts: 1"
+    ]
+  },
+  {
+    "job": "Battery resupply",
+    "failure": [
+      "Your policy · fewest actionsEmpty cell: noCharged cell: noInstalled: noDrone supplied: noBuy charged cell effort 10Install cell effort 1Launch supply drone effort 1Planned effort 12 · 3 actions · 6 states expandedGoal: pending · Blocked execution attempts: 0",
+      "Fixed reference · least effortEmpty cell: noCharged cell: noInstalled: noDrone supplied: noCollect empty cell effort 1Charge cell effort 1Install cell effort 1Launch supply drone effort 1Planned effort 4 · 4 actions · 6 states expandedGoal: pending · Blocked execution attempts: 0"
+    ]
+  },
+  {
+    "job": "Battery resupply",
+    "blocked": [
+      "Your policy · least effortEmpty cell: noCharged cell: noInstalled: noDrone supplied: no✓ Collect empty cell effort 1✓ Charge cell effort 1Install cell effort 1Launch supply drone effort 1Planned effort 4 · 4 actions · 6 states expandedGoal: pending · Blocked execution attempts: 1",
+      "Fixed reference · least effortEmpty cell: noCharged cell: noInstalled: noDrone supplied: no✓ Collect empty cell effort 1✓ Charge cell effort 1Install cell effort 1Launch supply drone effort 1Planned effort 4 · 4 actions · 6 states expandedGoal: pending · Blocked execution attempts: 1"
+    ]
+  },
+  {
+    "job": "Battery resupply",
+    "repaired": [
+      "Your policy · least effortEmpty cell: noCharged cell: noInstalled: noDrone supplied: yes✓ Collect empty cell effort 1✓ Charge cell effort 1✓ Install cell effort 1✓ Launch supply drone effort 1Planned effort 4 · 4 actions · 6 states expandedGoal: complete · Blocked execution attempts: 1",
+      "Fixed reference · least effortEmpty cell: noCharged cell: noInstalled: noDrone supplied: yes✓ Collect empty cell effort 1✓ Charge cell effort 1✓ Install cell effort 1✓ Launch supply drone effort 1Planned effort 4 · 4 actions · 6 states expandedGoal: complete · Blocked execution attempts: 1"
+    ]
+  },
+  {
+    "job": "Rescue preparation",
+    "failure": [
+      "Your policy · fewest actionsRoute clear: noKit held: noCasualty secured: noEvacuated: noCall helicopter effort 10Planned effort 10 · 1 actions · 3 states expandedGoal: pending · Blocked execution attempts: 0",
+      "Fixed reference · least effortRoute clear: noKit held: noCasualty secured: noEvacuated: noCollect rescue kit effort 1Clear evacuation route effort 2Secure casualty effort 1Evacuate by road effort 2Planned effort 6 · 4 actions · 6 states expandedGoal: pending · Blocked execution attempts: 0"
+    ]
+  },
+  {
+    "job": "Rescue preparation",
+    "blocked": [
+      "Your policy · least effortRoute clear: noKit held: yesCasualty secured: noEvacuated: no✓ Collect rescue kit effort 1✓ Clear evacuation route effort 2Secure casualty effort 1Evacuate by road effort 2Planned effort 6 · 4 actions · 6 states expandedGoal: pending · Blocked execution attempts: 1",
+      "Fixed reference · least effortRoute clear: noKit held: yesCasualty secured: noEvacuated: no✓ Collect rescue kit effort 1✓ Clear evacuation route effort 2Secure casualty effort 1Evacuate by road effort 2Planned effort 6 · 4 actions · 6 states expandedGoal: pending · Blocked execution attempts: 1"
+    ]
+  },
+  {
+    "job": "Rescue preparation",
+    "repaired": [
+      "Your policy · least effortRoute clear: yesKit held: noCasualty secured: noEvacuated: yes✓ Clear evacuation route effort 2✓ Secure casualty effort 1✓ Evacuate by road effort 2Planned effort 5 · 3 actions · 4 states expandedGoal: complete · Blocked execution attempts: 1",
+      "Fixed reference · least effortRoute clear: yesKit held: noCasualty secured: noEvacuated: yes✓ Clear evacuation route effort 2✓ Secure casualty effort 1✓ Evacuate by road effort 2Planned effort 5 · 3 actions · 4 states expandedGoal: complete · Blocked execution attempts: 1"
+    ]
+  },
+  {
+    "job": "Shared workbench",
+    "failure": [
+      "Your policy · request-only startsSlot 0 · 6 conflicting pairs · wait 0 slots · missed deadlines 0 · unserved 0Job 1 · 0–3 · bay 1 Job 2 · 0–2 · bay 1 Job 3 · 1–5 · bay 1 Job 4 · 2–4 · bay 1 One slot is an authored scheduling unit. Bars are half-open bookings; same-direction bridge occupancy may overlap when headway is sufficient.",
+      "Fixed reference · check conflictsSlot 0 · 0 conflicting pairs · wait 20 slots · missed deadlines 0 · unserved 0Job 1 · 0–3 · bay 1 Job 2 · 4–6 · bay 1 Job 3 · 7–11 · bay 1 Job 4 · 12–14 · bay 1 One slot is an authored scheduling unit. Bars are half-open bookings; same-direction bridge occupancy may overlap when headway is sufficient."
+    ]
+  },
+  {
+    "job": "Shared workbench",
+    "repaired": [
+      "Your policy · check conflictsSlot 1 · 0 conflicting pairs · wait 20 slots · missed deadlines 0 · unserved 0Job 1 · 0–3 · bay 1 Job 2 · 4–6 · bay 1 Job 3 · 7–11 · bay 1 Job 4 · 12–14 · bay 1 One slot is an authored scheduling unit. Bars are half-open bookings; same-direction bridge occupancy may overlap when headway is sufficient.",
+      "Fixed reference · check conflictsSlot 1 · 0 conflicting pairs · wait 20 slots · missed deadlines 0 · unserved 0Job 1 · 0–3 · bay 1 Job 2 · 4–6 · bay 1 Job 3 · 7–11 · bay 1 Job 4 · 12–14 · bay 1 One slot is an authored scheduling unit. Bars are half-open bookings; same-direction bridge occupancy may overlap when headway is sufficient."
+    ]
+  },
+  {
+    "job": "One-lane crossing",
+    "failure": [
+      "Your policy · request-only startsSlot 0 · 3 conflicting pairs · wait 0 slots · missed deadlines 0 · unserved 0Job 1 · 0–4 · bay 1 · direction eastJob 2 · 1–5 · bay 1 · direction eastJob 3 · 1–5 · bay 1 · direction westJob 4 · 2–6 · bay 1 · direction eastOne slot is an authored scheduling unit. Bars are half-open bookings; same-direction bridge occupancy may overlap when headway is sufficient.",
+      "Fixed reference · check conflictsSlot 0 · 0 conflicting pairs · wait 14 slots · missed deadlines 0 · unserved 0Job 1 · 0–4 · bay 1 · direction eastJob 2 · 1–5 · bay 1 · direction eastJob 3 · 6–10 · bay 1 · direction westJob 4 · 11–15 · bay 1 · direction eastOne slot is an authored scheduling unit. Bars are half-open bookings; same-direction bridge occupancy may overlap when headway is sufficient."
+    ]
+  },
+  {
+    "job": "One-lane crossing",
+    "repaired": [
+      "Your policy · check conflictsSlot 1 · 0 conflicting pairs · wait 14 slots · missed deadlines 0 · unserved 0Job 1 · 0–4 · bay 1 · direction eastJob 2 · 1–5 · bay 1 · direction eastJob 3 · 6–10 · bay 1 · direction westJob 4 · 11–15 · bay 1 · direction eastOne slot is an authored scheduling unit. Bars are half-open bookings; same-direction bridge occupancy may overlap when headway is sufficient.",
+      "Fixed reference · check conflictsSlot 1 · 0 conflicting pairs · wait 14 slots · missed deadlines 0 · unserved 0Job 1 · 0–4 · bay 1 · direction eastJob 2 · 1–5 · bay 1 · direction eastJob 3 · 6–10 · bay 1 · direction westJob 4 · 11–15 · bay 1 · direction eastOne slot is an authored scheduling unit. Bars are half-open bookings; same-direction bridge occupancy may overlap when headway is sufficient."
+    ]
+  },
+  {
+    "job": "Tidal docking bays",
+    "failure": [
+      "Your policy · request-only startsSlot 0 · 2 conflicting pairs · wait 3 slots · missed deadlines 0 · unserved 0Job 1 · 0–3 · bay 1 Job 2 · 0–3 · bay 1 Job 3 · 4–7 · bay 2 Job 4 · 4–6 · bay 2 One slot is an authored scheduling unit. Bars are half-open bookings; same-direction bridge occupancy may overlap when headway is sufficient.",
+      "Fixed reference · check conflictsSlot 0 · 0 conflicting pairs · wait 16 slots · missed deadlines 0 · unserved 0Job 1 · 0–3 · bay 1 Job 2 · 4–7 · bay 2 Job 3 · 8–11 · bay 2 Job 4 · 9–11 · bay 1 One slot is an authored scheduling unit. Bars are half-open bookings; same-direction bridge occupancy may overlap when headway is sufficient."
+    ]
+  },
+  {
+    "job": "Tidal docking bays",
+    "repaired": [
+      "Your policy · check conflictsSlot 1 · 0 conflicting pairs · wait 16 slots · missed deadlines 0 · unserved 0Job 1 · 0–3 · bay 1 Job 2 · 4–7 · bay 2 Job 3 · 8–11 · bay 2 Job 4 · 9–11 · bay 1 One slot is an authored scheduling unit. Bars are half-open bookings; same-direction bridge occupancy may overlap when headway is sufficient.",
+      "Fixed reference · check conflictsSlot 1 · 0 conflicting pairs · wait 16 slots · missed deadlines 0 · unserved 0Job 1 · 0–3 · bay 1 Job 2 · 4–7 · bay 2 Job 3 · 8–11 · bay 2 Job 4 · 9–11 · bay 1 One slot is an authored scheduling unit. Bars are half-open bookings; same-direction bridge occupancy may overlap when headway is sufficient."
+    ]
+  },
+  {
+    "job": "Courier dispatch",
+    "failure": [
+      "Your policy · greedy picksCircles are workers1–3 (orange, mint, gold). Squares are task sites. Routes use fixed Manhattan distance; rehearsal slot 0 does not change the assignment.Total objective 6 · lateness 0 slots · 1 feasible greedy completionWorker 1 → task 1Worker 2 → task 2Worker 3 → task 3",
+      "Fixed reference · global matchingCircles are workers1–3 (orange, mint, gold). Squares are task sites. Routes use fixed Manhattan distance; rehearsal slot 0 does not change the assignment.Total objective 4 · lateness 0 slots · 6 feasible global matchingsWorker 1 → task 2Worker 2 → task 1Worker 3 → task 3"
+    ]
+  },
+  {
+    "job": "Courier dispatch",
+    "repaired": [
+      "Your policy · global matchingCircles are workers1–3 (orange, mint, gold). Squares are task sites. Routes use fixed Manhattan distance; rehearsal slot 0 does not change the assignment.Total objective 4 · lateness 0 slots · 6 feasible global matchingsWorker 1 → task 2Worker 2 → task 1Worker 3 → task 3",
+      "Fixed reference · global matchingCircles are workers1–3 (orange, mint, gold). Squares are task sites. Routes use fixed Manhattan distance; rehearsal slot 0 does not change the assignment.Total objective 4 · lateness 0 slots · 6 feasible global matchingsWorker 1 → task 2Worker 2 → task 1Worker 3 → task 3"
+    ]
+  },
+  {
+    "job": "Urgent repairs",
+    "failure": [
+      "Your policy · greedy picksCircles are workers1–3 (orange, mint, gold). Squares are task sites. Routes use fixed Manhattan distance; rehearsal slot 0 does not change the assignment.Total objective 28 · lateness 5 slots · 1 feasible greedy completionWorker 1 → task 1Worker 2 → task 2Worker 3 → task 3",
+      "Fixed reference · global matchingCircles are workers1–3 (orange, mint, gold). Squares are task sites. Routes use fixed Manhattan distance; rehearsal slot 0 does not change the assignment.Total objective 28 · lateness 5 slots · 6 feasible global matchingsWorker 1 → task 1Worker 2 → task 2Worker 3 → task 3"
+    ]
+  },
+  {
+    "job": "Urgent repairs",
+    "repaired": [
+      "Your policy · global matchingCircles are workers1–3 (orange, mint, gold). Squares are task sites. Routes use fixed Manhattan distance; rehearsal slot 0 does not change the assignment.Total objective 28 · lateness 5 slots · 6 feasible global matchingsWorker 1 → task 1Worker 2 → task 2Worker 3 → task 3",
+      "Fixed reference · global matchingCircles are workers1–3 (orange, mint, gold). Squares are task sites. Routes use fixed Manhattan distance; rehearsal slot 0 does not change the assignment.Total objective 28 · lateness 5 slots · 6 feasible global matchingsWorker 1 → task 1Worker 2 → task 2Worker 3 → task 3"
+    ]
+  },
+  {
+    "job": "Specialist harvesting",
+    "failure": [
+      "Your policy · greedy picksCircles are workers1–3 (orange, mint, gold). Squares are task sites. Routes use fixed Manhattan distance; rehearsal slot 0 does not change the assignment.No complete feasible assignment · lateness — slots · 0 feasible greedy completionWorker 1 → task 2Worker 2 → task 1Partial greedy lines do not count as a completed allocation. Repair the policy or restore an eligible route.",
+      "Fixed reference · global matchingCircles are workers1–3 (orange, mint, gold). Squares are task sites. Routes use fixed Manhattan distance; rehearsal slot 0 does not change the assignment.Total objective 18 · lateness 0 slots · 2 feasible global matchingsWorker 1 → task 2Worker 2 → task 3Worker 3 → task 1"
+    ]
+  },
+  {
+    "job": "Specialist harvesting",
+    "repaired": [
+      "Your policy · global matchingCircles are workers1–3 (orange, mint, gold). Squares are task sites. Routes use fixed Manhattan distance; rehearsal slot 0 does not change the assignment.Total objective 18 · lateness 0 slots · 2 feasible global matchingsWorker 1 → task 2Worker 2 → task 3Worker 3 → task 1",
+      "Fixed reference · global matchingCircles are workers1–3 (orange, mint, gold). Squares are task sites. Routes use fixed Manhattan distance; rehearsal slot 0 does not change the assignment.Total objective 18 · lateness 0 slots · 2 feasible global matchingsWorker 1 → task 2Worker 2 → task 3Worker 3 → task 1"
+    ]
+  },
+  {
+    "job": "Specialist route removed",
+    "result": [
+      "Your policy · global matchingCircles are workers1–3 (orange, mint, gold). Squares are task sites. Routes use fixed Manhattan distance; rehearsal slot 0 does not change the assignment.No complete feasible assignment · lateness — slots · 0 feasible global matchingsPartial greedy lines do not count as a completed allocation. Repair the policy or restore an eligible route.",
+      "Fixed reference · global matchingCircles are workers1–3 (orange, mint, gold). Squares are task sites. Routes use fixed Manhattan distance; rehearsal slot 0 does not change the assignment.No complete feasible assignment · lateness — slots · 0 feasible global matchingsPartial greedy lines do not count as a completed allocation. Repair the policy or restore an eligible route."
+    ]
+  },
+  {
+    "case": "Urgent repairs final fixture",
+    "text": "Courier dispatch\nUrgent repairs\nSpecialist harvesting\nAssign urgent repairs\n\nChoose worker assignments using travel plus a penalty for late completion. Inspect lateness separately from score.\n\nYou control: the policy and a small constraint. The system computes a one-to-one worker/task matching. Compare the evidence before running it.\n\nPrepare failure\nRepair policy\nStep one slot\nRun rehearsal\nReset\nChange a rule, then repeat the same job\nLateness penalty (repair job only): 4\nUnavailable worker/task route\nAll eligible routes available\nWorker 1 → task 1\nWorker 1 → task 2\nWorker 1 → task 3\nWorker 2 → task 1\nWorker 2 → task 2\nWorker 2 → task 3\nWorker 3 → task 1\nWorker 3 → task 2\nWorker 3 → task 3\nYour policy · greedy picks\nMoving circles are workers1–3 (orange, mint, gold); small rings mark their starts. Squares are task sites. Slot 0 rehearses one grid unit per slot along the fixed Manhattan route; the assignment stays fixed.\n\nTotal objective 37 · lateness 7 slots · 1 feasible greedy completion\n\nWorker 1 → task 3\nWorker 2 → task 1\nWorker 3 → task 2\nFixed reference · global matching\nMoving circles are workers1–3 (orange, mint, gold); small rings mark their starts. Squares are task sites. Slot 0 rehearses one grid unit per slot along the fixed Manhattan route; the assignment stays fixed.\n\nTotal objective 29 · lateness 5 slots · 6 feasible global matchings\n\nWorker 1 → task 3\nWorker 2 → task 2\nWorker 3 → task 1\nTry this\n\nPrepare failure and compare the complete matching. In the specialist job, close Worker3 → task1 to make every complete assignment infeasible. A solver must report that honestly.\n\nHow and why\n\nThe penalty changes the objective; the cheapest score is not necessarily zero lateness or fair workload.\n\nUse / avoid\n\nGame maintenance teams. Explicit hard deadlines or multi-job schedules need a different model.\n\nMethods, reference and Unity mapping"
+  }
+]

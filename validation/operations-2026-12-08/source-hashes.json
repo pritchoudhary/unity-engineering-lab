@@ -1,0 +1,118 @@
+{
+  "unity/Assets/Operations/OperationsModel.cs.meta": {
+    "sha256": "6535784d54ee2175fac598b53762aa59eeeaea60abd2d90170c0e25eb4c3edf0",
+    "matches_checked_editor_project": true
+  },
+  "unity/Assets/Operations/OperationsLab.cs.meta": {
+    "sha256": "dcf84e7b26db639b86902c0b1af035bc0465df32ff372fa3f16fdfd94f01acde",
+    "matches_checked_editor_project": true
+  },
+  "unity/Assets/Operations/Art.meta": {
+    "sha256": "b364ea272d5447e5d03d0f4965e5fc4d7f8f424a2ec2c116e886f5646d86b550",
+    "matches_checked_editor_project": true
+  },
+  "unity/Assets/Operations/OperationsLab.cs": {
+    "sha256": "b6a96a6acde7489f176a0751ed2363ea34affd63fff692e0228af5f40159722c",
+    "matches_checked_editor_project": true
+  },
+  "unity/Assets/Operations/Editor.meta": {
+    "sha256": "3ce0a0f39f85ab05e8f4d784fb3c26fc51fb060131b55270eb5285512b303b1e",
+    "matches_checked_editor_project": true
+  },
+  "unity/Assets/Operations/OperationsModel.cs": {
+    "sha256": "dee82cea6ede43e0404311ebcac9e940c643e6306b07485ee12063a4396a8983",
+    "matches_checked_editor_project": true
+  },
+  "unity/Assets/Operations/Art/Mint.mat": {
+    "sha256": "c3c75ab26dee3ba631af4a8f94f6b96eab1211535464fca795a305431a3424a0",
+    "matches_checked_editor_project": true
+  },
+  "unity/Assets/Operations/Art/Water.mat.meta": {
+    "sha256": "124b2e11560b142e2a69aaa1559f066023fde473bb634ea49555b85fa71a379f",
+    "matches_checked_editor_project": true
+  },
+  "unity/Assets/Operations/Art/Gold.mat.meta": {
+    "sha256": "b96055e60fb70698ed3bcc9bb7f93bbe9cef8638a62253a00d1a9c2d4cb92ee2",
+    "matches_checked_editor_project": true
+  },
+  "unity/Assets/Operations/Art/Ceramic.mat": {
+    "sha256": "c892c9ddf170fd90f181466c4a767d1ab18e8919d758f8f939c015dd88b9fec7",
+    "matches_checked_editor_project": true
+  },
+  "unity/Assets/Operations/Art/Ceramic.mat.meta": {
+    "sha256": "f968a2130120c68fd96f148d9474bfb1cb3190f0d2310b8f77998c81cec1d600",
+    "matches_checked_editor_project": true
+  },
+  "unity/Assets/Operations/Art/Steel.mat": {
+    "sha256": "d44194643eee855e3ee48802fd0c3ef50d9e2d488671670a5ffb858282971e7d",
+    "matches_checked_editor_project": true
+  },
+  "unity/Assets/Operations/Art/Harbor.mat": {
+    "sha256": "d44c563838c919435634f6b9bcd8f4d22d9072bf6227b66e3c0d9f2056b379cd",
+    "matches_checked_editor_project": true
+  },
+  "unity/Assets/Operations/Art/Gold.mat": {
+    "sha256": "9b245a8720bb8ab5de76aaf3174ecbdef8134c63ae42a75e5cf88ae28b448d9c",
+    "matches_checked_editor_project": true
+  },
+  "unity/Assets/Operations/Art/Mint.mat.meta": {
+    "sha256": "ce789673e4f0e87543433dcf1fd68c54171326918a63f1bf8b64a48afa866030",
+    "matches_checked_editor_project": true
+  },
+  "unity/Assets/Operations/Art/Steel.mat.meta": {
+    "sha256": "80a4c344f2f14e2d8b30e13e9623bbb69b8c84f9498a42cf96578033107e496a",
+    "matches_checked_editor_project": true
+  },
+  "unity/Assets/Operations/Art/Water.mat": {
+    "sha256": "f4c382c0dfe4239bedac18f2fafc050d0b0eb1d34ed8c026bba53a923867af7b",
+    "matches_checked_editor_project": true
+  },
+  "unity/Assets/Operations/Art/Copper.mat.meta": {
+    "sha256": "38230718f89e093e80fb99c700720a1e7cb700b3521f68bffffed367a6638e4f",
+    "matches_checked_editor_project": true
+  },
+  "unity/Assets/Operations/Art/Copper.mat": {
+    "sha256": "e39e3606d6058013af09ebfa827f4bc0c4283043e82888e2ab4d4f767faf3282",
+    "matches_checked_editor_project": true
+  },
+  "unity/Assets/Operations/Art/Harbor.mat.meta": {
+    "sha256": "877247a30de0ad38c5f2b1aaa7e4280140eab05b58fb7f93912d0e6d89f86162",
+    "matches_checked_editor_project": true
+  },
+  "unity/Assets/Operations/Editor/OperationsEditor.cs": {
+    "sha256": "d16cf8276ef93d366b5d97954f1d546bd006e031e7b2ae25597b8a4ef3be72bb",
+    "matches_checked_editor_project": true
+  },
+  "unity/Assets/Operations/Editor/OperationsEditor.cs.meta": {
+    "sha256": "c36bd46d1e34850f775d18ab7aff0c46559823051c7c63c9f1607a38d5c6ed41",
+    "matches_checked_editor_project": true
+  },
+  "unity/Assets/Missions/LabScenes.cs": {
+    "sha256": "3621af4ea2bf93a2424e24445dbefa7eeba29a721712c9ae791eb7ffce7c7470",
+    "matches_checked_editor_project": true
+  },
+  "unity/Assets/Scenes/GoapLab.unity": {
+    "sha256": "bc2f66bb61f1e34e20f516277c89bb800e1fcf6beda647dc238df20a4972ff1a",
+    "matches_checked_editor_project": true
+  },
+  "unity/Assets/Scenes/GoapLab.unity.meta": {
+    "sha256": "b3bc18ef8699883b7862454afa5b75337c28c7cb4f504c49055a30f631bceb0e",
+    "matches_checked_editor_project": true
+  },
+  "unity/Assets/Scenes/ReservationLab.unity": {
+    "sha256": "579d2a3d964684ea9a6c2e195f176801cfada5d38beb37f8e70812395f749e5e",
+    "matches_checked_editor_project": true
+  },
+  "unity/Assets/Scenes/ReservationLab.unity.meta": {
+    "sha256": "6009be85252becf392a4f4a2a15346bbda5e44c74f82b82e7ed64fef02da6041",
+    "matches_checked_editor_project": true
+  },
+  "unity/Assets/Scenes/TaskAllocationLab.unity": {
+    "sha256": "c433aa4b0069e07528245737132462c3f0049b4601913bb29a67f083f77f097f",
+    "matches_checked_editor_project": true
+  },
+  "unity/Assets/Scenes/TaskAllocationLab.unity.meta": {
+    "sha256": "be5290871676a812b87d0ed29732fdc7157468454c0a803f2d05c568b67fbf16",
+    "matches_checked_editor_project": true
+  }
+}
