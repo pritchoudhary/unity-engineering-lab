@@ -12,6 +12,8 @@ Analogy: allocating preparations, rooms or jobs before acting. Its limit: these 
 
 ## Applications and controlled comparison
 
+| Application | Practical job | Controlled evidence |
+|---|---|---|
 | Workshop crafting | Build a cargo crate with gathered timber and a saw, or buy it ready | Direct-buy effort 10: fewest-actions plan costs 10 in 1 action; least-effort costs 6 in 4 actions |
 | Battery resupply | Collect/charge/install an empty battery or purchase one charged, then launch | Effort 10: fewest-actions costs 12 in 3 actions; least-effort costs 4 in 4 actions |
 | Rescue preparation | Clear a route, acquire a kit and secure a casualty before road evacuation, or use air transport | Effort 10: direct air route costs 10; prepared road route costs 6 |

@@ -12,6 +12,8 @@ Analogy: allocating preparations, rooms or jobs before acting. Its limit: these 
 
 ## Applications and controlled comparison
 
+| Application | Practical job | Controlled evidence |
+|---|---|---|
 | Shared workbench | Four jobs share one exclusive machine with a setup gap | Clearance 1, delay 0: request-only starts have 6 conflicting pairs; reference has 0 |
 | One-lane crossing | Same-direction convoys need headway; opposing traffic must clear the crossing | Clearance 1, delay 0: request-only has 3 conflicting pairs; reference has 0 |
 | Tidal docking bays | Respect bay eligibility, North opening windows [0,5) and [9,20), and South [4,20) | Clearance 1, delay 0: request-only has 2 conflicting pairs; reference has 0 |

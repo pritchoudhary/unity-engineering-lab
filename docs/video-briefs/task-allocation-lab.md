@@ -12,6 +12,8 @@ Analogy: allocating preparations, rooms or jobs before acting. Its limit: these 
 
 ## Applications and controlled comparison
 
+| Application | Practical job | Controlled evidence |
+|---|---|---|
 | Courier dispatch | Minimize the team’s total Manhattan delivery travel | Greedy costs 6; complete global reference costs 4 |
 | Urgent repairs | Minimize travel plus weighted positive late completion | Penalty 4: greedy objective 37 / lateness 7; global 29 / lateness 5 |
 | Specialist harvesting | Preserve scarce skill eligibility so the last worker is not stranded | Greedy is incomplete; reference finds objective 18 with 2 legal matchings. Close Worker 3→Task 1: both report no complete matching |
