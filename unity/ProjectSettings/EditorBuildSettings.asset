@@ -92,4 +92,13 @@ EditorBuildSettings:
   - enabled: 1
     path: Assets/Scenes/BehaviorTreeLab.unity
     guid: 3dad68103959e4ac38feaea81e334f70
+  - enabled: 1
+    path: Assets/Scenes/GoapLab.unity
+    guid: 1d475eaba21524b50ad78e76db7df186
+  - enabled: 1
+    path: Assets/Scenes/ReservationLab.unity
+    guid: 75321a32c912b4845a80fd56612fc397
+  - enabled: 1
+    path: Assets/Scenes/TaskAllocationLab.unity
+    guid: 92d03639e194c4f2ebe67103df41cb70
   m_configObjects: {}
