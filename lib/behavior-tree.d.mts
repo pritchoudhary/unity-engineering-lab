@@ -1,0 +1,12 @@
+export type BehaviorKind='patrol'|'rescue'|'repair';
+export type BehaviorStatus='IDLE'|'SUCCESS'|'FAILURE'|'RUNNING'|'ABORTED';
+export type BehaviorNode={id:string;kind:'selector'|'sequence'|'condition'|'action'|'retry';children?:BehaviorNode[]};
+export type BehaviorSettings={reactive:boolean;confirmTicks:number;treatTicks:number;maxAttempts:number;faults:number};
+export type BehaviorState={kind:BehaviorKind;settings:BehaviorSettings;tree:BehaviorNode;tick:number;x:number;threat:boolean;threatAge:number;alarm:boolean;alarmTick:number|null;hasKit:boolean;kitStock:boolean;treated:boolean;powerLive:boolean;repaired:boolean;attempts:number;faultsLeft:number;blocked:number;aborts:number;done:boolean;root:BehaviorStatus;active:string;memory:Record<string,number>;progress:Record<string,number>;trace:Record<string,BehaviorStatus>;running:string[];events:string[]};
+export const BT_CASES:BehaviorKind[];
+export function treeFor(kind:BehaviorKind):BehaviorNode;
+export function createBehavior(kind?:BehaviorKind,options?:Partial<BehaviorSettings>):BehaviorState;
+export function behaviorInput(state:BehaviorState,event:string):BehaviorState;
+export function tickBehavior(state:BehaviorState,count?:number):BehaviorState;
+export function behaviorPair(kind:BehaviorKind,options?:Partial<BehaviorSettings>):{user:BehaviorState;reference:BehaviorState};
+export function behaviorEvidence(state:BehaviorState):Record<string,number|string|boolean|null>;

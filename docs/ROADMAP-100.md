@@ -4,8 +4,8 @@ User direction: November 30, 2026. Target 25 total projects this week (November 
 
 ## Execution order and acceptance
 
-- Current, December7: 25 implementations are integrated locally, 22 projects merged, 21 browser lessons live. Animation Blending, Rope & Cable and Collision Response are in final integration/validation; Rope's new integrator/XPBD comparison remains in progress. Four additional Portfoliobox wrappers exist; their lesson content awaits mirror publication. See PROGRESS.md for actual checks and remaining native quality carryover.
-- Next foundations: navigation costs; procedural fields/terrain; stateful interaction/abilities; collision/constraints. Build consumers after their dependencies exist.
+- Current, December8: 25 projects merged and 25 browser lessons live. Behavior Tree Debugger is the next implemented review candidate, using existing proposal ID53 (candidate catalog position26); it is not a 101st backlog idea. Three applications, browser/C# parity, actual Editor Play/control/visual checks are recorded in PROGRESS.md. It is unmerged and unpublished. Older native quality carryover remains explicit.
+- Next batch: Behavior Tree Debugger, then consider blackboard knowledge and goal planning after its cancellation/ownership semantics are usable. Navigation costs, fields/terrain, FSM, Utility AI and contact/constraint foundations already exist; retain their individual limitations.
 - Later batches: authoring/data, rendering/audio, performance, multiplayer, tooling. Order additions within these groups according to dependencies and user feedback.
 - Parallelize independent model/scenario work when authorized; serialize shared registry and native scene switching. Keep no more than two new integrations active to bound review cost.
 - Every project: three distinct applications, meaningful tunables, fixed evidence, repeatable stress input, learning task, use/avoid guidance, Unity mapping, saved native scene and faceless video brief. Actual Unity Editor controls and visual validation remain required.
@@ -14,7 +14,7 @@ User direction: November 30, 2026. Target 25 total projects this week (November 
 
 ## Active cadence and first-week target
 
-The target is **25 cumulative projects by Sunday, December 6, 2026**, including the now-published 21 projects. Three further distinct implementations remain to reach 25 after the reviewed IK Lab, starting with Animation Blending Workbench. Native Editor carryover must stay visible; publishing or a passing model test does not by itself make a project fully validated.
+The first-25 target was completed on December 7, one day after the December 6 target: 25 projects merged and 25 browser lessons published. Continue toward the next 25 while closing explicit native Editor quality carryover. A published lesson or passing model test does not establish complete Unity validation.
 
 Planning assumption: “four months” means rolling monthly windows beginning November 30, rather than four named calendar months. This gives the following review checkpoints; confirm/revise these dates if the user chooses calendar-month reporting.
 
@@ -53,13 +53,13 @@ Numbers below are **catalog/sequence positions**, not the immutable proposal IDs
 | 18 | Procedural Dungeon Builder | Browser/Editor reviewed and published; rooms, cave survey and key–lock progression |
 | 19 | Wave Function Collapse Lab | Browser/Editor reviewed and published; hard pins, local sockets and separate access/material audits |
 | 20 | Coordinate Space Lab | Browser/Editor reviewed and published; affine points, sockets and camera-relative movement |
-| 21 | Quaternion Rotation Lab | Browser/Editor reviewed; unmerged/unpublished; bounded tracking, craft banking and camera handoff |
-| 22 | Inverse Kinematics Lab | Coordinate spaces and rotations |
-| 23 | Animation Blending Workbench | FSM and orientation; pose composition |
-| 24 | Rope & Cable Dynamics | Existing spring concepts; bounded constraint solver |
-| 25 | Collision Response Lab | Existing motion/query concepts; explicit contact response |
+| 21 | Quaternion Rotation Lab | Merged and browser published; bounded tracking, craft banking and camera handoff; native scope recorded in PROGRESS.md |
+| 22 | Inverse Kinematics Lab | Merged and browser published; coordinate spaces and rotations; native quality carryover remains |
+| 23 | Animation Blending Workbench | Merged and browser published; native engine/model and control checks recorded in PROGRESS.md |
+| 24 | Rope & Cable Dynamics | Merged and browser published, including three-method comparison; bounded constraint solver |
+| 25 | Collision Response Lab | Merged and browser published; ideal contact laws; native review scope in PROGRESS.md |
 
-This is an aggressive queue; projects23–25 remain proposed, and earlier rows retain their individually recorded scopes. Advance only after the preceding dependency is usable. Independent model work may run in parallel when authorized; native integration and review stay bounded. The remaining original concepts and all 48 expansion ideas remain in the same 100-project backlog.
+The first25 are now merged and browser-published, with individually recorded native acceptance scopes. Advance only after the preceding dependency is usable. Independent model work may run in parallel when authorized; native integration and review stay bounded. The remaining original concepts and all 48 expansion ideas remain in the same 100-project backlog.
 
 ## Additional 48 proposed systems
 
