@@ -1,0 +1,22 @@
+[
+  {
+    "slug": "behavior-tree-debugger",
+    "text": "Warehouse alarm\nMedical-kit handoff\nCalibration bench\nWarehouse alarm\n\nA guard is patrolling. Activate the red sensor: should a running patrol prevent the guard from responding?\n\nRun decisions\nStep one tick\nReset\nPrepare failure\nRestore reference policy\nActivate red sensor\nClear sensor\nChange a policy, then replay the same inputs\n Recheck from the start each tick (reactive)\nSensor confirmation: 1 ticks\nYour agent\nStorage on the left; red sensor and alarm beacon on the right.\n\nTick 5 · RUNNING · Patrol\n\nAlarm raised\nfalse\nAborted running actions\n0\nBlocked unsafe attempts\n0\nWhy did it choose that?\nPriority selector\nRUNNING\nRespond to alarm\nNot visited this tick\nSensor confirmed?\nNot visited this tick\nGo to beacon\nNot visited this tick\nRaise alarm\nNot visited this tick\nPatrol\nRUNNING\n\nGreen: Success · amber: Running · red: Failure · purple: Aborted. Grey nodes were not visited this tick.\n\nRecent events\nFixed reference\nStorage on the left; red sensor and alarm beacon on the right.\n\nTick 5 · SUCCESS · Raise alarm\n\nAlarm raised\ntrue\nAborted running actions\n1\nBlocked unsafe attempts\n0\nWhy did it choose that?\nPriority selector\nSUCCESS\nRespond to alarm\nSUCCESS\nSensor confirmed?\nSUCCESS\nGo to beacon\nSUCCESS\nRaise alarm\nSUCCESS\nPatrol\nNot visited this tick\n\nGreen: Success · amber: Running · red: Failure · purple: Aborted. Grey nodes were not visited this tick.\n\nRecent events\n\nInput applied to both agents. Step to see the next decision.\n\nTry this\n\nStep once to start patrol, activate the sensor, then step four times. Compare which guard reaches the alarm beacon.\n\nHow and why\n\nA reactive selector starts with the highest-priority branch each tick. A memory selector resumes its running child, which can starve a newly urgent branch.\n\nUse / avoid\n\nPriority-driven agents: combat interruptions, urgent dispatch and safety responses. Tree order alone is insufficient for deadlines, navigation or concurrency. A real alarm system needs independently enforced safety.\n\nTiming, reference and Unity mapping"
+  },
+  {
+    "slug": "blackboard-knowledge-store",
+    "text": "Your policy\nStations A (left) and B (right). Red is hidden world truth for your inspection; the dashed marker is the agent’s usable report.\n\nTick 5 · Investigate reported station 3\n\nUsable report\nStation 3\nObservation age\n5 ticks\nOlder reports rejected\n0\nStale investigation ticks\n5\nStored evidence and delivery queue"
+  },
+  {
+    "slug": "goap-planner",
+    "text": "Your policy · fewest actions\nTimber: no\nSaw: no\nPlank: no\nCrate ready: yes\n✓ Buy ready crate\neffort 10\n\nPlanned effort 10 · 1 actions · 3 states expanded\n\nGoal: complete · Blocked execution attempts: 0"
+  },
+  {
+    "slug": "reservation-scheduler",
+    "text": "Your policy · request-only starts\n\nSlot 1 · 6 conflicting pairs · wait 0 slots · missed deadlines 0 · unserved 0\n\nJob 1 · 0–3 · bay 1\n\nJob 2 · 0–2 · bay 1\n\nJob 3 · 1–5 · bay 1\n\nJob 4 · 2–4 · bay 1\n\nEach bar spans slots 0–30. One slot is an authored scheduling unit. Bars are half-open bookings; same-direction bridge occupancy may overlap when headway is sufficient."
+  },
+  {
+    "slug": "task-allocation-lab",
+    "text": "Your policy · greedy picks\nMoving circles are workers 1–3 (orange, mint, gold); small rings mark their starts. Squares are task sites. Slot 1 rehearses one grid unit per slot along the fixed Manhattan route; the assignment stays fixed.\n\nEach worker can perform every task; route closures remove an option.\n\nTotal objective 6 · lateness 0 slots · 1 feasible greedy completion\n\nWorker 1 → task 1\nWorker 2 → task 2\nWorker 3 → task 3"
+  }
+]
