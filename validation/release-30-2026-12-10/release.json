@@ -1,0 +1,12 @@
+{
+  "date": "2026-12-10",
+  "artifactPR": 3,
+  "artifactCommit": "67059ef8b00d47af528ae84df154ba48878af405",
+  "pagesRun": 48468785250,
+  "pagesStatus": "built",
+  "publicLessons": 30,
+  "localTests": 285,
+  "sourcePR": 31,
+  "preview": "stopped",
+  "nativeValidation": "no new native validation in publication turn"
+}

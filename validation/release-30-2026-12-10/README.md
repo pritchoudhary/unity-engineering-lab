@@ -1,0 +1,9 @@
+# Actual 30-project publication — December 10
+
+User explicitly authorized publication. Source release adds five reviewed lessons to the catalog, original SVG illustrations, lazy dynamic mounting, practical briefs and matching custom-domain links. All five Portfoliobox pages were actually created/saved, titled, given descriptions and lab-prefixed routes; Add to menu is disabled. The homepage’s existing VERIFY marker and responsive frame styling were preserved while updating its release version.
+
+285local tests pass; production embed build passes. Audited30generated project routes with no native assets, PDFs, logs or source maps in out. Earlier immutable assets retained in artifact repository. Artifact PR3 merged at67059ef8b00d47af528ae84df154ba48878af405; Pages run48468785250 succeeded, and Pages API reports built at that SHA.
+
+Actual public-domain checks found30experiments and matching working embeds for all five pages. Live controls exercised tree interruption, knowledge expiry, GOAP action execution, reservation conflicts and allocation objectives. Final results are in public-browser-checks.json: some initial rapid pre-hydration interactions were repeated, and entries ending -final supersede those initial states. Numeric evidence includes Reservation6vs0conflicting pairs and repair Allocation37/7vs29/5objective/lateness. Gallery search GOAP returned1and clicking its card navigated the parent to the correct Portfoliobox page. Final captured browser warning/error log was empty.
+
+Mobile390px parent/embedded widths had no horizontal overflow; actual stills recorded for gallery and allocation. Local screenshots are separate from live captures. These observations are not a comprehensive accessibility or runtime performance benchmark. Native acceptance is unchanged from the recorded December8scope; no exports, footage or social upload. Temporary3298preview stopped.
