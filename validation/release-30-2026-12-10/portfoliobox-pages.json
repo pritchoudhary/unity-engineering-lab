@@ -1,0 +1,42 @@
+[
+  {
+    "slug": "behavior-tree-debugger",
+    "title": "Behavior Tree Debugger",
+    "route": "/unityengineeringlab-behaviortreedebugger",
+    "embed": "https://pritchoudhary.github.io/projects/behavior-tree-debugger/?release=30-20261210",
+    "menu": false,
+    "adminSaved": true
+  },
+  {
+    "slug": "blackboard-knowledge-store",
+    "title": "Blackboard & Knowledge Store",
+    "route": "/unityengineeringlab-blackboardknowledgestore",
+    "embed": "https://pritchoudhary.github.io/projects/blackboard-knowledge-store/?release=30-20261210",
+    "menu": false,
+    "adminSaved": true
+  },
+  {
+    "slug": "goap-planner",
+    "title": "GOAP Planner",
+    "route": "/unityengineeringlab-goapplanner",
+    "embed": "https://pritchoudhary.github.io/projects/goap-planner/?release=30-20261210",
+    "menu": false,
+    "adminSaved": true
+  },
+  {
+    "slug": "reservation-scheduler",
+    "title": "Reservation Scheduler",
+    "route": "/unityengineeringlab-reservationscheduler",
+    "embed": "https://pritchoudhary.github.io/projects/reservation-scheduler/?release=30-20261210",
+    "menu": false,
+    "adminSaved": true
+  },
+  {
+    "slug": "task-allocation-lab",
+    "title": "Task Allocation Lab",
+    "route": "/unityengineeringlab-taskallocationlab",
+    "embed": "https://pritchoudhary.github.io/projects/task-allocation-lab/?release=30-20261210",
+    "menu": false,
+    "adminSaved": true
+  }
+]

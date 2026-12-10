@@ -1,0 +1,46 @@
+{
+  "checks": [
+    {
+      "slug": "goap-planner",
+      "url": "https://www.pritishchoudhary.com/unityengineeringlab-goapplanner",
+      "text": "Your policy · fewest actions\nTimber: no\nSaw: no\nPlank: no\nCrate ready: yes\n✓ Buy ready crate\neffort 10\n\nPlanned effort 10 · 1 actions · 3 states expanded\n\nGoal: complete · Blocked execution attempts: 0"
+    },
+    {
+      "slug": "behavior-tree-debugger",
+      "url": "https://www.pritishchoudhary.com/unityengineeringlab-behaviortreedebugger",
+      "text": "Your agent\nStorage on the left; red sensor and alarm beacon on the right.\n\nTick 5 · SUCCESS · Raise alarm\n\nAlarm raised\ntrue\nAborted running actions\n1\nBlocked unsafe attempts\n0\nWhy did it choose that?\nPriority selector\nSUCCESS\nRespond to alarm\nSUCCESS\nSensor confirmed?\nSUCCESS\nGo to beacon\nSUCCESS\nRaise alarm\nSUCCESS\nPatrol\nNot visited this tick\n\nGreen: Success · amber: Running · red: Failure · purple: Aborted. Grey nodes were not visited this tick.\n\nRecent events"
+    },
+    {
+      "slug": "blackboard-knowledge-store",
+      "url": "https://www.pritishchoudhary.com/unityengineeringlab-blackboardknowledgestore",
+      "text": "Your policy\nStations A (left) and B (right). Red is hidden world truth for your inspection; the dashed marker is the agent’s usable report.\n\nTick 5 · Search locally — no current target report\n\nUsable report\nunknown\nObservation age\n—\nOlder reports rejected\n0\nStale investigation ticks\n0\nStored evidence and delivery queue"
+    },
+    {
+      "slug": "blackboard-knowledge-store-final",
+      "text": "Your policy\nStations A (left) and B (right). Red is hidden world truth for your inspection; the dashed marker is the agent’s usable report.\n\nTick 5 · Investigate reported station 3\n\nUsable report\nStation 3\nObservation age\n5 ticks\nOlder reports rejected\n0\nStale investigation ticks\n5\nStored evidence and delivery queue"
+    },
+    {
+      "slug": "reservation-scheduler",
+      "url": "https://www.pritishchoudhary.com/unityengineeringlab-reservationscheduler",
+      "user": "Your policy · request-only starts\n\nSlot 1 · 6 conflicting pairs · wait 0 slots · missed deadlines 0 · unserved 0\n\nJob 1 · 0–3 · bay 1\n\nJob 2 · 0–2 · bay 1\n\nJob 3 · 1–5 · bay 1\n\nJob 4 · 2–4 · bay 1\n\nEach bar spans slots 0–30. One slot is an authored scheduling unit. Bars are half-open bookings; same-direction bridge occupancy may overlap when headway is sufficient.",
+      "reference": "Fixed reference · check conflicts\n\nSlot 1 · 0 conflicting pairs · wait 20 slots · missed deadlines 0 · unserved 0\n\nJob 1 · 0–3 · bay 1\n\nJob 2 · 4–6 · bay 1\n\nJob 3 · 7–11 · bay 1\n\nJob 4 · 12–14 · bay 1\n\nEach bar spans slots 0–30. One slot is an authored scheduling unit. Bars are half-open bookings; same-direction bridge occupancy may overlap when headway is sufficient."
+    },
+    {
+      "slug": "task-allocation-lab",
+      "url": "https://www.pritishchoudhary.com/unityengineeringlab-taskallocationlab",
+      "user": "Your policy · greedy picks\nMoving circles are workers 1–3 (orange, mint, gold); small rings mark their starts. Squares are task sites. Slot 0 rehearses one grid unit per slot along the fixed Manhattan route; the assignment stays fixed.\n\nEach worker can perform every task; route closures remove an option.\n\nTotal objective 37 · lateness 7 slots · 1 feasible greedy completion\n\nWorker 1 → task 3\nWorker 2 → task 1\nWorker 3 → task 2",
+      "reference": "Fixed reference · global matching\nMoving circles are workers 1–3 (orange, mint, gold); small rings mark their starts. Squares are task sites. Slot 0 rehearses one grid unit per slot along the fixed Manhattan route; the assignment stays fixed.\n\nEach worker can perform every task; route closures remove an option.\n\nTotal objective 29 · lateness 5 slots · 6 feasible global matchings\n\nWorker 1 → task 3\nWorker 2 → task 2\nWorker 3 → task 1"
+    },
+    {
+      "slug": "behavior-tree-debugger-final",
+      "user": "Your agent\nStorage on the left; red sensor and alarm beacon on the right.\n\nTick 5 · RUNNING · Patrol\n\nAlarm raised\nfalse\nAborted running actions\n0\nBlocked unsafe attempts\n0\nWhy did it choose that?\nPriority selector\nRUNNING\nRespond to alarm\nNot visited this tick\nSensor confirmed?\nNot visited this tick\nGo to beacon\nNot visited this tick\nRaise alarm\nNot visited this tick\nPatrol\nRUNNING\n\nGreen: Success · amber: Running · red: Failure · purple: Aborted. Grey nodes were not visited this tick.\n\nRecent events",
+      "reference": "Fixed reference\nStorage on the left; red sensor and alarm beacon on the right.\n\nTick 5 · SUCCESS · Raise alarm\n\nAlarm raised\ntrue\nAborted running actions\n1\nBlocked unsafe attempts\n0\nWhy did it choose that?\nPriority selector\nSUCCESS\nRespond to alarm\nSUCCESS\nSensor confirmed?\nSUCCESS\nGo to beacon\nSUCCESS\nRaise alarm\nSUCCESS\nPatrol\nNot visited this tick\n\nGreen: Success · amber: Running · red: Failure · purple: Aborted. Grey nodes were not visited this tick.\n\nRecent events"
+    },
+    {
+      "slug": "gallery-link",
+      "url": "https://www.pritishchoudhary.com/unityengineeringlab-goapplanner",
+      "expected": "https://www.pritishchoudhary.com/unityengineeringlab-goapplanner"
+    }
+  ],
+  "logs": []
+}

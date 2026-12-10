@@ -10,19 +10,19 @@ Portfoliobox hosts the main site and embeds the published browser app served by 
 
 Share individual experiments using their Portfoliobox pages, for example **[Spring Physics Lab](https://www.pritishchoudhary.com/unityengineeringlab-springphysicslab)**. All current direct links and the process for adding future pages are in [Experiment URLs](docs/EXPERIMENT-URLS.md).
 
-## Source milestones beyond the live gallery
+## Latest published experiments
 
-This revision contains 30 distinct implemented systems; the published gallery currently has 25. The latest five have separate browser review lessons and saved native scenes. Source implementation and recorded Editor review do not mean public publication or final aesthetic acceptance.
+All 30 browser lessons are published on pritishchoudhary.com, including the five below. Each has a standard project page, a direct Portfoliobox URL and a saved native scene. Native aesthetic acceptance remains separate from browser publication.
 
-| Source position | Experiment | Browser review path (local build) | Saved Unity scene / method guide |
+| Source position | Experiment | Browser project path | Saved Unity scene / method guide |
 |---|---|---|---|
-| 26 | Behavior Tree Debugger | `/review/behavior-tree-debugger/` | `BehaviorTreeLab.unity`; [guide](docs/BEHAVIOR-TREE-DEBUGGER.md) |
-| 27 | Blackboard & Knowledge Store | `/review/blackboard-knowledge-store/` | `KnowledgeLab.unity`; [guide](docs/BLACKBOARD-KNOWLEDGE-STORE.md) |
-| 28 | GOAP Planner | `/review/goap-planner/` | `GoapLab.unity`; [guide](docs/GOAP-PLANNER.md) |
-| 29 | Reservation Scheduler | `/review/reservation-scheduler/` | `ReservationLab.unity`; [guide](docs/RESERVATION-SCHEDULER.md) |
-| 30 | Task Allocation Lab | `/review/task-allocation-lab/` | `TaskAllocationLab.unity`; [guide](docs/TASK-ALLOCATION-LAB.md) |
+| 26 | Behavior Tree Debugger | `/projects/behavior-tree-debugger/` | `BehaviorTreeLab.unity`; [guide](docs/BEHAVIOR-TREE-DEBUGGER.md) |
+| 27 | Blackboard & Knowledge Store | `/projects/blackboard-knowledge-store/` | `KnowledgeLab.unity`; [guide](docs/BLACKBOARD-KNOWLEDGE-STORE.md) |
+| 28 | GOAP Planner | `/projects/goap-planner/` | `GoapLab.unity`; [guide](docs/GOAP-PLANNER.md) |
+| 29 | Reservation Scheduler | `/projects/reservation-scheduler/` | `ReservationLab.unity`; [guide](docs/RESERVATION-SCHEDULER.md) |
+| 30 | Task Allocation Lab | `/projects/task-allocation-lab/` | `TaskAllocationLab.unity`; [guide](docs/TASK-ALLOCATION-LAB.md) |
 
-Scenes are under `unity/Assets/Scenes/`. Review paths are not public experiment links. [Progress](docs/PROGRESS.md) records the actual check scope and remaining native presentation work.
+Scenes are under `unity/Assets/Scenes/`. Use the corresponding custom-domain links in [Experiment URLs](docs/EXPERIMENT-URLS.md) when sharing. [Progress](docs/PROGRESS.md) records the actual check scope and remaining native presentation work.
 
 ## Contributing and approvals
 

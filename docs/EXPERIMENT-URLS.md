@@ -57,3 +57,16 @@ The IK, Animation Blending, Rope & Cable and Collision Response Portfoliobox pag
 | Collision Response Lab | /unityengineeringlab-collisionresponselab |
 
 This supersedes the December 3 unprovisioned-wrapper status. At creation, their embedded project content returned 404 because the deployed mirror still contained 21 projects. Wrapper verification alone is not publication of the four lessons. Release evidence: `validation/release-25-2026-12-07/portfoliobox-wrappers.json`. Registering these actual pages is permitted; the updated mirror still needs its final validation and release.
+
+
+## December 10 — five new direct pages provisioned
+
+Created matching plain-text embed pages in the actual Portfoliobox admin, set metadata and direct URLs, and disabled Add to menu. All retain the existing four-link main navigation. The browser destinations will become available with the approved 30-project artifact release.
+
+| Experiment | Custom-domain route |
+|---|---|
+| Behavior Tree Debugger | /unityengineeringlab-behaviortreedebugger |
+| Blackboard & Knowledge Store | /unityengineeringlab-blackboardknowledgestore |
+| GOAP Planner | /unityengineeringlab-goapplanner |
+| Reservation Scheduler | /unityengineeringlab-reservationscheduler |
+| Task Allocation Lab | /unityengineeringlab-taskallocationlab |

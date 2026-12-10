@@ -101,3 +101,11 @@ Quaternion/project21 remains a separate review change and is excluded from that 
 ## December 1 — Direct experiment pages
 
 All 21 current experiments now have native Portfoliobox pages using the user-selected `/unityengineeringlab-<compactslug>` format. Their public titles and exact embed sources were checked through the browser. See [Experiment URLs](EXPERIMENT-URLS.md). The route-navigation source change is prepared separately; until its reviewed mirror build is published, existing app cards retain the old iframe-only navigation. No DNS change or migration occurred.
+
+
+## December 10 — 30-project release
+
+The user authorized the five merged December8systems for publication. Source release wiring adds Behavior Tree Debugger, Blackboard & Knowledge Store, GOAP Planner, Reservation Scheduler and Task Allocation to the gallery and standard project template. Five matching Portfoliobox embed pages were created with custom-domain lab-prefixed routes, metadata and no main-menu entry. The release process remains audited static output → generated-artifact PR → successful Pages deployment → actual parent-domain checks. Do not infer deployment from source merge alone. Final release status belongs in the publication evidence.
+
+
+December10 release result: artifact PR3 merged/deployed at67059ef8b00d47af528ae84df154ba48878af405, successful Pages run48468785250 and built status at that commit. Actual custom-domain homepage confirms30lessons; all five new direct pages and representative embedded controls were exercised. Gallery search and parent-domain navigation work. See validation/release-30-2026-12-10/public-browser-checks.json. No DNS or hosting changes; preview stopped. Native validation remains separately scoped.
