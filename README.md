@@ -195,3 +195,5 @@ Actual **188 Node tests,1,259 compiled C# assertions,77 compiled parity cases an
 Every existing and future native scene needs distinct practical settings, direct interaction and purposeful Unity features. See [the22-scene ledger](docs/NATIVE-QUALITY-RESET.md). The first replacement is [IK Spatial Studio](docs/IK-NATIVE.md): character reach, queried ramp contact and a constrained assembly arm. Open **Tools → Engineering Lab → Open IK Practice Scene**, then Play. The shared selector enters the3D scene; Analysis retains the planar workbench.
 
 Actual240 Transform checks,57 Editor Play checks at900×650/1920×1080, saved references/materials, physical controls and scene-switch round trips are recorded in [the native review](validation/ik-native-polish-2026-12-03/results.md). The original articulated art and compact controls are ready for owner review; aesthetic approval and the other21 retrofits remain open. No website release or exported-player check is implied.
+
+Native camera/task revision for the newest ten scenes: [clarity and review guide](docs/NATIVE-CLARITY-TEN.md), including visible camera controls, Full HD sizing and validation limits.

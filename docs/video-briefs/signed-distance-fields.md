@@ -15,3 +15,8 @@ Failure case: a sharp/disconnected join, an unsafe overlap, or a filled plate bl
 Viewer challenge: predict a sample sign; preserve the bore; choose a useful stopping margin; keep a hollow seal while widening its material.
 
 Planned footage: native Game view at 1920×1080 Scale 1, one direct manipulation and result per application, plus a simple negative/zero/positive diagram. Optional voice-over; no face camera. No footage recorded or upload authorized. Actual stills are in validation/native-geometry-five-2026-12-14/captures/SignedDistanceLab-fabrication-*.png. A still is not video footage. Browser footage would be separate evidence. Narration and upload cadence undecided.
+
+
+### December14 native presentation revision
+
+Plan recording with the named task, Plan/Angled camera and Detail/Overview controls. Keep the task panel and camera strip outside the captured lesson area; introduce the current and reference method names before comparing. Use repeatable task-card settings and show one intentional failure and its repair. Native Game-view stills are review evidence only; no new motion footage, GIF or exported-player validation is claimed. Prefer the final captures in `validation/native-clarity-ten-2026-12-14` when planning a faceless recording. Owner visual acceptance remains open.

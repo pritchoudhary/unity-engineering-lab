@@ -20,3 +20,8 @@ Viewer challenge: complete the per-application task above and explain why the re
 Planned capture: native Editor Game view at 1920×1080, Scale 1, manual input and camera; one action/result shot per case plus a diagram of the core rule. Optional voice-over; no face camera. Browser recordings would be separate evidence.
 
 Footage: none recorded for this brief. Actual stills, when captured, are listed under validation/native-geometry-five-2026-12-14/captures; a still is not video footage. Reproducible scene/control defaults live in GeometryLab.Select and the native batch guide. Narration/cadence undecided; no upload authorized.
+
+
+### December14 native presentation revision
+
+Plan recording with the named task, Plan/Angled camera and Detail/Overview controls. Keep the task panel and camera strip outside the captured lesson area; introduce the current and reference method names before comparing. Use repeatable task-card settings and show one intentional failure and its repair. Native Game-view stills are review evidence only; no new motion footage, GIF or exported-player validation is claimed. Prefer the final captures in `validation/native-clarity-ten-2026-12-14` when planning a faceless recording. Owner visual acceptance remains open.

@@ -1,0 +1,34 @@
+{
+  "editor": "6000.5.2f1",
+  "scenes": [
+    "InfluenceMapLab",
+    "TacticalCoverLab",
+    "SquadCoordinationLab",
+    "GridSightLab",
+    "HexGridLab",
+    "GeometricQueryLab",
+    "HullBoundsLab",
+    "PolygonTriangulationLab",
+    "MeshDeformationLab",
+    "SignedDistanceLab"
+  ],
+  "applications": 30,
+  "reviewed_resolutions": [
+    "1920x1080",
+    "900x650"
+  ],
+  "node_tests": {
+    "passed": 287,
+    "failed": 0,
+    "skipped": 0
+  },
+  "unresolved_scene_asset_guids": {},
+  "final_interval_null_reference_occurrences": 0,
+  "final_interval_batch_stop_occurrences": 0,
+  "final_interval_exception_or_compile_error_lines": [],
+  "capture_count": 61,
+  "owner_visual_approval": false,
+  "exported_player_tested": false,
+  "website_changed": false,
+  "scope": "Fixed UI/viewport separation, named lesson flow, cameras, models, mesh framing; physical and visual slices are stated in results.md. Arbitrary object occlusion is not exhaustively certified."
+}

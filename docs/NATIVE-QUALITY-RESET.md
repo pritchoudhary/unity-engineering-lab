@@ -59,3 +59,7 @@ The five tactical labs introduce original rovers, context props, reserved explan
 
 
 December14 geometry batch: direct mesh editing, controlled query scenes, actual reference/collider checks, desktop/compact review and edit-time measurements are implemented in the five new scenes. The first SDF design was rejected; the fabrication redesign is in review. Aesthetic acceptance is not inferred from assertion counts or merged PR32. Older retrofit rows remain open. See NATIVE-GEOMETRY-FIVE.md.
+
+## December14 — newest ten scenes: scale, camera and occlusion
+
+Pritish selected stylized playful game environments, then asked for larger Full HD interactions and no UI covering the scene. The ten tactical/geometry scenes now share separated task, camera and action regions, larger rendered UI, visible camera presets and an explicit Detail view. Their individual practical jobs and named reference rules are documented in [the ten-scene review guide](NATIVE-CLARITY-TEN.md). This supersedes the initial presentation for these ten, while owner visual acceptance remains open. Model passes and screenshots alone do not close the aesthetic gate.
