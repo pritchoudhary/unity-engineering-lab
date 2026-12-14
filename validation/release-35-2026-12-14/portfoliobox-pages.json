@@ -1,0 +1,32 @@
+[
+  {
+    "slug": "influence-map",
+    "route": "/unityengineeringlab-influencemap",
+    "embed": "https://pritchoudhary.github.io/projects/influence-map/?release=35-20261214",
+    "wrapperStatus": "Created through editor; metadata and URL set; no main menu entry"
+  },
+  {
+    "slug": "tactical-cover",
+    "route": "/unityengineeringlab-tacticalcover",
+    "embed": "https://pritchoudhary.github.io/projects/tactical-cover/?release=35-20261214",
+    "wrapperStatus": "Created through editor; metadata and URL set; no main menu entry"
+  },
+  {
+    "slug": "squad-coordination",
+    "route": "/unityengineeringlab-squadcoordination",
+    "embed": "https://pritchoudhary.github.io/projects/squad-coordination/?release=35-20261214",
+    "wrapperStatus": "Created through editor; metadata and URL set; no main menu entry"
+  },
+  {
+    "slug": "grid-field-of-view",
+    "route": "/unityengineeringlab-gridfieldofview",
+    "embed": "https://pritchoudhary.github.io/projects/grid-field-of-view/?release=35-20261214",
+    "wrapperStatus": "Created through editor; metadata and URL set; no main menu entry"
+  },
+  {
+    "slug": "hex-grid",
+    "route": "/unityengineeringlab-hexgrid",
+    "embed": "https://pritchoudhary.github.io/projects/hex-grid/?release=35-20261214",
+    "wrapperStatus": "Created through editor; metadata and URL set; no main menu entry"
+  }
+]
