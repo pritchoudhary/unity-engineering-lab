@@ -70,3 +70,16 @@ Created matching plain-text embed pages in the actual Portfoliobox admin, set me
 | GOAP Planner | /unityengineeringlab-goapplanner |
 | Reservation Scheduler | /unityengineeringlab-reservationscheduler |
 | Task Allocation Lab | /unityengineeringlab-taskallocationlab |
+
+
+December 14 — five additional Portfoliobox pages were created through the logged-in editor, with metadata, corresponding mirror embed and no main-menu entry:
+
+| Experiment | Public route |
+|---|---|
+| Influence Map | `/unityengineeringlab-influencemap` |
+| Tactical Cover | `/unityengineeringlab-tacticalcover` |
+| Squad Coordination | `/unityengineeringlab-squadcoordination` |
+| Grid Field-of-View | `/unityengineeringlab-gridfieldofview` |
+| Hex Grid | `/unityengineeringlab-hexgrid` |
+
+Their source links are registered for the authorized 35-lesson release. Wrapper creation alone does not prove the embedded artifact has deployed.
