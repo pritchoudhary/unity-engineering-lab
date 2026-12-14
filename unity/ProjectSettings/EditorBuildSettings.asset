@@ -101,4 +101,19 @@ EditorBuildSettings:
   - enabled: 1
     path: Assets/Scenes/TaskAllocationLab.unity
     guid: 92d03639e194c4f2ebe67103df41cb70
+  - enabled: 1
+    path: Assets/Scenes/InfluenceMapLab.unity
+    guid: 703d45d6ea358454aa75f1a5e28e5cb5
+  - enabled: 1
+    path: Assets/Scenes/TacticalCoverLab.unity
+    guid: 5baa72657625d482787ec4ceeb267971
+  - enabled: 1
+    path: Assets/Scenes/SquadCoordinationLab.unity
+    guid: 6e7a66ac869c14425af5edbd3733826d
+  - enabled: 1
+    path: Assets/Scenes/GridSightLab.unity
+    guid: 8f015f6908a5a4dcf886c96b664e433c
+  - enabled: 1
+    path: Assets/Scenes/HexGridLab.unity
+    guid: 391321a378d254d86a8957a69a065287
   m_configObjects: {}

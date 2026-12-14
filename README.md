@@ -24,6 +24,14 @@ All 30 browser lessons are published on pritishchoudhary.com, including the five
 
 Scenes are under `unity/Assets/Scenes/`. Use the corresponding custom-domain links in [Experiment URLs](docs/EXPERIMENT-URLS.md) when sharing. [Progress](docs/PROGRESS.md) records the actual check scope and remaining native presentation work.
 
+## Five new native scenes for review
+
+The native review branch adds **Influence Map, Tactical Cover, Squad Coordination, Grid Field-of-View and Hex Grid**: three practical applications each. These are Unity-only additions; the public browser catalog remains at 30.
+
+Open `unity/` in Unity 6000.5.2f1, then open a saved scene from `Assets/Scenes/`: `InfluenceMapLab`, `TacticalCoverLab`, `SquadCoordinationLab`, `GridSightLab` or `HexGridLab`. Enter Play and choose a numbered application. Change the scene input, use **Show failure**, then **Repair rules** to compare the same input with its fixed reference. **Explain / tune** opens guidance and useful parameters; **All labs** switches scenes. Rehearsal starts only when requested.
+
+Each scene includes contextual geometry, direct scene controls, a movable camera, an optional focus view and compact comparison instruments. Actual Editor checks covered desktop and compact views, controls and scene switching. See the [native guide](docs/NATIVE-TACTICAL-FIVE.md) and [validation evidence](validation/native-tactical-five-2026-12-14/README.md). Owner visual acceptance and the older scene refinement backlog remain open.
+
 ## Contributing and approvals
 
 Changes to `main` go through a pull request and Pritish’s review. See [the contribution workflow](CONTRIBUTING.md). Public access lets you read and fork the source; it does not grant push access.

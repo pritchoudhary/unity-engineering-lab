@@ -49,3 +49,10 @@ IKStudio/FSM and the shared earlier-ten-mission HUD now request actual-size font
 ## December7 — actual Editor review resumed
 
 Restarting the Codex client restored exact Editor access. Spring and FSM now have bounded compact/desktop visual evidence; six field/generation presentations have imported compact first-scenario checks. IK was explicitly rejected after its full-floor framing correction made the interaction too small. Its design remains unfinished and is being reworked, rather than counted as visually validated. Exact observed actions, pass counts and remaining scope: [actual review](../validation/native-visual-2026-12-07/results.md).
+
+
+## December 14 — standing native acceptance for new projects
+
+Pritish requires visible progression in both presentation and functionality from this point onward. New work must use authored, distinct practical settings; direct scene controls; readable Scale 1 text; useful instrument hierarchy; camera inspection and reliable resets. Show the changed decision or constraint in the world, keep comparison inputs fixed during repair, and verify that labels and controls remain usable at both1920×1080 and900×650. Do not count a generic reskin, a model test or an attractive still as a complete native implementation. Keep owner aesthetic acceptance separate from the agent’s bounded review.
+
+The five tactical labs introduce original rovers, context props, reserved explanation drawers, label separation, orbit/zoom/Home reset, focus mode, numbered tasks and an honest per-case trial log. All15 cases have model/Play evidence and actual desktop/compact bounds checks; direct controls and representative views were physically checked. Scope and actual captures: validation/native-tactical-five-2026-12-14. Existing native retrofit rows above remain carryover.
