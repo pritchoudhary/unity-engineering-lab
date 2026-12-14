@@ -21,3 +21,6 @@ Next: add the other nine browser lessons with the same acceptance standard; upda
 
 
 PR34 merged as `3da7e9108a7face955f7c99c846ba1d71f10e703`. The requested next release is **35 browser lessons**, adding the first five rows; the last five geometry counterparts remain pending. New implementation and validation evidence: `validation/web-tactical-35-2026-12-14`. Actual Portfoliobox wrappers and publication remain separate pending steps; do not label this prepared build as live.
+
+
+December14 final release: the first five browser counterparts are now published, bringing pritishchoudhary.com to35live lessons. Source PR35/36 and artifact PR4 merged with explicit approval; final deployment and actual parent-domain evidence are in `validation/release-35-2026-12-14`. Remaining browser work: Geometric Queries, Convex Hull & Bounds, Polygon Triangulation, Runtime Mesh Deformation and Signed Distance Fields. Historic pending statements above describe the pre-publication candidate.

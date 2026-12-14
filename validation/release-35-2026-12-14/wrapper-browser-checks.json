@@ -1,0 +1,52 @@
+[
+  {
+    "slug": "influence-map",
+    "url": "https://www.pritishchoudhary.com/unityengineeringlab-influencemap",
+    "frames": [
+      "https://pritchoudhary.github.io/projects/influence-map/?release=35-20261214"
+    ],
+    "menu": [
+      "Engineering Lab",
+      "About",
+      "Experience & Skills",
+      "Contact"
+    ],
+    "title": "Influence Map Lab"
+  },
+  {
+    "slug": "tactical-cover",
+    "url": "https://www.pritishchoudhary.com/unityengineeringlab-tacticalcover",
+    "frames": [
+      "https://pritchoudhary.github.io/projects/tactical-cover/?release=35-20261214"
+    ],
+    "menu": [],
+    "title": "Tactical Cover Selector"
+  },
+  {
+    "slug": "squad-coordination",
+    "url": "https://www.pritishchoudhary.com/unityengineeringlab-squadcoordination",
+    "frames": [
+      "https://pritchoudhary.github.io/projects/squad-coordination/?release=35-20261214"
+    ],
+    "menu": [],
+    "title": "Squad Coordination Lab"
+  },
+  {
+    "slug": "grid-field-of-view",
+    "url": "https://www.pritishchoudhary.com/unityengineeringlab-gridfieldofview",
+    "frames": [
+      "https://pritchoudhary.github.io/projects/grid-field-of-view/?release=35-20261214"
+    ],
+    "menu": [],
+    "title": "Grid Field of View"
+  },
+  {
+    "slug": "hex-grid",
+    "url": "https://www.pritishchoudhary.com/unityengineeringlab-hexgrid",
+    "frames": [
+      "https://pritchoudhary.github.io/projects/hex-grid/?release=35-20261214"
+    ],
+    "menu": [],
+    "title": "Hex Grid Toolkit"
+  }
+]

@@ -1,0 +1,516 @@
+{
+  "applicationFlows": [
+    {
+      "width": 1280,
+      "slug": "influence-map",
+      "application": "Deliver past danger",
+      "fail": {
+        "frameWidth": 1085,
+        "metrics": "Change one inputDanger cost 5Beacon east coordinate 5Beacon north coordinate 4Shortcut resultRoute length10 stepsPeak danger1.00 / 1Cost in this world29.21Reference resultRoute length18 stepsPeak danger0.00 / 1Cost in this world18.00Both routes are evaluated with the same active danger cost. Search cost and the cost of following a route are different when the shortcut ignores danger.",
+        "minButtonHeight": 46.796875,
+        "outcome": "The shortcut uses 10 steps with peak danger 1.00; the reference uses 18 with peak 0.00.",
+        "overflow": false
+      },
+      "repair": {
+        "metrics": "Change one inputDanger cost 5Beacon east coordinate 5Beacon north coordinate 4Current resultRoute length18 stepsPeak danger0.00 / 1Cost in this world18.00Reference resultRoute length18 stepsPeak danger0.00 / 1Cost in this world18.00Both routes are evaluated with the same active danger cost. Search cost and the cost of following a route are different when the shortcut ignores danger.",
+        "outcome": "Both now use the reference rule; matching results are expected."
+      },
+      "parentOverflow": false
+    },
+    {
+      "width": 1280,
+      "slug": "influence-map",
+      "application": "Choose a stocked orchard",
+      "fail": {
+        "frameWidth": 1085,
+        "metrics": "Change one inputDanger cost 5Beacon east coordinate 5Beacon north coordinate 4Shortcut resultRoute length3 stepsPeak danger0.47 / 1Cost in this world6.42Actual available stock0 itemsSelection score used5.58Score with actual stock-3.42Reference resultRoute length13 stepsPeak danger0.00 / 1Cost in this world13.00Actual available stock5 itemsSelection score used2.01Score with actual stock2.01Both routes are evaluated with the same active danger cost. Search cost and the cost of following a route are different when the shortcut ignores danger.",
+        "minButtonHeight": 46.796875,
+        "outcome": "The shortcut selects 0 actual items. The reference selects 5. A useful-looking report is not current stock.",
+        "overflow": false
+      },
+      "repair": {
+        "metrics": "Change one inputDanger cost 5Beacon east coordinate 5Beacon north coordinate 4Current resultRoute length13 stepsPeak danger0.00 / 1Cost in this world13.00Actual available stock5 itemsSelection score used2.01Score with actual stock2.01Reference resultRoute length13 stepsPeak danger0.00 / 1Cost in this world13.00Actual available stock5 itemsSelection score used2.01Score with actual stock2.01Both routes are evaluated with the same active danger cost. Search cost and the cost of following a route are different when the shortcut ignores danger.",
+        "outcome": "Both now use the reference rule; matching results are expected."
+      },
+      "parentOverflow": false
+    },
+    {
+      "width": 1280,
+      "slug": "influence-map",
+      "application": "Escape through a gate",
+      "fail": {
+        "frameWidth": 1085,
+        "metrics": "Change one inputDanger cost 5Beacon east coordinate 5Beacon north coordinate 4Open centre gateShortcut resultRoute length14 stepsPeak danger0.74 / 1Cost in this world40.28Reference resultRoute length16 stepsPeak danger0.21 / 1Cost in this world17.09Both routes are evaluated with the same active danger cost. Search cost and the cost of following a route are different when the shortcut ignores danger.",
+        "minButtonHeight": 46.796875,
+        "outcome": "The shortcut uses 14 steps with peak danger 0.74; the reference uses 16 with peak 0.21.",
+        "overflow": false
+      },
+      "repair": {
+        "metrics": "Change one inputDanger cost 5Beacon east coordinate 5Beacon north coordinate 4Open centre gateCurrent resultRoute length16 stepsPeak danger0.21 / 1Cost in this world17.09Reference resultRoute length16 stepsPeak danger0.21 / 1Cost in this world17.09Both routes are evaluated with the same active danger cost. Search cost and the cost of following a route are different when the shortcut ignores danger.",
+        "outcome": "Both now use the reference rule; matching results are expected."
+      },
+      "parentOverflow": false
+    },
+    {
+      "width": 1280,
+      "slug": "tactical-cover",
+      "application": "Hold against two angles",
+      "fail": {
+        "frameWidth": 1085,
+        "metrics": "Change one inputObserver east: 5.0Observer north: 8.0Exposure weight: 4Selected shelterShelter 1Reference: Shelter 3Exposed body samples3 / 6Reference: 0 / 6Route found / peekYes / YesReference: Yes / NoReference inputs stay identical. Repair changes the decision rule; agreement after repair is expected.",
+        "minButtonHeight": 46.796875,
+        "outcome": "Shelter 1 versus Shelter 3. Check exposure, a valid route and the distance trade-off.",
+        "overflow": false
+      },
+      "repair": {
+        "metrics": "Change one inputObserver east: 5.0Observer north: 8.0Exposure weight: 4Selected shelterShelter 3Reference: Shelter 3Exposed body samples0 / 6Reference: 0 / 6Route found / peekYes / NoReference: Yes / NoReference inputs stay identical. Repair changes the decision rule; agreement after repair is expected.",
+        "outcome": "Repaired: both results now use the same reference rule."
+      },
+      "parentOverflow": false
+    },
+    {
+      "width": 1280,
+      "slug": "tactical-cover",
+      "application": "Find a firing peek",
+      "fail": {
+        "frameWidth": 1085,
+        "metrics": "Change one inputObserver east: 5.0Observer north: 8.0Exposure weight: 4Selected shelterShelter 1Reference: Shelter 2Exposed body samples0 / 3Reference: 0 / 3Route found / peekYes / NoReference: Yes / YesReference inputs stay identical. Repair changes the decision rule; agreement after repair is expected.",
+        "minButtonHeight": 46.796875,
+        "outcome": "Shelter 1 versus Shelter 2. Check exposure, a valid route and a useful peek.",
+        "overflow": false
+      },
+      "repair": {
+        "metrics": "Change one inputObserver east: 5.0Observer north: 8.0Exposure weight: 4Selected shelterShelter 2Reference: Shelter 2Exposed body samples0 / 3Reference: 0 / 3Route found / peekYes / YesReference: Yes / YesReference inputs stay identical. Repair changes the decision rule; agreement after repair is expected.",
+        "outcome": "Repaired: both results now use the same reference rule."
+      },
+      "parentOverflow": false
+    },
+    {
+      "width": 1280,
+      "slug": "tactical-cover",
+      "application": "Reach fallback cover",
+      "fail": {
+        "frameWidth": 1085,
+        "metrics": "Change one inputObserver east: 5.0Observer north: 8.0Exposure weight: 4Selected shelterShelter 1Reference: Shelter 2Exposed body samples0 / 3Reference: 0 / 3Route found / peekNo / NoReference: Yes / NoReference inputs stay identical. Repair changes the decision rule; agreement after repair is expected.",
+        "minButtonHeight": 46.796875,
+        "outcome": "Shelter 1 versus Shelter 2. Check exposure, a valid route and the distance trade-off.",
+        "overflow": false
+      },
+      "repair": {
+        "metrics": "Change one inputObserver east: 5.0Observer north: 8.0Exposure weight: 4Selected shelterShelter 2Reference: Shelter 2Exposed body samples0 / 3Reference: 0 / 3Route found / peekYes / NoReference: Yes / NoReference inputs stay identical. Repair changes the decision rule; agreement after repair is expected.",
+        "outcome": "Repaired: both results now use the same reference rule."
+      },
+      "parentOverflow": false
+    },
+    {
+      "width": 1280,
+      "slug": "squad-coordination",
+      "application": "Turn the formation",
+      "fail": {
+        "frameWidth": 1085,
+        "metrics": "Change one inputLeader heading: 90°Slot spacing: 1.2 cellsTick10Reference: 10Maximum slot error2.40 cellsReference: 0.00 cellsReference inputs stay identical. Repair changes the decision rule; agreement after repair is expected.",
+        "minButtonHeight": 46.796875,
+        "outcome": "Maximum slot error 2.40 versus 0.00 cells.",
+        "overflow": false
+      },
+      "repair": {
+        "metrics": "Change one inputLeader heading: 90°Slot spacing: 1.2 cellsTick10Reference: 10Maximum slot error0.00 cellsReference: 0.00 cellsReference inputs stay identical. Repair changes the decision rule; agreement after repair is expected.",
+        "outcome": "Repaired: both results now use the same reference rule."
+      },
+      "parentOverflow": false
+    },
+    {
+      "width": 1280,
+      "slug": "squad-coordination",
+      "application": "Release the carrier safely",
+      "fail": {
+        "frameWidth": 1085,
+        "metrics": "Change one inputScout ready: yesTick2Reference: 2Carrier passedNoReference: NoUnsafe attempt recordedYesReference: NoReference inputs stay identical. Repair changes the decision rule; agreement after repair is expected.",
+        "minButtonHeight": 46.796875,
+        "outcome": "Current unsafe attempt: yes; reference: no.",
+        "overflow": false
+      },
+      "repair": {
+        "metrics": "Change one inputScout ready: yesTick2Reference: 2Carrier passedNoReference: NoUnsafe attempt recordedNoReference: NoReference inputs stay identical. Repair changes the decision rule; agreement after repair is expected.",
+        "outcome": "Repaired: both results now use the same reference rule."
+      },
+      "parentOverflow": false
+    },
+    {
+      "width": 1280,
+      "slug": "squad-coordination",
+      "application": "Wait for the last member",
+      "fail": {
+        "frameWidth": 1085,
+        "metrics": "Change one inputRally radius: 1.2 cellsTick10Reference: 10Members inside2 / 3Reference: 2 / 3Team releasedYesReference: NoReference inputs stay identical. Repair changes the decision rule; agreement after repair is expected.",
+        "minButtonHeight": 46.796875,
+        "outcome": "Current team release: yes with 2/3 inside; reference release: no.",
+        "overflow": false
+      },
+      "repair": {
+        "metrics": "Change one inputRally radius: 1.2 cellsTick10Reference: 10Members inside2 / 3Reference: 2 / 3Team releasedNoReference: NoReference inputs stay identical. Repair changes the decision rule; agreement after repair is expected.",
+        "outcome": "Repaired: both results now use the same reference rule."
+      },
+      "parentOverflow": false
+    },
+    {
+      "width": 1280,
+      "slug": "grid-field-of-view",
+      "application": "Inspect a wall corner",
+      "fail": {
+        "frameWidth": 1085,
+        "metrics": "Change one inputSight range: 10 cellsClose centre doorScout eastScout northCurrently visible cells88Reference: 57Target currently visibleYesReference: YesCell queries per scan99Reference: 99Reference inputs stay identical. Repair changes the decision rule; agreement after repair is expected.",
+        "minButtonHeight": 46.796875,
+        "outcome": "31 cells disagree. Current target visibility: yes; reference: yes.",
+        "overflow": false
+      },
+      "repair": {
+        "metrics": "Change one inputSight range: 10 cellsClose centre doorScout eastScout northCurrently visible cells57Reference: 57Target currently visibleYesReference: YesCell queries per scan99Reference: 99Reference inputs stay identical. Repair changes the decision rule; agreement after repair is expected.",
+        "outcome": "Repaired: both results now use the same reference rule."
+      },
+      "parentOverflow": false
+    },
+    {
+      "width": 1280,
+      "slug": "grid-field-of-view",
+      "application": "Look through smoke",
+      "fail": {
+        "frameWidth": 1085,
+        "metrics": "Change one inputSight range: 10 cellsOpacity per smoke cell: 0.40Close centre doorScout eastScout northCurrently visible cells57Reference: 52Target currently visibleYesReference: NoCell queries per scan99Reference: 99Reference inputs stay identical. Repair changes the decision rule; agreement after repair is expected.",
+        "minButtonHeight": 46.796875,
+        "outcome": "5 cells disagree. Current target visibility: yes; reference: no.",
+        "overflow": false
+      },
+      "repair": {
+        "metrics": "Change one inputSight range: 10 cellsOpacity per smoke cell: 0.40Close centre doorScout eastScout northCurrently visible cells52Reference: 52Target currently visibleNoReference: NoCell queries per scan99Reference: 99Reference inputs stay identical. Repair changes the decision rule; agreement after repair is expected.",
+        "outcome": "Repaired: both results now use the same reference rule."
+      },
+      "parentOverflow": false
+    },
+    {
+      "width": 1280,
+      "slug": "grid-field-of-view",
+      "application": "Remember a lost target",
+      "fail": {
+        "frameWidth": 1085,
+        "metrics": "Change one inputSight range: 10 cellsClose centre doorRecord target at cell 47Target eastTarget northCurrently visible cells57Reference: 57Target currently visibleNoReference: NoLast-observed targetCell 85 (8,7)Reference: Cell 47 (3,4)Cell queries per scan99Reference: 99Reference inputs stay identical. Repair changes the decision rule; agreement after repair is expected.",
+        "minButtonHeight": 46.796875,
+        "outcome": "Hidden world position: Cell 85 (8,7). Current memory: Cell 85 (8,7); reference memory: Cell 47 (3,4).",
+        "overflow": false
+      },
+      "repair": {
+        "metrics": "Change one inputSight range: 10 cellsClose centre doorRecord target at cell 47Target eastTarget northCurrently visible cells57Reference: 57Target currently visibleNoReference: NoLast-observed targetCell 47 (3,4)Reference: Cell 47 (3,4)Cell queries per scan99Reference: 99Reference inputs stay identical. Repair changes the decision rule; agreement after repair is expected.",
+        "outcome": "Repaired: both results now use the same reference rule."
+      },
+      "parentOverflow": false
+    },
+    {
+      "width": 1280,
+      "slug": "hex-grid",
+      "application": "Deliver across rough ground",
+      "fail": {
+        "frameWidth": 1085,
+        "metrics": "Change one inputDestination q: 3Destination r: 0Block marsh crossingRoute foundYesReference: YesRoute steps6Reference: 9Actual terrain cost15 pointsReference: 14 pointsReference inputs stay identical. Repair changes the decision rule; agreement after repair is expected.",
+        "minButtonHeight": 46.796875,
+        "outcome": "Same terrain: 15 versus 14 movement points.",
+        "overflow": false
+      },
+      "repair": {
+        "metrics": "Change one inputDestination q: 3Destination r: 0Block marsh crossingRoute foundYesReference: YesRoute steps9Reference: 9Actual terrain cost14 pointsReference: 14 pointsReference inputs stay identical. Repair changes the decision rule; agreement after repair is expected.",
+        "outcome": "Repaired: both results now use the same reference rule."
+      },
+      "parentOverflow": false
+    },
+    {
+      "width": 1280,
+      "slug": "hex-grid",
+      "application": "Spend a movement budget",
+      "fail": {
+        "frameWidth": 1085,
+        "metrics": "Change one inputMovement budget: 8 pointsDestination q: 3Destination r: 0Block marsh crossingPromised reachable cells61Reference: 31False promises30Reference: 0Reference inputs stay identical. Repair changes the decision rule; agreement after repair is expected.",
+        "minButtonHeight": 46.796875,
+        "outcome": "30 cells are promised without an affordable route.",
+        "overflow": false
+      },
+      "repair": {
+        "metrics": "Change one inputMovement budget: 8 pointsDestination q: 3Destination r: 0Block marsh crossingPromised reachable cells31Reference: 31False promises0Reference: 0Reference inputs stay identical. Repair changes the decision rule; agreement after repair is expected.",
+        "outcome": "Repaired: both results now use the same reference rule."
+      },
+      "parentOverflow": false
+    },
+    {
+      "width": 1280,
+      "slug": "hex-grid",
+      "application": "Pick the correct hex",
+      "fail": {
+        "frameWidth": 1085,
+        "metrics": "Change one inputSurvey x: 0.80Survey z: 0.70Selected axial cell(0, 0)Reference: (0, 1)Point to centre distance1.063 unitsReference: 0.803 unitsReference inputs stay identical. Repair changes the decision rule; agreement after repair is expected.",
+        "minButtonHeight": 46.796875,
+        "outcome": "Same click: (0, 0) versus (0, 1). Smaller centre distance is the useful result.",
+        "overflow": false
+      },
+      "repair": {
+        "metrics": "Change one inputSurvey x: 0.80Survey z: 0.70Selected axial cell(0, 1)Reference: (0, 1)Point to centre distance0.803 unitsReference: 0.803 unitsReference inputs stay identical. Repair changes the decision rule; agreement after repair is expected.",
+        "outcome": "Repaired: both results now use the same reference rule."
+      },
+      "parentOverflow": false
+    },
+    {
+      "width": 390,
+      "slug": "influence-map",
+      "application": "Deliver past danger",
+      "fail": {
+        "frameWidth": 382,
+        "metrics": "Change one inputDanger cost 5Beacon east coordinate 5Beacon north coordinate 4Shortcut resultRoute length10 stepsPeak danger1.00 / 1Cost in this world29.21Reference resultRoute length18 stepsPeak danger0.00 / 1Cost in this world18.00Both routes are evaluated with the same active danger cost. Search cost and the cost of following a route are different when the shortcut ignores danger.",
+        "minButtonHeight": 46.796875,
+        "outcome": "The shortcut uses 10 steps with peak danger 1.00; the reference uses 18 with peak 0.00.",
+        "overflow": false
+      },
+      "repair": {
+        "metrics": "Change one inputDanger cost 5Beacon east coordinate 5Beacon north coordinate 4Current resultRoute length18 stepsPeak danger0.00 / 1Cost in this world18.00Reference resultRoute length18 stepsPeak danger0.00 / 1Cost in this world18.00Both routes are evaluated with the same active danger cost. Search cost and the cost of following a route are different when the shortcut ignores danger.",
+        "outcome": "Both now use the reference rule; matching results are expected."
+      },
+      "parentOverflow": false
+    },
+    {
+      "width": 390,
+      "slug": "influence-map",
+      "application": "Choose a stocked orchard",
+      "fail": {
+        "frameWidth": 382,
+        "metrics": "Change one inputDanger cost 5Beacon east coordinate 5Beacon north coordinate 4Shortcut resultRoute length3 stepsPeak danger0.47 / 1Cost in this world6.42Actual available stock0 itemsSelection score used5.58Score with actual stock-3.42Reference resultRoute length13 stepsPeak danger0.00 / 1Cost in this world13.00Actual available stock5 itemsSelection score used2.01Score with actual stock2.01Both routes are evaluated with the same active danger cost. Search cost and the cost of following a route are different when the shortcut ignores danger.",
+        "minButtonHeight": 46.796875,
+        "outcome": "The shortcut selects 0 actual items. The reference selects 5. A useful-looking report is not current stock.",
+        "overflow": false
+      },
+      "repair": {
+        "metrics": "Change one inputDanger cost 5Beacon east coordinate 5Beacon north coordinate 4Current resultRoute length13 stepsPeak danger0.00 / 1Cost in this world13.00Actual available stock5 itemsSelection score used2.01Score with actual stock2.01Reference resultRoute length13 stepsPeak danger0.00 / 1Cost in this world13.00Actual available stock5 itemsSelection score used2.01Score with actual stock2.01Both routes are evaluated with the same active danger cost. Search cost and the cost of following a route are different when the shortcut ignores danger.",
+        "outcome": "Both now use the reference rule; matching results are expected."
+      },
+      "parentOverflow": false
+    },
+    {
+      "width": 390,
+      "slug": "influence-map",
+      "application": "Escape through a gate",
+      "fail": {
+        "frameWidth": 382,
+        "metrics": "Change one inputDanger cost 5Beacon east coordinate 5Beacon north coordinate 4Open centre gateShortcut resultRoute length14 stepsPeak danger0.74 / 1Cost in this world40.28Reference resultRoute length16 stepsPeak danger0.21 / 1Cost in this world17.09Both routes are evaluated with the same active danger cost. Search cost and the cost of following a route are different when the shortcut ignores danger.",
+        "minButtonHeight": 46.796875,
+        "outcome": "The shortcut uses 14 steps with peak danger 0.74; the reference uses 16 with peak 0.21.",
+        "overflow": false
+      },
+      "repair": {
+        "metrics": "Change one inputDanger cost 5Beacon east coordinate 5Beacon north coordinate 4Open centre gateCurrent resultRoute length16 stepsPeak danger0.21 / 1Cost in this world17.09Reference resultRoute length16 stepsPeak danger0.21 / 1Cost in this world17.09Both routes are evaluated with the same active danger cost. Search cost and the cost of following a route are different when the shortcut ignores danger.",
+        "outcome": "Both now use the reference rule; matching results are expected."
+      },
+      "parentOverflow": false
+    },
+    {
+      "width": 390,
+      "slug": "tactical-cover",
+      "application": "Hold against two angles",
+      "fail": {
+        "frameWidth": 382,
+        "metrics": "Change one inputObserver east: 5.0Observer north: 8.0Exposure weight: 4Selected shelterShelter 1Reference: Shelter 3Exposed body samples3 / 6Reference: 0 / 6Route found / peekYes / YesReference: Yes / NoReference inputs stay identical. Repair changes the decision rule; agreement after repair is expected.",
+        "minButtonHeight": 46.796875,
+        "outcome": "Shelter 1 versus Shelter 3. Check exposure, a valid route and the distance trade-off.",
+        "overflow": false
+      },
+      "repair": {
+        "metrics": "Change one inputObserver east: 5.0Observer north: 8.0Exposure weight: 4Selected shelterShelter 3Reference: Shelter 3Exposed body samples0 / 6Reference: 0 / 6Route found / peekYes / NoReference: Yes / NoReference inputs stay identical. Repair changes the decision rule; agreement after repair is expected.",
+        "outcome": "Repaired: both results now use the same reference rule."
+      },
+      "parentOverflow": false
+    },
+    {
+      "width": 390,
+      "slug": "tactical-cover",
+      "application": "Find a firing peek",
+      "fail": {
+        "frameWidth": 382,
+        "metrics": "Change one inputObserver east: 5.0Observer north: 8.0Exposure weight: 4Selected shelterShelter 1Reference: Shelter 2Exposed body samples0 / 3Reference: 0 / 3Route found / peekYes / NoReference: Yes / YesReference inputs stay identical. Repair changes the decision rule; agreement after repair is expected.",
+        "minButtonHeight": 46.796875,
+        "outcome": "Shelter 1 versus Shelter 2. Check exposure, a valid route and a useful peek.",
+        "overflow": false
+      },
+      "repair": {
+        "metrics": "Change one inputObserver east: 5.0Observer north: 8.0Exposure weight: 4Selected shelterShelter 2Reference: Shelter 2Exposed body samples0 / 3Reference: 0 / 3Route found / peekYes / YesReference: Yes / YesReference inputs stay identical. Repair changes the decision rule; agreement after repair is expected.",
+        "outcome": "Repaired: both results now use the same reference rule."
+      },
+      "parentOverflow": false
+    },
+    {
+      "width": 390,
+      "slug": "tactical-cover",
+      "application": "Reach fallback cover",
+      "fail": {
+        "frameWidth": 382,
+        "metrics": "Change one inputObserver east: 5.0Observer north: 8.0Exposure weight: 4Selected shelterShelter 1Reference: Shelter 2Exposed body samples0 / 3Reference: 0 / 3Route found / peekNo / NoReference: Yes / NoReference inputs stay identical. Repair changes the decision rule; agreement after repair is expected.",
+        "minButtonHeight": 46.796875,
+        "outcome": "Shelter 1 versus Shelter 2. Check exposure, a valid route and the distance trade-off.",
+        "overflow": false
+      },
+      "repair": {
+        "metrics": "Change one inputObserver east: 5.0Observer north: 8.0Exposure weight: 4Selected shelterShelter 2Reference: Shelter 2Exposed body samples0 / 3Reference: 0 / 3Route found / peekYes / NoReference: Yes / NoReference inputs stay identical. Repair changes the decision rule; agreement after repair is expected.",
+        "outcome": "Repaired: both results now use the same reference rule."
+      },
+      "parentOverflow": false
+    },
+    {
+      "width": 390,
+      "slug": "squad-coordination",
+      "application": "Turn the formation",
+      "fail": {
+        "frameWidth": 382,
+        "metrics": "Change one inputLeader heading: 90°Slot spacing: 1.2 cellsTick10Reference: 10Maximum slot error2.40 cellsReference: 0.00 cellsReference inputs stay identical. Repair changes the decision rule; agreement after repair is expected.",
+        "minButtonHeight": 46.796875,
+        "outcome": "Maximum slot error 2.40 versus 0.00 cells.",
+        "overflow": false
+      },
+      "repair": {
+        "metrics": "Change one inputLeader heading: 90°Slot spacing: 1.2 cellsTick10Reference: 10Maximum slot error0.00 cellsReference: 0.00 cellsReference inputs stay identical. Repair changes the decision rule; agreement after repair is expected.",
+        "outcome": "Repaired: both results now use the same reference rule."
+      },
+      "parentOverflow": false
+    },
+    {
+      "width": 390,
+      "slug": "squad-coordination",
+      "application": "Release the carrier safely",
+      "fail": {
+        "frameWidth": 382,
+        "metrics": "Change one inputScout ready: yesTick2Reference: 2Carrier passedNoReference: NoUnsafe attempt recordedYesReference: NoReference inputs stay identical. Repair changes the decision rule; agreement after repair is expected.",
+        "minButtonHeight": 46.796875,
+        "outcome": "Current unsafe attempt: yes; reference: no.",
+        "overflow": false
+      },
+      "repair": {
+        "metrics": "Change one inputScout ready: yesTick2Reference: 2Carrier passedNoReference: NoUnsafe attempt recordedNoReference: NoReference inputs stay identical. Repair changes the decision rule; agreement after repair is expected.",
+        "outcome": "Repaired: both results now use the same reference rule."
+      },
+      "parentOverflow": false
+    },
+    {
+      "width": 390,
+      "slug": "squad-coordination",
+      "application": "Wait for the last member",
+      "fail": {
+        "frameWidth": 382,
+        "metrics": "Change one inputRally radius: 1.2 cellsTick10Reference: 10Members inside2 / 3Reference: 2 / 3Team releasedYesReference: NoReference inputs stay identical. Repair changes the decision rule; agreement after repair is expected.",
+        "minButtonHeight": 46.796875,
+        "outcome": "Current team release: yes with 2/3 inside; reference release: no.",
+        "overflow": false
+      },
+      "repair": {
+        "metrics": "Change one inputRally radius: 1.2 cellsTick10Reference: 10Members inside2 / 3Reference: 2 / 3Team releasedNoReference: NoReference inputs stay identical. Repair changes the decision rule; agreement after repair is expected.",
+        "outcome": "Repaired: both results now use the same reference rule."
+      },
+      "parentOverflow": false
+    },
+    {
+      "width": 390,
+      "slug": "grid-field-of-view",
+      "application": "Inspect a wall corner",
+      "fail": {
+        "frameWidth": 382,
+        "metrics": "Change one inputSight range: 10 cellsClose centre doorScout eastScout northCurrently visible cells88Reference: 57Target currently visibleYesReference: YesCell queries per scan99Reference: 99Reference inputs stay identical. Repair changes the decision rule; agreement after repair is expected.",
+        "minButtonHeight": 46.796875,
+        "outcome": "31 cells disagree. Current target visibility: yes; reference: yes.",
+        "overflow": false
+      },
+      "repair": {
+        "metrics": "Change one inputSight range: 10 cellsClose centre doorScout eastScout northCurrently visible cells57Reference: 57Target currently visibleYesReference: YesCell queries per scan99Reference: 99Reference inputs stay identical. Repair changes the decision rule; agreement after repair is expected.",
+        "outcome": "Repaired: both results now use the same reference rule."
+      },
+      "parentOverflow": false
+    },
+    {
+      "width": 390,
+      "slug": "grid-field-of-view",
+      "application": "Look through smoke",
+      "fail": {
+        "frameWidth": 382,
+        "metrics": "Change one inputSight range: 10 cellsOpacity per smoke cell: 0.40Close centre doorScout eastScout northCurrently visible cells57Reference: 52Target currently visibleYesReference: NoCell queries per scan99Reference: 99Reference inputs stay identical. Repair changes the decision rule; agreement after repair is expected.",
+        "minButtonHeight": 46.796875,
+        "outcome": "5 cells disagree. Current target visibility: yes; reference: no.",
+        "overflow": false
+      },
+      "repair": {
+        "metrics": "Change one inputSight range: 10 cellsOpacity per smoke cell: 0.40Close centre doorScout eastScout northCurrently visible cells52Reference: 52Target currently visibleNoReference: NoCell queries per scan99Reference: 99Reference inputs stay identical. Repair changes the decision rule; agreement after repair is expected.",
+        "outcome": "Repaired: both results now use the same reference rule."
+      },
+      "parentOverflow": false
+    },
+    {
+      "width": 390,
+      "slug": "grid-field-of-view",
+      "application": "Remember a lost target",
+      "fail": {
+        "frameWidth": 382,
+        "metrics": "Change one inputSight range: 10 cellsClose centre doorRecord target at cell 47Target eastTarget northCurrently visible cells57Reference: 57Target currently visibleNoReference: NoLast-observed targetCell 85 (8,7)Reference: Cell 47 (3,4)Cell queries per scan99Reference: 99Reference inputs stay identical. Repair changes the decision rule; agreement after repair is expected.",
+        "minButtonHeight": 46.796875,
+        "outcome": "Hidden world position: Cell 85 (8,7). Current memory: Cell 85 (8,7); reference memory: Cell 47 (3,4).",
+        "overflow": false
+      },
+      "repair": {
+        "metrics": "Change one inputSight range: 10 cellsClose centre doorRecord target at cell 47Target eastTarget northCurrently visible cells57Reference: 57Target currently visibleNoReference: NoLast-observed targetCell 47 (3,4)Reference: Cell 47 (3,4)Cell queries per scan99Reference: 99Reference inputs stay identical. Repair changes the decision rule; agreement after repair is expected.",
+        "outcome": "Repaired: both results now use the same reference rule."
+      },
+      "parentOverflow": false
+    },
+    {
+      "width": 390,
+      "slug": "hex-grid",
+      "application": "Deliver across rough ground",
+      "fail": {
+        "frameWidth": 382,
+        "metrics": "Change one inputDestination q: 3Destination r: 0Block marsh crossingRoute foundYesReference: YesRoute steps6Reference: 9Actual terrain cost15 pointsReference: 14 pointsReference inputs stay identical. Repair changes the decision rule; agreement after repair is expected.",
+        "minButtonHeight": 46.796875,
+        "outcome": "Same terrain: 15 versus 14 movement points.",
+        "overflow": false
+      },
+      "repair": {
+        "metrics": "Change one inputDestination q: 3Destination r: 0Block marsh crossingRoute foundYesReference: YesRoute steps9Reference: 9Actual terrain cost14 pointsReference: 14 pointsReference inputs stay identical. Repair changes the decision rule; agreement after repair is expected.",
+        "outcome": "Repaired: both results now use the same reference rule."
+      },
+      "parentOverflow": false
+    },
+    {
+      "width": 390,
+      "slug": "hex-grid",
+      "application": "Spend a movement budget",
+      "fail": {
+        "frameWidth": 382,
+        "metrics": "Change one inputMovement budget: 8 pointsDestination q: 3Destination r: 0Block marsh crossingPromised reachable cells61Reference: 31False promises30Reference: 0Reference inputs stay identical. Repair changes the decision rule; agreement after repair is expected.",
+        "minButtonHeight": 46.796875,
+        "outcome": "30 cells are promised without an affordable route.",
+        "overflow": false
+      },
+      "repair": {
+        "metrics": "Change one inputMovement budget: 8 pointsDestination q: 3Destination r: 0Block marsh crossingPromised reachable cells31Reference: 31False promises0Reference: 0Reference inputs stay identical. Repair changes the decision rule; agreement after repair is expected.",
+        "outcome": "Repaired: both results now use the same reference rule."
+      },
+      "parentOverflow": false
+    },
+    {
+      "width": 390,
+      "slug": "hex-grid",
+      "application": "Pick the correct hex",
+      "fail": {
+        "frameWidth": 382,
+        "metrics": "Change one inputSurvey x: 0.80Survey z: 0.70Selected axial cell(0, 0)Reference: (0, 1)Point to centre distance1.063 unitsReference: 0.803 unitsReference inputs stay identical. Repair changes the decision rule; agreement after repair is expected.",
+        "minButtonHeight": 46.796875,
+        "outcome": "Same click: (0, 0) versus (0, 1). Smaller centre distance is the useful result.",
+        "overflow": false
+      },
+      "repair": {
+        "metrics": "Change one inputSurvey x: 0.80Survey z: 0.70Selected axial cell(0, 1)Reference: (0, 1)Point to centre distance0.803 unitsReference: 0.803 unitsReference inputs stay identical. Repair changes the decision rule; agreement after repair is expected.",
+        "outcome": "Repaired: both results now use the same reference rule."
+      },
+      "parentOverflow": false
+    }
+  ],
+  "console": [],
+  "scope": "Actual Portfoliobox parent-domain interactions; fresh browser tab for each viewport to avoid stale nested-frame viewport state."
+}

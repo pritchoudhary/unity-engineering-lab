@@ -109,3 +109,10 @@ The user authorized the five merged December8systems for publication. Source rel
 
 
 December10 release result: artifact PR3 merged/deployed at67059ef8b00d47af528ae84df154ba48878af405, successful Pages run48468785250 and built status at that commit. Actual custom-domain homepage confirms30lessons; all five new direct pages and representative embedded controls were exercised. Gallery search and parent-domain navigation work. See validation/release-30-2026-12-10/public-browser-checks.json. No DNS or hosting changes; preview stopped. Native validation remains separately scoped.
+
+
+## December 14 — 35-project release
+
+Source implementation PR35 and route wiring PR36 merged after passing checks with explicit publication approval. Five new native Portfoliobox pages use `/unityengineeringlab-influencemap`, `-tacticalcover`, `-squadcoordination`, `-gridfieldofview` and `-hexgrid`, with appropriate metadata, corresponding embeds and no extra header-menu entries. Each wrapper preserves its own VERIFY marker and uses a viewport-height iframe outside the editable text block; homepage stamp is release35-20261214.
+
+Compiled artifact PR4 deployed as0ba99d83790ffce49d6837c0dbe490655660d805; Pages run49255210016 succeeded and the API reports built at that commit. Actual custom-domain review confirms35experiments, all15new applications at desktop/mobile widths, gallery search/parent navigation and working existing Spring comparison controls. See validation/release-35-2026-12-14. Keep fresh test tabs for different viewport sizes to avoid stale embedded renderer widths. No DNS/hosting change or native/export validation.
