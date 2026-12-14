@@ -1,6 +1,7 @@
 'use client';
 import dynamic from 'next/dynamic';
 function Loading(){return <p className="experiment-loading" role="status">Opening this experiment…</p>;}
+const InfluenceMap=dynamic(()=>import('./InfluenceMapStudy'),{loading:Loading});
 const BehaviorTree=dynamic(()=>import('./BehaviorTreeStudy'),{loading:Loading});
 const Knowledge=dynamic(()=>import('./KnowledgeStudy'),{loading:Loading});
 const Operations=dynamic(()=>import('./OperationsStudy'),{loading:Loading});
@@ -28,6 +29,7 @@ const Ballistics=dynamic(()=>import('./BallisticsStudy'),{loading:Loading});
 const Steering=dynamic(()=>import('./SteeringStudy'),{loading:Loading});
 const Systems=dynamic(()=>import('./SystemStudies'),{loading:Loading});
 export default function ProjectExperiment({slug}:{slug:string}){
+ if(slug==='influence-map')return <InfluenceMap/>;
  if(slug==='behavior-tree-debugger')return <BehaviorTree/>;
  if(slug==='blackboard-knowledge-store')return <Knowledge/>;
  if(slug==='goap-planner')return <Operations kind="goap"/>;

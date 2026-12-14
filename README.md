@@ -26,13 +26,11 @@ Scenes are under `unity/Assets/Scenes/`. Use the corresponding custom-domain lin
 
 ## Native additions beyond the browser catalog
 
-Merged PR #32 adds **Influence Map, Tactical Cover, Squad Coordination, Grid Field-of-View and Hex Grid**: three practical applications each. These are Unity-only additions; the public browser catalog remains at 30.
+PRs #32 and #33 bring the merged native catalog to **40 systems**. The newest ten are **Influence Map, Tactical Cover, Squad Coordination, Grid Field-of-View, Hex Grid, Geometric Queries, Convex Hull & Bounds, Polygon Triangulation, Runtime Mesh Deformation and Signed Distance Fields**. Each has three practical applications. The public browser catalog remains **30 lessons**.
 
-Open `unity/` in Unity 6000.5.2f1, then open a saved scene from `Assets/Scenes/`: `InfluenceMapLab`, `TacticalCoverLab`, `SquadCoordinationLab`, `GridSightLab` or `HexGridLab`. Enter Play and choose a numbered application. Change the scene input, use **Show failure**, then **Repair rules** to compare the same input with its fixed reference. **Explain / tune** opens guidance and useful parameters; **All labs** switches scenes. Rehearsal starts only when requested.
+Open `unity/` in Unity 6000.5.2f1 and choose a saved scene under `Assets/Scenes/`. Enter Play, choose an application and read its task. **Compare methods** opens the shortcut and named reference; **Use reference rule** applies the correct method to the same inputs. **How / why** opens guidance. **Plan**, **Angled**, **Detail / Overview**, zoom and **Reset view** are visible camera controls. Playback starts only when requested. See the [ten-scene guide](docs/NATIVE-CLARITY-TEN.md) and [actual validation](validation/native-clarity-ten-2026-12-14/results.md). Fixed UI stays outside the world viewport; visual acceptance and broader arbitrary-occlusion review remain separate from test results.
 
-Each scene includes contextual geometry, direct scene controls, a movable camera, an optional focus view and compact comparison instruments. Actual Editor checks covered desktop and compact views, controls and scene switching. See the [native guide](docs/NATIVE-TACTICAL-FIVE.md) and [validation evidence](validation/native-tactical-five-2026-12-14/README.md). Owner visual acceptance and the older scene refinement backlog remain open.
-
-The next native review batch adds **Geometric Queries, Convex Hull & Bounds, Polygon Triangulation, Runtime Mesh Deformation and Signed Distance Fields**. Open their saved scenes under `Assets/Scenes/` or use **Engineering Lab → Geometry batch**. Each includes three practical applications. See the [native geometry guide](docs/NATIVE-GEOMETRY-FIVE.md) and [actual validation](validation/native-geometry-five-2026-12-14/README.md). Owner visual acceptance is pending; the SDF scene was rebuilt after its first presentation was rejected.
+The website rollout has started with **Influence Map Lab**, a review candidate at `/projects/influence-map/`: danger-aware delivery, stock-aware harvesting and escape around a closed gate. This branch builds **31 browser pages**; the new Portfoliobox wrapper is pending, and the other nine browser counterparts remain to be built. See the [40-lesson rollout tracker](docs/WEBSITE-40-ROLLOUT.md). These additions have not been published.
 
 ## Contributing and approvals
 

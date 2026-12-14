@@ -1,0 +1,44 @@
+▲ Next.js 16.4.6 (webpack)
+✓ Running next.config.ts took 14ms
+
+  Creating an optimized production build ...
+✓ Compiled successfully in 1683ms
+  Running TypeScript ...
+  Finished TypeScript in 189ms ...
+  Collecting page data using 13 workers ...
+  Generating static pages using 13 workers (0/50) ...
+  Generating static pages using 13 workers (12/50)
+  Generating static pages using 13 workers (24/50)
+  Generating static pages using 13 workers (37/50)
+✓ Generating static pages using 13 workers (50/50) in 296ms
+  Finalizing page optimization ...
+  Collecting build traces ...
+
+Route (app)
+┌ ○ /
+├ ○ /_not-found
+├ ○ /about
+├ ○ /apple-icon.png
+├ ○ /contact
+├ ○ /experience
+├ ○ /icon.svg
+├   /projects/[slug]
+│ ├ ● /projects/spring-physics-lab
+│ ├ ● /projects/scene-health-inspector
+│ ├ ● /projects/vehicle-suspension
+│ └ ● [+28 more paths]
+├ ○ /review/animation-blending-workbench
+├ ○ /review/behavior-tree-debugger
+├ ○ /review/blackboard-knowledge-store
+├ ○ /review/collision-response-lab
+├ ○ /review/goap-planner
+├ ○ /review/reservation-scheduler
+├ ○ /review/rope-cable-dynamics
+├ ○ /review/task-allocation-lab
+├ ○ /robots.txt
+├ ○ /sitemap.xml
+└ ○ /skills
+
+
+○  (Static)  prerendered as static content
+●  (SSG)     prerendered as static HTML (uses generateStaticParams)
