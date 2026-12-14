@@ -1,0 +1,16 @@
+{
+ "source":"Actual compiled local page observed through browser controls",
+ "url":"http://127.0.0.1:3294/projects/influence-map/",
+ "desktop":{"viewport":1280,"pageWidth":1280,"workbenchWidth":1152},
+ "mobile":{"viewport":390,"pageWidth":390,"labWidth":346,"buttonsUnder44px":0},
+ "delivery":{"shortcutSteps":10,"shortcutPeak":1,"referenceSteps":18,"referencePeak":0},
+ "resource":{"shortcutActualStock":0,"referenceActualStock":5},
+ "closedGate":{"shortcutSteps":14,"shortcutPeak":0.74,"referenceSteps":16,"referencePeak":0.21},
+ "repair":"Both now use the reference rule; matching results are expected.",
+ "keyboard":"ArrowUp changed north coordinate from4to5",
+ "playback":"Deliberate Run reached step1of18; Pause retained step1",
+ "repeatableFailure":"Loads beacon5,4/danger5 and closes the gate for escape",
+ "finalConsoleWarningsAndErrors":[],
+ "screenshots":["delivery-desktop.jpg","delivery-mobile.jpg"],
+ "scope":"Compiled browser lesson only; not a public Portfoliobox embed check, full device performance benchmark or new Unity/WebGL validation"
+}

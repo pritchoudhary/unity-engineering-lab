@@ -3,6 +3,7 @@ import styles from './ExperimentArt.module.css';
 
 type Props = { slug: string; large?: boolean; className?: string; decorative?: boolean };
 const descriptions: Record<string, string> = {
+ 'influence-map':'A delivery route bends around a danger field while a direct route crosses its centre.',
  'behavior-tree-debugger':'A decision tree branches through an alarm interrupt, a prerequisite sequence and a bounded retry loop.',
  'blackboard-knowledge-store':'Reports travel from observation to a timestamped shared record while an older message is rejected.',
  'goap-planner':'A multistep crafting route competes with a direct purchase route toward the same goal.',
@@ -48,6 +49,8 @@ function Robot({ x, y, rotate = 0 }: { x: number; y: number; rotate?: number }) 
 
 function Scene({ slug }: { slug: string }) {
   switch (slug) {
+    case 'influence-map': return <Drawing><path d="M80 240H520" strokeDasharray="8 7"/><circle cx="300" cy="240" r="76" className={styles.rustFill} opacity=".18"/><circle cx="300" cy="240" r="26" className={styles.rustFill}/><path d="M80 240V110H520V240" strokeWidth="5"/><Robot x={80} y={240}/><Node x={520} y={240} active/></Drawing>;
+
     case 'behavior-tree-debugger': return <Drawing><Node x={240} y={55} active/><path d="M240 78v33M95 135v-24h290v24M240 111v24"/><Node x={95} y={160}/><Node x={240} y={160} active/><Node x={385} y={160}/><path d="M240 183v40m-45 30v-30h90v30M365 210q-25 55 25 55q43-6 20-42m-16-2 16 2-2 16" className={styles.rustLine}/><circle cx="195" cy="261" r="12"/><circle cx="285" cy="261" r="12"/><path d="m65 56 20-30 20 30Z" className={styles.rustFill}/></Drawing>;
     case 'blackboard-knowledge-store': return <Drawing><rect x="175" y="65" width="140" height="180" rx="12" className={styles.panelFill}/><path d="M195 105h98m-98 40h70m-70 40h85m-85 35h55"/><circle cx="68" cy="90" r="25" className={styles.rustFill}/><path d="M95 90h62m-13-9 13 9-13 9M330 210h70m-13-9 13 9-13 9" className={styles.rustLine}/><circle cx="402" cy="90" r="27"/><path d="M402 70v20l16 9M360 145l25 25m-25 0 25-25"/><path d="M375 125q-50 10-37 60" className={styles.dashed}/></Drawing>;
     case 'goap-planner': return <Drawing><Node x={70} y={180}/><Node x={180} y={180}/><Node x={290} y={180}/><Node x={410} y={180} active/><path d="M94 180h61m50 0h60m50 0h70" strokeWidth="4"/><path d="M70 155V65h340v90" className={styles.dashed}/><path d="m395 140 15 15 15-15" className={styles.rustLine}/><path d="M50 240h380M175 235v10m110-10v10" className={styles.faint}/></Drawing>;

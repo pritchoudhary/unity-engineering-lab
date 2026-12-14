@@ -26,3 +26,5 @@ No exported players, public website release or owner acceptance is implied. The 
 ## Editor reload regression
 
 A real script recompile during Play exposed a null tactical evidence model after nonserialized state was cleared. Tactical OnEnable now reconstructs the selected application, and Geometry OnEnable restores its editable fixture. Lesson-flow checks explicitly clear nonserialized model/point state and exercise re-enable recovery. Scenario changes return the task scroll to its beginning; guide scroll bounds follow the actual laid-out content instead of a fixed blank height. See the final 31-check tactical and 37-check geometry flow records for this regression, rather than earlier 30/36-check runs.
+
+Subsequent owner instruction explicitly authorized merging PR33. Both GitHub checks passed on `0acb70ae295849f2edc6eb6dad8a9a46a35634fd`; PR33 merged as `188edc656fef4c91cc0b56b29f96d6d60cdd6a56`. Website additions continue separately on `feat/web-native-ten`. The merged source count is now 40; the public browser catalog remains 30.
