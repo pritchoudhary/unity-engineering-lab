@@ -1,0 +1,9 @@
+{
+  "components/TacticalStudy.tsx": "66d8950d726120f4697806e01be1e1f4022da4e241952e797547952072ff1399",
+  "components/TacticalStudy.module.css": "3267d2ed9b466f0f6f7b316ddaea9c96d9bf0b5b0efa5e3456b4147b0250f5d3",
+  "lib/tactical-web.mjs": "cd10a9964436126e1a56e204c5a40dcf6d30f674c9d201fb42bb699650556cb7",
+  "lib/tactical-web.d.mts": "2e313490fca45d1a9d4fd3e7cc49f17e16cf97f1e9532bfab61e5235d946fffc",
+  "lib/tactical-lessons.ts": "63565318ea6cb12a31b902763ee67fdadd666304d0624cb661d24c4464f3c006",
+  "lib/projects.ts": "c89043681b0cf2296809612e97243c5a3fda34d24b013aacff6cbe36e427436a",
+  "components/ProjectExperiment.tsx": "38209048bd8c1e6f5c8bf0992dd479d9e15008a297035a3283605d1529eccf73"
+}

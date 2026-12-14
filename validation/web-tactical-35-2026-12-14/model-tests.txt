@@ -1,0 +1,89 @@
+TAP version 13
+# TACTICAL_BROWSER_NATIVE_PARITY 1626 snapshots
+# Subtest: four browser models match native C\# decisions, paths, geometry, memory and picking
+ok 1 - four browser models match native C\# decisions, paths, geometry, memory and picking
+  ---
+  duration_ms: 3180.394084
+  type: 'test'
+  ...
+# Subtest: cover: two observers, peek eligibility and reachability are three different decisions
+ok 2 - cover: two observers, peek eligibility and reachability are three different decisions
+  ---
+  duration_ms: 8.836
+  type: 'test'
+  ...
+# Subtest: cover: route segments obey inflated walls and deterministic failure repair
+ok 3 - cover: route segments obey inflated walls and deterministic failure repair
+  ---
+  duration_ms: 12.701166
+  type: 'test'
+  ...
+# Subtest: segment policy includes wall touching, parallel misses and zero length intersections
+ok 4 - segment policy includes wall touching, parallel misses and zero length intersections
+  ---
+  duration_ms: 0.1015
+  type: 'test'
+  ...
+# Subtest: squad: rotating slots converges; an unrotated formation retains error
+ok 5 - squad: rotating slots converges; an unrotated formation retains error
+  ---
+  duration_ms: 0.404708
+  type: 'test'
+  ...
+# Subtest: squad: readiness is a prerequisite, not a timer
+ok 6 - squad: readiness is a prerequisite, not a timer
+  ---
+  duration_ms: 0.070208
+  type: 'test'
+  ...
+# Subtest: squad: centroid arrival can precede the last member
+ok 7 - squad: centroid arrival can precede the last member
+  ---
+  duration_ms: 0.230584
+  type: 'test'
+  ...
+# Subtest: sight: conservative corners and smoke make controlled measurable differences
+ok 8 - sight: conservative corners and smoke make controlled measurable differences
+  ---
+  duration_ms: 5.461333
+  type: 'test'
+  ...
+# Subtest: sight: losing the target preserves its observed position, not hidden truth
+ok 9 - sight: losing the target preserves its observed position, not hidden truth
+  ---
+  duration_ms: 3.318917
+  type: 'test'
+  ...
+# Subtest: hex: least-cost route can use more edges, and blocked terrain remains excluded
+ok 10 - hex: least-cost route can use more edges, and blocked terrain remains excluded
+  ---
+  duration_ms: 1.491833
+  type: 'test'
+  ...
+# Subtest: hex: affordable movement is not an edge-distance ring
+ok 11 - hex: affordable movement is not an edge-distance ring
+  ---
+  duration_ms: 4.992792
+  type: 'test'
+  ...
+# Subtest: hex: corrected picking chooses a nearest centre, including negative coordinates
+ok 12 - hex: corrected picking chooses a nearest centre, including negative coordinates
+  ---
+  duration_ms: 2.286291
+  type: 'test'
+  ...
+# Subtest: public solvers reject malformed and unbounded inputs
+ok 13 - public solvers reject malformed and unbounded inputs
+  ---
+  duration_ms: 0.300666
+  type: 'test'
+  ...
+1..13
+# tests 13
+# suites 0
+# pass 13
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 3479.945875

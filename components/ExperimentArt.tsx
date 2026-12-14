@@ -3,6 +3,10 @@ import styles from './ExperimentArt.module.css';
 
 type Props = { slug: string; large?: boolean; className?: string; decorative?: boolean };
 const descriptions: Record<string, string> = {
+ 'tactical-cover':'Four courtyard shelters compete on sampled protection, a useful peek and a legal route.',
+ 'squad-coordination':'Three expedition members rotate behind a leader and wait for a shared rally condition.',
+ 'grid-field-of-view':'A watchtower sight ray crosses a doorway and smoke while a remembered target stays behind.',
+ 'hex-grid':'An island hex route avoids expensive marsh and a crosshair chooses a nearby tile.',
  'influence-map':'A delivery route bends around a danger field while a direct route crosses its centre.',
  'behavior-tree-debugger':'A decision tree branches through an alarm interrupt, a prerequisite sequence and a bounded retry loop.',
  'blackboard-knowledge-store':'Reports travel from observation to a timestamped shared record while an older message is rejected.',
@@ -49,6 +53,10 @@ function Robot({ x, y, rotate = 0 }: { x: number; y: number; rotate?: number }) 
 
 function Scene({ slug }: { slug: string }) {
   switch (slug) {
+    case 'tactical-cover': return <Drawing>{[100,210,320,420].map((x,i)=><g key={x}><rect x={x-27} y={120+i%2*50} width="54" height="18" className={styles.panelFill}/><circle cx={x} cy={160+i%2*50} r="13" className={i===2?styles.rustFill:styles.creamFill}/></g>)}<path d="M60 260H320V180M80 50 420 210M80 50 100 160" className={styles.dashed}/><circle cx="80" cy="50" r="18" className={styles.rustFill}/></Drawing>;
+    case 'squad-coordination': return <Drawing><Node x={260} y={80} active/>{[140,260,380].map(x=><g key={x}><circle cx={x} cy="220" r="26" className={styles.panelFill}/><path d={`M${x} 192V150`} className={styles.dashed}/></g>)}<path d="M140 140h240m-120-30v30M190 270h140"/></Drawing>;
+    case 'grid-field-of-view': return <Drawing><rect x="245" y="50" width="24" height="95" className={styles.panelFill}/><rect x="245" y="190" width="24" height="85" className={styles.panelFill}/><circle cx="100" cy="170" r="24" className={styles.rustFill}/><path d="M125 170h290M125 160 380 70" className={styles.dashed}/><circle cx="415" cy="170" r="19"/><circle cx="360" cy="70" r="19" className={styles.panelFill}/><path d="M320 140q35 25 0 60m25-60q35 25 0 60"/></Drawing>;
+    case 'hex-grid': return <Drawing>{[0,1,2,3].map(i=>[0,1,2].map(j=><path key={`${i}-${j}`} d={`M${95+i*90+j%2*45} ${65+j*75}l40 23v46l-40 23-40-23v-46Z`} className={i===2?styles.rustFill:styles.panelFill}/>))}<path d="M95 110 185 110 230 185 320 185 365 260" strokeWidth="5"/></Drawing>;
     case 'influence-map': return <Drawing><path d="M80 240H520" strokeDasharray="8 7"/><circle cx="300" cy="240" r="76" className={styles.rustFill} opacity=".18"/><circle cx="300" cy="240" r="26" className={styles.rustFill}/><path d="M80 240V110H520V240" strokeWidth="5"/><Robot x={80} y={240}/><Node x={520} y={240} active/></Drawing>;
 
     case 'behavior-tree-debugger': return <Drawing><Node x={240} y={55} active/><path d="M240 78v33M95 135v-24h290v24M240 111v24"/><Node x={95} y={160}/><Node x={240} y={160} active/><Node x={385} y={160}/><path d="M240 183v40m-45 30v-30h90v30M365 210q-25 55 25 55q43-6 20-42m-16-2 16 2-2 16" className={styles.rustLine}/><circle cx="195" cy="261" r="12"/><circle cx="285" cy="261" r="12"/><path d="m65 56 20-30 20 30Z" className={styles.rustFill}/></Drawing>;

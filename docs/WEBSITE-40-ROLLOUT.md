@@ -5,10 +5,10 @@ PR33 merged as 188edc656fef4c91cc0b56b29f96d6d60cdd6a56 after explicit owner ins
 | New system | Browser counterpart | Portfoliobox wrapper |
 |---|---|---|
 | Influence Map | First review milestone: 3 working applications, tests/build/browser checks | Pending; planned `/unityengineeringlab-influencemap` |
-| Tactical Cover | Pending | Pending |
-| Squad Coordination | Pending | Pending |
-| Grid Field-of-View | Pending | Pending |
-| Hex Grid | Pending | Pending |
+| Tactical Cover | Implemented: exposure, peek eligibility, reachable fallback | Pending |
+| Squad Coordination | Implemented: rotated slots, prerequisites, every-member readiness | Pending |
+| Grid Field-of-View | Implemented: wall corners, smoke, last-observed memory | Pending |
+| Hex Grid | Implemented: weighted routes, affordable ranges, corrected picking | Pending |
 | Geometric Queries | Pending | Pending |
 | Convex Hull & Bounds | Pending | Pending |
 | Polygon Triangulation | Pending | Pending |
@@ -18,3 +18,6 @@ PR33 merged as 188edc656fef4c91cc0b56b29f96d6d60cdd6a56 after explicit owner ins
 Influence Map's local route is `/projects/influence-map/`. It is dynamically imported, starts held, offers three distinct practical decisions, direct/keyboard/slider input, a repeatable failure example, same-world references, measurable outcomes, guidance and a native mapping. Tests compare 324 cases against the merged C# model. Existing 30 lesson routes still build. Evidence and actual preview captures: `validation/web-influence-map-2026-12-14`.
 
 Next: add the other nine browser lessons with the same acceptance standard; update learning paths/gallery art as each becomes working; create/review actual Portfoliobox wrappers before registering public-domain destinations. Then validate the whole 40 lesson artifact, mobile embeds, console/hydration, playback and responsiveness. Prepare a concrete publication candidate for owner approval. Keep pritishchoudhary.com and the existing Portfoliobox hosting intact. Do not publish empty wrappers or imply the remaining nine are available.
+
+
+PR34 merged as `3da7e9108a7face955f7c99c846ba1d71f10e703`. The requested next release is **35 browser lessons**, adding the first five rows; the last five geometry counterparts remain pending. New implementation and validation evidence: `validation/web-tactical-35-2026-12-14`. Actual Portfoliobox wrappers and publication remain separate pending steps; do not label this prepared build as live.

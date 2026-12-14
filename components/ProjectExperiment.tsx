@@ -1,6 +1,7 @@
 'use client';
 import dynamic from 'next/dynamic';
 function Loading(){return <p className="experiment-loading" role="status">Opening this experiment…</p>;}
+const Tactical=dynamic(()=>import('./TacticalStudy'),{loading:Loading});
 const InfluenceMap=dynamic(()=>import('./InfluenceMapStudy'),{loading:Loading});
 const BehaviorTree=dynamic(()=>import('./BehaviorTreeStudy'),{loading:Loading});
 const Knowledge=dynamic(()=>import('./KnowledgeStudy'),{loading:Loading});
@@ -29,6 +30,10 @@ const Ballistics=dynamic(()=>import('./BallisticsStudy'),{loading:Loading});
 const Steering=dynamic(()=>import('./SteeringStudy'),{loading:Loading});
 const Systems=dynamic(()=>import('./SystemStudies'),{loading:Loading});
 export default function ProjectExperiment({slug}:{slug:string}){
+ if(slug==='tactical-cover')return <Tactical kind="cover"/>;
+ if(slug==='squad-coordination')return <Tactical kind="squad"/>;
+ if(slug==='grid-field-of-view')return <Tactical kind="sight"/>;
+ if(slug==='hex-grid')return <Tactical kind="hex"/>;
  if(slug==='influence-map')return <InfluenceMap/>;
  if(slug==='behavior-tree-debugger')return <BehaviorTree/>;
  if(slug==='blackboard-knowledge-store')return <Knowledge/>;

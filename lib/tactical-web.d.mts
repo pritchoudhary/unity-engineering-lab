@@ -1,0 +1,15 @@
+export type Point={x:number;z:number};export type Hex={q:number;r:number};export type Route={cells:number[];found:boolean;cost:number};export type Wall=Point&{w:number;d:number};
+export const distance:(a:Point,b:Point)=>number;export const gridPoint:(c:number)=>Point;export const clearSegment:(a:Point,b:Point,w:Wall[],inflate?:number)=>boolean;
+export const coverPads:Point[];export const coverWalls:(job:number)=>Wall[];
+export type CoverResult={chosen:number;pads:{exposed:number;peek:boolean;reachable:boolean;path:Route;score:number}[];walls:Wall[];threats:Point[];start:Point};
+export function coverEvaluate(job:number,p?:{x?:number;z?:number;weight?:number;shortcut?:boolean}):CoverResult;
+export const squadSlot:(leader:Point,i:number,heading:number,spacing:number,wrong?:boolean)=>Point;
+export type SquadResult={members:Point[];leader:Point;destination:Point;phase:number;unsafe:boolean;engineer:boolean;passed:boolean;ready:number;error:number;slots:Point[]};
+export function squadEvaluate(job:number,p?:{heading?:number;setting?:number;scout?:boolean;ticks?:number;shortcut?:boolean}):SquadResult;
+export const sightWall:(c:number,closed?:boolean)=>boolean;export const smoke:(c:number)=>boolean;
+export function visible(from:number,to:number,job:number,range:number,density:number,shortcut?:boolean,closed?:boolean):boolean;
+export type SightResult={current:boolean[];known:boolean[];last:number;enemyVisible:boolean;count:number;queries:number};
+export function sightEvaluate(job:number,p?:{observer?:number;enemy?:number;range?:number;density?:number;closed?:boolean;shortcut?:boolean;trail?:number[]}):SightResult;
+export const hexCells:Hex[];export const hexDistance:(a:Hex,b:Hex)=>number;export const hexWorld:(h:Hex)=>Point;export const hexRound:(p:Point,wrong?:boolean)=>Hex;export const hexTerrain:(h:Hex,blocked?:boolean)=>number;
+export type HexResult={path:Route;cost:number;picked:Hex;pickedWorld:Point;pickError:number;reachable:number[];start:Hex;goal:Hex};
+export function hexEvaluate(job:number,p?:{q?:number;r?:number;budget?:number;x?:number;z?:number;blocked?:boolean;shortcut?:boolean}):HexResult;
