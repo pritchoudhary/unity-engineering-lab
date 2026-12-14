@@ -1,0 +1,67 @@
+GEOMETRY_SAVED_PASS kind=0 checks=285
+GEOMETRY_SAVED_PASS kind=1 checks=305
+GEOMETRY_SAVED_PASS kind=2 checks=305
+GEOMETRY_SAVED_PASS kind=3 checks=285
+GEOMETRY_SAVED_PASS kind=4 checks=293
+GEOMETRY_MODELS_PASS 6812
+GEOMETRY_PLAY_PASS kind=0 checks=24 resolution=900x650
+GEOMETRY_PROFILE kind=0 frames=180 valid=True editor_global_main_mean_ms=0.6594 gc_mean_bytes=15495.3 gc_peak_bytes=15547
+GEOMETRY_PLAY_PASS kind=1 checks=108 resolution=900x650
+GEOMETRY_PROFILE kind=1 frames=180 valid=True editor_global_main_mean_ms=0.7110 gc_mean_bytes=15579.8 gc_peak_bytes=20935
+GEOMETRY_PLAY_PASS kind=2 checks=240 resolution=900x650
+GEOMETRY_PROFILE kind=2 frames=180 valid=True editor_global_main_mean_ms=0.7530 gc_mean_bytes=15686.4 gc_peak_bytes=21161
+GEOMETRY_PLAY_PASS kind=3 checks=37572 resolution=900x650
+GEOMETRY_PROFILE kind=3 frames=180 valid=True editor_global_main_mean_ms=0.8136 gc_mean_bytes=15568.3 gc_peak_bytes=20983
+GEOMETRY_SAVED_PASS kind=0 checks=285
+GEOMETRY_SAVED_PASS kind=1 checks=305
+GEOMETRY_SAVED_PASS kind=2 checks=305
+GEOMETRY_SAVED_PASS kind=3 checks=285
+GEOMETRY_SAVED_PASS kind=4 checks=293
+GEOMETRY_MODELS_PASS 6812
+GEOMETRY_PLAY_PASS kind=2 checks=240 resolution=900x650
+GEOMETRY_PLAY_PASS kind=0 checks=24 resolution=900x650
+GEOMETRY_PLAY_PASS kind=1 checks=108 resolution=900x650
+GEOMETRY_PLAY_PASS kind=2 checks=240 resolution=900x650
+GEOMETRY_PLAY_PASS kind=3 checks=37572 resolution=900x650
+GEOMETRY_PLAY_PASS kind=4 checks=41296 resolution=900x650
+GEOMETRY_PROFILE kind=4 frames=180 valid=True editor_global_main_mean_ms=1.7174 gc_mean_bytes=15395.5 gc_peak_bytes=20893
+GEOMETRY_PLAY_PASS kind=4 checks=41296 resolution=1920x1080
+GEOMETRY_PLAY_PASS kind=4 checks=41296 resolution=1920x1080
+GEOMETRY_PLAY_PASS kind=3 checks=37572 resolution=1920x1080
+GEOMETRY_SAVED_PASS kind=0 checks=285
+GEOMETRY_SAVED_PASS kind=1 checks=305
+GEOMETRY_SAVED_PASS kind=2 checks=305
+GEOMETRY_SAVED_PASS kind=3 checks=285
+GEOMETRY_SAVED_PASS kind=4 checks=337
+GEOMETRY_MODELS_PASS 6812
+GEOMETRY_SAVED_PASS kind=0 checks=285
+GEOMETRY_SAVED_PASS kind=1 checks=305
+GEOMETRY_SAVED_PASS kind=2 checks=305
+GEOMETRY_SAVED_PASS kind=3 checks=285
+GEOMETRY_SAVED_PASS kind=4 checks=337
+GEOMETRY_MODELS_PASS 6816
+GEOMETRY_PLAY_PASS kind=4 checks=101494 resolution=1920x1080
+GEOMETRY_PROFILE kind=4 frames=180 valid=True editor_global_main_mean_ms=1.8150 gc_mean_bytes=15286.0 gc_peak_bytes=15373
+GEOMETRY_PLAY_PASS kind=3 checks=37572 resolution=1920x1080
+GEOMETRY_PLAY_PASS kind=2 checks=240 resolution=1920x1080
+GEOMETRY_PLAY_PASS kind=1 checks=108 resolution=1920x1080
+GEOMETRY_PLAY_PASS kind=0 checks=24 resolution=1920x1080
+GEOMETRY_PLAY_PASS kind=4 checks=101494 resolution=900x650
+GEOMETRY_SAVED_PASS kind=0 checks=285
+GEOMETRY_SAVED_PASS kind=1 checks=305
+GEOMETRY_SAVED_PASS kind=2 checks=305
+GEOMETRY_SAVED_PASS kind=3 checks=285
+GEOMETRY_SAVED_PASS kind=4 checks=337
+GEOMETRY_MODELS_PASS 6816
+GEOMETRY_PLAY_PASS kind=4 checks=101494 resolution=900x650
+GEOMETRY_EDIT_COST kind=4 edits=24 mean_ms=4.1547 max_ms=8.2877 managed_bytes_mean=0 scope=synchronous_mesh_and_model_refresh_not_total_frame
+GEOMETRY_PLAY_PASS kind=3 checks=37572 resolution=900x650
+GEOMETRY_EDIT_COST kind=3 edits=24 mean_ms=0.8133 max_ms=3.8892 managed_bytes_mean=0 scope=synchronous_mesh_and_model_refresh_not_total_frame
+GEOMETRY_PLAY_PASS kind=2 checks=240 resolution=900x650
+GEOMETRY_EDIT_COST kind=2 edits=24 mean_ms=0.0769 max_ms=0.0926 managed_bytes_mean=0 scope=synchronous_mesh_and_model_refresh_not_total_frame
+GEOMETRY_PLAY_PASS kind=1 checks=108 resolution=900x650
+GEOMETRY_EDIT_COST kind=1 edits=24 mean_ms=0.0547 max_ms=0.0636 managed_bytes_mean=0 scope=synchronous_mesh_and_model_refresh_not_total_frame
+GEOMETRY_PLAY_PASS kind=0 checks=24 resolution=900x650
+GEOMETRY_EDIT_COST kind=0 edits=24 mean_ms=0.0446 max_ms=0.0605 managed_bytes_mean=0 scope=synchronous_mesh_and_model_refresh_not_total_frame
+GEOMETRY_PLAY_PASS kind=4 checks=101494 resolution=1920x1080
+GEOMETRY_EDIT_COST kind=4 edits=24 mean_ms=4.2526 max_ms=11.7810 managed_allocation_counter=unavailable_zero scope=synchronous_mesh_and_model_refresh_not_total_frame

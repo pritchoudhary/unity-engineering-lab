@@ -1,6 +1,6 @@
 # Native tactical five — implementation guide
 
-Status: five saved native scenes imported and reviewed in Unity 6000.5.2f1 on December 14. Model, Play, saved-reference and desktop/compact framing checks pass. Bounded physical controls and visual review completed; owner aesthetic acceptance remains open. These five remain on a review branch and are not merged or live. The public website remains at 30 projects.
+Status: five saved native scenes imported and reviewed in Unity 6000.5.2f1 on December 14. Model, Play, saved-reference and desktop/compact framing checks pass. Bounded physical controls and visual review completed; owner aesthetic acceptance remains open. These five were authorized and merged through PR #32 on December 14 (78cdf7c1); they are not live browser lessons. The public website remains at 30 projects.
 
 Shared controls: 1/2/3 selects a practical case, Space steps (or rescans visibility), R resets, F stresses, I opens explanation/tuning, M opens the scrollable lab menu. Rehearsal is explicitly started and bounded; focus loss pauses it. Orange is the experimental policy; mint is the reference using the same input. No automatic scenario cycling.
 
