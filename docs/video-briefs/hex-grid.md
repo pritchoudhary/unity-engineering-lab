@@ -1,0 +1,21 @@
+# Hex-Grid Toolkit — video brief
+
+Status: video planning only. Native Editor model/Play, control and bounded desktop/compact review completed December14. Actual stills exist under validation/native-tactical-five-2026-12-14/captures; no recorded footage exists. No Unity player or WebGL footage claimed.
+
+Viewer question: Why do square-grid shortcuts fail on a hex map?
+
+Visual hook: show the prepared failure and the fixed-input reference together; pause on the first different decision, then reveal the rule that caused it.
+
+Plain explanation: A unit moves through six-neighbour hex adjacency. Cube distance handles diagonal axial moves; abs(q)+abs(r) wrongly counts some reachable tiles as too far.
+
+Applications: Check tactical reach, Snap a habitat module, Route a supply convoy.
+
+Controlled comparison and viewer challenge: Keep terrain and endpoints fixed; compare fewest steps with weighted cost. Challenge: flood the centre and verify the reference still takes a legal detour.
+
+Failure case: Independent q/r rounding can choose the wrong centre. Cube rounding repairs the coordinate with largest rounding error.
+
+Screen-recording plan: capture the authored native Game view at physical resolution and Scale 1 after actual visual/control review; include a deliberate pointer input, one useful tuning change, failure, repair and repeatable reset. Use simple coordinate/decision diagrams where helpful. Optional voice-over; no face camera. No capture path recorded until footage actually exists.
+
+Scope: Use for axial/cube coordinates, discrete placement and weighted small-board routing. Avoid interpreting abstract terrain effort as physical travel time, or using a 61-cell exhaustive example as a large-map performance result.
+
+Narration method and release cadence undecided. Do not publish or upload.

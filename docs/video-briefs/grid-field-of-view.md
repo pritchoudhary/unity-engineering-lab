@@ -1,0 +1,21 @@
+# Grid Field-of-View — video brief
+
+Status: video planning only. Native Editor model/Play, control and bounded desktop/compact review completed December14. Actual stills exist under validation/native-tactical-five-2026-12-14/captures; no recorded footage exists. No Unity player or WebGL footage claimed.
+
+Viewer question: Does an explored room mean you can still see what is inside?
+
+Visual hook: show the prepared failure and the fixed-input reference together; pause on the first different decision, then reveal the rule that caused it.
+
+Plain explanation: Opaque walls and a gate constrain current sight. Explored tiles retain memory. Compare exact segment-cell blocking with a permissive centre-line approximation. Touched corners are conservatively blocked.
+
+Applications: Explore connected rooms, See through thinning smoke, Remember without revealing.
+
+Controlled comparison and viewer challenge: Keep geometry and observer fixed; change smoke opacity. Challenge: move the observer until one fewer smoke cell changes the visibility result.
+
+Failure case: Reference accumulates opacity; failure ignores smoke. This is a discrete opacity budget, not volumetric rendering.
+
+Screen-recording plan: capture the authored native Game view at physical resolution and Scale 1 after actual visual/control review; include a deliberate pointer input, one useful tuning change, failure, repair and repeatable reset. Use simple coordinate/decision diagrams where helpful. Optional voice-over; no face camera. No capture path recorded until footage actually exists.
+
+Scope: Use for grid fog-of-war, stale observation memory and discrete visibility reasoning. Avoid claiming renderer occlusion, volumetric light scattering or real-world sensor accuracy. Revealing actual truth is an explicit inspection aid.
+
+Narration method and release cadence undecided. Do not publish or upload.
