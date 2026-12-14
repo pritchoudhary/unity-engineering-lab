@@ -24,3 +24,8 @@ Narration method and release cadence undecided. Do not publish or upload.
 ### December14 native presentation revision
 
 Plan recording with the named task, Plan/Angled camera and Detail/Overview controls. Keep the task panel and camera strip outside the captured lesson area; introduce the current and reference method names before comparing. Use repeatable task-card settings and show one intentional failure and its repair. Native Game-view stills are review evidence only; no new motion footage, GIF or exported-player validation is claimed. Prefer the final captures in `validation/native-clarity-ten-2026-12-14` when planning a faceless recording. Owner visual acceptance remains open.
+
+
+### December 14 — browser counterpart
+
+A browser teaching version now contains the same three practical applications and controlled shortcut/reference comparisons. See `lib/tactical-lessons.ts` for exact viewer questions, challenges, useful settings and failure explanations. Record the prepared failure before applying the reference rule; retain the same world inputs. Browser playback is JavaScript/SVG and must be labelled separately from native Unity footage. Browser review stills belong in `validation/web-tactical-35-2026-12-14`; no new GIF or motion footage is claimed. Planned optional voice-over and faceless screen diagrams remain unchanged.
