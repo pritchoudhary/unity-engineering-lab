@@ -116,4 +116,19 @@ EditorBuildSettings:
   - enabled: 1
     path: Assets/Scenes/HexGridLab.unity
     guid: 391321a378d254d86a8957a69a065287
+  - enabled: 1
+    path: Assets/Scenes/GeometricQueryLab.unity
+    guid: 308cf1b51dd0d451b94a26f7e7a750de
+  - enabled: 1
+    path: Assets/Scenes/HullBoundsLab.unity
+    guid: 5f6493aa4eac04d2d825ba85e3df2fb6
+  - enabled: 1
+    path: Assets/Scenes/PolygonTriangulationLab.unity
+    guid: c67f65a6b8df543969ad520575055f9f
+  - enabled: 1
+    path: Assets/Scenes/MeshDeformationLab.unity
+    guid: a55e17ddf822a474199a12ee19d0f73e
+  - enabled: 1
+    path: Assets/Scenes/SignedDistanceLab.unity
+    guid: 7b895407dfc804177b6bfb6697419b6a
   m_configObjects: {}

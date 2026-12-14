@@ -1,0 +1,133 @@
+TACTICAL_SAVED_PASS kind=0 checks=584
+CLARITY_FLOW_PASS family=tactical kind=0 checks=31 resolution=1920x1080
+TACTICAL_PLAY_PASS kind=0 checks=27
+TACTICAL_FRAMING_PASS kind=0 checks=3800 resolution=1280x720
+CAMERA_CASE_PASS scene=InfluenceMapLab case=1 pixels=1920x1080 ui_scale=1.5
+CAMERA_CASE_PASS scene=InfluenceMapLab case=2 pixels=1920x1080 ui_scale=1.5
+CAMERA_CASE_PASS scene=InfluenceMapLab case=3 pixels=1920x1080 ui_scale=1.5
+TACTICAL_SAVED_PASS kind=1 checks=599
+CLARITY_FLOW_PASS family=tactical kind=1 checks=31 resolution=1920x1080
+TACTICAL_PLAY_PASS kind=1 checks=75
+TACTICAL_FRAMING_PASS kind=1 checks=4000 resolution=1280x720
+CAMERA_CASE_PASS scene=TacticalCoverLab case=1 pixels=1920x1080 ui_scale=1.5
+CAMERA_CASE_PASS scene=TacticalCoverLab case=2 pixels=1920x1080 ui_scale=1.5
+CAMERA_CASE_PASS scene=TacticalCoverLab case=3 pixels=1920x1080 ui_scale=1.5
+TACTICAL_SAVED_PASS kind=2 checks=576
+CLARITY_FLOW_PASS family=tactical kind=2 checks=31 resolution=1920x1080
+TACTICAL_PLAY_PASS kind=2 checks=24
+TACTICAL_FRAMING_PASS kind=2 checks=3776 resolution=1280x720
+CAMERA_CASE_PASS scene=SquadCoordinationLab case=1 pixels=1920x1080 ui_scale=1.5
+CAMERA_CASE_PASS scene=SquadCoordinationLab case=2 pixels=1920x1080 ui_scale=1.5
+CAMERA_CASE_PASS scene=SquadCoordinationLab case=3 pixels=1920x1080 ui_scale=1.5
+TACTICAL_SAVED_PASS kind=3 checks=537
+CLARITY_FLOW_PASS family=tactical kind=3 checks=31 resolution=1920x1080
+TACTICAL_PLAY_PASS kind=3 checks=24
+TACTICAL_FRAMING_PASS kind=3 checks=3248 resolution=1280x720
+CAMERA_CASE_PASS scene=GridSightLab case=1 pixels=1920x1080 ui_scale=1.5
+CAMERA_CASE_PASS scene=GridSightLab case=2 pixels=1920x1080 ui_scale=1.5
+CAMERA_CASE_PASS scene=GridSightLab case=3 pixels=1920x1080 ui_scale=1.5
+TACTICAL_SAVED_PASS kind=4 checks=412
+CLARITY_FLOW_PASS family=tactical kind=4 checks=31 resolution=1920x1080
+TACTICAL_PLAY_PASS kind=4 checks=23
+TACTICAL_FRAMING_PASS kind=4 checks=2416 resolution=1280x720
+CAMERA_CASE_PASS scene=HexGridLab case=1 pixels=1920x1080 ui_scale=1.5
+CAMERA_CASE_PASS scene=HexGridLab case=2 pixels=1920x1080 ui_scale=1.5
+CAMERA_CASE_PASS scene=HexGridLab case=3 pixels=1920x1080 ui_scale=1.5
+GEOMETRY_SAVED_PASS kind=0 checks=635
+CLARITY_FLOW_PASS family=geometry kind=0 checks=37 resolution=1920x1080
+GEOMETRY_PLAY_PASS kind=0 checks=27 resolution=1280x720
+CAMERA_CASE_PASS scene=GeometricQueryLab case=1 pixels=1920x1080 ui_scale=1.5
+CAMERA_CASE_PASS scene=GeometricQueryLab case=2 pixels=1920x1080 ui_scale=1.5
+CAMERA_CASE_PASS scene=GeometricQueryLab case=3 pixels=1920x1080 ui_scale=1.5
+GEOMETRY_SAVED_PASS kind=1 checks=583
+CLARITY_FLOW_PASS family=geometry kind=1 checks=37 resolution=1920x1080
+GEOMETRY_PLAY_PASS kind=1 checks=111 resolution=1280x720
+CAMERA_CASE_PASS scene=HullBoundsLab case=1 pixels=1920x1080 ui_scale=1.5
+CAMERA_CASE_PASS scene=HullBoundsLab case=2 pixels=1920x1080 ui_scale=1.5
+CAMERA_CASE_PASS scene=HullBoundsLab case=3 pixels=1920x1080 ui_scale=1.5
+GEOMETRY_SAVED_PASS kind=2 checks=619
+CLARITY_FLOW_PASS family=geometry kind=2 checks=37 resolution=1920x1080
+GEOMETRY_PLAY_PASS kind=2 checks=243 resolution=1280x720
+CAMERA_CASE_PASS scene=PolygonTriangulationLab case=1 pixels=1920x1080 ui_scale=1.5
+CAMERA_CASE_PASS scene=PolygonTriangulationLab case=2 pixels=1920x1080 ui_scale=1.5
+CAMERA_CASE_PASS scene=PolygonTriangulationLab case=3 pixels=1920x1080 ui_scale=1.5
+GEOMETRY_SAVED_PASS kind=3 checks=543
+CLARITY_FLOW_PASS family=geometry kind=3 checks=37 resolution=1920x1080
+GEOMETRY_PLAY_PASS kind=3 checks=37575 resolution=1280x720
+CAMERA_CASE_PASS scene=MeshDeformationLab case=1 pixels=1920x1080 ui_scale=1.5
+CAMERA_CASE_PASS scene=MeshDeformationLab case=2 pixels=1920x1080 ui_scale=1.5
+CAMERA_CASE_PASS scene=MeshDeformationLab case=3 pixels=1920x1080 ui_scale=1.5
+GEOMETRY_SAVED_PASS kind=4 checks=591
+CLARITY_FLOW_PASS family=geometry kind=4 checks=37 resolution=1920x1080
+GEOMETRY_PLAY_PASS kind=4 checks=101497 resolution=1280x720
+CAMERA_CASE_PASS scene=SignedDistanceLab case=1 pixels=1920x1080 ui_scale=1.5
+CAMERA_CASE_PASS scene=SignedDistanceLab case=2 pixels=1920x1080 ui_scale=1.5
+CAMERA_CASE_PASS scene=SignedDistanceLab case=3 pixels=1920x1080 ui_scale=1.5
+CAMERA_BATCH_PASS scenes=10 applications=30 scope=Editor_controls_models_capture_not_owner_visual_acceptance
+TACTICAL_SAVED_PASS kind=0 checks=584
+CLARITY_FLOW_PASS family=tactical kind=0 checks=31 resolution=900x650
+TACTICAL_PLAY_PASS kind=0 checks=27
+TACTICAL_FRAMING_PASS kind=0 checks=3800 resolution=900x650
+CAMERA_CASE_PASS scene=InfluenceMapLab case=1 pixels=900x650 ui_scale=1
+CAMERA_CASE_PASS scene=InfluenceMapLab case=2 pixels=900x650 ui_scale=1
+CAMERA_CASE_PASS scene=InfluenceMapLab case=3 pixels=900x650 ui_scale=1
+TACTICAL_SAVED_PASS kind=1 checks=599
+CLARITY_FLOW_PASS family=tactical kind=1 checks=31 resolution=900x650
+TACTICAL_PLAY_PASS kind=1 checks=75
+TACTICAL_FRAMING_PASS kind=1 checks=4000 resolution=900x650
+CAMERA_CASE_PASS scene=TacticalCoverLab case=1 pixels=900x650 ui_scale=1
+CAMERA_CASE_PASS scene=TacticalCoverLab case=2 pixels=900x650 ui_scale=1
+CAMERA_CASE_PASS scene=TacticalCoverLab case=3 pixels=900x650 ui_scale=1
+TACTICAL_SAVED_PASS kind=2 checks=576
+CLARITY_FLOW_PASS family=tactical kind=2 checks=31 resolution=900x650
+TACTICAL_PLAY_PASS kind=2 checks=24
+TACTICAL_FRAMING_PASS kind=2 checks=3776 resolution=900x650
+CAMERA_CASE_PASS scene=SquadCoordinationLab case=1 pixels=900x650 ui_scale=1
+CAMERA_CASE_PASS scene=SquadCoordinationLab case=2 pixels=900x650 ui_scale=1
+CAMERA_CASE_PASS scene=SquadCoordinationLab case=3 pixels=900x650 ui_scale=1
+TACTICAL_SAVED_PASS kind=3 checks=537
+CLARITY_FLOW_PASS family=tactical kind=3 checks=31 resolution=900x650
+TACTICAL_PLAY_PASS kind=3 checks=24
+TACTICAL_FRAMING_PASS kind=3 checks=3248 resolution=900x650
+CAMERA_CASE_PASS scene=GridSightLab case=1 pixels=900x650 ui_scale=1
+CAMERA_CASE_PASS scene=GridSightLab case=2 pixels=900x650 ui_scale=1
+CAMERA_CASE_PASS scene=GridSightLab case=3 pixels=900x650 ui_scale=1
+TACTICAL_SAVED_PASS kind=4 checks=412
+CLARITY_FLOW_PASS family=tactical kind=4 checks=31 resolution=900x650
+TACTICAL_PLAY_PASS kind=4 checks=23
+TACTICAL_FRAMING_PASS kind=4 checks=2416 resolution=900x650
+CAMERA_CASE_PASS scene=HexGridLab case=1 pixels=900x650 ui_scale=1
+CAMERA_CASE_PASS scene=HexGridLab case=2 pixels=900x650 ui_scale=1
+CAMERA_CASE_PASS scene=HexGridLab case=3 pixels=900x650 ui_scale=1
+GEOMETRY_SAVED_PASS kind=0 checks=635
+CLARITY_FLOW_PASS family=geometry kind=0 checks=37 resolution=900x650
+GEOMETRY_PLAY_PASS kind=0 checks=27 resolution=900x650
+CAMERA_CASE_PASS scene=GeometricQueryLab case=1 pixels=900x650 ui_scale=1
+CAMERA_CASE_PASS scene=GeometricQueryLab case=2 pixels=900x650 ui_scale=1
+CAMERA_CASE_PASS scene=GeometricQueryLab case=3 pixels=900x650 ui_scale=1
+GEOMETRY_SAVED_PASS kind=1 checks=583
+CLARITY_FLOW_PASS family=geometry kind=1 checks=37 resolution=900x650
+GEOMETRY_PLAY_PASS kind=1 checks=111 resolution=900x650
+CAMERA_CASE_PASS scene=HullBoundsLab case=1 pixels=900x650 ui_scale=1
+CAMERA_CASE_PASS scene=HullBoundsLab case=2 pixels=900x650 ui_scale=1
+CAMERA_CASE_PASS scene=HullBoundsLab case=3 pixels=900x650 ui_scale=1
+GEOMETRY_SAVED_PASS kind=2 checks=619
+CLARITY_FLOW_PASS family=geometry kind=2 checks=37 resolution=900x650
+GEOMETRY_PLAY_PASS kind=2 checks=243 resolution=900x650
+CAMERA_CASE_PASS scene=PolygonTriangulationLab case=1 pixels=900x650 ui_scale=1
+CAMERA_CASE_PASS scene=PolygonTriangulationLab case=2 pixels=900x650 ui_scale=1
+CAMERA_CASE_PASS scene=PolygonTriangulationLab case=3 pixels=900x650 ui_scale=1
+GEOMETRY_SAVED_PASS kind=3 checks=543
+CLARITY_FLOW_PASS family=geometry kind=3 checks=37 resolution=900x650
+GEOMETRY_PLAY_PASS kind=3 checks=37575 resolution=900x650
+CAMERA_CASE_PASS scene=MeshDeformationLab case=1 pixels=900x650 ui_scale=1
+CAMERA_CASE_PASS scene=MeshDeformationLab case=2 pixels=900x650 ui_scale=1
+CAMERA_CASE_PASS scene=MeshDeformationLab case=3 pixels=900x650 ui_scale=1
+GEOMETRY_SAVED_PASS kind=4 checks=591
+CLARITY_FLOW_PASS family=geometry kind=4 checks=37 resolution=900x650
+GEOMETRY_PLAY_PASS kind=4 checks=101497 resolution=900x650
+CAMERA_CASE_PASS scene=SignedDistanceLab case=1 pixels=900x650 ui_scale=1
+CAMERA_CASE_PASS scene=SignedDistanceLab case=2 pixels=900x650 ui_scale=1
+CAMERA_CASE_PASS scene=SignedDistanceLab case=3 pixels=900x650 ui_scale=1
+CAMERA_BATCH_PASS scenes=10 applications=30 scope=Editor_controls_models_capture_not_owner_visual_acceptance
+CLARITY_FLOW_PASS family=geometry kind=4 checks=37 resolution=1920x1080

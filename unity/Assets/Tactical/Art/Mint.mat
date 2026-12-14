@@ -19,13 +19,13 @@ Material:
   m_CustomRenderQueue: -1
   stringTagMap: {}
   disabledShaderPasses: []
-  m_LockedProperties: 
+  m_LockedProperties:
   m_SavedProperties:
     serializedVersion: 3
     m_TexEnvs: []
     m_Ints: []
     m_Floats: []
     m_Colors:
-    - _Color: {r: 0.22, g: 0.71, b: 0.6, a: 1}
+    - _Color: {r: 0.16, g: 0.58, b: 0.73, a: 1}
   m_BuildTextureStacks: []
   m_AllowLocking: 1

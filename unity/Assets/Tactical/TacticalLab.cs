@@ -3,6 +3,7 @@ using System.Collections.Generic;
 using UnityEngine;
 using UnityEngine.SceneManagement;
 using EngineeringLab.Missions;
+using EngineeringLab.Experience;
 
 namespace EngineeringLab.Tactical
 {
@@ -25,14 +26,15 @@ namespace EngineeringLab.Tactical
         [NonSerialized] public Route[] hexRoutes;
         [NonSerialized] public Hex[] snapped=new Hex[2];
         public int actions;
-        bool inspect, menu, focus;
+        public float UiScale{get;private set;}=1;public int PixelWidth{get;private set;}=1920;public int PixelHeight{get;private set;}=1080;
+        float sidebarContent=1200;bool detailView;Vector3 detailTarget;public bool comparison;bool inspect, menu, focus;
         readonly List<Rect> tagRects=new List<Rect>();
-        public float FooterHeight {get{return focus?108:212;}}
+        public float FooterHeight {get{return 104;}}
+        public float Sidebar=>renderedWidth>=1150?310:260;
         public int[] trialLog=new int[3];
-        float orbit=-20, elevation=39, zoom=1;
-        [NonSerialized] public int renderedWidth=1920,renderedHeight=1080;
-        public Rect SceneRect {get{return new Rect(0,132,renderedWidth-(inspect&&!menu?InspectorWidth:0),Mathf.Max(1,renderedHeight-132-FooterHeight));}}
-        float InspectorWidth {get{return Mathf.Min(360,renderedWidth*.36f);}}
+        float orbit=0, elevation=60, zoom=1;
+        [NonSerialized] public int renderedWidth=1280,renderedHeight=720;
+        public Rect SceneRect {get{return new Rect(Sidebar,190,Mathf.Max(1,renderedWidth-Sidebar),Mathf.Max(1,renderedHeight-190-FooterHeight));}}
         int menuIndex;
         float clock;
         Vector2 scroll, menuScroll;
@@ -40,11 +42,11 @@ namespace EngineeringLab.Tactical
         Texture2D paper, hover, active;
         static readonly string[] Names={"INFLUENCE / RELAY VALLEY","COVER / LINE-OF-FIRE RANGE","SQUAD / COOPERATIVE CROSSING","SIGHT / EXPLORATION STATION","HEX / FIELD OPERATIONS"};
         public static readonly string[][] Jobs={
-            new[]{"Pressure-aware courier","Resource attraction","Retreat through a corridor"},
-            new[]{"Hold against two angles","Find a useful firing peek","Reach fallback cover"},
-            new[]{"Rotate a formation","Scout–engineer handoff","Wait for the straggler"},
-            new[]{"Explore connected rooms","See through thinning smoke","Remember without revealing"},
-            new[]{"Check tactical reach","Snap a habitat module","Route a supply convoy"}
+            new[]{"Deliver supplies","Choose harvest site","Escape closed gate"},
+            new[]{"Two enemy angles","Peek from shelter","Reach fallback shelter"},
+            new[]{"Turn formation","Scout opens crossing","Wait for straggler"},
+            new[]{"Explore rooms","Look through smoke","Remember hidden target"},
+            new[]{"Check movement reach","Place habitat","Cross costly marsh"}
         };
         static readonly string[][] Tasks={
             new[]{"Deliver to the relay. Click the deck to move pressure; Space advances both couriers.","Choose a stocked harvest site. A bright old marker can be empty. Click to move danger.","Leave the threatened corridor. F closes its gate; compare the detour and peak pressure."},
@@ -54,9 +56,10 @@ namespace EngineeringLab.Tactical
             new[]{"Click a target hex. Compare six-neighbor distance with a misleading axial estimate.","Drag on the board to position a habitat ghost. Compare independent rounding with cube repair.","Click a destination across the marsh. Compare fewest steps with the same-map travel cost."}
         };
         void Awake(){ Select(0); }
+        void OnEnable(){if(Application.isPlaying)Select(job);}
         public void Select(int index)
         {
-            job=index; setting=kind==0?5:kind==1?4:kind==2?(job==0?1.2:job==2?1.1:1):kind==3?(job==1?.4:6):job==0?3:job==1?.49:1;
+            scroll=Vector2.zero;job=index;comparison=false;ResetView(); setting=kind==0?5:kind==1?4:kind==2?(job==0?1.2:job==2?1.1:1):kind==3?(job==1?.4:6):job==0?3:job==1?.49:1;
             control=new Point(5,kind==1?8:4);selected=kind==4?HexModel.Index(HexModel.Cells(),new Hex(4,0)):54;
             failure=false;stress=false;inspected=-1;
             for(int i=0;i<3;i++)stages[i].SetActive(i==job);
@@ -193,7 +196,13 @@ namespace EngineeringLab.Tactical
                 for(int side=0;side<2;side++){Hex h=job==1?snapped[side]:HexModel.Cells()[selected];markers[job*4+side].position=World(h.World(),.35f+side*.35f);}
                 controls[job].position=World(job==1?probe:new Hex(0,0).World(),.5f);
             }
+            ApplyView();
         }
+        public LessonCard Card {get{return LessonCards.Get(0,kind,job);}}
+        public void SetComparison(bool value){if(value)detailView=false;comparison=value;ApplyView();}
+        public void ApplyView(){if(actors==null)return;for(int j=0;j<3;j++){for(int i=0;i<8;i++){bool reference=kind==2?i>=3:i==1;foreach(var r in actors[j*8+i].GetComponentsInChildren<Renderer>(true))r.enabled=!reference||comparison;}lines[j*2+1].enabled=comparison;if(kind==4&&job<2)foreach(var r in markers[j*4+1].GetComponentsInChildren<Renderer>(true))r.enabled=comparison;}if(kind==2&&job==0)for(int i=3;i<6;i++)rays[i].enabled=comparison;}
+        public void CompareMethods(){Prepare();SetComparison(true);}
+        public void Demonstrate(){if(CanRehearse()){running=!running;return;}if(kind==3){Step();return;}if(kind==4&&job==0)selected=HexModel.Index(HexModel.Cells(),new Hex(-3,3));if(kind==4&&job==1)probe=new Point(Math.Sqrt(3)*.49*1.5,1.5*.49);Recompute();}
         bool CanRehearse(){return kind<3||kind==4&&job==2;}
         void OnApplicationFocus(bool focused){if(!focused){running=false;}}
         void Update()
@@ -206,15 +215,15 @@ namespace EngineeringLab.Tactical
                 if(Input.GetKeyDown(KeyCode.Return))SceneManager.LoadScene(LabScenes.Names[menuIndex]);return;
             }
             if(Input.GetKeyDown(KeyCode.Tab))focus=!focus;
-            if(Input.GetKeyDown(KeyCode.Home)){orbit=-20;elevation=39;zoom=1;}
+            if(Input.GetKeyDown(KeyCode.Home)){ResetView();}
             if(Input.GetKeyDown(KeyCode.Space)&&(CanRehearse()||kind==3))Step();if(Input.GetKeyDown(KeyCode.R))ResetTrial();if(Input.GetKeyDown(KeyCode.F))Stress();
             if(Input.GetKeyDown(KeyCode.I)){inspect=!inspect;Pose();}
-            if(Input.GetKeyDown(KeyCode.M))OpenMenu();
+            if(Input.GetKeyDown(KeyCode.M))OpenMenu();if(Input.GetKeyDown(KeyCode.C)){if(comparison)SetComparison(false);else CompareMethods();}
             if(Input.GetKeyDown(KeyCode.Alpha1))Select(0);if(Input.GetKeyDown(KeyCode.Alpha2))Select(1);if(Input.GetKeyDown(KeyCode.Alpha3))Select(2);
             if(kind==2&&job==0&&(Input.GetKeyDown(KeyCode.Q)||Input.GetKeyDown(KeyCode.E))){foreach(var s in squad)s.heading+=(Input.GetKeyDown(KeyCode.Q)?-15:15);Pose();}
             int dx=Input.GetKeyDown(KeyCode.LeftArrow)?-1:Input.GetKeyDown(KeyCode.RightArrow)?1:0,dz=Input.GetKeyDown(KeyCode.UpArrow)?1:Input.GetKeyDown(KeyCode.DownArrow)?-1:0;
             if(dx!=0||dz!=0){if(kind==4){if(job==1){probe=new Point(probe.x+dx*.15,probe.z+dz*.15);Recompute();}else{var old=HexModel.Cells()[selected];int next=HexModel.Index(HexModel.Cells(),new Hex(old.q+dx,old.r+dz));if(next>=0){selected=next;cursor=0;Recompute();}}}else if(kind==3){int x=fov[0].observer%11,z=fov[0].observer/11;MoveObserver(Mathf.Clamp(z+dz,0,8)*11+Mathf.Clamp(x+dx,0,10));}else SetControl(new Point((kind==2?(job==2?squad[0].destination.x:squad[0].leader.x):control.x)+dx*.5,(kind==2?(job==2?squad[0].destination.z:squad[0].leader.z):control.z)+dz*.5));}
-            if(Input.GetKeyDown(KeyCode.C)&&kind==1){inspected=(inspected+1)%4;Pose();}
+            if(Input.GetKeyDown(KeyCode.V)&&kind==1){inspected=(inspected+1)%4;Pose();}
             if(Input.GetKeyDown(KeyCode.P)&&CanRehearse())running=!running;
             if(running){clock+=Time.unscaledDeltaTime;while(clock>=.5f){clock-=.5f;Step();if(tick>=60)running=false;}}
         }
@@ -224,7 +233,7 @@ namespace EngineeringLab.Tactical
             if(e.type==EventType.ScrollWheel){zoom=Mathf.Clamp(zoom+e.delta.y*.025f,.65f,1.65f);e.Use();return;}
             if(e.type==EventType.MouseDrag&&e.button==2){orbit+=e.delta.x*.35f;elevation=Mathf.Clamp(elevation+e.delta.y*.3f,30,80);e.Use();return;}
             if(!(e.type==EventType.MouseDown||e.type==EventType.MouseDrag)||e.button==2)return;
-            Physics.SyncTransforms();Ray ray=view.ViewportPointToRay(new Vector3(e.mousePosition.x/world.width,1-(e.mousePosition.y-132)/world.height,0));RaycastHit hit;
+            Physics.SyncTransforms();Ray ray=view.ViewportPointToRay(new Vector3((e.mousePosition.x-world.x)/world.width,1-(e.mousePosition.y-world.y)/world.height,0));RaycastHit hit;
             if(!Physics.Raycast(ray,out hit,150,(1<<9)|1))return;
             var t=hit.collider.transform;while(t.parent&&!t.name.StartsWith("Cell_")&&!t.name.StartsWith("Pad_")&&t.name!="Scout")t=t.parent;
             Point p=new Point(hit.point.x,hit.point.z);
@@ -264,18 +273,18 @@ namespace EngineeringLab.Tactical
         string Why()
         {
             if(kind==0)return "HOW: nonnegative weighted paths and stock-aware attraction use the same sampled radial pressure field. Resource site0 has zero authoritative stock.\n\nTRY: prepare failure, then repair. Move pressure and compare detour/peak risk; close the corridor gate with F.\n\nUSE: authored game influence fields. A scalar field is not a safety guarantee, dynamic crowd simulation or perception engine.\n\nUNITY: tile materials, Collider picking, Transform couriers and LineRenderers. No NavMesh is claimed.";
-            if(kind==1)return "HOW: three body samples per opponent audit exposure; a side peek and body-clear route are separate conditions. Click pads; right-click moves the primary opponent.\n\nINSPECTED PAD: "+(inspected>=0?(inspected+1).ToString():"chosen")+". Orange rays are clear; mint rays hit an actual wall Collider.\n\nUSE: small game cover sets. No ballistic penetration, stance animation, moving cover or combat guarantee.\n\nUNITY: actual Physics.Linecast is drawn; the pure axis-aligned segment model is checked separately against those Colliders.";
+            if(kind==1)return "HOW: three body samples per opponent audit exposure; a side peek and body-clear route are separate conditions. Click pads; right-click moves the primary opponent.\n\nINSPECTED PAD: "+(inspected>=0?(inspected+1).ToString():"chosen")+". Coral rays are clear; blue rays hit an actual wall Collider.\n\nUSE: small game cover sets. No ballistic penetration, stance animation, moving cover or combat guarantee.\n\nUNITY: actual Physics.Linecast is drawn; the pure axis-aligned segment model is checked separately against those Colliders.";
             if(kind==2)return "HOW: formation offsets belong to the leader frame; cooperative actions wait on named readiness conditions; regroup requires every member, not the centroid.\n\nTRY: Q/E rotates the leader. Withdraw the scout with F. At regroup, the slow gold member must arrive before departure.\n\nUSE: small authored team coordination. This does not solve collision-free motion, formation pathfinding, production networking or distributed ownership.\n\nUNITY: Transform frames and discrete action/arrival events; both colored teams share the same inputs.";
-            if(kind==3)return "HOW: current visibility scans an authored grid. Opaque touched corners block conservatively; smoke accumulates opacity. Remembered tiles and last-seen reports are separate from current sight.\n\nTRY: click tiles, adjust range or smoke, and move the target behind cover with F. Red truth is visible only in this inspector; orange/mint markers are each policy’s reports.\n\nUSE: turn-based room exploration and game fog. No soft shadows, eye-height geometry or physical smoke rendering.\n\nUNITY: material fog tiles, Collider cell picking and explicit cached knowledge; not a 3D renderer visibility query.";
+            if(kind==3)return "HOW: current visibility scans an authored grid. Opaque touched corners block conservatively; smoke accumulates opacity. Remembered tiles and last-seen reports are separate from current sight.\n\nTRY: click tiles, adjust range or smoke, and move the target behind cover with F. Red truth is visible only in this inspector; coral/blue markers are the named methods’ reports.\n\nUSE: turn-based room exploration and game fog. No soft shadows, eye-height geometry or physical smoke rendering.\n\nUNITY: material fog tiles, Collider cell picking and explicit cached knowledge; not a 3D renderer visibility query.";
             return "HOW: axial hex neighbors have a cube distance. World snapping repairs the largest rounding error. Weighted search optimizes terrain cost, not just step count.\n\nTRY: target (-3, 3) for a range disagreement; drag across a cell seam; route a convoy across the marsh. F floods the central marsh strip.\n\nUSE: small tactical grids and modular layouts. Uniform hex sizing, point units and fixed terrain are authored; this is not production mesh/navigation generation.\n\nUNITY: original hex-prism Mesh, Collider picking, module ghost Transforms and route LineRenderers.";
         }
         void Tag(Vector3 position,string caption,float width=88)
         {
-            var p=view.WorldToScreenPoint(position);var scene=SceneRect;
-            var r=new Rect(Mathf.Clamp(p.x-width/2,4,scene.width-width-4),Mathf.Clamp(renderedHeight-p.y-28,138,scene.yMax-30),width,25);
+            var p=view.WorldToScreenPoint(position)/UiScale;var scene=SceneRect;
+            var r=new Rect(Mathf.Clamp(p.x-width/2,4,scene.width-width-4),Mathf.Clamp(renderedHeight-p.y-28,240,scene.yMax-30),width,25);
             for(int attempt=0;attempt<8;attempt++){
                 if(!tagRects.Exists(old=>old.Overlaps(r))){tagRects.Add(r);Panel(r);Text(new Rect(r.x+4,r.y+1,r.width-8,24),caption);return;}
-                r.y-=28;if(r.y<138)return;
+                r.y-=28;if(r.y<240)return;
             }
         }
         void Tune(int direction)
@@ -284,49 +293,56 @@ namespace EngineeringLab.Tactical
             double min=kind==2?.4:kind==3&&job==1?.1:kind==4&&job==1?.1:1,max=kind==4&&job==0?4:kind==2?2.5:kind==3&&job==1?1:kind==4&&job==1?.9:8;
             setting=Math.Max(min,Math.Min(max,Math.Round(setting+direction*step,2)));ResetTrial();
         }
+        public void DetailView(){detailView=!detailView;detailTarget=kind==1&&inspected>=0?World(CoverModel.Pads[inspected],.5f):kind==4&&job!=1?World(HexModel.Cells()[selected].World(),.5f):controls[job].position;SetComparison(false);}
+        public void ResetView(){detailView=false;orbit=0;elevation=kind==2?50:60;zoom=1;}
+        public void PlanView(){orbit=0;elevation=90;zoom=1;FrameScene();}
+        public void AngledView(){orbit=-15;elevation=45;zoom=1;FrameScene();}
+        void CameraControls(){var r=SceneRect;float x=r.x+12,y=146;Panel(new Rect(x-4,y-4,502,44));if(Button(new Rect(x,y,78,36),"Plan"))PlanView();if(Button(new Rect(x+82,y,88,36),"Angled"))AngledView();if(Button(new Rect(x+174,y,52,36),"+"))zoom=Mathf.Max(.55f,zoom-.12f);if(Button(new Rect(x+230,y,52,36),"−"))zoom=Mathf.Min(1.65f,zoom+.12f);if(Button(new Rect(x+286,y,88,36),detailView?"Overview":"Detail"))DetailView();if(Button(new Rect(x+378,y,112,36),"Reset view"))ResetView();}
         public void FrameScene()
         {
-            var r=SceneRect;float h=renderedHeight;view.rect=new Rect(0,FooterHeight/h,r.width/renderedWidth,r.height/h);view.aspect=r.width/r.height;
+            var r=SceneRect;float h=renderedHeight;view.rect=new Rect(r.x/renderedWidth,FooterHeight/h,r.width/renderedWidth,r.height/h);view.aspect=r.width/r.height;
             Vector3 target=kind==4?new Vector3(0,.65f,0):new Vector3(5,.65f,4);
-            var rotation=Quaternion.Euler(elevation,orbit,0);view.transform.position=target-rotation*Vector3.forward*26;view.transform.rotation=rotation;
+            if(detailView)target=detailTarget;var rotation=Quaternion.Euler(elevation,orbit,0);view.transform.position=target-rotation*Vector3.forward*26;view.transform.rotation=rotation;
             float size=0;Vector3 half=kind==4?new Vector3(8.7f,1.5f,7.4f):new Vector3(6.35f,1.5f,5.35f);
             for(int n=0;n<8;n++){var corner=target+Vector3.Scale(half,new Vector3((n&1)==0?-1:1,(n&2)==0?-1:1,(n&4)==0?-1:1));var local=view.transform.InverseTransformPoint(corner);size=Mathf.Max(size,Mathf.Abs(local.y),Mathf.Abs(local.x)/view.aspect);}
-            view.orthographicSize=size*1.04f*zoom;
+            view.orthographicSize=(detailView?2.2f:size*1.04f)*zoom;
         }
-        string InputHint(){return kind==0?"Click / drag pressure · arrows move emitter":kind==1?"Click a pad · right-click observer · C next pad":kind==2?job==0?"Click leader · Q/E rotate · arrows move":job==1?"Click scout to withdraw readiness":"Click regroup point · arrows move it":kind==3?"Click floor / arrows to explore":job==1?"Drag placement ghost · arrows nudge":"Click a target hex · arrows move target";}
+        string InputHint(){return kind==0?"Click / drag pressure · arrows move emitter":kind==1?"Click a pad · right-click observer · V next pad":kind==2?job==0?"Click leader · Q/E rotate · arrows move":job==1?"Click scout to withdraw readiness":"Click regroup point · arrows move it":kind==3?"Click floor / arrows to explore":job==1?"Drag placement ghost · arrows nudge":"Click a target hex · arrows move target";}
         void OpenMenu(){menu=true;running=false;menuIndex=Array.IndexOf(LabScenes.Names,SceneManager.GetActiveScene().name);menuScroll.y=Mathf.Max(0,menuIndex/2*42-100);}
         void OnGUI()
         {
-            Styles();int w=Screen.width,h=Screen.height;renderedWidth=w;renderedHeight=h;var world=SceneRect;FrameScene();tagRects.Clear();Pointer(Event.current,world);
-            if(!menu){if(kind==1)for(int i=0;i<4;i++)Tag(World(CoverModel.Pads[i],.5f),"Pad "+(i+1),72);if(kind==0&&job==1){Tag(new Vector3(3,.55f,4),"Empty / 0",108);Tag(new Vector3(8,1.5f,1),"North / 5",108);Tag(new Vector3(8,1.5f,7),"South / 3",108);}if(kind==2&&job==1){Tag(new Vector3(3,1.6f,6),"Scout",80);Tag(new Vector3(6,1.0f,4),"Engineer",96);Tag(new Vector3(2,1.0f,2),"Carrier",88);}if(kind==3){Panel(new Rect(10,140,Mathf.Min(560,world.width-20),30));Text(new Rect(18,141,Mathf.Min(542,world.width-36),28),"Sand: visible · slate: remembered · navy: unknown");}}
-            Panel(new Rect(0,0,w,132));Panel(new Rect(0,h-FooterHeight,w,FooterHeight));
-            Text(new Rect(20,10,w-330,32),Names[kind],true);
-            if(Button(new Rect(w-310,8,174,36),inspect?"Close explanation [I]":"Explain / tune [I]")){inspect=!inspect;Pose();}
-            if(Button(new Rect(w-126,8,112,36),"All labs [M]"))OpenMenu();
-            for(int i=0;i<3;i++)if(Button(new Rect(14+i*(w-28)/3f,52,(w-38)/3f,36),"0"+(i+1)+"  "+Jobs[kind][i],i==job))Select(i);
-            Text(new Rect(20,94,w-40,36),Tasks[kind][job]);
-            float card=(w-54)/2f,cy=h-202;
-            if(!focus)for(int side=0;side<2;side++){
-                float x=18+side*(card+18);var old=GUI.color;GUI.color=side==0?new Color(1,.48f,.22f):new Color(.3f,.83f,.7f);GUI.DrawTexture(new Rect(x,cy,3,88),Texture2D.whiteTexture);GUI.color=old;
-                Text(new Rect(x+13,cy,card-20,26),side==0?failure?"YOUR POLICY / PREPARED FAILURE":"YOUR POLICY / RULES ENABLED":"FIXED REFERENCE / SAME INPUT");
-                Text(new Rect(x+13,cy+29,card-20,64),Evidence(side));
-            }
-            float gap=8,bw=(w-36-4*gap)/5f,y=h-106;
-            GUI.enabled=CanRehearse()||kind==3;if(Button(new Rect(18,y,bw,40),kind==3?"Rescan [Space]":CanRehearse()?"Step [Space]":"Direct control"))Step();GUI.enabled=true;
-            if(Button(new Rect(18+(bw+gap),y,bw,40),"Show failure"))Prepare();
-            if(Button(new Rect(18+2*(bw+gap),y,bw,40),"Repair rules"))Prepare(true);
-            if(Button(new Rect(18+3*(bw+gap),y,bw,40),"Reset [R]"))ResetTrial();
-            GUI.enabled=CanRehearse();if(Button(new Rect(18+4*(bw+gap),y,bw,40),running?"Pause [P]":"Rehearse [P]"))running=!running;GUI.enabled=true;
-            Text(new Rect(20,h-58,w-40,26),InputHint()+" · middle-drag / wheel · Home view · Tab focus");
-            Text(new Rect(20,h-31,w-40,27),"TRIAL LOG  /  "+((trialLog[job]&1)!=0?"failure opened":"failure pending")+"  >  "+((trialLog[job]&2)!=0?"stress applied":"F to stress")+"  >  "+((trialLog[job]&4)!=0?"repair tried":"repair pending")+"  /  "+(running?"RUNNING":"HELD"));
-            if(inspect&&!menu){
-                float iw=InspectorWidth,ix=w-iw;Panel(new Rect(ix,132,iw,world.height));scroll=GUI.BeginScrollView(new Rect(ix+8,140,iw-16,world.height-16),scroll,new Rect(0,0,iw-43,1080));float content=iw-55;
-                Text(new Rect(6,4,content,34),"One rule at a time",true);
-                Text(new Rect(6,50,content,62),(kind==0?"Pressure penalty":kind==1?"Exposure penalty":kind==2?job==0?"Formation spacing (m)":job==2?"Regroup radius (m)":"Readiness barrier":kind==3?job==1?"Smoke opacity per cell":"Sight radius (cells)":job==0?"Range (hex steps)":job==1?"Diagonal probe offset":"Terrain costs fixed")+": "+setting.ToString("0.##"));
-                GUI.enabled=!(kind==2&&job==1||kind==4&&job==2);if(Button(new Rect(6,118,content/2-4,38),"− smaller"))Tune(-1);if(Button(new Rect(10+content/2,118,content/2-4,38),"+ larger"))Tune(1);GUI.enabled=true;
-                if(Button(new Rect(6,168,content,40),"Apply stress [F]"))Stress();Text(new Rect(6,228,content,830),Why());GUI.EndScrollView();
-            }
-            if(menu){Panel(new Rect(0,132,w,h-132));float ch=((LabScenes.Names.Length+1)/2)*42+16;menuScroll=GUI.BeginScrollView(new Rect(16,140,w-32,h-152),menuScroll,new Rect(0,0,w-60,ch));for(int i=0;i<LabScenes.Names.Length;i++)if(Button(new Rect((i%2)*(w-68)/2f,8+(i/2)*42,(w-80)/2f,38),(i==menuIndex?"> ":"")+LabScenes.Titles[i],i==menuIndex))SceneManager.LoadScene(LabScenes.Names[i]);GUI.EndScrollView();}
+            PixelWidth=Screen.width;PixelHeight=Screen.height;UiScale=Mathf.Max(1,Mathf.Min(PixelWidth/1280f,PixelHeight/720f));
+            var oldMatrix=GUI.matrix;GUI.matrix=Matrix4x4.Scale(new Vector3(UiScale,UiScale,1));Styles();
+            renderedWidth=Mathf.RoundToInt(PixelWidth/UiScale);renderedHeight=Mathf.RoundToInt(PixelHeight/UiScale);
+            float w=renderedWidth,h=renderedHeight;FrameScene();Pointer(Event.current,SceneRect);
+            Panel(new Rect(0,0,w,90));Text(new Rect(18,10,w-310,32),Names[kind],true);
+            if(Button(new Rect(w-294,8,170,36),inspect?"Task / guide [I]":"How / why [I]"))inspect=!inspect;
+            if(Button(new Rect(w-114,8,100,36),"All labs [M]"))OpenMenu();
+            for(int i=0;i<3;i++)if(Button(new Rect(12+i*(w-24)/3f,50,(w-36)/3f,36),Jobs[kind][i],i==job))Select(i);
+            Panel(new Rect(Sidebar,90,w-Sidebar,100));
+            if(comparison){Text(new Rect(Sidebar+12,94,(w-Sidebar)/2-20,48),"TEST: "+(failure?Card.Shortcut:Card.Reference));Text(new Rect(Sidebar+(w-Sidebar)/2+6,94,(w-Sidebar)/2-18,48),"REFERENCE: "+Card.Reference);}
+            else Text(new Rect(Sidebar+12,94,w-Sidebar-24,48),"METHOD: "+(failure?Card.Shortcut:Card.Reference));
+            CameraControls();
+            Panel(new Rect(0,90,Sidebar,h-90-FooterHeight));
+            float content=Sidebar-36,sy=4;
+            scroll=GUI.BeginScrollView(new Rect(6,96,Sidebar-12,h-102-FooterHeight),scroll,new Rect(0,0,Sidebar-32,sidebarContent));
+            void Paragraph(string value,bool large=false){float height=Mathf.Max(26,(large?heading:label).CalcHeight(new GUIContent(value),content-10));Text(new Rect(6,sy,content-10,height),value,large);sy+=height+12;}
+            Paragraph("YOUR TASK",true);Paragraph(Card.Goal);Paragraph("DO  "+Card.Do);Paragraph("LOOK FOR  "+Card.Watch);
+            if(kind==1){for(int pad=0;pad<4;pad++){if(Button(new Rect(6+(pad%2)*(content-6)/2,sy+(pad/2)*44,(content-14)/2,38),"Shelter "+(pad+1),inspected==pad)){inspected=pad;Pose();}}sy+=96;}
+            Paragraph("CURRENT RESULT",true);Paragraph(Evidence(0));if(comparison){Paragraph("REFERENCE RESULT",true);Paragraph(Evidence(1));}
+            Paragraph((kind==0?"Danger cost":kind==1?"Exposure penalty":kind==2?"Formation setting":kind==3?"Sight / smoke setting":"Grid setting")+": "+setting.ToString("0.##"));
+            GUI.enabled=!(kind==2&&job==1||kind==4&&job==2);if(Button(new Rect(6,sy,(content-16)/2,38),"− smaller"))Tune(-1);if(Button(new Rect(10+(content-16)/2,sy,(content-16)/2,38),"+ larger"))Tune(1);GUI.enabled=true;sy+=50;
+            if(Button(new Rect(6,sy,content-10,58),(stress?"Undo: ":"Try: ")+Card.Difficulty))Stress();sy+=70;
+            if(inspect){Paragraph("CONTROLS",true);Paragraph(InputHint()+". Space steps; P runs/pause; Home resets the view.");Paragraph("HOW / WHY",true);Paragraph(Why());}else Paragraph("Open How / why for the model, limits and Unity mapping.");
+            sidebarContent=sy+8;GUI.EndScrollView();
+            Panel(new Rect(0,h-FooterHeight,w,FooterHeight));float bw=(w-42)/4f,y=h-98;
+            if(Button(new Rect(12,y,bw,42),running?"Pause":Card.Action))Demonstrate();
+            if(Button(new Rect(18+bw,y,bw,42),comparison?"Focus current":"Compare methods [C]")){if(comparison)SetComparison(false);else CompareMethods();}
+            if(Button(new Rect(24+2*bw,y,bw,42),failure?"Use reference rule":"How / why")){if(failure)Prepare(true);else inspect=!inspect;}
+            if(Button(new Rect(30+3*bw,y,bw,42),"Reset scenario [R]"))Select(job);
+            Text(new Rect(16,h-50,w-32,46),comparison&&!failure?"Both use "+Card.Reference+"; matching results are expected.":comparison?"Same inputs, named methods. Inspect their results in the task panel.":"Drag the highlighted control. Detail brings it closer; Overview returns to the whole task.");
+            if(menu){Panel(new Rect(0,90,w,h-90));menuScroll=GUI.BeginScrollView(new Rect(12,96,w-24,h-108),menuScroll,new Rect(0,0,w-48,((LabScenes.Names.Length+1)/2)*42+16));for(int i=0;i<LabScenes.Names.Length;i++)if(Button(new Rect(i%2*(w-52)/2f,4+i/2*42,(w-64)/2f,38),(i==menuIndex?"> ":"")+LabScenes.Titles[i],i==menuIndex))SceneManager.LoadScene(LabScenes.Names[i]);GUI.EndScrollView();}
+            GUI.matrix=oldMatrix;
         }
         void OnDestroy(){if(paper)Destroy(paper);if(hover)Destroy(hover);if(active)Destroy(active);}
     }

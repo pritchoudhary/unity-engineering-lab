@@ -1,0 +1,1733 @@
+TAP version 13
+# Subtest: authored clips wrap continuously and preserve all finite channels
+ok 1 - authored clips wrap continuously and preserve all finite channels
+  ---
+  duration_ms: 5.022792
+  type: 'test'
+  ...
+# Subtest: pose blend endpoints and convex channel bounds hold across weights
+ok 2 - pose blend endpoints and convex channel bounds hold across weights
+  ---
+  duration_ms: 0.429375
+  type: 'test'
+  ...
+# Subtest: shared phase preserves the fixed comparison while independent clip clocks drift
+ok 3 - shared phase preserves the fixed comparison while independent clip clocks drift
+  ---
+  duration_ms: 3.159833
+  type: 'test'
+  ...
+# Subtest: a pure endpoint clip is valid blending but does not meet the two-clip learning brief
+ok 4 - a pure endpoint clip is valid blending but does not meet the two-clip learning brief
+  ---
+  duration_ms: 1.651625
+  type: 'test'
+  ...
+# Subtest: upper-body masking preserves the entire walking lower body at every phase
+ok 5 - upper-body masking preserves the entire walking lower body at every phase
+  ---
+  duration_ms: 1.200083
+  type: 'test'
+  ...
+# Subtest: unmasked aim reaches the aim angle but replaces walking feet
+ok 6 - unmasked aim reaches the aim angle but replaces walking feet
+  ---
+  duration_ms: 0.374125
+  type: 'test'
+  ...
+# Subtest: a weak aim layer leaves aim error even when the mask protects the gait
+ok 7 - a weak aim layer leaves aim error even when the mask protects the gait
+  ---
+  duration_ms: 0.374625
+  type: 'test'
+  ...
+# Subtest: reaction envelope has exact attack and recovery keys and stays bounded
+ok 8 - reaction envelope has exact attack and recovery keys and stays bounded
+  ---
+  duration_ms: 0.192958
+  type: 'test'
+  ...
+# Subtest: additive hit reactions recover to the base; absolute override leaves a bias
+ok 9 - additive hit reactions recover to the base; absolute override leaves a bias
+  ---
+  duration_ms: 0.860792
+  type: 'test'
+  ...
+# Subtest: zero reaction weight preserves the base independently of composition mode
+ok 10 - zero reaction weight preserves the base independently of composition mode
+  ---
+  duration_ms: 0.8605
+  type: 'test'
+  ...
+# Subtest: all demonstrations are reproducible and have meaningful success/failure presets
+ok 11 - all demonstrations are reproducible and have meaningful success/failure presets
+  ---
+  duration_ms: 6.541084
+  type: 'test'
+  ...
+# Subtest: unknown jobs, incomplete poses and invalid controls fail explicitly
+ok 12 - unknown jobs, incomplete poses and invalid controls fail explicitly
+  ---
+  duration_ms: 0.338291
+  type: 'test'
+  ...
+# Subtest: an absent or imperceptible reaction does not bypass the visible-layer learning task
+ok 13 - an absent or imperceptible reaction does not bypass the visible-layer learning task
+  ---
+  duration_ms: 1.36575
+  type: 'test'
+  ...
+# Subtest: the fixed reference remains invariant when changing only the suspect composition rule
+ok 14 - the fixed reference remains invariant when changing only the suspect composition rule
+  ---
+  duration_ms: 2.505042
+  type: 'test'
+  ...
+# Subtest: interior sampling captures a clock mismatch hidden by a single end frame
+ok 15 - interior sampling captures a clock mismatch hidden by a single end frame
+  ---
+  duration_ms: 0.810917
+  type: 'test'
+  ...
+# Subtest: browser ballistics matches 900 independently executed C\# cases
+ok 16 - browser ballistics matches 900 independently executed C\# cases
+  ---
+  duration_ms: 10.484083
+  type: 'test'
+  ...
+# Subtest: fixed-target reachability agrees with closed form, including tangent and vertical roots
+ok 17 - fixed-target reachability agrees with closed form, including tangent and vertical roots
+  ---
+  duration_ms: 2.595792
+  type: 'test'
+  ...
+# Subtest: timed fuse, budget, and cover remain different constraints
+ok 18 - timed fuse, budget, and cover remain different constraints
+  ---
+  duration_ms: 0.1965
+  type: 'test'
+  ...
+# Subtest: moving interception beats current-position aiming; impossible and horizon cases reject
+ok 19 - moving interception beats current-position aiming; impossible and horizon cases reject
+  ---
+  duration_ms: 0.125916
+  type: 'test'
+  ...
+# Subtest: constructed moving-target trajectories provide 1000 independent feasible interception checks
+ok 20 - constructed moving-target trajectories provide 1000 independent feasible interception checks
+  ---
+  duration_ms: 15.05
+  type: 'test'
+  ...
+# Subtest: each learning challenge requires a meaningful change and keeps its controlled inputs fixed
+ok 21 - each learning challenge requires a meaningful change and keeps its controlled inputs fixed
+  ---
+  duration_ms: 0.417084
+  type: 'test'
+  ...
+# Subtest: supported control corners produce finite measurements and bounded inspection positions
+ok 22 - supported control corners produce finite measurements and bounded inspection positions
+  ---
+  duration_ms: 2.678167
+  type: 'test'
+  ...
+# Subtest: invalid inputs fail explicitly before entering the root solver
+ok 23 - invalid inputs fail explicitly before entering the root solver
+  ---
+  duration_ms: 0.344458
+  type: 'test'
+  ...
+# Subtest: closing and receding playback ends at the hit and holds both objects together afterward
+ok 24 - closing and receding playback ends at the hit and holds both objects together afterward
+  ---
+  duration_ms: 0.405458
+  type: 'test'
+  ...
+# Subtest: native behavior checks and 648 cross-language snapshots after identical world events
+ok 25 - native behavior checks and 648 cross-language snapshots after identical world events
+  ---
+  duration_ms: 1565.343916
+  type: 'test'
+  ...
+# Subtest: reactive priority preempts an indefinitely running patrol; memory selector demonstrates starvation
+ok 26 - reactive priority preempts an indefinitely running patrol; memory selector demonstrates starvation
+  ---
+  duration_ms: 3.554042
+  type: 'test'
+  ...
+# Subtest: clearing the sensor aborts an in-progress response and returns to patrol
+ok 27 - clearing the sensor aborts an in-progress response and returns to patrol
+  ---
+  duration_ms: 0.240375
+  type: 'test'
+  ...
+# Subtest: confirmation delays are decision ticks and do not confirm a brief false alarm
+ok 28 - confirmation delays are decision ticks and do not confirm a brief false alarm
+  ---
+  duration_ms: 0.075583
+  type: 'test'
+  ...
+# Subtest: rescue without a kit blocks treatment independently of parent policy
+ok 29 - rescue without a kit blocks treatment independently of parent policy
+  ---
+  duration_ms: 0.188208
+  type: 'test'
+  ...
+# Subtest: lost kit during treatment aborts its progress before restarting the rescue
+ok 30 - lost kit during treatment aborts its progress before restarting the rescue
+  ---
+  duration_ms: 0.075458
+  type: 'test'
+  ...
+# Subtest: empty supply produces a visible terminal failure until an explicit retry
+ok 31 - empty supply produces a visible terminal failure until an explicit retry
+  ---
+  duration_ms: 0.059042
+  type: 'test'
+  ...
+# Subtest: repair retry budget succeeds exactly on the third attempt for two repeatable faults
+ok 32 - repair retry budget succeeds exactly on the third attempt for two repeatable faults
+  ---
+  duration_ms: 0.062583
+  type: 'test'
+  ...
+# Subtest: retry exhaustion is terminal, not a new infinite root retry loop
+ok 33 - retry exhaustion is terminal, not a new infinite root retry loop
+  ---
+  duration_ms: 0.050834
+  type: 'test'
+  ...
+# Subtest: live-power restoration is guarded at the leaf, and reactive isolation prevents an unsafe attempt
+ok 34 - live-power restoration is guarded at the leaf, and reactive isolation prevents an unsafe attempt
+  ---
+  duration_ms: 0.268708
+  type: 'test'
+  ...
+# Subtest: all case/setting corners have bounded finite state and deterministic resets
+ok 35 - all case/setting corners have bounded finite state and deterministic resets
+  ---
+  duration_ms: 9.930959
+  type: 'test'
+  ...
+# Subtest: reject unknown applications, invalid tunables, inputs and tick budgets
+ok 36 - reject unknown applications, invalid tunables, inputs and tick budgets
+  ---
+  duration_ms: 0.56775
+  type: 'test'
+  ...
+# Subtest: missing knowledge is unknown, never world truth
+ok 37 - missing knowledge is unknown, never world truth
+  ---
+  duration_ms: 1.071
+  type: 'test'
+  ...
+# Subtest: expiry uses observation age with exclusive TTL boundary
+ok 38 - expiry uses observation age with exclusive TTL boundary
+  ---
+  duration_ms: 0.209875
+  type: 'test'
+  ...
+# Subtest: long memory continues stale investigation; expiration does not reveal the hidden target
+ok 39 - long memory continues stale investigation; expiration does not reveal the hidden target
+  ---
+  duration_ms: 0.2355
+  type: 'test'
+  ...
+# Subtest: reports delivered late do not get a new observation lifetime
+ok 40 - reports delivered late do not get a new observation lifetime
+  ---
+  duration_ms: 0.057417
+  type: 'test'
+  ...
+# Subtest: latest observation wins over out-of-order delivery
+ok 41 - latest observation wins over out-of-order delivery
+  ---
+  duration_ms: 0.124
+  type: 'test'
+  ...
+# Subtest: same-tick revision resolves replacement deterministically; future timestamp rejected
+ok 42 - same-tick revision resolves replacement deterministically; future timestamp rejected
+  ---
+  duration_ms: 0.0485
+  type: 'test'
+  ...
+# Subtest: short resource lease releases abandoned ownership and collection is single-use
+ok 43 - short resource lease releases abandoned ownership and collection is single-use
+  ---
+  duration_ms: 0.100708
+  type: 'test'
+  ...
+# Subtest: cached resource report never authorizes consuming absent stock
+ok 44 - cached resource report never authorizes consuming absent stock
+  ---
+  duration_ms: 0.046667
+  type: 'test'
+  ...
+# Subtest: short memory can stop a recovery even after lease expires
+ok 45 - short memory can stop a recovery even after lease expires
+  ---
+  duration_ms: 0.241292
+  type: 'test'
+  ...
+# Subtest: deterministic stress respects stock, pending deliveries and memory bounds
+ok 46 - deterministic stress respects stock, pending deliveries and memory bounds
+  ---
+  duration_ms: 8.849542
+  type: 'test'
+  ...
+# Subtest: 153 actual compiled C\# samples match browser position, velocity and contact events
+ok 47 - 153 actual compiled C\# samples match browser position, velocity and contact events
+  ---
+  duration_ms: 2.586625
+  type: 'test'
+  ...
+# Subtest: drop: exact freefall and first impact use metres and seconds
+ok 48 - drop: exact freefall and first impact use metres and seconds
+  ---
+  duration_ms: 0.539291
+  type: 'test'
+  ...
+# Subtest: drop: rebound apex follows e squared times drop height
+ok 49 - drop: rebound apex follows e squared times drop height
+  ---
+  duration_ms: 0.138292
+  type: 'test'
+  ...
+# Subtest: drop: inelastic settles without penetrating and elastic loses no apex height
+ok 50 - drop: inelastic settles without penetrating and elastic loses no apex height
+  ---
+  duration_ms: 1.168917
+  type: 'test'
+  ...
+# Subtest: drop: zero is not substituted by a default restitution
+ok 51 - drop: zero is not substituted by a default restitution
+  ---
+  duration_ms: 0.231625
+  type: 'test'
+  ...
+# Subtest: slide: horizontal friction stopping distance is v squared over two mu g
+ok 52 - slide: horizontal friction stopping distance is v squared over two mu g
+  ---
+  duration_ms: 0.544667
+  type: 'test'
+  ...
+# Subtest: slide: after stopping crate cannot reverse uphill
+ok 53 - slide: after stopping crate cannot reverse uphill
+  ---
+  duration_ms: 0.451417
+  type: 'test'
+  ...
+# Subtest: slide: frictionless slope accelerates and has no claimed stopping distance
+ok 54 - slide: frictionless slope accelerates and has no claimed stopping distance
+  ---
+  duration_ms: 0.391625
+  type: 'test'
+  ...
+# Subtest: slide: static threshold holds a released resting load
+ok 55 - slide: static threshold holds a released resting load
+  ---
+  duration_ms: 0.21625
+  type: 'test'
+  ...
+# Subtest: slide: stress breaches the 2.5m bay while default stops
+ok 56 - slide: stress breaches the 2.5m bay while default stops
+  ---
+  duration_ms: 0.589333
+  type: 'test'
+  ...
+# Subtest: impact: identical elastic masses exchange velocities
+ok 57 - impact: identical elastic masses exchange velocities
+  ---
+  duration_ms: 0.500917
+  type: 'test'
+  ...
+# Subtest: impact: e zero gives common velocity and preserves momentum
+ok 58 - impact: e zero gives common velocity and preserves momentum
+  ---
+  duration_ms: 0.902292
+  type: 'test'
+  ...
+# Subtest: impact: heavy receiving cart can reverse the launcher
+ok 59 - impact: heavy receiving cart can reverse the launcher
+  ---
+  duration_ms: 0.234084
+  type: 'test'
+  ...
+# Subtest: impact: no impulse occurs before contact
+ok 60 - impact: no impulse occurs before contact
+  ---
+  duration_ms: 0.038417
+  type: 'test'
+  ...
+# Subtest: impact: stationary carts never invent an impact
+ok 61 - impact: stationary carts never invent an impact
+  ---
+  duration_ms: 0.033708
+  type: 'test'
+  ...
+# Subtest: all bounded mass/restitution sweeps conserve momentum and do not add kinetic energy
+ok 62 - all bounded mass/restitution sweeps conserve momentum and do not add kinetic energy
+  ---
+  duration_ms: 7.171792
+  type: 'test'
+  ...
+# Subtest: fixed reference uses declared e0.4, friction0.35, receiving mass2kg and preserves shared inputs
+ok 63 - fixed reference uses declared e0.4, friction0.35, receiving mass2kg and preserves shared inputs
+  ---
+  duration_ms: 0.088875
+  type: 'test'
+  ...
+# Subtest: all three application recipes are deterministic bounded 481-sample traces
+ok 64 - all three application recipes are deterministic bounded 481-sample traces
+  ---
+  duration_ms: 4.353958
+  type: 'test'
+  ...
+# Subtest: invalid settings reject rather than silently clamp NaN or unsupported inputs
+ok 65 - invalid settings reject rather than silently clamp NaN or unsupported inputs
+  ---
+  duration_ms: 0.243542
+  type: 'test'
+  ...
+# Subtest: 28 actual compiled C\# coordinate cases match validity, acceptance and application-specific geometry/evidence
+ok 66 - 28 actual compiled C\# coordinate cases match validity, acceptance and application-specific geometry/evidence
+  ---
+  duration_ms: 5.77975
+  type: 'test'
+  ...
+# Subtest: translation, scale and rotation have different point/vector/direction meanings
+ok 67 - translation, scale and rotation have different point/vector/direction meanings
+  ---
+  duration_ms: 0.999584
+  type: 'test'
+  ...
+# Subtest: inverse round trips over independently expanded affine coefficients, reflected and unequal scales
+ok 68 - inverse round trips over independently expanded affine coefficients, reflected and unequal scales
+  ---
+  duration_ms: 3.72125
+  type: 'test'
+  ...
+# Subtest: offset task requires origin and scale, and inverse solve aligns actual landing
+ok 69 - offset task requires origin and scale, and inverse solve aligns actual landing
+  ---
+  duration_ms: 0.816375
+  type: 'test'
+  ...
+# Subtest: socket affine pose aligns actual transformed geometric tangent including reflected scales
+ok 70 - socket affine pose aligns actual transformed geometric tangent including reflected scales
+  ---
+  duration_ms: 4.960792
+  type: 'test'
+  ...
+# Subtest: position-only docking can have zero gap and still fail orientation
+ok 71 - position-only docking can have zero gap and still fail orientation
+  ---
+  duration_ms: 0.226542
+  type: 'test'
+  ...
+# Subtest: camera basis normalized ground move has orthogonal axes and does not scale speed with pitch
+ok 72 - camera basis normalized ground move has orthogonal axes and does not scale speed with pitch
+  ---
+  duration_ms: 0.63425
+  type: 'test'
+  ...
+# Subtest: camera world axes and raw diagonal reveal different failures
+ok 73 - camera world axes and raw diagonal reveal different failures
+  ---
+  duration_ms: 0.131
+  type: 'test'
+  ...
+# Subtest: singular inverses and vertical projection are explicit invalid results without accepting zero evidence
+ok 74 - singular inverses and vertical projection are explicit invalid results without accepting zero evidence
+  ---
+  duration_ms: 0.439291
+  type: 'test'
+  ...
+# Subtest: invalid inputs rejected and evaluation does not mutate options
+ok 75 - invalid inputs rejected and evaluation does not mutate options
+  ---
+  duration_ms: 0.805541
+  type: 'test'
+  ...
+# Subtest: 27 actual compiled C\# dungeon cases match JS occupancy, component labels, stateful routes and all metrics
+ok 76 - 27 actual compiled C\# dungeon cases match JS occupancy, component labels, stateful routes and all metrics
+  ---
+  duration_ms: 10.534375
+  type: 'test'
+  ...
+# Subtest: each generator is deterministic, preserves controls and yields measurable default and stress outcomes
+ok 77 - each generator is deterministic, preserves controls and yields measurable default and stress outcomes
+  ---
+  duration_ms: 6.146708
+  type: 'test'
+  ...
+# Subtest: 200 seeds per application match independent connected-components and inventory-state oracles
+ok 78 - 200 seeds per application match independent connected-components and inventory-state oracles
+  ---
+  duration_ms: 232.297
+  type: 'test'
+  ...
+# Subtest: room graph links connect chambers incrementally and corridor widths consume explicit additional floor
+ok 79 - room graph links connect chambers incrementally and corridor widths consume explicit additional floor
+  ---
+  duration_ms: 40.3435
+  type: 'test'
+  ...
+# Subtest: room count truncates generation and excess links are capped without inventing chambers
+ok 80 - room count truncates generation and excess links are capped without inventing chambers
+  ---
+  duration_ms: 0.282917
+  type: 'test'
+  ...
+# Subtest: cave majority updates are synchronous, retain option discards other components and never claims a sealed cave is usable
+ok 81 - cave majority updates are synchronous, retain option discards other components and never claims a sealed cave is usable
+  ---
+  duration_ms: 5.68575
+  type: 'test'
+  ...
+# Subtest: geometric connectivity cannot certify key-lock reachability, including own-door and duplicate-key placement
+ok 82 - geometric connectivity cannot certify key-lock reachability, including own-door and duplicate-key placement
+  ---
+  duration_ms: 0.595667
+  type: 'test'
+  ...
+# Subtest: optional bypass is detected even when an otherwise valid two-key route still exists
+ok 83 - optional bypass is detected even when an otherwise valid two-key route still exists
+  ---
+  duration_ms: 0.803875
+  type: 'test'
+  ...
+# Subtest: every returned route is cardinal, starts at source, terminates at exit and reports edge length
+ok 84 - every returned route is cardinal, starts at source, terminates at exit and reports edge length
+  ---
+  duration_ms: 41.853166
+  type: 'test'
+  ...
+# Subtest: bounded controls reject NaN, noninteger and unknown inputs without silently changing the problem
+ok 85 - bounded controls reject NaN, noninteger and unknown inputs without silently changing the problem
+  ---
+  duration_ms: 0.683417
+  type: 'test'
+  ...
+# Subtest: intro exact response matches an independently integrated ODE across all feels
+ok 86 - intro exact response matches an independently integrated ODE across all feels
+  ---
+  duration_ms: 8.757
+  type: 'test'
+  ...
+# Subtest: worker calculations preserve all nine briefs and reuse fixed reference when only the tunable changes
+ok 87 - worker calculations preserve all nine briefs and reuse fixed reference when only the tunable changes
+  ---
+  duration_ms: 274.260375
+  type: 'test'
+  ...
+# Subtest: rapid inputs keep only the latest pending job and never accept stale results or late disposal messages
+ok 88 - rapid inputs keep only the latest pending job and never accept stale results or late disposal messages
+  ---
+  duration_ms: 0.160792
+  type: 'test'
+  ...
+# Subtest: frame timestamps before the registration time hold the initial pose, with bounded resume and terminal hold
+ok 89 - frame timestamps before the registration time hold the initial pose, with bounded resume and terminal hold
+  ---
+  duration_ms: 0.090083
+  type: 'test'
+  ...
+# Subtest: native geometry: analytical queries, randomized containment and area, invalid polygons and field clearance
+ok 90 - native geometry: analytical queries, randomized containment and area, invalid polygons and field clearance
+  ---
+  duration_ms: 1308.750875
+  type: 'test'
+  ...
+# Subtest: two-bone solutions preserve both lengths across the annulus, roots and bend signs
+ok 91 - two-bone solutions preserve both lengths across the annulus, roots and bend signs
+  ---
+  duration_ms: 4.484875
+  type: 'test'
+  ...
+# Subtest: coincident, inner, outer and straight boundaries are finite without stretching
+ok 92 - coincident, inner, outer and straight boundaries are finite without stretching
+  ---
+  duration_ms: 0.18275
+  type: 'test'
+  ...
+# Subtest: bend changes the middle joint without changing a reachable endpoint
+ok 93 - bend changes the middle joint without changing a reachable endpoint
+  ---
+  duration_ms: 0.1835
+  type: 'test'
+  ...
+# Subtest: surface-aligned feet contact the plane, whereas flat feet penetrate a slope
+ok 94 - surface-aligned feet contact the plane, whereas flat feet penetrate a slope
+  ---
+  duration_ms: 0.146166
+  type: 'test'
+  ...
+# Subtest: unreachable legs cannot be accepted by correcting only sole orientation
+ok 95 - unreachable legs cannot be accepted by correcting only sole orientation
+  ---
+  duration_ms: 0.103666
+  type: 'test'
+  ...
+# Subtest: CCD keeps local stops and link lengths at every sweep across a target grid
+ok 96 - CCD keeps local stops and link lengths at every sweep across a target grid
+  ---
+  duration_ms: 7.640083
+  type: 'test'
+  ...
+# Subtest: CCD reference is reproducible and never relabels an unsolved target reachable
+ok 97 - CCD reference is reproducible and never relabels an unsolved target reachable
+  ---
+  duration_ms: 2.799791
+  type: 'test'
+  ...
+# Subtest: invalid finite/length/budget inputs are rejected before solving
+ok 98 - invalid finite/length/budget inputs are rejected before solving
+  ---
+  duration_ms: 0.599833
+  type: 'test'
+  ...
+# Subtest: all jobs have repeatable default success and a meaningful stress failure
+ok 99 - all jobs have repeatable default success and a meaningful stress failure
+  ---
+  duration_ms: 0.726334
+  type: 'test'
+  ...
+# Subtest: visible starting poses keep the solver lengths and obey the same robot seed limits
+ok 100 - visible starting poses keep the solver lengths and obey the same robot seed limits
+  ---
+  duration_ms: 0.518083
+  type: 'test'
+  ...
+# Subtest: native assertions and 1008 exact knowledge snapshots match browser model
+ok 101 - native assertions and 1008 exact knowledge snapshots match browser model
+  ---
+  duration_ms: 1292.946834
+  type: 'test'
+  ...
+# Subtest: every slider combination keeps full response and stage geometry in view
+ok 102 - every slider combination keeps full response and stage geometry in view
+  ---
+  duration_ms: 2538.302292
+  type: 'test'
+  ...
+# Subtest: manual inspection selects the actual reversal or second impact
+ok 103 - manual inspection selects the actual reversal or second impact
+  ---
+  duration_ms: 0.334084
+  type: 'test'
+  ...
+# Subtest: 108 compiled C\#/JS cases agree on every field value, route, entry cost total and hard guard
+ok 104 - 108 compiled C\#/JS cases agree on every field value, route, entry cost total and hard guard
+  ---
+  duration_ms: 22.012958
+  type: 'test'
+  ...
+# Subtest: three applications produce measured weighted detours against the same-policy distance reference
+ok 105 - three applications produce measured weighted detours against the same-policy distance reference
+  ---
+  duration_ms: 9.2435
+  type: 'test'
+  ...
+# Subtest: zero weight is distance routing; moving class changes hard reachability rather than merely scores
+ok 106 - zero weight is distance routing; moving class changes hard reachability rather than merely scores
+  ---
+  duration_ms: 0.865542
+  type: 'test'
+  ...
+# Subtest: hazard cutoff is inclusive and shared by both routes; penalty cannot override exclusion
+ok 107 - hazard cutoff is inclusive and shared by both routes; penalty cannot override exclusion
+  ---
+  duration_ms: 1.439125
+  type: 'test'
+  ...
+# Subtest: repeatable wall stress disconnects all applications; repairing one cell propagates restored costs
+ok 108 - repeatable wall stress disconnects all applications; repairing one cell propagates restored costs
+  ---
+  duration_ms: 2.298417
+  type: 'test'
+  ...
+# Subtest: destination entry semantics: goal has field zero, final move pays goal cost, start fee is excluded
+ok 109 - destination entry semantics: goal has field zero, final move pays goal cost, start fee is excluded
+  ---
+  duration_ms: 0.181208
+  type: 'test'
+  ...
+# Subtest: goal blocked returns an all-infinite field; blocked start preserves field for other legal starts
+ok 110 - goal blocked returns an all-infinite field; blocked start preserves field for other legal starts
+  ---
+  duration_ms: 0.265625
+  type: 'test'
+  ...
+# Subtest: all reachable cells satisfy Bellman recurrence and independent shortest-path oracle after seeded paint
+ok 111 - all reachable cells satisfy Bellman recurrence and independent shortest-path oracle after seeded paint
+  ---
+  duration_ms: 52.818666
+  type: 'test'
+  ...
+# Subtest: deterministic ties, immutable brushes and malformed controls remain bounded
+ok 112 - deterministic ties, immutable brushes and malformed controls remain bounded
+  ---
+  duration_ms: 1.654917
+  type: 'test'
+  ...
+# Subtest: compiled C\# and JS agree for 36 application cases, all field samples, masks and full wind trajectories
+ok 113 - compiled C\# and JS agree for 36 application cases, all field samples, masks and full wind trajectories
+  ---
+  duration_ms: 88.334583
+  type: 'test'
+  ...
+# Subtest: integer hash agrees with independent BigInt modular arithmetic, including negative coordinates
+ok 114 - integer hash agrees with independent BigInt modular arithmetic, including negative coordinates
+  ---
+  duration_ms: 1.956958
+  type: 'test'
+  ...
+# Subtest: one octave interpolates known lattice values with smoothstep weights
+ok 115 - one octave interpolates known lattice values with smoothstep weights
+  ---
+  duration_ms: 0.315334
+  type: 'test'
+  ...
+# Subtest: seeded samples are bounded, reproducible and continuous across lattice boundaries
+ok 116 - seeded samples are bounded, reproducible and continuous across lattice boundaries
+  ---
+  duration_ms: 12.46825
+  type: 'test'
+  ...
+# Subtest: height gain scales relief and slopes without changing noise, mask or wind
+ok 117 - height gain scales relief and slopes without changing noise, mask or wind
+  ---
+  duration_ms: 2.279875
+  type: 'test'
+  ...
+# Subtest: mask thresholds are inclusive, monotonic and count cardinal connected components
+ok 118 - mask thresholds are inclusive, monotonic and count cardinal connected components
+  ---
+  duration_ms: 4.530958
+  type: 'test'
+  ...
+# Subtest: zero wind follows analytic constant-heading motion and strength scales sampled vectors
+ok 119 - zero wind follows analytic constant-heading motion and strength scales sampled vectors
+  ---
+  duration_ms: 0.437375
+  type: 'test'
+  ...
+# Subtest: fixed-step wind integration converges and compensation is feasible without zeroing the field
+ok 120 - fixed-step wind integration converges and compensation is feasible without zeroing the field
+  ---
+  duration_ms: 2.192833
+  type: 'test'
+  ...
+# Subtest: default and stress inputs expose real terrain, wind and mask trade-offs
+ok 121 - default and stress inputs expose real terrain, wind and mask trade-offs
+  ---
+  duration_ms: 3.276375
+  type: 'test'
+  ...
+# Subtest: invalid controls and integration budgets reject rather than silently changing semantics
+ok 122 - invalid controls and integration budgets reject rather than silently changing semantics
+  ---
+  duration_ms: 1.7975
+  type: 'test'
+  ...
+# Subtest: mask fragmentation agrees with an independent disjoint-set count across seeds and thresholds
+ok 123 - mask fragmentation agrees with an independent disjoint-set count across seeds and thresholds
+  ---
+  duration_ms: 20.720625
+  type: 'test'
+  ...
+# Subtest: three native solvers match 2148 JavaScript solver cases
+ok 124 - three native solvers match 2148 JavaScript solver cases
+  ---
+  duration_ms: 1546.879292
+  type: 'test'
+  ...
+# Subtest: three state-planning domains reach goals through legal actions at lower cost than fewest steps
+ok 125 - three state-planning domains reach goals through legal actions at lower cost than fewest steps
+  ---
+  duration_ms: 6.485625
+  type: 'test'
+  ...
+# Subtest: changed world rejects stale plan action and replanning repairs it
+ok 126 - changed world rejects stale plan action and replanning repairs it
+  ---
+  duration_ms: 0.693875
+  type: 'test'
+  ...
+# Subtest: cheap direct action changes best plan; a disabled action is excluded
+ok 127 - cheap direct action changes best plan; a disabled action is excluded
+  ---
+  duration_ms: 0.395166
+  type: 'test'
+  ...
+# Subtest: safe schedules avoid every modeled conflict in all three applications
+ok 128 - safe schedules avoid every modeled conflict in all three applications
+  ---
+  duration_ms: 4.070792
+  type: 'test'
+  ...
+# Subtest: half-open workbench intervals permit touching only with zero clearance
+ok 129 - half-open workbench intervals permit touching only with zero clearance
+  ---
+  duration_ms: 0.0855
+  type: 'test'
+  ...
+# Subtest: same-direction bridge platoons can overlap occupancy, opposing traffic cannot
+ok 130 - same-direction bridge platoons can overlap occupancy, opposing traffic cannot
+  ---
+  duration_ms: 0.059084
+  type: 'test'
+  ...
+# Subtest: dock schedules remain inside authored tide windows; unsafe choices expose conflicts
+ok 131 - dock schedules remain inside authored tide windows; unsafe choices expose conflicts
+  ---
+  duration_ms: 0.080584
+  type: 'test'
+  ...
+# Subtest: courier global assignment beats locally nearest greedy pairing
+ok 132 - courier global assignment beats locally nearest greedy pairing
+  ---
+  duration_ms: 0.286666
+  type: 'test'
+  ...
+# Subtest: specialist harvesting needs global feasibility; greedy strands a worker
+ok 133 - specialist harvesting needs global feasibility; greedy strands a worker
+  ---
+  duration_ms: 0.284375
+  type: 'test'
+  ...
+# Subtest: assignment optimum matches a separate brute force enumeration and reports infeasibility
+ok 134 - assignment optimum matches a separate brute force enumeration and reports infeasibility
+  ---
+  duration_ms: 6.395
+  type: 'test'
+  ...
+# Subtest: browser route lengths agree with 24 compiled C\# spatial planner cases
+ok 135 - browser route lengths agree with 24 compiled C\# spatial planner cases
+  ---
+  duration_ms: 5.028583
+  type: 'test'
+  ...
+# Subtest: A* and Dijkstra match an independent weighted shortest-path oracle
+ok 136 - A* and Dijkstra match an independent weighted shortest-path oracle
+  ---
+  duration_ms: 24.716459
+  type: 'test'
+  ...
+# Subtest: terrain lesson distinguishes cheapest cost from fewest steps
+ok 137 - terrain lesson distinguishes cheapest cost from fewest steps
+  ---
+  duration_ms: 0.491125
+  type: 'test'
+  ...
+# Subtest: gate closure replans or explicitly reports no route without mutating the map
+ok 138 - gate closure replans or explicitly reports no route without mutating the map
+  ---
+  duration_ms: 0.7985
+  type: 'test'
+  ...
+# Subtest: endpoints, deterministic ties, bounds and start-equals-goal are explicit
+ok 139 - endpoints, deterministic ties, bounds and start-equals-goal are explicit
+  ---
+  duration_ms: 0.383875
+  type: 'test'
+  ...
+# Subtest: unit-cost A* preserves shortest steps and explores no more than the baseline in the curated maze
+ok 140 - unit-cost A* preserves shortest steps and explores no more than the baseline in the curated maze
+  ---
+  duration_ms: 0.610375
+  type: 'test'
+  ...
+# Subtest: hearing respects walls, a finite budget and absorption before reporting a location
+ok 141 - hearing respects walls, a finite budget and absorption before reporting a location
+  ---
+  duration_ms: 0.142208
+  type: 'test'
+  ...
+# Subtest: every starter map has walkable endpoints and a solvable route
+ok 142 - every starter map has walkable endpoints and a solvable route
+  ---
+  duration_ms: 1.145
+  type: 'test'
+  ...
+# Subtest: seeded browser streams match independent C\# execution, including signed seed boundaries
+ok 143 - seeded browser streams match independent C\# execution, including signed seed boundaries
+  ---
+  duration_ms: 1.746541
+  type: 'test'
+  ...
+# Subtest: scatter points match the actual C\# placement model for regular, crowded and negative-seed requests
+ok 144 - scatter points match the actual C\# placement model for regular, crowded and negative-seed requests
+  ---
+  duration_ms: 8.595334
+  type: 'test'
+  ...
+# Subtest: grid challenge is reachable and partial rows preserve the requested count
+ok 145 - grid challenge is reachable and partial rows preserve the requested count
+  ---
+  duration_ms: 0.64225
+  type: 'test'
+  ...
+# Subtest: scatter preserves bounds, useful spacing and a bounded attempt budget across exposed controls
+ok 146 - scatter preserves bounds, useful spacing and a bounded attempt budget across exposed controls
+  ---
+  duration_ms: 70.640667
+  type: 'test'
+  ...
+# Subtest: crowded stress case reports a shortfall and the spaced-tree challenge remains reachable
+ok 147 - crowded stress case reports a shortfall and the spaced-tree challenge remains reachable
+  ---
+  duration_ms: 0.728792
+  type: 'test'
+  ...
+# Subtest: surface acceptance and orientation can be changed independently on the same slope
+ok 148 - surface acceptance and orientation can be changed independently on the same slope
+  ---
+  duration_ms: 0.365458
+  type: 'test'
+  ...
+# Subtest: invalid or unrepresentable placement inputs fail before generating a layout
+ok 149 - invalid or unrepresentable placement inputs fail before generating a layout
+  ---
+  duration_ms: 0.44075
+  type: 'test'
+  ...
+# Subtest: every project has a registered route or an explicit pending native page
+ok 150 - every project has a registered route or an explicit pending native page
+  ---
+  duration_ms: 2.885833
+  type: 'test'
+  ...
+# Subtest: local previews remain local and unregistered destinations are preserved
+ok 151 - local previews remain local and unregistered destinations are preserved
+  ---
+  duration_ms: 0.3295
+  type: 'test'
+  ...
+# Subtest: 77 actual compiled C\# rotation cases match JavaScript orientations, audits and sampled traces
+ok 152 - 77 actual compiled C\# rotation cases match JavaScript orientations, audits and sampled traces
+  ---
+  duration_ms: 34.31125
+  type: 'test'
+  ...
+# Subtest: quaternion composition matches 1000 independent Z then X then Y axis matrices
+ok 153 - quaternion composition matches 1000 independent Z then X then Y axis matrices
+  ---
+  duration_ms: 18.89225
+  type: 'test'
+  ...
+# Subtest: axis-angle vector rotation matches independent Rodrigues expansion
+ok 154 - axis-angle vector rotation matches independent Rodrigues expansion
+  ---
+  duration_ms: 4.773375
+  type: 'test'
+  ...
+# Subtest: look rotation points forward at independent bearings/elevations and keeps a perpendicular up
+ok 155 - look rotation points forward at independent bearings/elevations and keeps a perpendicular up
+  ---
+  duration_ms: 3.267542
+  type: 'test'
+  ...
+# Subtest: shortest SLERP is representation-invariant and follows constant angular progress
+ok 156 - shortest SLERP is representation-invariant and follows constant angular progress
+  ---
+  duration_ms: 6.280292
+  type: 'test'
+  ...
+# Subtest: rate-limited turret respects the actual spatial angular cap without overshoot
+ok 157 - rate-limited turret respects the actual spatial angular cap without overshoot
+  ---
+  duration_ms: 39.038417
+  type: 'test'
+  ...
+# Subtest: turret wrap case and deadline stress expose different failures with fixed reference
+ok 158 - turret wrap case and deadline stress expose different failures with fixed reference
+  ---
+  duration_ms: 0.3335
+  type: 'test'
+  ...
+# Subtest: local bank preserves the heading axis while world roll changes it
+ok 159 - local bank preserves the heading axis while world roll changes it
+  ---
+  duration_ms: 4.611417
+  type: 'test'
+  ...
+# Subtest: raw component blend can take the long arc or collapse equivalent endpoints to zero
+ok 160 - raw component blend can take the long arc or collapse equivalent endpoints to zero
+  ---
+  duration_ms: 0.251584
+  type: 'test'
+  ...
+# Subtest: quaternion multiplication is noncommutative and input guards leave caller data intact
+ok 161 - quaternion multiplication is noncommutative and input guards leave caller data intact
+  ---
+  duration_ms: 1.013875
+  type: 'test'
+  ...
+# Subtest: 18 actual compiled C\# region cases match values, masks, labels, sizes, exact traversal and metrics
+ok 162 - 18 actual compiled C\# region cases match values, masks, labels, sizes, exact traversal and metrics
+  ---
+  duration_ms: 16.59025
+  type: 'test'
+  ...
+# Subtest: seed-relative paint tolerance does not creep through a chain of near neighbors
+ok 163 - seed-relative paint tolerance does not creep through a chain of near neighbors
+  ---
+  duration_ms: 2.389459
+  type: 'test'
+  ...
+# Subtest: room repair changes topology and blocked seed has no frontier
+ok 164 - room repair changes topology and blocked seed has no frontier
+  ---
+  duration_ms: 1.4765
+  type: 'test'
+  ...
+# Subtest: global habitat filtering retains all large regions, not just the seed component
+ok 165 - global habitat filtering retains all large regions, not just the seed component
+  ---
+  duration_ms: 0.426959
+  type: 'test'
+  ...
+# Subtest: cardinal versus diagonal connectivity explicitly joins corner contacts
+ok 166 - cardinal versus diagonal connectivity explicitly joins corner contacts
+  ---
+  duration_ms: 1.207292
+  type: 'test'
+  ...
+# Subtest: all labels and seed reachability agree with independent union-find oracle
+ok 167 - all labels and seed reachability agree with independent union-find oracle
+  ---
+  duration_ms: 27.839791
+  type: 'test'
+  ...
+# Subtest: rebuilds are reproducible and do not mutate fixtures or options
+ok 168 - rebuilds are reproducible and do not mutate fixtures or options
+  ---
+  duration_ms: 0.650875
+  type: 'test'
+  ...
+# Subtest: raising minimum size only removes cells; raising threshold cannot add eligible cells
+ok 169 - raising minimum size only removes cells; raising threshold cannot add eligible cells
+  ---
+  duration_ms: 0.888334
+  type: 'test'
+  ...
+# Subtest: frontier order visits each reached cell once and every step has an earlier neighbor
+ok 170 - frontier order visits each reached cell once and every step has an earlier neighbor
+  ---
+  duration_ms: 0.523375
+  type: 'test'
+  ...
+# Subtest: invalid controls, repeated edits and malformed grids are rejected
+ok 171 - invalid controls, repeated edits and malformed grids are rejected
+  ---
+  duration_ms: 1.158625
+  type: 'test'
+  ...
+# Subtest: C\# solver fixture matches all 18 four-second application/pass/impulse sequences
+ok 172 - C\# solver fixture matches all 18 four-second application/pass/impulse sequences
+  ---
+  duration_ms: 121.629
+  type: 'test'
+  ...
+# Subtest: rope starts deliberately without advancing, pins and number of links differ by job
+ok 173 - rope starts deliberately without advancing, pins and number of links differ by job
+  ---
+  duration_ms: 0.696083
+  type: 'test'
+  ...
+# Subtest: fixed-step replay and stress are deterministic for each application
+ok 174 - fixed-step replay and stress are deterministic for each application
+  ---
+  duration_ms: 56.577542
+  type: 'test'
+  ...
+# Subtest: finite bounded fixtures preserve pin coordinates under ten second kick
+ok 175 - finite bounded fixtures preserve pin coordinates under ten second kick
+  ---
+  duration_ms: 107.896167
+  type: 'test'
+  ...
+# Subtest: 24-pass reference reduces residual relative to 1-pass approximation
+ok 176 - 24-pass reference reduces residual relative to 1-pass approximation
+  ---
+  duration_ms: 31.327625
+  type: 'test'
+  ...
+# Subtest: winch slack lowers payload; anchor control clamps without teleporting dynamic cargo
+ok 177 - winch slack lowers payload; anchor control clamps without teleporting dynamic cargo
+  ---
+  duration_ms: 7.44
+  type: 'test'
+  ...
+# Subtest: routing support removes underpass obstruction; bridge slack increases deflection
+ok 178 - routing support removes underpass obstruction; bridge slack increases deflection
+  ---
+  duration_ms: 125.830208
+  type: 'test'
+  ...
+# Subtest: stress changes motion; reset rebuilds identical unloaded history; invalid kind rejected
+ok 179 - stress changes motion; reset rebuilds identical unloaded history; invalid kind rejected
+  ---
+  duration_ms: 2.737042
+  type: 'test'
+  ...
+# Subtest: every named failure crosses its envelope and repair restores positive clearance
+ok 180 - every named failure crosses its envelope and repair restores positive clearance
+  ---
+  duration_ms: 17.701375
+  type: 'test'
+  ...
+# Subtest: XPBD single link matches known compliant solution and accumulates its multiplier
+ok 181 - XPBD single link matches known compliant solution and accumulates its multiplier
+  ---
+  duration_ms: 0.448042
+  type: 'test'
+  ...
+# Subtest: XPBD zero compliance converges to the PBD constraint update under the same predictor
+ok 182 - XPBD zero compliance converges to the PBD constraint update under the same predictor
+  ---
+  duration_ms: 72.733958
+  type: 'test'
+  ...
+# Subtest: velocity Euler reconstructs after projection and matches position Verlet with same input
+ok 183 - velocity Euler reconstructs after projection and matches position Verlet with same input
+  ---
+  duration_ms: 229.629333
+  type: 'test'
+  ...
+# Subtest: XPBD multiplier resets each substep and pins/impulses stay deterministic in every mode
+ok 184 - XPBD multiplier resets each substep and pins/impulses stay deterministic in every mode
+  ---
+  duration_ms: 4.722417
+  type: 'test'
+  ...
+# Subtest: default position-Verlet/PBD fixtures remain bitwise unchanged
+ok 185 - default position-Verlet/PBD fixtures remain bitwise unchanged
+  ---
+  duration_ms: 12.443875
+  type: 'test'
+  ...
+# Subtest: compliance produces intended extension while the compliant equation has its own residual
+ok 186 - compliance produces intended extension while the compliant equation has its own residual
+  ---
+  duration_ms: 21.605125
+  type: 'test'
+  ...
+# Subtest: all 153 original default-method fixture nodes are bitwise preserved across three pass budgets
+ok 187 - all 153 original default-method fixture nodes are bitwise preserved across three pass budgets
+  ---
+  duration_ms: 45.283625
+  type: 'test'
+  ...
+# PASS 1530 native/browser coordinates; max difference 9.914291609902648e-14.
+# Subtest: native C\# analytic checks and 1530 JS/C\# node coordinates across all methods
+ok 188 - native C\# analytic checks and 1530 JS/C\# node coordinates across all methods
+  ---
+  duration_ms: 1802.413458
+  type: 'test'
+  ...
+# Subtest: migration identifies one missing slot; optional null is not an error
+ok 189 - migration identifies one missing slot; optional null is not an error
+  ---
+  duration_ms: 1.972
+  type: 'test'
+  ...
+# Subtest: handoff distinguishes required stale links, optional stale links and runtime assignment
+ok 190 - handoff distinguishes required stale links, optional stale links and runtime assignment
+  ---
+  duration_ms: 1.26375
+  type: 'test'
+  ...
+# Subtest: required empty reference is an error; inactive hierarchy is only informational
+ok 191 - required empty reference is an error; inactive hierarchy is only informational
+  ---
+  duration_ms: 0.243792
+  type: 'test'
+  ...
+# Subtest: active-only scan reports reduced coverage rather than implying no issues exist
+ok 192 - active-only scan reports reduced coverage rather than implying no issues exist
+  ---
+  duration_ms: 0.097417
+  type: 'test'
+  ...
+# Subtest: disabling inactive review still scans inactive scripts and references
+ok 193 - disabling inactive review still scans inactive scripts and references
+  ---
+  duration_ms: 0.396167
+  type: 'test'
+  ...
+# Subtest: severity filter does not hide total detected counts
+ok 194 - severity filter does not hide total detected counts
+  ---
+  duration_ms: 0.163792
+  type: 'test'
+  ...
+# Subtest: subtree references resolve against the full manifest, not just scanned objects
+ok 195 - subtree references resolve against the full manifest, not just scanned objects
+  ---
+  duration_ms: 0.3395
+  type: 'test'
+  ...
+# Subtest: selected subtree inherits inactive state from parents outside the scope
+ok 196 - selected subtree inherits inactive state from parents outside the scope
+  ---
+  duration_ms: 0.091875
+  type: 'test'
+  ...
+# Subtest: restoring the modeled script removes its finding without modifying other objects
+ok 197 - restoring the modeled script removes its finding without modifying other objects
+  ---
+  duration_ms: 0.8015
+  type: 'test'
+  ...
+# Subtest: reordering input preserves finding identity and order; scanning never mutates input
+ok 198 - reordering input preserves finding identity and order; scanning never mutates input
+  ---
+  duration_ms: 2.119292
+  type: 'test'
+  ...
+# Subtest: ambiguous or malformed hierarchy is rejected instead of producing misleading findings
+ok 199 - ambiguous or malformed hierarchy is rejected instead of producing misleading findings
+  ---
+  duration_ms: 0.500958
+  type: 'test'
+  ...
+# Subtest: object and asset ID spaces remain distinct
+ok 200 - object and asset ID spaces remain distinct
+  ---
+  duration_ms: 0.086334
+  type: 'test'
+  ...
+# Subtest: open-space route has exact Euclidean length and distance-based traversal
+ok 201 - open-space route has exact Euclidean length and distance-based traversal
+  ---
+  duration_ms: 2.387
+  type: 'test'
+  ...
+# Subtest: a blocker produces the expected shortest corner detour
+ok 202 - a blocker produces the expected shortest corner detour
+  ---
+  duration_ms: 0.64025
+  type: 'test'
+  ...
+# Subtest: clearance closes a doorway and all returned segments avoid inflated obstacles
+ok 203 - clearance closes a doorway and all returned segments avoid inflated obstacles
+  ---
+  duration_ms: 3.485625
+  type: 'test'
+  ...
+# Subtest: endpoint collision, full partition and invalid geometry fail explicitly
+ok 204 - endpoint collision, full partition and invalid geometry fail explicitly
+  ---
+  duration_ms: 0.320709
+  type: 'test'
+  ...
+# Subtest: sound can reach through a narrow connection that the investigating body cannot traverse
+ok 205 - sound can reach through a narrow connection that the investigating body cannot traverse
+  ---
+  duration_ms: 1.3585
+  type: 'test'
+  ...
+# Subtest: closed warehouse has no zero-width sound passage at doorway seams
+ok 206 - closed warehouse has no zero-width sound passage at doorway seams
+  ---
+  duration_ms: 0.785208
+  type: 'test'
+  ...
+# Subtest: equilibrium remains at rest
+ok 207 - equilibrium remains at rest
+  ---
+  duration_ms: 4.56225
+  type: 'test'
+  ...
+# Subtest: undamped motion matches analytic cosine within integration error
+ok 208 - undamped motion matches analytic cosine within integration error
+  ---
+  duration_ms: 0.333542
+  type: 'test'
+  ...
+# Subtest: halving timestep reduces analytic error
+ok 209 - halving timestep reduces analytic error
+  ---
+  duration_ms: 0.834542
+  type: 'test'
+  ...
+# Subtest: damped energy decays toward equilibrium
+ok 210 - damped energy decays toward equilibrium
+  ---
+  duration_ms: 0.762833
+  type: 'test'
+  ...
+# Subtest: critical damping matches analytic response and has no overshoot
+ok 211 - critical damping matches analytic response and has no overshoot
+  ---
+  duration_ms: 2.298292
+  type: 'test'
+  ...
+# Subtest: overdamping settles slower than critical response
+ok 212 - overdamping settles slower than critical response
+  ---
+  duration_ms: 0.661958
+  type: 'test'
+  ...
+# Subtest: all UI parameter corners remain finite and bounded for 30 seconds
+ok 213 - all UI parameter corners remain finite and bounded for 30 seconds
+  ---
+  duration_ms: 12.957125
+  type: 'test'
+  ...
+# Subtest: reject invalid parameters, states and timesteps
+ok 214 - reject invalid parameters, states and timesteps
+  ---
+  duration_ms: 0.243833
+  type: 'test'
+  ...
+# Subtest: target following converges without snapping at a target change
+ok 215 - target following converges without snapping at a target change
+  ---
+  duration_ms: 2.665708
+  type: 'test'
+  ...
+# Subtest: retargeting preserves inertial continuity
+ok 216 - retargeting preserves inertial continuity
+  ---
+  duration_ms: 0.863375
+  type: 'test'
+  ...
+# Subtest: cosmetic impulse moves away from rest and then recovers
+ok 217 - cosmetic impulse moves away from rest and then recovers
+  ---
+  duration_ms: 0.817042
+  type: 'test'
+  ...
+# Subtest: application sequences preserve their distinct inputs and achieve briefs
+ok 218 - application sequences preserve their distinct inputs and achieve briefs
+  ---
+  duration_ms: 11.447
+  type: 'test'
+  ...
+# Subtest: 15 compiled C\# stress cases agree with browser state and decision counts
+ok 219 - 15 compiled C\# stress cases agree with browser state and decision counts
+  ---
+  duration_ms: 3.242042
+  type: 'test'
+  ...
+# Subtest: brief sighting cancels confirmation; sustained sighting chases
+ok 220 - brief sighting cancels confirmation; sustained sighting chases
+  ---
+  duration_ms: 1.656167
+  type: 'test'
+  ...
+# Subtest: door never begins closing with blocked sensor and reverses existing closure
+ok 221 - door never begins closing with blocked sensor and reverses existing closure
+  ---
+  duration_ms: 0.309166
+  type: 'test'
+  ...
+# Subtest: charge must meet boundary; held trigger cannot bypass cooldown
+ok 222 - charge must meet boundary; held trigger cannot bypass cooldown
+  ---
+  duration_ms: 0.090125
+  type: 'test'
+  ...
+# Subtest: interrupt produces no shot, illegal events preserve age, inputs immutable
+ok 223 - interrupt produces no shot, illegal events preserve age, inputs immutable
+  ---
+  duration_ms: 0.083583
+  type: 'test'
+  ...
+# Subtest: large and partitioned time advances agree at boundaries
+ok 224 - large and partitioned time advances agree at boundaries
+  ---
+  duration_ms: 0.634333
+  type: 'test'
+  ...
+# Subtest: three repeatable stress scripts expose different timing outcomes
+ok 225 - three repeatable stress scripts expose different timing outcomes
+  ---
+  duration_ms: 0.295833
+  type: 'test'
+  ...
+# Subtest: invalid timing and inputs are rejected
+ok 226 - invalid timing and inputs are rejected
+  ---
+  duration_ms: 0.147791
+  type: 'test'
+  ...
+# Subtest: timers never transition early inside the former epsilon window
+ok 227 - timers never transition early inside the former epsilon window
+  ---
+  duration_ms: 0.192958
+  type: 'test'
+  ...
+# Subtest: steering runs and 864 inspected frames agree with independently executed C\#
+ok 228 - steering runs and 864 inspected frames agree with independently executed C\#
+  ---
+  duration_ms: 278.157333
+  type: 'test'
+  ...
+# Subtest: arrival radius changes overshoot and settling instead of only changing the drawing
+ok 229 - arrival radius changes overshoot and settling instead of only changing the drawing
+  ---
+  duration_ms: 2.704167
+  type: 'test'
+  ...
+# Subtest: earlier obstacle detection clears the obstacle while a short lookahead collides
+ok 230 - earlier obstacle detection clears the obstacle while a short lookahead collides
+  ---
+  duration_ms: 1.077708
+  type: 'test'
+  ...
+# Subtest: prediction reduces pursuit time and contact stays fixed after capture
+ok 231 - prediction reduces pursuit time and contact stays fixed after capture
+  ---
+  duration_ms: 4.254792
+  type: 'test'
+  ...
+# Subtest: swept circle checks detect tunnelling, tangency and initial overlap
+ok 232 - swept circle checks detect tunnelling, tangency and initial overlap
+  ---
+  duration_ms: 0.233958
+  type: 'test'
+  ...
+# Subtest: halving the timestep preserves the practical conclusions and metrics
+ok 233 - halving the timestep preserves the practical conclusions and metrics
+  ---
+  duration_ms: 11.185416
+  type: 'test'
+  ...
+# Subtest: control corners respect acceleration/speed caps and terminal holds with finite bounded runs
+ok 234 - control corners respect acceleration/speed caps and terminal holds with finite bounded runs
+  ---
+  duration_ms: 206.259834
+  type: 'test'
+  ...
+# Subtest: invalid parameters fail before simulation
+ok 235 - invalid parameters fail before simulation
+  ---
+  duration_ms: 2.111166
+  type: 'test'
+  ...
+# Subtest: smooth bump endpoints and peak
+ok 236 - smooth bump endpoints and peak
+  ---
+  duration_ms: 4.578458
+  type: 'test'
+  ...
+# Subtest: rest before bump; finite and converged across allowed damping range
+ok 237 - rest before bump; finite and converged across allowed damping range
+  ---
+  duration_ms: 64.599709
+  type: 'test'
+  ...
+# Subtest: both design briefs are achievable and have different trade-offs
+ok 238 - both design briefs are achievable and have different trade-offs
+  ---
+  duration_ms: 1.846041
+  type: 'test'
+  ...
+# Subtest: settling means every subsequent sample satisfies both tolerances
+ok 239 - settling means every subsequent sample satisfies both tolerances
+  ---
+  duration_ms: 1.299458
+  type: 'test'
+  ...
+# Subtest: invalid parameters rejected
+ok 240 - invalid parameters rejected
+  ---
+  duration_ms: 0.439667
+  type: 'test'
+  ...
+# Subtest: crossing speed preserves bump geometry and scales road velocity
+ok 241 - crossing speed preserves bump geometry and scales road velocity
+  ---
+  duration_ms: 0.221417
+  type: 'test'
+  ...
+# Subtest: speed sweep converges and measures settling from the actual end of the bump
+ok 242 - speed sweep converges and measures settling from the actual end of the bump
+  ---
+  duration_ms: 47.765083
+  type: 'test'
+  ...
+# Subtest: 27 actual Unity model runs match browser metrics and inspected coordinates
+ok 243 - 27 actual Unity model runs match browser metrics and inspected coordinates
+  ---
+  duration_ms: 439.099042
+  type: 'test'
+  ...
+# Subtest: finite segment/disk intersections respect tangent, behind, beyond, start-inside and zero-length cases
+ok 244 - finite segment/disk intersections respect tangent, behind, beyond, start-inside and zero-length cases
+  ---
+  duration_ms: 1.382334
+  type: 'test'
+  ...
+# Subtest: perspective projection preserves center and rejects points behind the camera
+ok 245 - perspective projection preserves center and rejects points behind the camera
+  ---
+  duration_ms: 1.142875
+  type: 'test'
+  ...
+# Subtest: snapshot flock is deterministic, bounded and respects speed/acceleration caps in all three jobs
+ok 246 - snapshot flock is deterministic, bounded and respects speed/acceleration caps in all three jobs
+  ---
+  duration_ms: 310.742833
+  type: 'test'
+  ...
+# Subtest: flock use cases have distinct, reachable measured compromises and reveal density failure
+ok 247 - flock use cases have distinct, reachable measured compromises and reveal density failure
+  ---
+  duration_ms: 97.567291
+  type: 'test'
+  ...
+# Subtest: camera controls change composition, not the underlying actor input
+ok 248 - camera controls change composition, not the underlying actor input
+  ---
+  duration_ms: 26.216625
+  type: 'test'
+  ...
+# Subtest: visibility applications expose volume clearance, stale state and candidate eligibility separately
+ok 249 - visibility applications expose volume clearance, stale state and candidate eligibility separately
+  ---
+  duration_ms: 25.797375
+  type: 'test'
+  ...
+# Subtest: all nine studies hold initial/final frames and reject non-finite or out-of-range parameters
+ok 250 - all nine studies hold initial/final frames and reject non-finite or out-of-range parameters
+  ---
+  duration_ms: 25.196125
+  type: 'test'
+  ...
+# Subtest: five native tactical models pass independent route, geometry, memory and coordination checks
+ok 251 - five native tactical models pass independent route, geometry, memory and coordination checks
+  ---
+  duration_ms: 1193.080375
+  type: 'test'
+  ...
+# Subtest: 18 actual compiled C\# cases match all terrain heights, slopes, masks and metrics
+ok 252 - 18 actual compiled C\# cases match all terrain heights, slopes, masks and metrics
+  ---
+  duration_ms: 33.965083
+  type: 'test'
+  ...
+# Subtest: seeded terrain is reproducible and application transformations retain the same field
+ok 253 - seeded terrain is reproducible and application transformations retain the same field
+  ---
+  duration_ms: 10.876417
+  type: 'test'
+  ...
+# Subtest: radial falloff lowers coasts while sea level changes dry status without regenerating geometry
+ok 254 - radial falloff lowers coasts while sea level changes dry status without regenerating geometry
+  ---
+  duration_ms: 3.231791
+  type: 'test'
+  ...
+# Subtest: road plane has analytic longitudinal grade and exact corridor footprint
+ok 255 - road plane has analytic longitudinal grade and exact corridor footprint
+  ---
+  duration_ms: 4.8075
+  type: 'test'
+  ...
+# Subtest: earthwork conserves signed volume and tuned road meets budget while baseline fails
+ok 256 - earthwork conserves signed volume and tuned road meets budget while baseline fails
+  ---
+  duration_ms: 2.0935
+  type: 'test'
+  ...
+# Subtest: connected flood respects barriers, inclusive level, no wrapping and isolated low pockets
+ok 257 - connected flood respects barriers, inclusive level, no wrapping and isolated low pockets
+  ---
+  duration_ms: 0.273417
+  type: 'test'
+  ...
+# Subtest: reservoir storage uses only connected wet cells and increases with level
+ok 258 - reservoir storage uses only connected wet cells and increases with level
+  ---
+  duration_ms: 7.002
+  type: 'test'
+  ...
+# Subtest: stress is deterministic, finite and meaningfully outside default terrain goals
+ok 259 - stress is deterministic, finite and meaningfully outside default terrain goals
+  ---
+  duration_ms: 6.492875
+  type: 'test'
+  ...
+# Subtest: invalid options and malformed flood grids are rejected
+ok 260 - invalid options and malformed flood grids are rejected
+  ---
+  duration_ms: 0.761375
+  type: 'test'
+  ...
+# Subtest: combat eligibility overrides a tempting recovery score
+ok 261 - combat eligibility overrides a tempting recovery score
+  ---
+  duration_ms: 1.987709
+  type: 'test'
+  ...
+# Subtest: repair parts and damage guard repair independently from preference
+ok 262 - repair parts and damage guard repair independently from preference
+  ---
+  duration_ms: 0.235125
+  type: 'test'
+  ...
+# Subtest: severe exposure blocks foraging while unavailable water blocks drinking
+ok 263 - severe exposure blocks foraging while unavailable water blocks drinking
+  ---
+  duration_ms: 0.091
+  type: 'test'
+  ...
+# Subtest: fixed tie order and inclusive switch boundary are deterministic
+ok 264 - fixed tie order and inclusive switch boundary are deterministic
+  ---
+  duration_ms: 0.254917
+  type: 'test'
+  ...
+# Subtest: retained current action yields immediately when it loses eligibility
+ok 265 - retained current action yields immediately when it loses eligibility
+  ---
+  duration_ms: 0.104042
+  type: 'test'
+  ...
+# Subtest: bias changes only the authored urgency consideration and scores remain normalized
+ok 266 - bias changes only the authored urgency consideration and scores remain normalized
+  ---
+  duration_ms: 0.414917
+  type: 'test'
+  ...
+# Subtest: hysteresis reduces near-tie switching but still responds to threat/resource changes
+ok 267 - hysteresis reduces near-tie switching but still responds to threat/resource changes
+  ---
+  duration_ms: 1.733167
+  type: 'test'
+  ...
+# Subtest: all bounded corners produce finite scores and eligible selections
+ok 268 - all bounded corners produce finite scores and eligible selections
+  ---
+  duration_ms: 1.214833
+  type: 'test'
+  ...
+# Subtest: evaluation preserves inputs and rejects missing/nonfinite/out-of-range controls
+ok 269 - evaluation preserves inputs and rejects missing/nonfinite/out-of-range controls
+  ---
+  duration_ms: 0.615916
+  type: 'test'
+  ...
+# Subtest: compiled Utility fixture covers all 216 expected decisions once
+ok 270 - compiled Utility fixture covers all 216 expected decisions once
+  ---
+  duration_ms: 1.894833
+  type: 'test'
+  ...
+# Subtest: 216 compiled C\# decisions agree with browser scores, eligibility and policy
+ok 271 - 216 compiled C\# decisions agree with browser scores, eligibility and policy
+  ---
+  duration_ms: 5.023958
+  type: 'test'
+  ...
+# Subtest: loaded chassis stays at rest on flat ground and braking drives nose-down pitch without net heave
+ok 272 - loaded chassis stays at rest on flat ground and braking drives nose-down pitch without net heave
+  ---
+  duration_ms: 6.993291
+  type: 'test'
+  ...
+# Subtest: front and rear see the same terrain with a delay; loss and recovery of contact are observable
+ok 273 - front and rear see the same terrain with a delay; loss and recovery of contact are observable
+  ---
+  duration_ms: 4.394417
+  type: 'test'
+  ...
+# Subtest: halving the integration step preserves target metrics and all presets have actionable trade-offs
+ok 274 - halving the integration step preserves target metrics and all presets have actionable trade-offs
+  ---
+  duration_ms: 85.713958
+  type: 'test'
+  ...
+# Subtest: distance lookup compensates for non-uniform parameter speed even on a straight path
+ok 275 - distance lookup compensates for non-uniform parameter speed even on a straight path
+  ---
+  duration_ms: 0.521
+  type: 'test'
+  ...
+# Subtest: road edges maintain requested separation and are normal to the centerline
+ok 276 - road edges maintain requested separation and are normal to the centerline
+  ---
+  duration_ms: 0.224541
+  type: 'test'
+  ...
+# Subtest: patrol preserves the four-second round trip while spending the requested time at the endpoint
+ok 277 - patrol preserves the four-second round trip while spending the requested time at the endpoint
+  ---
+  duration_ms: 0.217791
+  type: 'test'
+  ...
+# Subtest: 36 actual compiled C\# WFC cases match domains, assignments, observations and global audits
+ok 278 - 36 actual compiled C\# WFC cases match domains, assignments, observations and global audits
+  ---
+  duration_ms: 132.622583
+  type: 'test'
+  ...
+# Subtest: three catalogs have distinct domain constraints and repeatable useful defaults
+ok 279 - three catalogs have distinct domain constraints and repeatable useful defaults
+  ---
+  duration_ms: 107.957792
+  type: 'test'
+  ...
+# Subtest: initial propagation and one observation preserve unresolved domains, bounds and budget
+ok 280 - initial propagation and one observation preserve unresolved domains, bounds and budget
+  ---
+  duration_ms: 3.170625
+  type: 'test'
+  ...
+# Subtest: seeded minimum-domain choices respect adjacency and boundaries across 120 seeds
+ok 281 - seeded minimum-domain choices respect adjacency and boundaries across 120 seeds
+  ---
+  duration_ms: 2218.632333
+  type: 'test'
+  ...
+# Subtest: independent graph oracle agrees with global socket access and every reported route
+ok 282 - independent graph oracle agrees with global socket access and every reported route
+  ---
+  duration_ms: 895.852958
+  type: 'test'
+  ...
+# Subtest: local street adjacency can be complete while depot access fails
+ok 283 - local street adjacency can be complete while depot access fails
+  ---
+  duration_ms: 5.751625
+  type: 'test'
+  ...
+# Subtest: junction exclusion is a hard palette constraint while branch weights only bias allowed choices
+ok 284 - junction exclusion is a hard palette constraint while branch weights only bias allowed choices
+  ---
+  duration_ms: 22.9005
+  type: 'test'
+  ...
+# Subtest: mosaic accent weighting changes same-seed assignment but does not enforce a quota
+ok 285 - mosaic accent weighting changes same-seed assignment but does not enforce a quota
+  ---
+  duration_ms: 13.172083
+  type: 'test'
+  ...
+# Subtest: incompatible pins stop at first empty domain and retain inspectable neighboring evidence
+ok 286 - incompatible pins stop at first empty domain and retain inspectable neighboring evidence
+  ---
+  duration_ms: 0.645417
+  type: 'test'
+  ...
+# Subtest: contradictory duplicate pins reject and invalid controls fail explicitly
+ok 287 - contradictory duplicate pins reject and invalid controls fail explicitly
+  ---
+  duration_ms: 0.663458
+  type: 'test'
+  ...
+1..287
+# tests 287
+# suites 0
+# pass 287
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 5337.809958

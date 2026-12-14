@@ -5,6 +5,7 @@ using UnityEditor;
 using UnityEditor.SceneManagement;
 using UnityEngine;
 using UnityEngine.SceneManagement;
+using EngineeringLab.Experience;
 
 namespace EngineeringLab.Tactical
 {
@@ -80,8 +81,8 @@ namespace EngineeringLab.Tactical
         {
             if(EditorApplication.isPlaying)throw new Exception("Stop Play before recreating sample scenes");
             Directory.CreateDirectory("Assets/Tactical/Art");AssetDatabase.Refresh();
-            mats=new[]{Mat("Sand",new Color(.49f,.55f,.51f)),Mat("Copper",new Color(.96f,.39f,.15f),true),Mat("Mint",new Color(.22f,.71f,.6f),true),Mat("Pressure",new Color(.8f,.16f,.17f),true),Mat("Amber",new Color(.95f,.66f,.25f)),Mat("Marsh",new Color(.14f,.34f,.43f)),Mat("Unknown",new Color(.035f,.07f,.1f)),Mat("Remembered",new Color(.28f,.34f,.36f))};
-            wood=Mat("Bark",new Color(.37f,.23f,.14f));steel=Mat("Steel",new Color(.13f,.19f,.22f));white=Mat("Ceramic",new Color(.76f,.75f,.65f));water=Mat("Water",new Color(.09f,.25f,.35f));smoke=Mat("Smoke",new Color(.65f,.71f,.73f,.26f));
+            mats=new[]{Mat("Sand",new Color(.43f,.61f,.35f)),Mat("Copper",new Color(.9f,.36f,.13f),true),Mat("Mint",new Color(.16f,.58f,.73f),true),Mat("Pressure",new Color(.8f,.16f,.17f),true),Mat("Amber",new Color(.95f,.66f,.25f)),Mat("Marsh",new Color(.14f,.34f,.43f)),Mat("Unknown",new Color(.035f,.07f,.1f)),Mat("Remembered",new Color(.28f,.34f,.36f))};
+            wood=Mat("Bark",new Color(.37f,.23f,.14f));steel=Mat("Steel",new Color(.34f,.27f,.23f));white=Mat("Ceramic",new Color(.87f,.78f,.57f));water=Mat("Water",new Color(.09f,.25f,.35f));smoke=Mat("Smoke",new Color(.65f,.71f,.73f,.26f));
             smoke.shader=Shader.Find("EngineeringLab/SmokeVolume");smoke.color=new Color(.65f,.68f,.7f,.25f);
             EditorSceneManager.NewScene(NewSceneSetup.EmptyScene,NewSceneMode.Single);
             var root=new GameObject(Scenes[kind]);var lab=root.AddComponent<TacticalLab>();lab.kind=kind;lab.palette=mats;
@@ -91,8 +92,8 @@ namespace EngineeringLab.Tactical
             {
                 var stage=new GameObject(TacticalLab.Jobs[kind][job]);stage.transform.SetParent(root.transform,false);lab.stages[job]=stage;var p=stage.transform;
                 Vector3 center=kind==4?Vector3.zero:new Vector3(5,0,4);
-                Shape(p,"Chamfered work island",center+Vector3.down*.3f,kind==4?new Vector3(17,.45f,14):new Vector3(12,.45f,10),steel,PrimitiveType.Cube,0,false);
-                for(int edge=0;edge<2;edge++)Shape(p,"Copper edge light",center+new Vector3(0,-.06f,(edge==0?-1:1)*(kind==4?6.9f:4.9f)),new Vector3(kind==4?16.8f:11.8f,.035f,.035f),mats[1],PrimitiveType.Cube,0,false);
+
+
                 int tileCount=kind==4?61:99;
                 for(int i=0;i<tileCount;i++)
                 {
@@ -154,14 +155,14 @@ namespace EngineeringLab.Tactical
                     if(job==1){for(int side=0;side<2;side++){var module=lab.markers[job*4+side];module.localScale=new Vector3(1,.45f,1);Shape(module,"Habitat dome",new Vector3(0,.7f,0),new Vector3(.8f,.7f,.8f),side==0?mats[1]:mats[2],PrimitiveType.Sphere,0,false);}}
                     if(job==2){Crate(p,new Vector3(-6.8f,.35f,-.8f),wood);Crate(p,new Vector3(6.7f,.35f,.8f),wood);Shape(p,"Causeway water bed",new Vector3(0,-.12f,0),new Vector3(3,.05f,8),water,PrimitiveType.Cube,0,false);}
                 }
-                TacticalSetDressing.Dress(p,kind,job,steel,wood,white,water,mats);
+                PlayfulWorld.Tactical(p,kind,job);
                 // Inapplicable generic markers are hidden; all visible props have a task.
                 if(kind==0)for(int i=job==1?3:0;i<4;i++)lab.markers[job*4+i].gameObject.SetActive(false);
             }
             lab.walls=walls.ToArray();
-            var camera=new GameObject("Task camera").AddComponent<Camera>();camera.tag="MainCamera";camera.orthographic=true;camera.orthographicSize=5.2f;camera.clearFlags=CameraClearFlags.SolidColor;camera.backgroundColor=new Color(.025f,.045f,.06f);camera.allowMSAA=true;
+            var camera=new GameObject("Task camera").AddComponent<Camera>();camera.tag="MainCamera";camera.orthographic=true;camera.orthographicSize=5.2f;camera.clearFlags=CameraClearFlags.SolidColor;camera.backgroundColor=new Color(.39f,.57f,.66f);camera.allowMSAA=true;
             Vector3 look=kind==4?Vector3.zero:new Vector3(5,0,4);camera.transform.position=look+new Vector3(7,15,-12);camera.transform.LookAt(look);lab.view=camera;
-            var key=new GameObject("Soft directional key").AddComponent<Light>();key.type=LightType.Directional;key.intensity=.85f;key.shadows=LightShadows.Soft;key.transform.rotation=Quaternion.Euler(52,-35,0);RenderSettings.ambientLight=new Color(.55f,.57f,.58f);QualitySettings.antiAliasing=4;
+            var key=new GameObject("Soft directional key").AddComponent<Light>();key.type=LightType.Directional;key.intensity=.85f;key.shadows=LightShadows.Soft;key.transform.rotation=Quaternion.Euler(52,-35,0);RenderSettings.ambientLight=new Color(.36f,.39f,.42f);QualitySettings.antiAliasing=4;
             lab.Select(0);string scenePath="Assets/Scenes/"+Scenes[kind]+".unity";EditorSceneManager.SaveScene(SceneManager.GetActiveScene(),scenePath);AssetDatabase.SaveAssets();var build=new List<EditorBuildSettingsScene>(EditorBuildSettings.scenes);if(!build.Exists(s=>s.path==scenePath))build.Add(new EditorBuildSettingsScene(scenePath,true));EditorBuildSettings.scenes=build.ToArray();Debug.Log("TACTICAL_CREATED "+Scenes[kind]);
         }
         [MenuItem("Engineering Lab/Tactical batch/Validate models")]
@@ -183,7 +184,7 @@ namespace EngineeringLab.Tactical
             for(int j=0;j<3;j++){
                 lab.Select(j);lab.FrameScene();
                 foreach(var r in lab.stages[j].GetComponentsInChildren<Renderer>()){
-                    if(!r.enabled||r is LineRenderer)continue;
+                    if(!r.enabled||r is LineRenderer||r.name=="Backdrop sea")continue;
                     var b=r.bounds;for(int n=0;n<8;n++){
                         var p=lab.view.WorldToViewportPoint(b.center+Vector3.Scale(b.extents,new Vector3((n&1)==0?-1:1,(n&2)==0?-1:1,(n&4)==0?-1:1)));
                         var rect=lab.SceneRect;checks++;

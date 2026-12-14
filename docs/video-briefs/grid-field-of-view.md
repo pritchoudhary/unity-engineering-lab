@@ -19,3 +19,8 @@ Screen-recording plan: capture the authored native Game view at physical resolut
 Scope: Use for grid fog-of-war, stale observation memory and discrete visibility reasoning. Avoid claiming renderer occlusion, volumetric light scattering or real-world sensor accuracy. Revealing actual truth is an explicit inspection aid.
 
 Narration method and release cadence undecided. Do not publish or upload.
+
+
+### December14 native presentation revision
+
+Plan recording with the named task, Plan/Angled camera and Detail/Overview controls. Keep the task panel and camera strip outside the captured lesson area; introduce the current and reference method names before comparing. Use repeatable task-card settings and show one intentional failure and its repair. Native Game-view stills are review evidence only; no new motion footage, GIF or exported-player validation is claimed. Prefer the final captures in `validation/native-clarity-ten-2026-12-14` when planning a faceless recording. Owner visual acceptance remains open.

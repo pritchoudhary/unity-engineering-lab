@@ -24,13 +24,15 @@ All 30 browser lessons are published on pritishchoudhary.com, including the five
 
 Scenes are under `unity/Assets/Scenes/`. Use the corresponding custom-domain links in [Experiment URLs](docs/EXPERIMENT-URLS.md) when sharing. [Progress](docs/PROGRESS.md) records the actual check scope and remaining native presentation work.
 
-## Five new native scenes for review
+## Native additions beyond the browser catalog
 
-The native review branch adds **Influence Map, Tactical Cover, Squad Coordination, Grid Field-of-View and Hex Grid**: three practical applications each. These are Unity-only additions; the public browser catalog remains at 30.
+Merged PR #32 adds **Influence Map, Tactical Cover, Squad Coordination, Grid Field-of-View and Hex Grid**: three practical applications each. These are Unity-only additions; the public browser catalog remains at 30.
 
 Open `unity/` in Unity 6000.5.2f1, then open a saved scene from `Assets/Scenes/`: `InfluenceMapLab`, `TacticalCoverLab`, `SquadCoordinationLab`, `GridSightLab` or `HexGridLab`. Enter Play and choose a numbered application. Change the scene input, use **Show failure**, then **Repair rules** to compare the same input with its fixed reference. **Explain / tune** opens guidance and useful parameters; **All labs** switches scenes. Rehearsal starts only when requested.
 
 Each scene includes contextual geometry, direct scene controls, a movable camera, an optional focus view and compact comparison instruments. Actual Editor checks covered desktop and compact views, controls and scene switching. See the [native guide](docs/NATIVE-TACTICAL-FIVE.md) and [validation evidence](validation/native-tactical-five-2026-12-14/README.md). Owner visual acceptance and the older scene refinement backlog remain open.
+
+The next native review batch adds **Geometric Queries, Convex Hull & Bounds, Polygon Triangulation, Runtime Mesh Deformation and Signed Distance Fields**. Open their saved scenes under `Assets/Scenes/` or use **Engineering Lab → Geometry batch**. Each includes three practical applications. See the [native geometry guide](docs/NATIVE-GEOMETRY-FIVE.md) and [actual validation](validation/native-geometry-five-2026-12-14/README.md). Owner visual acceptance is pending; the SDF scene was rebuilt after its first presentation was rejected.
 
 ## Contributing and approvals
 
@@ -193,3 +195,5 @@ Actual **188 Node tests,1,259 compiled C# assertions,77 compiled parity cases an
 Every existing and future native scene needs distinct practical settings, direct interaction and purposeful Unity features. See [the22-scene ledger](docs/NATIVE-QUALITY-RESET.md). The first replacement is [IK Spatial Studio](docs/IK-NATIVE.md): character reach, queried ramp contact and a constrained assembly arm. Open **Tools → Engineering Lab → Open IK Practice Scene**, then Play. The shared selector enters the3D scene; Analysis retains the planar workbench.
 
 Actual240 Transform checks,57 Editor Play checks at900×650/1920×1080, saved references/materials, physical controls and scene-switch round trips are recorded in [the native review](validation/ik-native-polish-2026-12-03/results.md). The original articulated art and compact controls are ready for owner review; aesthetic approval and the other21 retrofits remain open. No website release or exported-player check is implied.
+
+Native camera/task revision for the newest ten scenes: [clarity and review guide](docs/NATIVE-CLARITY-TEN.md), including visible camera controls, Full HD sizing and validation limits.
