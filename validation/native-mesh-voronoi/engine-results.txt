@@ -1,0 +1,216 @@
+SPATIAL_CREATED MeshSimplificationLab applications=3
+SPATIAL_SAVED_PASS scene=MeshSimplificationLab checks=320
+SPATIAL_CREATED VoronoiDelaunayLab applications=3
+SPATIAL_SAVED_PASS scene=VoronoiDelaunayLab checks=358
+SPATIAL_MODELS_PASS 42452
+SPATIAL_VIEW_REQUESTED 1920x1080
+SPATIAL_SAVED_PASS scene=MeshSimplificationLab checks=320
+SPATIAL_PLAY_PASS scene=MeshSimplificationLab checks=257 pixels=1920x1080
+SPATIAL_CAPTURE_REQUESTED /Users/pritishchoudhary/Documents/Codex/2026-10-29/le/outputs/inverse-kinematics-source/validation/native-mesh-voronoi/captures/MeshSimplificationLab-case1-failure-view0-1920x1080-061645.png
+SPATIAL_CAPTURE_REQUESTED /Users/pritishchoudhary/Documents/Codex/2026-10-29/le/outputs/inverse-kinematics-source/validation/native-mesh-voronoi/captures/MeshSimplificationLab-case1-repaired-view1-1920x1080-061646.png
+SPATIAL_CAPTURE_REQUESTED /Users/pritishchoudhary/Documents/Codex/2026-10-29/le/outputs/inverse-kinematics-source/validation/native-mesh-voronoi/captures/MeshSimplificationLab-case2-failure-view0-1920x1080-061649.png
+SPATIAL_CAPTURE_REQUESTED /Users/pritishchoudhary/Documents/Codex/2026-10-29/le/outputs/inverse-kinematics-source/validation/native-mesh-voronoi/captures/MeshSimplificationLab-case2-repaired-view1-1920x1080-061650.png
+SPATIAL_CAPTURE_REQUESTED /Users/pritishchoudhary/Documents/Codex/2026-10-29/le/outputs/inverse-kinematics-source/validation/native-mesh-voronoi/captures/MeshSimplificationLab-case3-failure-view0-1920x1080-061653.png
+SPATIAL_CAPTURE_REQUESTED /Users/pritishchoudhary/Documents/Codex/2026-10-29/le/outputs/inverse-kinematics-source/validation/native-mesh-voronoi/captures/MeshSimplificationLab-case3-repaired-view1-1920x1080-061654.png
+SPATIAL_VIEW_REQUESTED 1920x1080
+SPATIAL_SAVED_PASS scene=VoronoiDelaunayLab checks=358
+SPATIAL_PLAY_PASS scene=VoronoiDelaunayLab checks=115 pixels=1920x1080
+SPATIAL_CAPTURE_REQUESTED /Users/pritishchoudhary/Documents/Codex/2026-10-29/le/outputs/inverse-kinematics-source/validation/native-mesh-voronoi/captures/VoronoiDelaunayLab-case1-failure-view0-1920x1080-061659.png
+SPATIAL_CAPTURE_REQUESTED /Users/pritishchoudhary/Documents/Codex/2026-10-29/le/outputs/inverse-kinematics-source/validation/native-mesh-voronoi/captures/VoronoiDelaunayLab-case1-repaired-view1-1920x1080-061700.png
+SPATIAL_CAPTURE_REQUESTED /Users/pritishchoudhary/Documents/Codex/2026-10-29/le/outputs/inverse-kinematics-source/validation/native-mesh-voronoi/captures/VoronoiDelaunayLab-case2-failure-view0-1920x1080-061703.png
+SPATIAL_CAPTURE_REQUESTED /Users/pritishchoudhary/Documents/Codex/2026-10-29/le/outputs/inverse-kinematics-source/validation/native-mesh-voronoi/captures/VoronoiDelaunayLab-case2-repaired-view1-1920x1080-061704.png
+SPATIAL_CAPTURE_REQUESTED /Users/pritishchoudhary/Documents/Codex/2026-10-29/le/outputs/inverse-kinematics-source/validation/native-mesh-voronoi/captures/VoronoiDelaunayLab-case3-failure-view0-1920x1080-061707.png
+SPATIAL_CAPTURE_REQUESTED /Users/pritishchoudhary/Documents/Codex/2026-10-29/le/outputs/inverse-kinematics-source/validation/native-mesh-voronoi/captures/VoronoiDelaunayLab-case3-repaired-view1-1920x1080-061708.png
+SPATIAL_VIEW_REQUESTED 900x650
+SPATIAL_SAVED_PASS scene=MeshSimplificationLab checks=320
+SPATIAL_PLAY_PASS scene=MeshSimplificationLab checks=257 pixels=900x650
+SPATIAL_CAPTURE_REQUESTED /Users/pritishchoudhary/Documents/Codex/2026-10-29/le/outputs/inverse-kinematics-source/validation/native-mesh-voronoi/captures/MeshSimplificationLab-case1-failure-view0-900x650-061713.png
+SPATIAL_CAPTURE_REQUESTED /Users/pritishchoudhary/Documents/Codex/2026-10-29/le/outputs/inverse-kinematics-source/validation/native-mesh-voronoi/captures/MeshSimplificationLab-case1-repaired-view1-900x650-061714.png
+SPATIAL_CAPTURE_REQUESTED /Users/pritishchoudhary/Documents/Codex/2026-10-29/le/outputs/inverse-kinematics-source/validation/native-mesh-voronoi/captures/MeshSimplificationLab-case2-failure-view0-900x650-061717.png
+SPATIAL_CAPTURE_REQUESTED /Users/pritishchoudhary/Documents/Codex/2026-10-29/le/outputs/inverse-kinematics-source/validation/native-mesh-voronoi/captures/MeshSimplificationLab-case2-repaired-view1-900x650-061718.png
+SPATIAL_CAPTURE_REQUESTED /Users/pritishchoudhary/Documents/Codex/2026-10-29/le/outputs/inverse-kinematics-source/validation/native-mesh-voronoi/captures/MeshSimplificationLab-case3-failure-view0-900x650-061721.png
+SPATIAL_CAPTURE_REQUESTED /Users/pritishchoudhary/Documents/Codex/2026-10-29/le/outputs/inverse-kinematics-source/validation/native-mesh-voronoi/captures/MeshSimplificationLab-case3-repaired-view1-900x650-061722.png
+SPATIAL_VIEW_REQUESTED 900x650
+SPATIAL_SAVED_PASS scene=VoronoiDelaunayLab checks=358
+SPATIAL_PLAY_PASS scene=VoronoiDelaunayLab checks=115 pixels=900x650
+SPATIAL_CAPTURE_REQUESTED /Users/pritishchoudhary/Documents/Codex/2026-10-29/le/outputs/inverse-kinematics-source/validation/native-mesh-voronoi/captures/VoronoiDelaunayLab-case1-failure-view0-900x650-061727.png
+SPATIAL_CAPTURE_REQUESTED /Users/pritishchoudhary/Documents/Codex/2026-10-29/le/outputs/inverse-kinematics-source/validation/native-mesh-voronoi/captures/VoronoiDelaunayLab-case1-repaired-view1-900x650-061728.png
+SPATIAL_CAPTURE_REQUESTED /Users/pritishchoudhary/Documents/Codex/2026-10-29/le/outputs/inverse-kinematics-source/validation/native-mesh-voronoi/captures/VoronoiDelaunayLab-case2-failure-view0-900x650-061731.png
+SPATIAL_CAPTURE_REQUESTED /Users/pritishchoudhary/Documents/Codex/2026-10-29/le/outputs/inverse-kinematics-source/validation/native-mesh-voronoi/captures/VoronoiDelaunayLab-case2-repaired-view1-900x650-061732.png
+SPATIAL_CAPTURE_REQUESTED /Users/pritishchoudhary/Documents/Codex/2026-10-29/le/outputs/inverse-kinematics-source/validation/native-mesh-voronoi/captures/VoronoiDelaunayLab-case3-failure-view0-900x650-061735.png
+SPATIAL_CAPTURE_REQUESTED /Users/pritishchoudhary/Documents/Codex/2026-10-29/le/outputs/inverse-kinematics-source/validation/native-mesh-voronoi/captures/VoronoiDelaunayLab-case3-repaired-view1-900x650-061736.png
+SPATIAL_VIEW_REQUESTED 1920x1080
+SPATIAL_REVIEW_PASS scenes=2 applications=6 viewports=1920x1080,900x650 scope=Editor_not_owner_visual_acceptance
+SPATIAL_VIEW_REQUESTED 1920x1080
+SPATIAL_SAVED_PASS scene=MeshSimplificationLab checks=320
+SPATIAL_PLAY_PASS scene=MeshSimplificationLab checks=257 pixels=1920x1080
+SPATIAL_CAPTURE_REQUESTED /Users/pritishchoudhary/Documents/Codex/2026-10-29/le/outputs/inverse-kinematics-source/validation/native-mesh-voronoi/captures/MeshSimplificationLab-case1-failure-view0-1920x1080-061838.png
+SPATIAL_CAPTURE_REQUESTED /Users/pritishchoudhary/Documents/Codex/2026-10-29/le/outputs/inverse-kinematics-source/validation/native-mesh-voronoi/captures/MeshSimplificationLab-case1-repaired-view1-1920x1080-061840.png
+SPATIAL_CAPTURE_REQUESTED /Users/pritishchoudhary/Documents/Codex/2026-10-29/le/outputs/inverse-kinematics-source/validation/native-mesh-voronoi/captures/MeshSimplificationLab-case2-failure-view0-1920x1080-061843.png
+SPATIAL_CAPTURE_REQUESTED /Users/pritishchoudhary/Documents/Codex/2026-10-29/le/outputs/inverse-kinematics-source/validation/native-mesh-voronoi/captures/MeshSimplificationLab-case2-repaired-view1-1920x1080-061845.png
+SPATIAL_CAPTURE_REQUESTED /Users/pritishchoudhary/Documents/Codex/2026-10-29/le/outputs/inverse-kinematics-source/validation/native-mesh-voronoi/captures/MeshSimplificationLab-case3-failure-view0-1920x1080-061848.png
+SPATIAL_CAPTURE_REQUESTED /Users/pritishchoudhary/Documents/Codex/2026-10-29/le/outputs/inverse-kinematics-source/validation/native-mesh-voronoi/captures/MeshSimplificationLab-case3-repaired-view1-1920x1080-061850.png
+SPATIAL_VIEW_REQUESTED 1920x1080
+SPATIAL_SAVED_PASS scene=VoronoiDelaunayLab checks=358
+SPATIAL_PLAY_PASS scene=VoronoiDelaunayLab checks=115 pixels=1920x1080
+SPATIAL_CAPTURE_REQUESTED /Users/pritishchoudhary/Documents/Codex/2026-10-29/le/outputs/inverse-kinematics-source/validation/native-mesh-voronoi/captures/VoronoiDelaunayLab-case1-failure-view0-1920x1080-061855.png
+SPATIAL_CAPTURE_REQUESTED /Users/pritishchoudhary/Documents/Codex/2026-10-29/le/outputs/inverse-kinematics-source/validation/native-mesh-voronoi/captures/VoronoiDelaunayLab-case1-repaired-view1-1920x1080-061857.png
+SPATIAL_CAPTURE_REQUESTED /Users/pritishchoudhary/Documents/Codex/2026-10-29/le/outputs/inverse-kinematics-source/validation/native-mesh-voronoi/captures/VoronoiDelaunayLab-case2-failure-view0-1920x1080-061900.png
+SPATIAL_CAPTURE_REQUESTED /Users/pritishchoudhary/Documents/Codex/2026-10-29/le/outputs/inverse-kinematics-source/validation/native-mesh-voronoi/captures/VoronoiDelaunayLab-case2-repaired-view1-1920x1080-061902.png
+SPATIAL_CAPTURE_REQUESTED /Users/pritishchoudhary/Documents/Codex/2026-10-29/le/outputs/inverse-kinematics-source/validation/native-mesh-voronoi/captures/VoronoiDelaunayLab-case3-failure-view0-1920x1080-061905.png
+SPATIAL_CAPTURE_REQUESTED /Users/pritishchoudhary/Documents/Codex/2026-10-29/le/outputs/inverse-kinematics-source/validation/native-mesh-voronoi/captures/VoronoiDelaunayLab-case3-repaired-view1-1920x1080-061907.png
+SPATIAL_VIEW_REQUESTED 900x650
+SPATIAL_SAVED_PASS scene=MeshSimplificationLab checks=320
+SPATIAL_PLAY_PASS scene=MeshSimplificationLab checks=257 pixels=900x650
+SPATIAL_CAPTURE_REQUESTED /Users/pritishchoudhary/Documents/Codex/2026-10-29/le/outputs/inverse-kinematics-source/validation/native-mesh-voronoi/captures/MeshSimplificationLab-case1-failure-view0-900x650-061913.png
+SPATIAL_CAPTURE_REQUESTED /Users/pritishchoudhary/Documents/Codex/2026-10-29/le/outputs/inverse-kinematics-source/validation/native-mesh-voronoi/captures/MeshSimplificationLab-case1-repaired-view1-900x650-061915.png
+SPATIAL_CAPTURE_REQUESTED /Users/pritishchoudhary/Documents/Codex/2026-10-29/le/outputs/inverse-kinematics-source/validation/native-mesh-voronoi/captures/MeshSimplificationLab-case2-failure-view0-900x650-061918.png
+SPATIAL_CAPTURE_REQUESTED /Users/pritishchoudhary/Documents/Codex/2026-10-29/le/outputs/inverse-kinematics-source/validation/native-mesh-voronoi/captures/MeshSimplificationLab-case2-repaired-view1-900x650-061920.png
+SPATIAL_CAPTURE_REQUESTED /Users/pritishchoudhary/Documents/Codex/2026-10-29/le/outputs/inverse-kinematics-source/validation/native-mesh-voronoi/captures/MeshSimplificationLab-case3-failure-view0-900x650-061923.png
+SPATIAL_CAPTURE_REQUESTED /Users/pritishchoudhary/Documents/Codex/2026-10-29/le/outputs/inverse-kinematics-source/validation/native-mesh-voronoi/captures/MeshSimplificationLab-case3-repaired-view1-900x650-061925.png
+SPATIAL_VIEW_REQUESTED 900x650
+SPATIAL_SAVED_PASS scene=VoronoiDelaunayLab checks=358
+SPATIAL_PLAY_PASS scene=VoronoiDelaunayLab checks=115 pixels=900x650
+SPATIAL_CAPTURE_REQUESTED /Users/pritishchoudhary/Documents/Codex/2026-10-29/le/outputs/inverse-kinematics-source/validation/native-mesh-voronoi/captures/VoronoiDelaunayLab-case1-failure-view0-900x650-061930.png
+SPATIAL_CAPTURE_REQUESTED /Users/pritishchoudhary/Documents/Codex/2026-10-29/le/outputs/inverse-kinematics-source/validation/native-mesh-voronoi/captures/VoronoiDelaunayLab-case1-repaired-view1-900x650-061932.png
+SPATIAL_CAPTURE_REQUESTED /Users/pritishchoudhary/Documents/Codex/2026-10-29/le/outputs/inverse-kinematics-source/validation/native-mesh-voronoi/captures/VoronoiDelaunayLab-case2-failure-view0-900x650-061935.png
+SPATIAL_CAPTURE_REQUESTED /Users/pritishchoudhary/Documents/Codex/2026-10-29/le/outputs/inverse-kinematics-source/validation/native-mesh-voronoi/captures/VoronoiDelaunayLab-case2-repaired-view1-900x650-061937.png
+SPATIAL_CAPTURE_REQUESTED /Users/pritishchoudhary/Documents/Codex/2026-10-29/le/outputs/inverse-kinematics-source/validation/native-mesh-voronoi/captures/VoronoiDelaunayLab-case3-failure-view0-900x650-061940.png
+SPATIAL_CAPTURE_REQUESTED /Users/pritishchoudhary/Documents/Codex/2026-10-29/le/outputs/inverse-kinematics-source/validation/native-mesh-voronoi/captures/VoronoiDelaunayLab-case3-repaired-view1-900x650-061942.png
+SPATIAL_VIEW_REQUESTED 1920x1080
+SPATIAL_REVIEW_PASS scenes=2 applications=6 viewports=1920x1080,900x650 scope=Editor_not_owner_visual_acceptance
+SPATIAL_VIEW_REQUESTED 1920x1080
+SPATIAL_SAVED_PASS scene=MeshSimplificationLab checks=320
+SPATIAL_PLAY_PASS scene=MeshSimplificationLab checks=257 pixels=1920x1080
+SPATIAL_CAPTURE_REQUESTED /Users/pritishchoudhary/Documents/Codex/2026-10-29/le/outputs/inverse-kinematics-source/validation/native-mesh-voronoi/captures/MeshSimplificationLab-case1-failure-view0-1920x1080-062051.png
+SPATIAL_CAPTURE_REQUESTED /Users/pritishchoudhary/Documents/Codex/2026-10-29/le/outputs/inverse-kinematics-source/validation/native-mesh-voronoi/captures/MeshSimplificationLab-case1-repaired-view1-1920x1080-062053.png
+SPATIAL_CAPTURE_REQUESTED /Users/pritishchoudhary/Documents/Codex/2026-10-29/le/outputs/inverse-kinematics-source/validation/native-mesh-voronoi/captures/MeshSimplificationLab-case2-failure-view0-1920x1080-062056.png
+SPATIAL_CAPTURE_REQUESTED /Users/pritishchoudhary/Documents/Codex/2026-10-29/le/outputs/inverse-kinematics-source/validation/native-mesh-voronoi/captures/MeshSimplificationLab-case2-repaired-view1-1920x1080-062058.png
+SPATIAL_CAPTURE_REQUESTED /Users/pritishchoudhary/Documents/Codex/2026-10-29/le/outputs/inverse-kinematics-source/validation/native-mesh-voronoi/captures/MeshSimplificationLab-case3-failure-view0-1920x1080-062101.png
+SPATIAL_CAPTURE_REQUESTED /Users/pritishchoudhary/Documents/Codex/2026-10-29/le/outputs/inverse-kinematics-source/validation/native-mesh-voronoi/captures/MeshSimplificationLab-case3-repaired-view1-1920x1080-062103.png
+SPATIAL_VIEW_REQUESTED 1920x1080
+SPATIAL_SAVED_PASS scene=VoronoiDelaunayLab checks=358
+SPATIAL_PLAY_PASS scene=VoronoiDelaunayLab checks=115 pixels=1920x1080
+SPATIAL_CAPTURE_REQUESTED /Users/pritishchoudhary/Documents/Codex/2026-10-29/le/outputs/inverse-kinematics-source/validation/native-mesh-voronoi/captures/VoronoiDelaunayLab-case1-failure-view0-1920x1080-062108.png
+SPATIAL_CAPTURE_REQUESTED /Users/pritishchoudhary/Documents/Codex/2026-10-29/le/outputs/inverse-kinematics-source/validation/native-mesh-voronoi/captures/VoronoiDelaunayLab-case1-repaired-view1-1920x1080-062110.png
+SPATIAL_CAPTURE_REQUESTED /Users/pritishchoudhary/Documents/Codex/2026-10-29/le/outputs/inverse-kinematics-source/validation/native-mesh-voronoi/captures/VoronoiDelaunayLab-case2-failure-view0-1920x1080-062113.png
+SPATIAL_CAPTURE_REQUESTED /Users/pritishchoudhary/Documents/Codex/2026-10-29/le/outputs/inverse-kinematics-source/validation/native-mesh-voronoi/captures/VoronoiDelaunayLab-case2-repaired-view1-1920x1080-062115.png
+SPATIAL_CAPTURE_REQUESTED /Users/pritishchoudhary/Documents/Codex/2026-10-29/le/outputs/inverse-kinematics-source/validation/native-mesh-voronoi/captures/VoronoiDelaunayLab-case3-failure-view0-1920x1080-062118.png
+SPATIAL_CAPTURE_REQUESTED /Users/pritishchoudhary/Documents/Codex/2026-10-29/le/outputs/inverse-kinematics-source/validation/native-mesh-voronoi/captures/VoronoiDelaunayLab-case3-repaired-view1-1920x1080-062120.png
+SPATIAL_VIEW_REQUESTED 900x650
+SPATIAL_SAVED_PASS scene=MeshSimplificationLab checks=320
+SPATIAL_PLAY_PASS scene=MeshSimplificationLab checks=257 pixels=900x650
+SPATIAL_CAPTURE_REQUESTED /Users/pritishchoudhary/Documents/Codex/2026-10-29/le/outputs/inverse-kinematics-source/validation/native-mesh-voronoi/captures/MeshSimplificationLab-case1-failure-view0-900x650-062125.png
+SPATIAL_CAPTURE_REQUESTED /Users/pritishchoudhary/Documents/Codex/2026-10-29/le/outputs/inverse-kinematics-source/validation/native-mesh-voronoi/captures/MeshSimplificationLab-case1-repaired-view1-900x650-062127.png
+SPATIAL_CAPTURE_REQUESTED /Users/pritishchoudhary/Documents/Codex/2026-10-29/le/outputs/inverse-kinematics-source/validation/native-mesh-voronoi/captures/MeshSimplificationLab-case2-failure-view0-900x650-062130.png
+SPATIAL_CAPTURE_REQUESTED /Users/pritishchoudhary/Documents/Codex/2026-10-29/le/outputs/inverse-kinematics-source/validation/native-mesh-voronoi/captures/MeshSimplificationLab-case2-repaired-view1-900x650-062132.png
+SPATIAL_CAPTURE_REQUESTED /Users/pritishchoudhary/Documents/Codex/2026-10-29/le/outputs/inverse-kinematics-source/validation/native-mesh-voronoi/captures/MeshSimplificationLab-case3-failure-view0-900x650-062135.png
+SPATIAL_CAPTURE_REQUESTED /Users/pritishchoudhary/Documents/Codex/2026-10-29/le/outputs/inverse-kinematics-source/validation/native-mesh-voronoi/captures/MeshSimplificationLab-case3-repaired-view1-900x650-062137.png
+SPATIAL_VIEW_REQUESTED 900x650
+SPATIAL_SAVED_PASS scene=VoronoiDelaunayLab checks=358
+SPATIAL_PLAY_PASS scene=VoronoiDelaunayLab checks=115 pixels=900x650
+SPATIAL_CAPTURE_REQUESTED /Users/pritishchoudhary/Documents/Codex/2026-10-29/le/outputs/inverse-kinematics-source/validation/native-mesh-voronoi/captures/VoronoiDelaunayLab-case1-failure-view0-900x650-062142.png
+SPATIAL_CAPTURE_REQUESTED /Users/pritishchoudhary/Documents/Codex/2026-10-29/le/outputs/inverse-kinematics-source/validation/native-mesh-voronoi/captures/VoronoiDelaunayLab-case1-repaired-view1-900x650-062144.png
+SPATIAL_CAPTURE_REQUESTED /Users/pritishchoudhary/Documents/Codex/2026-10-29/le/outputs/inverse-kinematics-source/validation/native-mesh-voronoi/captures/VoronoiDelaunayLab-case2-failure-view0-900x650-062147.png
+SPATIAL_CAPTURE_REQUESTED /Users/pritishchoudhary/Documents/Codex/2026-10-29/le/outputs/inverse-kinematics-source/validation/native-mesh-voronoi/captures/VoronoiDelaunayLab-case2-repaired-view1-900x650-062149.png
+SPATIAL_CAPTURE_REQUESTED /Users/pritishchoudhary/Documents/Codex/2026-10-29/le/outputs/inverse-kinematics-source/validation/native-mesh-voronoi/captures/VoronoiDelaunayLab-case3-failure-view0-900x650-062152.png
+SPATIAL_CAPTURE_REQUESTED /Users/pritishchoudhary/Documents/Codex/2026-10-29/le/outputs/inverse-kinematics-source/validation/native-mesh-voronoi/captures/VoronoiDelaunayLab-case3-repaired-view1-900x650-062154.png
+SPATIAL_VIEW_REQUESTED 1920x1080
+SPATIAL_REVIEW_PASS scenes=2 applications=6 viewports=1920x1080,900x650 scope=Editor_not_owner_visual_acceptance
+SPATIAL_EDIT_CPU scene=MeshSimplificationLab task=1 samples=40 median_ms=10.401 p95_ms=11.779 max_ms=11.957 scope=synchronous_Refresh_not_FPS_or_input_latency
+SPATIAL_EDIT_CPU scene=MeshSimplificationLab task=2 samples=40 median_ms=4.605 p95_ms=6.121 max_ms=7.726 scope=synchronous_Refresh_not_FPS_or_input_latency
+SPATIAL_EDIT_CPU scene=MeshSimplificationLab task=3 samples=40 median_ms=0.666 p95_ms=0.732 max_ms=0.764 scope=synchronous_Refresh_not_FPS_or_input_latency
+SPATIAL_CREATED MeshSimplificationLab applications=3
+SPATIAL_SAVED_PASS scene=MeshSimplificationLab checks=320
+SPATIAL_CREATED VoronoiDelaunayLab applications=3
+SPATIAL_SAVED_PASS scene=VoronoiDelaunayLab checks=358
+SPATIAL_MODELS_PASS 42452
+SPATIAL_VIEW_REQUESTED 1920x1080
+SPATIAL_SAVED_PASS scene=MeshSimplificationLab checks=320
+SPATIAL_PLAY_PASS scene=MeshSimplificationLab checks=269 pixels=1920x1080
+SPATIAL_CAPTURE_REQUESTED /Users/pritishchoudhary/Documents/Codex/2026-10-29/le/outputs/inverse-kinematics-source/validation/native-mesh-voronoi/captures/MeshSimplificationLab-case1-failure-view0-1920x1080-063022.png
+SPATIAL_CAPTURE_REQUESTED /Users/pritishchoudhary/Documents/Codex/2026-10-29/le/outputs/inverse-kinematics-source/validation/native-mesh-voronoi/captures/MeshSimplificationLab-case1-repaired-view1-1920x1080-063024.png
+SPATIAL_CAPTURE_REQUESTED /Users/pritishchoudhary/Documents/Codex/2026-10-29/le/outputs/inverse-kinematics-source/validation/native-mesh-voronoi/captures/MeshSimplificationLab-case2-failure-view0-1920x1080-063027.png
+SPATIAL_CAPTURE_REQUESTED /Users/pritishchoudhary/Documents/Codex/2026-10-29/le/outputs/inverse-kinematics-source/validation/native-mesh-voronoi/captures/MeshSimplificationLab-case2-repaired-view1-1920x1080-063029.png
+SPATIAL_CAPTURE_REQUESTED /Users/pritishchoudhary/Documents/Codex/2026-10-29/le/outputs/inverse-kinematics-source/validation/native-mesh-voronoi/captures/MeshSimplificationLab-case3-failure-view0-1920x1080-063032.png
+SPATIAL_CAPTURE_REQUESTED /Users/pritishchoudhary/Documents/Codex/2026-10-29/le/outputs/inverse-kinematics-source/validation/native-mesh-voronoi/captures/MeshSimplificationLab-case3-repaired-view1-1920x1080-063034.png
+SPATIAL_VIEW_REQUESTED 1920x1080
+SPATIAL_SAVED_PASS scene=VoronoiDelaunayLab checks=358
+SPATIAL_PLAY_PASS scene=VoronoiDelaunayLab checks=115 pixels=1920x1080
+SPATIAL_CAPTURE_REQUESTED /Users/pritishchoudhary/Documents/Codex/2026-10-29/le/outputs/inverse-kinematics-source/validation/native-mesh-voronoi/captures/VoronoiDelaunayLab-case1-failure-view0-1920x1080-063039.png
+SPATIAL_CAPTURE_REQUESTED /Users/pritishchoudhary/Documents/Codex/2026-10-29/le/outputs/inverse-kinematics-source/validation/native-mesh-voronoi/captures/VoronoiDelaunayLab-case1-repaired-view1-1920x1080-063041.png
+SPATIAL_CAPTURE_REQUESTED /Users/pritishchoudhary/Documents/Codex/2026-10-29/le/outputs/inverse-kinematics-source/validation/native-mesh-voronoi/captures/VoronoiDelaunayLab-case2-failure-view0-1920x1080-063044.png
+SPATIAL_CAPTURE_REQUESTED /Users/pritishchoudhary/Documents/Codex/2026-10-29/le/outputs/inverse-kinematics-source/validation/native-mesh-voronoi/captures/VoronoiDelaunayLab-case2-repaired-view1-1920x1080-063046.png
+SPATIAL_CAPTURE_REQUESTED /Users/pritishchoudhary/Documents/Codex/2026-10-29/le/outputs/inverse-kinematics-source/validation/native-mesh-voronoi/captures/VoronoiDelaunayLab-case3-failure-view0-1920x1080-063049.png
+SPATIAL_CAPTURE_REQUESTED /Users/pritishchoudhary/Documents/Codex/2026-10-29/le/outputs/inverse-kinematics-source/validation/native-mesh-voronoi/captures/VoronoiDelaunayLab-case3-repaired-view1-1920x1080-063051.png
+SPATIAL_VIEW_REQUESTED 900x650
+SPATIAL_SAVED_PASS scene=MeshSimplificationLab checks=320
+SPATIAL_PLAY_PASS scene=MeshSimplificationLab checks=269 pixels=900x650
+SPATIAL_CAPTURE_REQUESTED /Users/pritishchoudhary/Documents/Codex/2026-10-29/le/outputs/inverse-kinematics-source/validation/native-mesh-voronoi/captures/MeshSimplificationLab-case1-failure-view0-900x650-063057.png
+SPATIAL_CAPTURE_REQUESTED /Users/pritishchoudhary/Documents/Codex/2026-10-29/le/outputs/inverse-kinematics-source/validation/native-mesh-voronoi/captures/MeshSimplificationLab-case1-repaired-view1-900x650-063059.png
+SPATIAL_CAPTURE_REQUESTED /Users/pritishchoudhary/Documents/Codex/2026-10-29/le/outputs/inverse-kinematics-source/validation/native-mesh-voronoi/captures/MeshSimplificationLab-case2-failure-view0-900x650-063102.png
+SPATIAL_CAPTURE_REQUESTED /Users/pritishchoudhary/Documents/Codex/2026-10-29/le/outputs/inverse-kinematics-source/validation/native-mesh-voronoi/captures/MeshSimplificationLab-case2-repaired-view1-900x650-063104.png
+SPATIAL_CAPTURE_REQUESTED /Users/pritishchoudhary/Documents/Codex/2026-10-29/le/outputs/inverse-kinematics-source/validation/native-mesh-voronoi/captures/MeshSimplificationLab-case3-failure-view0-900x650-063107.png
+SPATIAL_CAPTURE_REQUESTED /Users/pritishchoudhary/Documents/Codex/2026-10-29/le/outputs/inverse-kinematics-source/validation/native-mesh-voronoi/captures/MeshSimplificationLab-case3-repaired-view1-900x650-063109.png
+SPATIAL_VIEW_REQUESTED 900x650
+SPATIAL_SAVED_PASS scene=VoronoiDelaunayLab checks=358
+SPATIAL_PLAY_PASS scene=VoronoiDelaunayLab checks=115 pixels=900x650
+SPATIAL_CAPTURE_REQUESTED /Users/pritishchoudhary/Documents/Codex/2026-10-29/le/outputs/inverse-kinematics-source/validation/native-mesh-voronoi/captures/VoronoiDelaunayLab-case1-failure-view0-900x650-063114.png
+SPATIAL_CAPTURE_REQUESTED /Users/pritishchoudhary/Documents/Codex/2026-10-29/le/outputs/inverse-kinematics-source/validation/native-mesh-voronoi/captures/VoronoiDelaunayLab-case1-repaired-view1-900x650-063116.png
+SPATIAL_CAPTURE_REQUESTED /Users/pritishchoudhary/Documents/Codex/2026-10-29/le/outputs/inverse-kinematics-source/validation/native-mesh-voronoi/captures/VoronoiDelaunayLab-case2-failure-view0-900x650-063119.png
+SPATIAL_CAPTURE_REQUESTED /Users/pritishchoudhary/Documents/Codex/2026-10-29/le/outputs/inverse-kinematics-source/validation/native-mesh-voronoi/captures/VoronoiDelaunayLab-case2-repaired-view1-900x650-063121.png
+SPATIAL_CAPTURE_REQUESTED /Users/pritishchoudhary/Documents/Codex/2026-10-29/le/outputs/inverse-kinematics-source/validation/native-mesh-voronoi/captures/VoronoiDelaunayLab-case3-failure-view0-900x650-063124.png
+SPATIAL_CAPTURE_REQUESTED /Users/pritishchoudhary/Documents/Codex/2026-10-29/le/outputs/inverse-kinematics-source/validation/native-mesh-voronoi/captures/VoronoiDelaunayLab-case3-repaired-view1-900x650-063126.png
+SPATIAL_VIEW_REQUESTED 1920x1080
+SPATIAL_REVIEW_PASS scenes=2 applications=6 viewports=1920x1080,900x650 scope=Editor_not_owner_visual_acceptance
+SPATIAL_VIEW_REQUESTED 900x650
+SPATIAL_EDIT_CPU scene=VoronoiDelaunayLab task=1 samples=40 median_ms=0.087 p95_ms=0.105 max_ms=2.224 scope=synchronous_Refresh_not_FPS_or_input_latency
+SPATIAL_EDIT_CPU scene=VoronoiDelaunayLab task=2 samples=40 median_ms=0.097 p95_ms=0.189 max_ms=0.208 scope=synchronous_Refresh_not_FPS_or_input_latency
+SPATIAL_EDIT_CPU scene=VoronoiDelaunayLab task=3 samples=40 median_ms=0.097 p95_ms=0.224 max_ms=3.570 scope=synchronous_Refresh_not_FPS_or_input_latency
+SPATIAL_VIEW_REQUESTED 1920x1080
+SPATIAL_VIEW_REQUESTED 1920x1080
+SPATIAL_SAVED_PASS scene=MeshSimplificationLab checks=320
+SPATIAL_PLAY_PASS scene=MeshSimplificationLab checks=269 pixels=1920x1080
+SPATIAL_CAPTURE_REQUESTED /Users/pritishchoudhary/Documents/Codex/2026-10-29/le/outputs/inverse-kinematics-source/validation/native-mesh-voronoi/captures/MeshSimplificationLab-case1-failure-view0-1920x1080-063739.png
+SPATIAL_CAPTURE_REQUESTED /Users/pritishchoudhary/Documents/Codex/2026-10-29/le/outputs/inverse-kinematics-source/validation/native-mesh-voronoi/captures/MeshSimplificationLab-case1-repaired-view1-1920x1080-063741.png
+SPATIAL_CAPTURE_REQUESTED /Users/pritishchoudhary/Documents/Codex/2026-10-29/le/outputs/inverse-kinematics-source/validation/native-mesh-voronoi/captures/MeshSimplificationLab-case2-failure-view0-1920x1080-063744.png
+SPATIAL_CAPTURE_REQUESTED /Users/pritishchoudhary/Documents/Codex/2026-10-29/le/outputs/inverse-kinematics-source/validation/native-mesh-voronoi/captures/MeshSimplificationLab-case2-repaired-view1-1920x1080-063746.png
+SPATIAL_CAPTURE_REQUESTED /Users/pritishchoudhary/Documents/Codex/2026-10-29/le/outputs/inverse-kinematics-source/validation/native-mesh-voronoi/captures/MeshSimplificationLab-case3-failure-view0-1920x1080-063749.png
+SPATIAL_CAPTURE_REQUESTED /Users/pritishchoudhary/Documents/Codex/2026-10-29/le/outputs/inverse-kinematics-source/validation/native-mesh-voronoi/captures/MeshSimplificationLab-case3-repaired-view1-1920x1080-063751.png
+SPATIAL_VIEW_REQUESTED 1920x1080
+SPATIAL_SAVED_PASS scene=VoronoiDelaunayLab checks=358
+SPATIAL_PLAY_PASS scene=VoronoiDelaunayLab checks=115 pixels=1920x1080
+SPATIAL_CAPTURE_REQUESTED /Users/pritishchoudhary/Documents/Codex/2026-10-29/le/outputs/inverse-kinematics-source/validation/native-mesh-voronoi/captures/VoronoiDelaunayLab-case1-failure-view0-1920x1080-063756.png
+SPATIAL_CAPTURE_REQUESTED /Users/pritishchoudhary/Documents/Codex/2026-10-29/le/outputs/inverse-kinematics-source/validation/native-mesh-voronoi/captures/VoronoiDelaunayLab-case1-repaired-view1-1920x1080-063758.png
+SPATIAL_CAPTURE_REQUESTED /Users/pritishchoudhary/Documents/Codex/2026-10-29/le/outputs/inverse-kinematics-source/validation/native-mesh-voronoi/captures/VoronoiDelaunayLab-case2-failure-view0-1920x1080-063801.png
+SPATIAL_CAPTURE_REQUESTED /Users/pritishchoudhary/Documents/Codex/2026-10-29/le/outputs/inverse-kinematics-source/validation/native-mesh-voronoi/captures/VoronoiDelaunayLab-case2-repaired-view1-1920x1080-063803.png
+SPATIAL_CAPTURE_REQUESTED /Users/pritishchoudhary/Documents/Codex/2026-10-29/le/outputs/inverse-kinematics-source/validation/native-mesh-voronoi/captures/VoronoiDelaunayLab-case3-failure-view0-1920x1080-063806.png
+SPATIAL_CAPTURE_REQUESTED /Users/pritishchoudhary/Documents/Codex/2026-10-29/le/outputs/inverse-kinematics-source/validation/native-mesh-voronoi/captures/VoronoiDelaunayLab-case3-repaired-view1-1920x1080-063808.png
+SPATIAL_VIEW_REQUESTED 900x650
+SPATIAL_SAVED_PASS scene=MeshSimplificationLab checks=320
+SPATIAL_PLAY_PASS scene=MeshSimplificationLab checks=269 pixels=900x650
+SPATIAL_CAPTURE_REQUESTED /Users/pritishchoudhary/Documents/Codex/2026-10-29/le/outputs/inverse-kinematics-source/validation/native-mesh-voronoi/captures/MeshSimplificationLab-case1-failure-view0-900x650-063813.png
+SPATIAL_CAPTURE_REQUESTED /Users/pritishchoudhary/Documents/Codex/2026-10-29/le/outputs/inverse-kinematics-source/validation/native-mesh-voronoi/captures/MeshSimplificationLab-case1-repaired-view1-900x650-063815.png
+SPATIAL_CAPTURE_REQUESTED /Users/pritishchoudhary/Documents/Codex/2026-10-29/le/outputs/inverse-kinematics-source/validation/native-mesh-voronoi/captures/MeshSimplificationLab-case2-failure-view0-900x650-063818.png
+SPATIAL_CAPTURE_REQUESTED /Users/pritishchoudhary/Documents/Codex/2026-10-29/le/outputs/inverse-kinematics-source/validation/native-mesh-voronoi/captures/MeshSimplificationLab-case2-repaired-view1-900x650-063820.png
+SPATIAL_CAPTURE_REQUESTED /Users/pritishchoudhary/Documents/Codex/2026-10-29/le/outputs/inverse-kinematics-source/validation/native-mesh-voronoi/captures/MeshSimplificationLab-case3-failure-view0-900x650-063823.png
+SPATIAL_CAPTURE_REQUESTED /Users/pritishchoudhary/Documents/Codex/2026-10-29/le/outputs/inverse-kinematics-source/validation/native-mesh-voronoi/captures/MeshSimplificationLab-case3-repaired-view1-900x650-063826.png
+SPATIAL_VIEW_REQUESTED 900x650
+SPATIAL_SAVED_PASS scene=VoronoiDelaunayLab checks=358
+SPATIAL_PLAY_PASS scene=VoronoiDelaunayLab checks=115 pixels=900x650
+SPATIAL_CAPTURE_REQUESTED /Users/pritishchoudhary/Documents/Codex/2026-10-29/le/outputs/inverse-kinematics-source/validation/native-mesh-voronoi/captures/VoronoiDelaunayLab-case1-failure-view0-900x650-063831.png
+SPATIAL_CAPTURE_REQUESTED /Users/pritishchoudhary/Documents/Codex/2026-10-29/le/outputs/inverse-kinematics-source/validation/native-mesh-voronoi/captures/VoronoiDelaunayLab-case1-repaired-view1-900x650-063833.png
+SPATIAL_CAPTURE_REQUESTED /Users/pritishchoudhary/Documents/Codex/2026-10-29/le/outputs/inverse-kinematics-source/validation/native-mesh-voronoi/captures/VoronoiDelaunayLab-case2-failure-view0-900x650-063836.png
+SPATIAL_CAPTURE_REQUESTED /Users/pritishchoudhary/Documents/Codex/2026-10-29/le/outputs/inverse-kinematics-source/validation/native-mesh-voronoi/captures/VoronoiDelaunayLab-case2-repaired-view1-900x650-063838.png
+SPATIAL_CAPTURE_REQUESTED /Users/pritishchoudhary/Documents/Codex/2026-10-29/le/outputs/inverse-kinematics-source/validation/native-mesh-voronoi/captures/VoronoiDelaunayLab-case3-failure-view0-900x650-063841.png
+SPATIAL_CAPTURE_REQUESTED /Users/pritishchoudhary/Documents/Codex/2026-10-29/le/outputs/inverse-kinematics-source/validation/native-mesh-voronoi/captures/VoronoiDelaunayLab-case3-repaired-view1-900x650-063843.png
+SPATIAL_VIEW_REQUESTED 1920x1080
+SPATIAL_REVIEW_PASS scenes=2 applications=6 viewports=1920x1080,900x650 scope=Editor_not_owner_visual_acceptance
+SPATIAL_PLAY_PASS scene=VoronoiDelaunayLab checks=115 pixels=1920x1080
+SPATIAL_EDIT_CPU scene=VoronoiDelaunayLab task=1 samples=40 median_ms=0.089 p95_ms=0.119 max_ms=0.150 scope=synchronous_Refresh_not_FPS_or_input_latency
+SPATIAL_EDIT_CPU scene=VoronoiDelaunayLab task=2 samples=40 median_ms=0.105 p95_ms=0.135 max_ms=1.941 scope=synchronous_Refresh_not_FPS_or_input_latency
+SPATIAL_EDIT_CPU scene=VoronoiDelaunayLab task=3 samples=40 median_ms=0.079 p95_ms=0.087 max_ms=0.227 scope=synchronous_Refresh_not_FPS_or_input_latency
+SPATIAL_PLAY_PASS scene=MeshSimplificationLab checks=269 pixels=1920x1080
+SPATIAL_EDIT_CPU scene=MeshSimplificationLab task=1 samples=40 median_ms=13.114 p95_ms=14.578 max_ms=15.282 scope=synchronous_Refresh_not_FPS_or_input_latency
+SPATIAL_EDIT_CPU scene=MeshSimplificationLab task=2 samples=40 median_ms=4.994 p95_ms=6.026 max_ms=6.809 scope=synchronous_Refresh_not_FPS_or_input_latency
+SPATIAL_EDIT_CPU scene=MeshSimplificationLab task=3 samples=40 median_ms=0.714 p95_ms=0.842 max_ms=0.865 scope=synchronous_Refresh_not_FPS_or_input_latency

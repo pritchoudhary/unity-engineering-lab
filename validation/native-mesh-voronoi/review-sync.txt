@@ -1,0 +1,1 @@
+New SpatialCraft folder added to the already-open review project. Existing LabScenes registry matched main byte-for-byte before adding the two entries. Other review files preserved.
