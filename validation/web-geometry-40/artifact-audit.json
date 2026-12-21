@@ -8,9 +8,9 @@
     "runtime-mesh-deformation",
     "signed-distance-fields"
   ],
-  "referencedAssets": 59,
+  "referencedAssets": 72,
   "issues": [],
-  "browserControlsReviewed": false,
+  "browserControlsReviewed": true,
   "published": false,
-  "artifactBytes": 6837599
+  "artifactBytes": 6840350
 }
