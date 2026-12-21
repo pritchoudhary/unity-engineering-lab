@@ -5,8 +5,17 @@
     "description": "Sensor eligibility, swept circle movement and rail attachment.",
     "proposedUrl": "/unityengineeringlab-geometricqueryworkbench",
     "fragment": "geometric-query-workbench.html",
-    "status": "NOT_CREATED_OR_PUBLISHED",
-    "ownVerifyMarker": "Must be obtained from this newly created Portfoliobox page; never copy another page marker"
+    "status": "CREATED_IN_ADMIN_RELEASE_PENDING",
+    "ownVerifyMarker": "Must be obtained from this newly created Portfoliobox page; never copy another page marker",
+    "savedUrl": "/unityengineeringlab-geometricqueryworkbench",
+    "ownSourceIds": {
+      "row": "FROGRFDYY",
+      "column": "JHRTKKRZP",
+      "block": "FLVOFLRMH"
+    },
+    "verifyMarkerObserved": false,
+    "sourceMarkerNote": "New blank Text template source was read in full before replacement: ten lines with own row/column/block IDs and no VERIFY span. Own IDs/handles preserved; no marker copied or fabricated.",
+    "menuRemovalPending": true
   },
   {
     "slug": "convex-hull-bounds",
@@ -14,8 +23,17 @@
     "description": "Cargo envelopes, oriented crates and convex collision candidates.",
     "proposedUrl": "/unityengineeringlab-convexhullbounds",
     "fragment": "convex-hull-bounds.html",
-    "status": "NOT_CREATED_OR_PUBLISHED",
-    "ownVerifyMarker": "Must be obtained from this newly created Portfoliobox page; never copy another page marker"
+    "status": "CREATED_IN_ADMIN_RELEASE_PENDING",
+    "ownVerifyMarker": "Must be obtained from this newly created Portfoliobox page; never copy another page marker",
+    "savedUrl": "/unityengineeringlab-convexhullbounds",
+    "ownSourceIds": {
+      "row": "ODHTSUAVQ",
+      "column": "UBNEBLIPA",
+      "block": "NOXBWOXZX"
+    },
+    "verifyMarkerObserved": false,
+    "sourceMarkerNote": "New blank Text template source was read in full before replacement: ten lines with own row/column/block IDs and no VERIFY span. Own IDs/handles preserved; no marker copied or fabricated.",
+    "menuRemovalPending": true
   },
   {
     "slug": "polygon-triangulation",
@@ -23,8 +41,17 @@
     "description": "Courtyard floors, region area and cutout hit regions.",
     "proposedUrl": "/unityengineeringlab-polygontriangulation",
     "fragment": "polygon-triangulation.html",
-    "status": "NOT_CREATED_OR_PUBLISHED",
-    "ownVerifyMarker": "Must be obtained from this newly created Portfoliobox page; never copy another page marker"
+    "status": "CREATED_IN_ADMIN_RELEASE_PENDING",
+    "ownVerifyMarker": "Must be obtained from this newly created Portfoliobox page; never copy another page marker",
+    "savedUrl": "/unityengineeringlab-polygontriangulation",
+    "ownSourceIds": {
+      "row": "BNSWIDRUS",
+      "column": "SDTNFXDAH",
+      "block": "CXXMAYDEY"
+    },
+    "verifyMarkerObserved": false,
+    "sourceMarkerNote": "New blank Text template source was read in full before replacement: ten lines with own row/column/block IDs and no VERIFY span. Own IDs/handles preserved; no marker copied or fabricated.",
+    "menuRemovalPending": true
   },
   {
     "slug": "runtime-mesh-deformation",
@@ -32,8 +59,17 @@
     "description": "Supported impact, curved signs and local sculpting.",
     "proposedUrl": "/unityengineeringlab-runtimemeshdeformation",
     "fragment": "runtime-mesh-deformation.html",
-    "status": "NOT_CREATED_OR_PUBLISHED",
-    "ownVerifyMarker": "Must be obtained from this newly created Portfoliobox page; never copy another page marker"
+    "status": "CREATED_IN_ADMIN_RELEASE_PENDING",
+    "ownVerifyMarker": "Must be obtained from this newly created Portfoliobox page; never copy another page marker",
+    "savedUrl": "/unityengineeringlab-runtimemeshdeformation",
+    "ownSourceIds": {
+      "row": "QUOZMQFGB",
+      "column": "SIQTTBKCJ",
+      "block": "ZRLFSKLKX"
+    },
+    "verifyMarkerObserved": false,
+    "sourceMarkerNote": "New blank Text template source was read in full before replacement: ten lines with own row/column/block IDs and no VERIFY span. Own IDs/handles preserved; no marker copied or fabricated.",
+    "menuRemovalPending": true
   },
   {
     "slug": "signed-distance-fields",
@@ -41,7 +77,16 @@
     "description": "Duct blending, rover clearance and hollow gaskets.",
     "proposedUrl": "/unityengineeringlab-signeddistancefields",
     "fragment": "signed-distance-fields.html",
-    "status": "NOT_CREATED_OR_PUBLISHED",
-    "ownVerifyMarker": "Must be obtained from this newly created Portfoliobox page; never copy another page marker"
+    "status": "CREATED_IN_ADMIN_RELEASE_PENDING",
+    "ownVerifyMarker": "Must be obtained from this newly created Portfoliobox page; never copy another page marker",
+    "savedUrl": "/unityengineeringlab-signeddistancefields",
+    "ownSourceIds": {
+      "row": "XGDPBFBWB",
+      "column": "VYHVESEKC",
+      "block": "JKBYVEVKC"
+    },
+    "verifyMarkerObserved": false,
+    "sourceMarkerNote": "New blank Text template source was read in full before replacement: ten lines with own row/column/block IDs and no VERIFY span. Own IDs/handles preserved; no marker copied or fabricated.",
+    "menuRemovalPending": true
   }
 ]

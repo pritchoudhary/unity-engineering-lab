@@ -1,0 +1,20 @@
+{
+  "status": "PREPARED_NOT_DEPLOYED",
+  "sourceBranch": "feat/web-geometry-40",
+  "artifactBranch": "release/geometry-40-20261221",
+  "candidateRoutes": 40,
+  "newPages": [
+    "/unityengineeringlab-geometricqueryworkbench",
+    "/unityengineeringlab-convexhullbounds",
+    "/unityengineeringlab-polygontriangulation",
+    "/unityengineeringlab-runtimemeshdeformation",
+    "/unityengineeringlab-signeddistancefields"
+  ],
+  "priorImmutableFiles": 168,
+  "priorImmutableFilesRetained": 168,
+  "referencedHashedAssets": 72,
+  "issues": [],
+  "portfolioboxPublishClicked": false,
+  "menuRemovalPending": true,
+  "nativeValidationPerformed": false
+}

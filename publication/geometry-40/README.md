@@ -1,11 +1,9 @@
-# Prepared 40-lesson portfolio release
+# Forty-lesson release wiring
 
-Status: five browser candidates built and model-tested locally; local desktop/mobile browser checks passed; actual Portfoliobox pages, parent-domain checks and publication are pending. Current public catalog is35. The native versions of these five are already merged; native PR38 remains independent and unmerged.
+Five real pages were created in the logged-in personal Portfoliobox admin. Saved URLs and actual own source IDs are in pages.json. New Text template sources contained ten lines and no VERIFY span; own row/column/block IDs and handles were preserved. No marker was invented. Existing homepage VERIFY marker must still be preserved when updating its release query.
 
-Create the five pages in `pages.json` using the existing Portfoliobox personal admin. Their URLs are proposed, not live links. Keep pages out of the main navigation. Preserve EACH page's newly generated own VERIFY span at the top; the supplied HTML fragments deliberately contain no copied/fabricated marker. Insert the fragment after the own marker. Set title/description from the manifest.
+Native accessibility input works. Coordinate clicks fail with noWindowsAvailable, so removing the five default menu entries and final parent-domain visual checks remain pending. No PUBLISH action has been clicked. Embedded new routes will report404until the compiled artifact release is deployed. The new pages are not yet counted as working live lessons.
 
-Completed locally:30desktop/mobile failure/repair flows, pointer/keys/sliders, corner selection, probe presets after edits, trial step/play/pause/reset and blur/offscreen pause. No horizontal overflow; buttons≥44px. Captured all15task views at both widths and reviewed the diagrams. Repeat relevant checks inside the real Portfoliobox wrappers after creation. Evidence:validation/web-geometry-40. These checks do not establish native Unity visual acceptance.
+Source URL registration now matches the actual saved pages. Browser QA evidence is in validation/web-geometry-40. Build a compiled-only artifact release while retaining previous immutable assets, review exact source/artifact heads and their CI, then complete the authorized publication. Update the homepage iframe query to40-20261221, preserve its own marker, and verify40catalog items, all five parent-domain routes, same-input controls, gallery navigation and an existing lesson.
 
-Once the five actual pages exist, move their slugs from pendingNativePages into experimentRoutes using the exact saved URLs. Rebuild standard and embed exports; retain prior immutable assets. Prepare source/artifact PRs, wait for checks on their heads and complete the authorized publication. Update the existing homepage iframe release query while preserving its own VERIFY marker. Verify40count, every new parent URL, canonical gallery navigation and representative old lessons on the real domain. Stop temporary servers.
-
-No compiled candidate artifact was published. No editor/export/player validation, video recording or social upload is implied. Computer/browser-control tools are currently absent; the connected GitHub service remains available for source review.
+Native PR38 remains separate and unmerged. No new native Editor/exported-player/WebGL validation, DNS change, video recording or social publication.
