@@ -1,0 +1,47 @@
+[
+  {
+    "slug": "geometric-query-workbench",
+    "title": "Geometric Query Workbench",
+    "description": "Sensor eligibility, swept circle movement and rail attachment.",
+    "proposedUrl": "/unityengineeringlab-geometricqueryworkbench",
+    "fragment": "geometric-query-workbench.html",
+    "status": "NOT_CREATED_OR_PUBLISHED",
+    "ownVerifyMarker": "Must be obtained from this newly created Portfoliobox page; never copy another page marker"
+  },
+  {
+    "slug": "convex-hull-bounds",
+    "title": "Convex Hull & Bounds",
+    "description": "Cargo envelopes, oriented crates and convex collision candidates.",
+    "proposedUrl": "/unityengineeringlab-convexhullbounds",
+    "fragment": "convex-hull-bounds.html",
+    "status": "NOT_CREATED_OR_PUBLISHED",
+    "ownVerifyMarker": "Must be obtained from this newly created Portfoliobox page; never copy another page marker"
+  },
+  {
+    "slug": "polygon-triangulation",
+    "title": "Polygon Triangulation",
+    "description": "Courtyard floors, region area and cutout hit regions.",
+    "proposedUrl": "/unityengineeringlab-polygontriangulation",
+    "fragment": "polygon-triangulation.html",
+    "status": "NOT_CREATED_OR_PUBLISHED",
+    "ownVerifyMarker": "Must be obtained from this newly created Portfoliobox page; never copy another page marker"
+  },
+  {
+    "slug": "runtime-mesh-deformation",
+    "title": "Runtime Mesh Deformation",
+    "description": "Supported impact, curved signs and local sculpting.",
+    "proposedUrl": "/unityengineeringlab-runtimemeshdeformation",
+    "fragment": "runtime-mesh-deformation.html",
+    "status": "NOT_CREATED_OR_PUBLISHED",
+    "ownVerifyMarker": "Must be obtained from this newly created Portfoliobox page; never copy another page marker"
+  },
+  {
+    "slug": "signed-distance-fields",
+    "title": "Signed Distance Fields",
+    "description": "Duct blending, rover clearance and hollow gaskets.",
+    "proposedUrl": "/unityengineeringlab-signeddistancefields",
+    "fragment": "signed-distance-fields.html",
+    "status": "NOT_CREATED_OR_PUBLISHED",
+    "ownVerifyMarker": "Must be obtained from this newly created Portfoliobox page; never copy another page marker"
+  }
+]

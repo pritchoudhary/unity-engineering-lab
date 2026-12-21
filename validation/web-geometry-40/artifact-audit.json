@@ -1,0 +1,16 @@
+{
+  "candidatePages": 40,
+  "lastVerifiedPublicPages": 35,
+  "newRoutes": [
+    "geometric-query-workbench",
+    "convex-hull-bounds",
+    "polygon-triangulation",
+    "runtime-mesh-deformation",
+    "signed-distance-fields"
+  ],
+  "referencedAssets": 59,
+  "issues": [],
+  "browserControlsReviewed": false,
+  "published": false,
+  "artifactBytes": 6837599
+}

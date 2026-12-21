@@ -136,3 +136,6 @@ Blackboard & Knowledge Store (existing proposal ID55) now has three implemented 
 
 
 December14 next checkpoint: PR32 is authorized and merged (78cdf7c1). Five further native geometry systems (proposal64/65/66/68/69) have saved scenes and bounded Editor review on feat/native-geometry-five:40 local native /35 merged /30 live browser lessons. See NATIVE-GEOMETRY-FIVE.md and its evidence for exact scope. The initial SDF design was rejected and rebuilt; owner visual acceptance and older scene retrofits stay open. Website release work follows the native batch; there are not40live lessons yet.
+
+
+December21 website carryover: five merged geometry systems now have15browser application candidates on feat/web-geometry-40.313local tests, C#primitive parity, TypeScript and standard/embed builds pass. Browser physical/desktop/mobile acceptance, five actual Portfoliobox wrappers, public-route wiring and deployment remain pending.35last-verified live /40local browser candidates;42native implemented /40merged. See validation/web-geometry-40/results.md. Do not restart the five adapters or count them as published.
