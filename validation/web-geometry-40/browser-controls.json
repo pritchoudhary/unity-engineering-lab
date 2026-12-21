@@ -1,0 +1,47 @@
+[
+  {
+    "slug": "geometric-query-workbench",
+    "slider": true,
+    "keyboard": true,
+    "pointerDrag": true,
+    "cornerSelection": false,
+    "trialControls": false,
+    "sdfProbePresets": false
+  },
+  {
+    "slug": "convex-hull-bounds",
+    "slider": true,
+    "keyboard": true,
+    "pointerDrag": true,
+    "cornerSelection": true,
+    "trialControls": false,
+    "sdfProbePresets": false
+  },
+  {
+    "slug": "polygon-triangulation",
+    "slider": true,
+    "keyboard": true,
+    "pointerDrag": true,
+    "cornerSelection": true,
+    "trialControls": false,
+    "sdfProbePresets": false
+  },
+  {
+    "slug": "runtime-mesh-deformation",
+    "slider": true,
+    "keyboard": true,
+    "pointerDrag": true,
+    "cornerSelection": false,
+    "trialControls": true,
+    "sdfProbePresets": false
+  },
+  {
+    "slug": "signed-distance-fields",
+    "slider": true,
+    "keyboard": true,
+    "pointerDrag": true,
+    "cornerSelection": false,
+    "trialControls": true,
+    "sdfProbePresets": true
+  }
+]

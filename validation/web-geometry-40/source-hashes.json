@@ -1,0 +1,14 @@
+{
+  "components/GeometryStudy.tsx": "0946e357bb586fa4fad1a28deb12247eeab6dea63ad78e4e27ad87543bc4b0e6",
+  "components/GeometryStudy.module.css": "9cc8132d9581ed03de38d923e9be34f52bdb2cba7ad25336746e3e7624c857f2",
+  "components/ProjectExperiment.tsx": "9604b89330a810b6e7303d2273f1e12b9dc06d26c7db9bc5869a227a17c045a5",
+  "components/ExperimentArt.tsx": "4a4747047c43dfa30312e2ec1160a3443ee742e26604f1bfb7b56f90729195d0",
+  "lib/geometry-web.mjs": "7e7a625c0a4dc01675a8e5309ebea7958a89dfa5225f9cd0e7342430c2f91d97",
+  "lib/geometry-web.d.mts": "7f10abcdb05467caff0ab83a91f753457d49aa0196c7d4c45599a5bcf37d5483",
+  "lib/geometry-lessons.ts": "2d44e3ac7b01cab10e8a69f5e16f4d17c9f0a4034b23e2aaa5376c2300c90ed5",
+  "lib/projects.ts": "1b25d185f4791393080a582bc7958471f025c25fe3b18ba61ee959af6bb0668f",
+  "lib/experiment-guides.ts": "f85f69e8b1af5e6c3c56d666a7ef53581e2f230f26b4d55a8472b0029a4ed0a3",
+  "lib/portfolio-links.mjs": "4fb98754013c25c20e245438aefb94d0132597415f30f2b23b1c3387133c2c19",
+  "tests/geometry-web.test.mjs": "0e205c0db05f5846d28d3a9fc146c0c5ba92171ac1783e5b6043da0a414e548d",
+  "tests/geometry-parity.test.mjs": "dbbbdd3c0f523c5b46e6d65fe9421bac3e97a566d291b13cc128a8e1a5f45260"
+}

@@ -3,6 +3,11 @@ import styles from './ExperimentArt.module.css';
 
 type Props = { slug: string; large?: boolean; className?: string; decorative?: boolean };
 const descriptions: Record<string, string> = {
+ "geometric-query-workbench":"Watchtower targeting; Swept drone clearance; Cable attachment.",
+ "convex-hull-bounds":"Cargo wrapping; Oriented crate bounds; False collision rejection.",
+ "polygon-triangulation":"Courtyard floor; Region area audit; Cutout hit regions.",
+ "runtime-mesh-deformation":"Supported impact; Curved sign; Local terrain sculpt.",
+ "signed-distance-fields":"Duct adapter blending; Rover clearance; Hollow gasket.",
  'tactical-cover':'Four courtyard shelters compete on sampled protection, a useful peek and a legal route.',
  'squad-coordination':'Three expedition members rotate behind a leader and wait for a shared rally condition.',
  'grid-field-of-view':'A watchtower sight ray crosses a doorway and smoke while a remembered target stays behind.',
@@ -53,6 +58,12 @@ function Robot({ x, y, rotate = 0 }: { x: number; y: number; rotate?: number }) 
 
 function Scene({ slug }: { slug: string }) {
   switch (slug) {
+    case 'geometric-query-workbench': return <Drawing><path d="M80 210L360 65L380 215Z" className={styles.panelFill}/><circle cx="80" cy="210" r="14"/><circle cx="230" cy="130" r="16" className={styles.rustFill}/><circle cx="180" cy="65" r="12"/><path d="M80 210L230 130" className={styles.rustLine}/></Drawing>;
+    case 'convex-hull-bounds': return <Drawing><path d="M70 70H410V220H70Z" className={styles.faint}/><path d="M85 165L285 75L395 135L190 215Z" className={styles.panelFill}/><circle cx="85" cy="165" r="8"/><circle cx="285" cy="75" r="8"/><circle cx="395" cy="135" r="8"/><circle cx="190" cy="215" r="8"/></Drawing>;
+    case 'polygon-triangulation': return <Drawing><path d="M80 220V60H180V140H290V60H400V220Z" className={styles.panelFill}/><path d="M80 220L180 60M80 220L180 140L400 220L290 140L400 60" className={styles.rustLine}/></Drawing>;
+    case 'runtime-mesh-deformation': return <Drawing><path d="M70 205Q240 45 410 205M70 165Q240 5 410 165M70 125Q240-35 410 125"/><path d="M100 110L100 190M180 65L180 145M260 55L260 135M340 80L340 160" className={styles.rustLine}/></Drawing>;
+    case 'signed-distance-fields': return <Drawing><circle cx="190" cy="140" r="80" className={styles.panelFill}/><path d="M190 80H390V200H190"/><circle cx="190" cy="140" r="35"/><path d="M70 140H310M190 30V250" className={styles.faint}/><circle cx="270" cy="140" r="8" className={styles.rustFill}/></Drawing>;
+
     case 'tactical-cover': return <Drawing>{[100,210,320,420].map((x,i)=><g key={x}><rect x={x-27} y={120+i%2*50} width="54" height="18" className={styles.panelFill}/><circle cx={x} cy={160+i%2*50} r="13" className={i===2?styles.rustFill:styles.creamFill}/></g>)}<path d="M60 260H320V180M80 50 420 210M80 50 100 160" className={styles.dashed}/><circle cx="80" cy="50" r="18" className={styles.rustFill}/></Drawing>;
     case 'squad-coordination': return <Drawing><Node x={260} y={80} active/>{[140,260,380].map(x=><g key={x}><circle cx={x} cy="220" r="26" className={styles.panelFill}/><path d={`M${x} 192V150`} className={styles.dashed}/></g>)}<path d="M140 140h240m-120-30v30M190 270h140"/></Drawing>;
     case 'grid-field-of-view': return <Drawing><rect x="245" y="50" width="24" height="95" className={styles.panelFill}/><rect x="245" y="190" width="24" height="85" className={styles.panelFill}/><circle cx="100" cy="170" r="24" className={styles.rustFill}/><path d="M125 170h290M125 160 380 70" className={styles.dashed}/><circle cx="415" cy="170" r="19"/><circle cx="360" cy="70" r="19" className={styles.panelFill}/><path d="M320 140q35 25 0 60m25-60q35 25 0 60"/></Drawing>;

@@ -1,0 +1,52 @@
+TAP version 13
+# Subtest: browser geometry primitives match merged native C\# models over 151 controlled input sets
+ok 1 - browser geometry primitives match merged native C\# models over 151 controlled input sets
+  ---
+  duration_ms: 830.940666
+  type: 'test'
+  ...
+# Subtest: queries separate range/angle, prevent tunneling and project onto all rail spans
+ok 2 - queries separate range/angle, prevent tunneling and project onto all rail spans
+  ---
+  duration_ms: 1.940583
+  type: 'test'
+  ...
+# Subtest: convex envelopes contain cargo; oriented area is no greater than AABB and SAT rejects a false candidate
+ok 3 - convex envelopes contain cargo; oriented area is no greater than AABB and SAT rejects a false candidate
+  ---
+  duration_ms: 2.264416
+  type: 'test'
+  ...
+# Subtest: ear clipping preserves concavity, area and cutout hit regions and rejects crossed/duplicate boundaries
+ok 4 - ear clipping preserves concavity, area and cutout hit regions and rejects crossed/duplicate boundaries
+  ---
+  duration_ms: 0.711458
+  type: 'test'
+  ...
+# Subtest: rest-space deformation keeps supports fixed, localizes sculpting and bends around an arc
+ok 5 - rest-space deformation keeps supports fixed, localizes sculpting and bends around an arc
+  ---
+  duration_ms: 3.023292
+  type: 'test'
+  ...
+# Subtest: distance fields preserve bore/band semantics and rover clearance across the supported trial
+ok 6 - distance fields preserve bore/band semantics and rover clearance across the supported trial
+  ---
+  duration_ms: 2.869625
+  type: 'test'
+  ...
+# Subtest: all fifteen tasks remain deterministic and preserve source inputs under reference evaluation
+ok 7 - all fifteen tasks remain deterministic and preserve source inputs under reference evaluation
+  ---
+  duration_ms: 36.609875
+  type: 'test'
+  ...
+1..7
+# tests 7
+# suites 0
+# pass 7
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 1131.389875
