@@ -1,0 +1,5 @@
+The following is a diff from the previous accessibility tree for Window: "Convex Hull & Bounds" with ~ and + representing changed and added elements, respectively. Removed elements are summarized by ID range.
+~												94 button (disabled) Use reference rule
+~													98 text Your rule:  Convex hull  · Reference:  Convex hull . Both receive the same edited inputs.
+~														119 text 9.600 m²
+The focused UI element is 43 HTML content Convex Hull & Bounds | Pritish Choudhary, URL: pritchoudhary.github.io/projects/convex-hull-bounds/?release=40-20261221

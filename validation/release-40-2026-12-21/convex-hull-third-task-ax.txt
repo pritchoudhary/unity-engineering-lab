@@ -1,0 +1,25 @@
+The following is a diff from the previous accessibility tree for Window: "Convex Hull & Bounds" with ~ and + representing changed and added elements, respectively. Removed elements are summarized by ID range.
+Removed element IDs: 99-102, 117-122
+~													80 toggle button 2. Rotate the crate, Value: 0
+~													84 toggle button 3. Reject false collision, Value: 1
+~												89 heading Move the small pallet near a rotated cargo group. Inspect broad-phase and actual convex contact., Value: 3
+~													90 text Move the small pallet near a rotated cargo group. Inspect broad-phase and actual convex contact.
+~													92 text Drag the amber input handle, or use the coordinate sliders.  Arrow keys nudge the selected input when the diagram has focus.
+~													98 text Your rule:  Convex separating-axis test  · Reference:  Convex separating-axis test . Both receive the same edited inputs.
+~													104 text Input  X:  -2.80  m
+~													105 slider Input X, Value: -2.8, Secondary Actions: Increment, Decrement
+~													107 text Y / ground axis:  1.50  m
+~													108 slider Input Y, Value: 1.5, Secondary Actions: Increment, Decrement
+~													115 image hull task 3, your setup; use the labeled controls below or drag in the diagram
++														187 container Collision reported
++															188 text Collision reported
++														189 text false
++														190 container AABB candidate / SAT contact
++															191 text AABB candidate / SAT contact
++														192 text true / false
+~												134 toggle button Load stress: pallet in cargo, Value: 0
+~													137 text pallet in cargo
+~													141 text Bounding boxes cheaply reject distant pairs. An overlap is a candidate; a separating polygon axis can still reject actual contact.
+~													145 text Broad-phase filtering followed by convex narrow-phase checks. No impulse response or concave collision is simulated.
+~													149 text Find a box overlap that the polygon test rejects.
+The focused UI element is 84 toggle button 3. Reject false collision, Value: 1

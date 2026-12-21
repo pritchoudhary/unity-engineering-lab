@@ -1,0 +1,24 @@
+The following is a diff from the previous accessibility tree for Window: "Runtime Mesh Deformation" with ~ and + representing changed and added elements, respectively. Removed elements are summarized by ID range.
+~												94 button Use reference rule
+~												95 toggle button Hide comparison, Value: 1
+~													98 text Your rule:  Unpinned radial dent  · Reference:  Pinned-edge radial dent . Both receive the same edited inputs.
+~													100 text Input  X:  -3.50  m
+~													101 slider Input X, Value: -3.5, Secondary Actions: Increment, Decrement
+~													112 text Trial step  30  / 40
+~													113 slider Trial step, Value: 30, Secondary Actions: Increment, Decrement
+~														121 text 1.260 m
+~														124 text 1.221 m
++												178 container
++													179 heading Fixed-rule reference, Value: 4
++														180 text Fixed-rule reference
++													181 image deformation task 1, reference; use the labeled controls below or drag in the diagram
++													182 definition list
++														183 container Peak displacement / height
++															184 text Peak displacement / height
++														185 text 1.260 m
++														186 container Support movement
++															187 text Support movement
++														188 text 0.000 m
+~												125 toggle button Undo stress: wider brush / stronger bend, Value: 1
+~													126 text Undo stress
+The focused UI element is 93 button Load failure

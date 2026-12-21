@@ -1,0 +1,24 @@
+The following is a diff from the previous accessibility tree for Window: "Polygon Triangulation" with ~ and + representing changed and added elements, respectively. Removed elements are summarized by ID range.
+~												94 button Use reference rule
+~												95 toggle button Hide comparison, Value: 1
+~													98 text Your rule:  Triangle fan from vertex 1  · Reference:  Ear clipping . Both receive the same edited inputs.
+~														119 text 28.000 m²
+~														122 text 8.000 m²
++												179 container
++													180 heading Fixed-rule reference, Value: 4
++														181 text Fixed-rule reference
++													182 image triangulation task 1, reference; use the labeled controls below or drag in the diagram
++													183 definition list
++														184 container Boundary area
++															185 text Boundary area
++														186 text 20.000 m²
++														187 container Triangle area
++															188 text Triangle area
++														189 text 20.000 m²
++														190 container Area error
++															191 text Area error
++														192 text 0.000 m²
++														193 container Triangles
++															194 text Triangles
++														195 text 6
+The focused UI element is 93 button Load failure

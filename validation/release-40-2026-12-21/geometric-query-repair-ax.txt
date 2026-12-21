@@ -1,0 +1,5 @@
+The following is a diff from the previous accessibility tree for Window: "Geometric Query Workbench" with ~ and + representing changed and added elements, respectively. Removed elements are summarized by ID range.
+~												130 button (disabled) Use reference rule
+~													134 text Your rule:  Range AND angle  · Reference:  Range AND angle . Both receive the same edited inputs.
+~														151 text 3 / 6
+The focused UI element is 79 HTML content Geometric Query Workbench | Pritish Choudhary, URL: pritchoudhary.github.io/projects/geometric-query-workbench/

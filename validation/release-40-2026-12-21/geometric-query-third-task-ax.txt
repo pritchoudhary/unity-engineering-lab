@@ -1,0 +1,24 @@
+The following is a diff from the previous accessibility tree for Window: "Geometric Query Workbench" with ~ and + representing changed and added elements, respectively. Removed elements are summarized by ID range.
+Removed element IDs: 141-143
+~													116 toggle button 2. Drone obstacle crossing, Value: 0
+~													120 toggle button 3. Cable attachment, Value: 1
+~												125 heading Drag the survey probe and attach a cable to the nearest point ON the rail., Value: 3
+~													126 text Drag the survey probe and attach a cable to the nearest point ON the rail.
+~													134 text Your rule:  Clamped segment projection  · Reference:  Clamped segment projection . Both receive the same edited inputs.
+~													136 text Input  X:  -1.70  m
+~													137 slider Input X, Value: -1.7, Secondary Actions: Increment, Decrement
+~													139 text Y / ground axis:  2.00  m
+~													140 slider Input Y, Value: 2, Secondary Actions: Increment, Decrement
+~													147 image queries task 3, your setup; use the labeled controls below or drag in the diagram
+~														180 container Attachment gap
+~															181 text Attachment gap
+~														182 text 3.000 m
+~														183 container Attachment point
+~															184 text Attachment point
+~														185 text -1.70, -1.00 m
+~												155 toggle button Load stress: inspect rail ends, Value: 0
+~													158 text inspect rail ends
+~													162 text Projection finds a point within each segment, then the closest segment wins. Endpoints matter when projection falls beyond the span.
+~													166 text Rail snapping and cable attachment. Curved splines need their own closest-point solve.
+~													170 text Place the probe opposite the middle of a rail span.
+The focused UI element is 120 toggle button 3. Cable attachment, Value: 1

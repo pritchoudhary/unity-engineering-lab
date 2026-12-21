@@ -1,0 +1,55 @@
+{
+  "publicCatalogCountObservedInChrome": 40,
+  "homepageHttpStatus": 200,
+  "homepageReleaseStamp": "40-20261221",
+  "newLessons": [
+    {
+      "slug": "geometric-query-workbench",
+      "parent": "https://www.pritishchoudhary.com/unityengineeringlab-geometricqueryworkbench",
+      "parentStatus": 200,
+      "childStatus": 200,
+      "embedMatches": true,
+      "childSha256": "eb1f39f6ad26cb0553f1a86c487d734b35856fc3a423803967bafefe17cd97a0"
+    },
+    {
+      "slug": "convex-hull-bounds",
+      "parent": "https://www.pritishchoudhary.com/unityengineeringlab-convexhullbounds",
+      "parentStatus": 200,
+      "childStatus": 200,
+      "embedMatches": true,
+      "childSha256": "0acf98a40a23c683ea46e74e4ca4926a50695a7423cdfb19f80c17a7c6f1cee4"
+    },
+    {
+      "slug": "polygon-triangulation",
+      "parent": "https://www.pritishchoudhary.com/unityengineeringlab-polygontriangulation",
+      "parentStatus": 200,
+      "childStatus": 200,
+      "embedMatches": true,
+      "childSha256": "08cd1487585d532ed995c4bd8162d1939241e5ecf7cbcfb413a210adf011dc89"
+    },
+    {
+      "slug": "runtime-mesh-deformation",
+      "parent": "https://www.pritishchoudhary.com/unityengineeringlab-runtimemeshdeformation",
+      "parentStatus": 200,
+      "childStatus": 200,
+      "embedMatches": true,
+      "childSha256": "30192f53b6cc5a7e4bace60133139cfb138e39693f2c96a92f3ec62784da0231"
+    },
+    {
+      "slug": "signed-distance-fields",
+      "parent": "https://www.pritishchoudhary.com/unityengineeringlab-signeddistancefields",
+      "parentStatus": 200,
+      "childStatus": 200,
+      "embedMatches": true,
+      "childSha256": "997c5dd25b844195c42340aa462de3827623b840063438771cbb45d86e1890a3"
+    }
+  ],
+  "oldSpringHttpStatus": 200,
+  "extraHeaderLinksStillPresent": true,
+  "parentBrowserChecks": "query/bounds/triangulation/deformation failure-repair smoke checks; scoped evidence in AX logs",
+  "nativeUnityValidationPerformed": false,
+  "browserMobileThisRelease": "local candidate30flows at1280/390; live parent-domain mobile not rerun",
+  "signedDistanceLiveControls": "not yet physically rechecked; local control suite passed",
+  "deploymentRun": 50778191710,
+  "deploymentStatus": "SUCCESS"
+}
