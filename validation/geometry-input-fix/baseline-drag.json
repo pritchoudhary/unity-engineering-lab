@@ -1,0 +1,40 @@
+{
+  "before": {
+    "child": {
+      "h": 723,
+      "scrollY": 1107,
+      "w": 964,
+      "x": 158,
+      "y": 265.8828125
+    },
+    "parent": {
+      "height": 900,
+      "scrollY": 19,
+      "x": 0,
+      "y": 101
+    }
+  },
+  "after": {
+    "child": {
+      "scrollY": 1107,
+      "top": 265.8828125
+    },
+    "parent": {
+      "scrollY": 19
+    },
+    "inputs": [
+      {
+        "name": "Input X",
+        "value": "-0.7"
+      },
+      {
+        "name": "Input Y",
+        "value": "1.25"
+      },
+      {
+        "name": "Blend width (m)",
+        "value": "0.9"
+      }
+    ]
+  }
+}
