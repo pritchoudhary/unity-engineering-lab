@@ -1,0 +1,17 @@
+The following is a diff from the previous accessibility tree for Window: "Convex Hull & Bounds" with ~ and + representing changed and added elements, respectively. Removed elements are summarized by ID range.
+~												94 button Use reference rule
+~												95 toggle button Hide comparison, Value: 1
+~													98 text Your rule:  World-aligned rectangle  · Reference:  Convex hull . Both receive the same edited inputs.
+~														119 text 27.570 m²
++												176 container
++													177 heading Fixed-rule reference, Value: 4
++														178 text Fixed-rule reference
++													179 image hull task 1, reference; use the labeled controls below or drag in the diagram
++													180 definition list
++														181 container Envelope area
++															182 text Envelope area
++														183 text 9.600 m²
++														184 container Cargo hull area
++															185 text Cargo hull area
++														186 text 9.600 m²
+The focused UI element is 93 button Load failure

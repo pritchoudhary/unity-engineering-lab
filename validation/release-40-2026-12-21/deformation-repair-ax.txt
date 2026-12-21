@@ -1,0 +1,5 @@
+The following is a diff from the previous accessibility tree for Window: "Runtime Mesh Deformation" with ~ and + representing changed and added elements, respectively. Removed elements are summarized by ID range.
+~												94 button (disabled) Use reference rule
+~													98 text Your rule:  Pinned-edge radial dent  · Reference:  Pinned-edge radial dent . Both receive the same edited inputs.
+~														124 text 0.000 m
+The focused UI element is 43 HTML content Runtime Mesh Deformation | Pritish Choudhary, URL: pritchoudhary.github.io/projects/runtime-mesh-deformation/?release=40-20261221

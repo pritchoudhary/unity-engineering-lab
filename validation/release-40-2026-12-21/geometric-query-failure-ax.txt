@@ -1,0 +1,17 @@
+The following is a diff from the previous accessibility tree for Window: "Geometric Query Workbench" with ~ and + representing changed and added elements, respectively. Removed elements are summarized by ID range.
+~												130 button Use reference rule
+~												131 toggle button Hide comparison, Value: 1
+~													134 text Your rule:  Range only  · Reference:  Range AND angle . Both receive the same edited inputs.
+~														151 text 4 / 6
++												180 container
++													181 heading Fixed-rule reference, Value: 4
++														182 text Fixed-rule reference
++													183 image queries task 1, reference; use the labeled controls below or drag in the diagram
++													184 definition list
++														185 container Selected targets
++															186 text Selected targets
++														187 text 3 / 6
++														188 container Range
++															189 text Range
++														190 text 5 m
+The focused UI element is 129 button Load failure

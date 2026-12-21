@@ -1,0 +1,8 @@
+The following is a diff from the previous accessibility tree for Window: "Polygon Triangulation" with ~ and + representing changed and added elements, respectively. Removed elements are summarized by ID range.
+Removed element IDs: 110-115
++														169 container Invalid boundary
++															170 text Invalid boundary
++														171 text Crossed, duplicate or degenerate; edit or Reset
+~												116 toggle button Undo stress: crossed boundary, Value: 1
+~													117 text Undo stress
+The focused UI element is 116 toggle button Undo stress: crossed boundary, Value: 1

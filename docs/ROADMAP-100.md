@@ -142,3 +142,6 @@ December21 website carryover: five merged geometry systems now have15browser app
 
 
 December21 browser QA follow-up:full access restored shell GitHub push. Final localhost embed passes30desktop/mobile failure/repair flows with empty console/page errors, plus direct pointer/keyboard/slider controls, selected corners, edited SDF probe presets and trial step/play/pause/reset/blur/offscreen checks. Fixed SVG hydration/coordinate serialization and probe presets after collar edits. Reviewed captured task diagrams at1280px and390px. Source branch is pushed; actual five Portfoliobox pages, exact public URL registration, source/artifact release approval and parent-domain checks remain pending because authenticated Chrome control is still absent. Temporary QA servers stopped. Live count remains35; candidate count40. See validation/web-geometry-40/results.md.
+
+
+December21 release checkpoint:40browser lessons now published (sourcePR39/artifactPR5, successful Pages run50778191710), including the five already merged native geometry counterparts. These are not five additional distinct native systems. Public domain URLs and embeds verified; bounded UI evidence/remaining top-menu cleanup are in validation/release-40-2026-12-21/results.md. NativePR38 stays independent/unmerged.

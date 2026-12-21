@@ -1,0 +1,569 @@
+Window: "Skills", App: Google Chrome.
+					29 HTML content Skills, URL: …
+						30 container
+							31 link pritishchoudhary.com/
+							32 content list
+								33 link Engineering Lab, Value: pritishchoudhary.com/engineeringlab
+								34 link About, Value: pritishchoudhary.com/about
+								35 link Experience & Skills, Value: pritishchoudhary.com/experience
+								36 link Geometric Query Workbench, Value: pritishchoudhary.com/unityengineeringlab-geometricqueryworkbench
+								37 link Contact, Value: pritishchoudhary.com/connect
+								38 link Convex Hull & Bounds, Value: pritishchoudhary.com/unityengineeringlab-convexhullbounds
+								39 link Polygon Triangulation, Value: pritishchoudhary.com/unityengineeringlab-polygontriangulation
+								40 link Runtime Mesh Deformation, Value: pritishchoudhary.com/unityengineeringlab-runtimemeshdeformation
+								41 link Signed Distance Fields, Value: pritishchoudhary.com/unityengineeringlab-signeddistancefields
+							42 container
+								43 HTML content Pritish Choudhary / Engineering Lab, URL: …
+									44 container
+										45 link Skip to content, Value: pritchoudhary.github.io/?release=40-20261221#main
+										46 container
+											47 text UNITY ENGINEERING LAB / PRITISH CHOUDHARY
+											48 heading What happens if you change it?, Value: 1
+												49 text What happens if you change it?
+											50 text Get into the details of Unity through experiments you can actually use. Take a practical problem, change one input, and discover why the outcome changes.
+											51 link Find an experiment, Value: pritchoudhary.github.io/?release=40-20261221#experiments
+											52 link Meet the engineer, Value: pritchoudhary.github.io/experience/
+											53 text An expanding collection of physics, motion, AI, camera and authoring studies. More questions to explore, more experiments to build.
+											54 container Make it land. Lose the wobble.
+												55 text A SMALL EXPERIMENT. A REAL DESIGN DECISION.
+												56 heading Make it land. Lose the wobble., Value: 2
+													57 text Make it land.
+													58 text Lose the wobble.
+												59 text A menu highlight moves to its new tab. Will it cross the target before it settles?
+												60 container Choose a damping setup
+													61 toggle button Bouncy ζ 0.25, Value: 1
+														62 text Bouncy
+														63 container
+															64 text ζ  0.25
+													65 toggle button Critical ζ 1.00, Value: 0
+														66 text Critical
+														67 container
+															68 text ζ  1.00
+													69 toggle button Heavy ζ 1.80, Value: 0
+														70 text Heavy
+														71 container
+															72 text ζ  1.80
+												73 image Menu highlight at 0.00 normalized units; target 1; time 0.00 seconds
+												74 container Run two different outcomes
+													75 text Run the same move two ways. Each button changes damping and starts the motion.
+													76 toggle button Show a bounce, Value: 0
+													77 toggle button Land without a bounce, Value: 0
+												78 button Run current setup
+												79 button (disabled) Play
+												80 button Reset time
+												81 text Choose “Show a bounce” or “Land without a bounce” to run two different responses. Nothing starts until you choose an action.
+												82 disclosure triangle Inspect the timing and model
+													83 text Inspect the timing and model
+												84 link Explore suspension, interfaces, cameras and impacts, Value: pritishchoudhary.com/unityengineeringlab-springphysicslab
+										85 container One question. A few connected discoveries.
+											86 container
+												87 text FOLLOW A PRACTICAL PROBLEM
+												88 heading One question. A few connected discoveries., Value: 2
+													89 text One question. A few connected discoveries.
+												90 text Start anywhere. These short routes show how one useful system leads to the next—and where its responsibility ends.
+											91 container
+												92 heading Keep the player in view, Value: 3
+													93 text Keep the player in view
+												94 text A camera follows well. Why does it still feel wrong? Start with response, add framing, then check the space around the camera.
+												95 content list
+													96 link Feel the follow Tune lag and recovery., Value: pritishchoudhary.com/unityengineeringlab-springphysicslab
+													97 link Choose the frame Keep useful context visible., Value: pritishchoudhary.com/unityengineeringlab-cameracomposition
+													98 link Protect the view Test the camera body against cover., Value: pritishchoudhary.com/unityengineeringlab-visibilityocclusion
+											99 container
+												100 heading Make an agent’s choice explainable, Value: 3
+													101 text Make an agent’s choice explainable
+												102 text It chose a sensible action. Is that action legal now? Separate preference, action state and the route an agent can actually take.
+												103 content list
+													104 link Compare priorities Inspect scores and hard guards., Value: pritishchoudhary.com/unityengineeringlab-utilityaisandbox
+													105 link Control the transition Explain when an action is allowed., Value: pritishchoudhary.com/unityengineeringlab-statemachineworkbench
+													106 link Find a usable route Account for cost, clearance and knowledge., Value: pritishchoudhary.com/unityengineeringlab-pathfindinglab
+											107 container
+												108 heading Generate a level you can finish, Value: 3
+													109 text Generate a level you can finish
+												110 text The map looks convincing. Can anyone use it? Build the ground, prove the route, then see what local tile rules can—and cannot—guarantee.
+												111 content list
+													112 link Shape useful ground Measure slopes and earthwork., Value: pritishchoudhary.com/unityengineeringlab-proceduralterrainlab
+													113 link Prove access Check connections and key order., Value: pritishchoudhary.com/unityengineeringlab-proceduraldungeonbuilder
+													114 link Constrain the pieces Match neighbors; audit the whole layout., Value: pritishchoudhary.com/unityengineeringlab-wavefunctioncollapse
+										115 container
+											116 text PICK A QUESTION WORTH EXPLORING
+											117 heading A collection of small discoveries., Value: 2
+												118 text A collection of small discoveries.
+											119 text Different settings. Different constraints. A shared way to learn by trying, comparing and asking why. What are you trying to build? Search a practical problem, then explore the mechanism behind it.
+											120 search text field (settable) What are you trying to build?, Placeholder: Try camera, moving target or scene
+											121 container Suggested experiment searches
+												122 text Start with a question
+												123 button Follow an actor
+												124 button Lead a moving target
+												125 button Repair a scene
+											126 container Explore experiments by topic
+												127 toggle button All experiments, Value: 1
+												128 toggle button Motion, Value: 0
+												129 toggle button Tools, Value: 0
+												130 toggle button AI, Value: 0
+												131 toggle button Cameras, Value: 0
+											132 text 40 experiments  to explore
+											133 link Explore Spring Physics Lab, Value: pritishchoudhary.com/unityengineeringlab-springphysicslab
+											134 text Spring Physics Lab
+											135 heading Make it responsive. Keep it under control., Value: 3
+												136 link Make it responsive. Keep it under control., Value: pritishchoudhary.com/unityengineeringlab-springphysicslab
+											137 text Feel why removing a bounce can also make motion slower. Suspension over a changing road Interruptible interface motion Camera tracking and impact recovery
+											138 link Try Spring Physics Lab, Value: pritishchoudhary.com/unityengineeringlab-springphysicslab
+											139 text A small brief before you begin
+											140 container Explore the Spring Physics Lab brief
+												141 button Try a change
+												142 button Read the evidence
+												143 button Find the limit
+											144 link Explore Scene Health Inspector, Value: pritishchoudhary.com/unityengineeringlab-scenehealthinspector
+											145 text Scene Health Inspector
+											146 heading Find the fault. Prove the repair., Value: 3
+												147 link Find the fault. Prove the repair., Value: pritishchoudhary.com/unityengineeringlab-scenehealthinspector
+											148 text Learn why a quiet inspector is not always a healthy scene. Missing behavior during handoff Broken required connections Inactive pooled dependencies
+											149 link Try Scene Health Inspector, Value: pritishchoudhary.com/unityengineeringlab-scenehealthinspector
+											150 text A small brief before you begin
+											151 container Explore the Scene Health Inspector brief
+												152 button Try a change
+												153 button Read the evidence
+												154 button Find the limit
+											155 link Explore Vehicle Suspension, Value: pritishchoudhary.com/unityengineeringlab-vehiclesuspension
+											156 text Vehicle Suspension
+											157 heading A smoother ride has a cost., Value: 3
+												158 link A smoother ride has a cost., Value: pritishchoudhary.com/unityengineeringlab-vehiclesuspension
+											159 text Balance body movement, wheel contact and recovery. Rough-road ride comfort Braking and pitch control A depression and contact recovery
+											160 link Try Vehicle Suspension, Value: pritishchoudhary.com/unityengineeringlab-vehiclesuspension
+											161 text A small brief before you begin
+											162 container Explore the Vehicle Suspension brief
+												163 button Try a change
+												164 button Read the evidence
+												165 button Find the limit
+											166 link Explore Modern Spline Editor, Value: pritishchoudhary.com/unityengineeringlab-splineeditor
+											167 text Modern Spline Editor
+											168 heading A beautiful curve can still move badly., Value: 3
+												169 link A beautiful curve can still move badly., Value: pritishchoudhary.com/unityengineeringlab-splineeditor
+											170 text See why equal time steps do not mean equal travel distances. A camera rail with steady travel A road ribbon with useful width A patrol route with endpoint waiting
+											171 link Try Modern Spline Editor, Value: pritishchoudhary.com/unityengineeringlab-splineeditor
+											172 text A small brief before you begin
+											173 container Explore the Modern Spline Editor brief
+												174 button Try a change
+												175 button Read the evidence
+												176 button Find the limit
+											177 link Explore Scene Placement Toolkit, Value: pritishchoudhary.com/unityengineeringlab-sceneplacement
+											178 text Scene Placement Toolkit
+											179 heading Place with a rule. Inspect the exceptions., Value: 3
+												180 link Place with a rule. Inspect the exceptions., Value: pritishchoudhary.com/unityengineeringlab-sceneplacement
+											181 text Turn repeated manual work into a controlled authoring decision. An evenly spaced exhibition grid Signs aligned to a hillside Vegetation with minimum spacing
+											182 link Try Scene Placement Toolkit, Value: pritishchoudhary.com/unityengineeringlab-sceneplacement
+											183 text A small brief before you begin
+											184 container Explore the Scene Placement Toolkit brief
+												185 button Try a change
+												186 button Read the evidence
+												187 button Find the limit
+											188 link Explore Ballistics Lab, Value: pritishchoudhary.com/unityengineeringlab-ballisticslab
+											189 text Ballistics Lab
+											190 heading Aim where the target will be., Value: 3
+												191 link Aim where the target will be., Value: pritishchoudhary.com/unityengineeringlab-ballisticslab
+											192 text Separate a feasible trajectory from a useful shot. Choose a launch speed and arc Clear cover before a timed fuse Intercept a moving target
+											193 link Try Ballistics Lab, Value: pritishchoudhary.com/unityengineeringlab-ballisticslab
+											194 text A small brief before you begin
+											195 container Explore the Ballistics Lab brief
+												196 button Try a change
+												197 button Read the evidence
+												198 button Find the limit
+											199 link Explore Steering Behaviors, Value: pritishchoudhary.com/unityengineeringlab-steeringbehaviors
+											200 text Steering Behaviors
+											201 heading Arrive at the dock. Without sailing past it., Value: 3
+												202 link Arrive at the dock. Without sailing past it., Value: pritishchoudhary.com/unityengineeringlab-steeringbehaviors
+											203 text Give movement enough time and space to change direction. A robot docking at a destination Local obstacle avoidance Pursuit of a moving courier
+											204 link Try Steering Behaviors, Value: pritishchoudhary.com/unityengineeringlab-steeringbehaviors
+											205 text A small brief before you begin
+											206 container Explore the Steering Behaviors brief
+												207 button Try a change
+												208 button Read the evidence
+												209 button Find the limit
+											210 link Explore Flocking Lab, Value: pritishchoudhary.com/unityengineeringlab-flockinglab
+											211 text Flocking Lab
+											212 heading Keep the group. Get through the gap., Value: 3
+												213 link Keep the group. Get through the gap., Value: pritishchoudhary.com/unityengineeringlab-flockinglab
+											214 text See where convincing collective movement stops being safe movement. A migrating flock A school staying together under threat A constrained transfer through a gate
+											215 link Try Flocking Lab, Value: pritishchoudhary.com/unityengineeringlab-flockinglab
+											216 text A small brief before you begin
+											217 container Explore the Flocking Lab brief
+												218 button Try a change
+												219 button Read the evidence
+												220 button Find the limit
+											221 link Explore Camera Composition Rig, Value: pritishchoudhary.com/unityengineeringlab-cameracomposition
+											222 text Camera Composition Rig
+											223 heading Frame the action. Let the camera rest., Value: 3
+												224 link Frame the action. Let the camera rest., Value: pritishchoudhary.com/unityengineeringlab-cameracomposition
+											225 text Balance useful visibility against unnecessary camera movement. A platformer dead zone Racing velocity look-ahead Perspective fit around an exhibit
+											226 link Try Camera Composition Rig, Value: pritishchoudhary.com/unityengineeringlab-cameracomposition
+											227 text A small brief before you begin
+											228 container Explore the Camera Composition Rig brief
+												229 button Try a change
+												230 button Read the evidence
+												231 button Find the limit
+											232 link Explore Visibility & Occlusion Toolkit, Value: pritishchoudhary.com/unityengineeringlab-visibilityocclusion
+											233 text Visibility & Occlusion Toolkit
+											234 heading A clear ray can still be the wrong answer., Value: 3
+												235 link A clear ray can still be the wrong answer., Value: pritishchoudhary.com/unityengineeringlab-visibilityocclusion
+											236 text Separate geometry from the decision you make with it. Camera-body clearance around cover Enemy sight with short-term memory Interaction prompts through walls
+											237 link Try Visibility & Occlusion Toolkit, Value: pritishchoudhary.com/unityengineeringlab-visibilityocclusion
+											238 text A small brief before you begin
+											239 container Explore the Visibility & Occlusion Toolkit brief
+												240 button Try a change
+												241 button Read the evidence
+												242 button Find the limit
+											243 link Explore Pathfinding Lab, Value: pritishchoudhary.com/unityengineeringlab-pathfindinglab
+											244 text Pathfinding Lab
+											245 heading Find a route. Know why it wins., Value: 3
+												246 link Find a route. Know why it wins., Value: pritishchoudhary.com/unityengineeringlab-pathfindinglab
+											247 text A short path can be expensive. A heard sound can become a destination. Continuous routes and body clearance Graph search and terrain costs Sound-driven investigation
+											248 link Try Pathfinding Lab, Value: pritishchoudhary.com/unityengineeringlab-pathfindinglab
+											249 text A small brief before you begin
+											250 container Explore the Pathfinding Lab brief
+												251 button Try a change
+												252 button Read the evidence
+												253 button Find the limit
+											254 link Explore Finite-State Machine Workbench, Value: pritishchoudhary.com/unityengineeringlab-statemachineworkbench
+											255 text Finite-State Machine Workbench
+											256 heading Every action has a right moment., Value: 3
+												257 link Every action has a right moment., Value: pritishchoudhary.com/unityengineeringlab-statemachineworkbench
+											258 text A brief sighting, blocked doorway and early trigger release need different rules. Patrol and alert confirmation Door lifecycle and obstruction Charge, interrupt and cooldown
+											259 link Try Finite-State Machine Workbench, Value: pritishchoudhary.com/unityengineeringlab-statemachineworkbench
+											260 text A small brief before you begin
+											261 container Explore the Finite-State Machine Workbench brief
+												262 button Try a change
+												263 button Read the evidence
+												264 button Find the limit
+											265 link Explore Utility AI Sandbox, Value: pritishchoudhary.com/unityengineeringlab-utilityaisandbox
+											266 text Utility AI Sandbox
+											267 heading Choose with a reason. Switch when it matters., Value: 3
+												268 link Choose with a reason. Switch when it matters., Value: pritishchoudhary.com/unityengineeringlab-utilityaisandbox
+											269 text A useful decision balances urgency, availability and the cost of changing your mind. Combat triage Maintenance dispatch Expedition needs
+											270 link Try Utility AI Sandbox, Value: pritishchoudhary.com/unityengineeringlab-utilityaisandbox
+											271 text A small brief before you begin
+											272 container Explore the Utility AI Sandbox brief
+												273 button Try a change
+												274 button Read the evidence
+												275 button Find the limit
+											276 link Explore Navigation Cost Field Debugger, Value: pritishchoudhary.com/unityengineeringlab-navigationcostfield
+											277 text Navigation Cost Field Debugger
+											278 heading A short route can hide an expensive decision., Value: 3
+												279 link A short route can hide an expensive decision., Value: pritishchoudhary.com/unityengineeringlab-navigationcostfield
+											280 text Make every traversal cost and hard exclusion visible. Terrain effort and a delivery detour Congestion and movement-class access Hazard preference versus hard exclusion
+											281 link Try Navigation Cost Field Debugger, Value: pritishchoudhary.com/unityengineeringlab-navigationcostfield
+											282 text A small brief before you begin
+											283 container Explore the Navigation Cost Field Debugger brief
+												284 button Try a change
+												285 button Read the evidence
+												286 button Find the limit
+											287 link Explore Noise & Field Explorer, Value: pritishchoudhary.com/unityengineeringlab-noisefieldexplorer
+											288 text Noise & Field Explorer
+											289 heading One seed. Three very different decisions., Value: 3
+												290 link One seed. Three very different decisions., Value: pritishchoudhary.com/unityengineeringlab-noisefieldexplorer
+											291 text Turn a continuous field into terrain, wind and material coverage. Terrain relief and build-site slope Wind drift and heading compensation Material coverage and fragmented masks
+											292 link Try Noise & Field Explorer, Value: pritishchoudhary.com/unityengineeringlab-noisefieldexplorer
+											293 text A small brief before you begin
+											294 container Explore the Noise & Field Explorer brief
+												295 button Try a change
+												296 button Read the evidence
+												297 button Find the limit
+											298 link Explore Procedural Terrain Lab, Value: pritishchoudhary.com/unityengineeringlab-proceduralterrainlab
+											299 text Procedural Terrain Lab
+											300 heading Build on the ground. Account for what changes., Value: 3
+												301 link Build on the ground. Account for what changes., Value: pritishchoudhary.com/unityengineeringlab-proceduralterrainlab
+											302 text Turn attractive heights into measurable world-building decisions. A dry coastal settlement site A graded road and its cut/fill cost A connected reservoir and storage
+											303 link Try Procedural Terrain Lab, Value: pritishchoudhary.com/unityengineeringlab-proceduralterrainlab
+											304 text A small brief before you begin
+											305 container Explore the Procedural Terrain Lab brief
+												306 button Try a change
+												307 button Read the evidence
+												308 button Find the limit
+											309 link Explore Flood Fill & Regions, Value: pritishchoudhary.com/unityengineeringlab-floodfillregions
+											310 text Flood Fill & Regions
+											311 heading Connected is a rule. Make it visible., Value: 3
+												312 link Connected is a rule. Make it visible., Value: …
+											313 text Control what a region includes—and discover what it cannot reach. Paint-bucket selection with tolerance Room access through repaired doors Connected habitat patches and size filtering
+											314 link Try Flood Fill & Regions, Value: …
+											315 text A small brief before you begin
+											316 container Explore the Flood Fill & Regions brief
+												317 button Try a change
+												318 button Read the evidence
+												319 button Find the limit
+											320 link Explore Procedural Dungeon Builder, Value: …
+											321 text Procedural Dungeon Builder
+											322 heading Generate a world. Prove a way through., Value: 3
+												323 link Generate a world. Prove a way through., Value: …
+											324 text A convincing layout still needs connected space and a legal route. Rooms linked by carved corridors Cave smoothing and connected floors Keys, locked gates and progression order
+											325 link Try Procedural Dungeon Builder, Value: …
+											326 text A small brief before you begin
+											327 container Explore the Procedural Dungeon Builder brief
+												328 button Try a change
+												329 button Read the evidence
+												330 button Find the limit
+											331 link Explore Wave Function Collapse Lab, Value: …
+											332 text Wave Function Collapse Lab
+											333 heading Every piece fits. Does the whole plan work?, Value: 3
+												334 link Every piece fits. Does the whole plan work?, Value: …
+											335 text See how one tile choice changes its neighbors—and why fitting pieces still need a useful global result. Required room access in a modular interior A village road with a junction budget Categorical seams and mosaic coverage
+											336 link Try Wave Function Collapse Lab, Value: …
+											337 text A small brief before you begin
+											338 container Explore the Wave Function Collapse Lab brief
+												339 button Try a change
+												340 button Read the evidence
+												341 button Find the limit
+											342 link Explore Coordinate Space Lab, Value: …
+											343 text Coordinate Space Lab
+											344 heading Same numbers. A different place., Value: 3
+												345 link Same numbers. A different place., Value: …
+											346 text A tool, a socket and a camera each need a clear frame of reference. Place a crane tool in its parent frame Align two modular sockets Move a courier relative to a camera
+											347 link Try Coordinate Space Lab, Value: …
+											348 text A small brief before you begin
+											349 container Explore the Coordinate Space Lab brief
+												350 button Try a change
+												351 button Read the evidence
+												352 button Find the limit
+											353 link Explore Quaternion Rotation Lab, Value: …
+											354 text Quaternion Rotation Lab
+											355 heading Choose the turn. Understand the route., Value: 3
+												356 link Choose the turn. Understand the route., Value: …
+											357 text A target, a craft and a camera each need a useful orientation—not just plausible angle values. Rate-limited target acquisition Banking about the craft’s own axis Shortest-arc inspection-view handoff
+											358 link Try Quaternion Rotation Lab, Value: …
+											359 text A small brief before you begin
+											360 container Explore the Quaternion Rotation Lab brief
+												361 button Try a change
+												362 button Read the evidence
+												363 button Find the limit
+											364 link Explore Inverse Kinematics Lab, Value: …
+											365 text Inverse Kinematics Lab
+											366 heading You choose the destination. The joints find the pose., Value: 3
+												367 link You choose the destination. The joints find the pose., Value: …
+											368 text Move a handle, plant a foot or position a robot tool. See which joints must bend, and what happens when they cannot reach. Grab a cupboard handle Stand on a slope Reach a part with a robot
+											369 link Try Inverse Kinematics Lab, Value: …
+											370 text A small brief before you begin
+											371 container Explore the Inverse Kinematics Lab brief
+												372 button Try a change
+												373 button Read the evidence
+												374 button Find the limit
+											375 link Explore Animation Blending Workbench, Value: …
+											376 text Animation Blending Workbench
+											377 heading The poses work. Does the blend?, Value: 3
+												378 link The poses work. Does the blend?, Value: …
+											379 text A useful layer must agree on timing, scope and meaning with the motion underneath. Phase-aligned walk and run Upper-body aim without replacing the gait A hit reaction that returns to the moving pose
+											380 link Try Animation Blending Workbench, Value: …
+											381 text A small brief before you begin
+											382 container Explore the Animation Blending Workbench brief
+												383 button Try a change
+												384 button Read the evidence
+												385 button Find the limit
+											386 link Explore Rope & Cable Dynamics, Value: …
+											387 text Rope & Cable Dynamics
+											388 heading Same chain. Different promises., Value: 3
+												389 link Same chain. Different promises., Value: …
+											390 text Lift cargo, protect an underpass and support a bridge by changing what is anchored and where the load acts. Raise a pallet above a loading shelf Support a service cable over an underpass Inspect sag under a bridge load
+											391 link Try Rope & Cable Dynamics, Value: …
+											392 text A small brief before you begin
+											393 container Explore the Rope & Cable Dynamics brief
+												394 button Try a change
+												395 button Read the evidence
+												396 button Find the limit
+											397 link Explore Collision Response Lab, Value: …
+											398 text Collision Response Lab
+											399 heading Contact ends. Motion changes., Value: 3
+												400 link Contact ends. Motion changes., Value: …
+											401 text Make a sample stay in its tray, stop a parcel inside a bay and deliver motion to a receiving cart. Control a sample’s rebound into a tray Brake a parcel on a tilted deck Transfer motion between two head-on carts
+											402 link Try Collision Response Lab, Value: …
+											403 text A small brief before you begin
+											404 container Explore the Collision Response Lab brief
+												405 button Try a change
+												406 button Read the evidence
+												407 button Find the limit
+											408 link Explore Behavior Tree Debugger, Value: …
+											409 text Behavior Tree Debugger
+											410 heading What should interrupt an agent?, Value: 3
+												411 link What should interrupt an agent?, Value: …
+											412 text Separate reactive priorities, sequence prerequisites and bounded retries. An alarm interrupting patrol A rescue sequence losing its kit A calibration bench with bounded retries
+											413 link Try Behavior Tree Debugger, Value: …
+											414 text A small brief before you begin
+											415 container Explore the Behavior Tree Debugger brief
+												416 button Try a change
+												417 button Read the evidence
+												418 button Find the limit
+											419 link Explore Blackboard & Knowledge Store, Value: …
+											420 text Blackboard & Knowledge Store
+											421 heading What does your AI actually know?, Value: 3
+												422 link What does your AI actually know?, Value: …
+											423 text Separate the world from an agent’s last report and preserve provenance, lifetime and ownership. Expiring last-seen reports Delayed squad messages Abandoned resource claims
+											424 link Try Blackboard & Knowledge Store, Value: …
+											425 text A small brief before you begin
+											426 container Explore the Blackboard & Knowledge Store brief
+												427 button Try a change
+												428 button Read the evidence
+												429 button Find the limit
+											430 link Explore GOAP Planner, Value: …
+											431 text GOAP Planner
+											432 heading What has to happen before the goal is possible?, Value: 3
+												433 link What has to happen before the goal is possible?, Value: …
+											434 text A short plan can cost more effort, and a legal plan can become stale before its next action. Craft a cargo crate Prepare a drone battery Prepare a road evacuation
+											435 link Try GOAP Planner, Value: …
+											436 text A small brief before you begin
+											437 container Explore the GOAP Planner brief
+												438 button Try a change
+												439 button Read the evidence
+												440 button Find the limit
+											441 link Explore Reservation Scheduler, Value: …
+											442 text Reservation Scheduler
+											443 heading Who can use this space, and when?, Value: 3
+												444 link Who can use this space, and when?, Value: …
+											445 text Book shared space while exposing the waiting and deadline costs of respecting its rules. Share an exclusive workbench Control a directional single-lane crossing Book eligible tidal docking bays
+											446 link Try Reservation Scheduler, Value: …
+											447 text A small brief before you begin
+											448 container Explore the Reservation Scheduler brief
+												449 button Try a change
+												450 button Read the evidence
+												451 button Find the limit
+											452 link Explore Task Allocation Lab, Value: …
+											453 text Task Allocation Lab
+											454 heading Which worker should take which job?, Value: 3
+												455 link Which worker should take which job?, Value: …
+											456 text A locally cheap choice can make the whole team more expensive—or strand its only specialist. Dispatch three couriers Assign urgent repairs Preserve scarce harvesting skills
+											457 link Try Task Allocation Lab, Value: …
+											458 text A small brief before you begin
+											459 container Explore the Task Allocation Lab brief
+												460 button Try a change
+												461 button Read the evidence
+												462 button Find the limit
+											463 link Explore Influence Map Lab, Value: …
+											464 text Influence Map Lab
+											465 heading The shortest route can be the wrong delivery., Value: 3
+												466 link The shortest route can be the wrong delivery., Value: …
+											467 text Move danger. See which decision should change—and which rule must stay hard. Deliver past a danger beacon Choose a genuinely stocked orchard Escape around a closed gate
+											468 link Try Influence Map Lab, Value: …
+											469 text A small brief before you begin
+											470 container Explore the Influence Map Lab brief
+												471 button Try a change
+												472 button Read the evidence
+												473 button Find the limit
+											474 link Explore Tactical Cover Selector, Value: …
+											475 text Tactical Cover Selector
+											476 heading A cover label is only a proposal., Value: 3
+												477 link A cover label is only a proposal., Value: …
+											478 text Inspect protection, a firing peek and a route before choosing a shelter. Hold against two observer angles Find a useful firing peek Reach fallback shelter
+											479 link Try Tactical Cover Selector, Value: …
+											480 text A small brief before you begin
+											481 container Explore the Tactical Cover Selector brief
+												482 button Try a change
+												483 button Read the evidence
+												484 button Find the limit
+											485 link Explore Squad Coordination Lab, Value: …
+											486 text Squad Coordination Lab
+											487 heading Together needs a rule., Value: 3
+												488 link Together needs a rule., Value: …
+											489 text Turn a formation, prepare a shared gate and wait for the last member. Leader-relative formation slots Scout–engineer–carrier dependencies Every-member rally readiness
+											490 link Try Squad Coordination Lab, Value: …
+											491 text A small brief before you begin
+											492 container Explore the Squad Coordination Lab brief
+												493 button Try a change
+												494 button Read the evidence
+												495 button Find the limit
+											496 link Explore Grid Field-of-View, Value: …
+											497 text Grid Field-of-View
+											498 heading Seeing and remembering are different jobs., Value: 3
+												499 link Seeing and remembering are different jobs., Value: …
+											500 text A corner, smoke lane and hidden target each expose a different perception rule. Conservative wall-corner visibility Accumulated smoke opacity Last-observed target memory
+											501 link Try Grid Field-of-View, Value: …
+											502 text A small brief before you begin
+											503 container Explore the Grid Field-of-View brief
+												504 button Try a change
+												505 button Read the evidence
+												506 button Find the limit
+											507 link Explore Hex Grid Toolkit, Value: …
+											508 text Hex Grid Toolkit
+											509 heading Six neighbours. Three different decisions., Value: 3
+												510 link Six neighbours. Three different decisions., Value: …
+											511 text Route a courier, preview an affordable turn and pick a tile accurately. Terrain-cost delivery Legal movement-budget range Cube-corrected tile picking
+											512 link Try Hex Grid Toolkit, Value: …
+											513 text A small brief before you begin
+											514 container Explore the Hex Grid Toolkit brief
+												515 button Try a change
+												516 button Read the evidence
+												517 button Find the limit
+											518 link Explore Geometric Query Workbench, Value: …
+											519 text Geometric Query Workbench
+											520 heading Nearby, selected and safe to move are different questions., Value: 3
+												521 link Nearby, selected and safe to move are different questions., Value: …
+											522 text Change one input. Compare the resulting decision with a named reference. Watchtower targeting Swept drone clearance Cable attachment
+											523 link Try Geometric Query Workbench, Value: …
+											524 text A small brief before you begin
+											525 container Explore the Geometric Query Workbench brief
+												526 button Try a change
+												527 button Read the evidence
+												528 button Find the limit
+											529 link Explore Convex Hull & Bounds, Value: …
+											530 text Convex Hull & Bounds
+											531 heading How much empty space does your envelope include?, Value: 3
+												532 link How much empty space does your envelope include?, Value: …
+											533 text Change one input. Compare the resulting decision with a named reference. Cargo wrapping Oriented crate bounds False collision rejection
+											534 link Try Convex Hull & Bounds, Value: …
+											535 text A small brief before you begin
+											536 container Explore the Convex Hull & Bounds brief
+												537 button Try a change
+												538 button Read the evidence
+												539 button Find the limit
+											540 link Explore Polygon Triangulation, Value: …
+											541 text Polygon Triangulation
+											542 heading Does your filled floor preserve the missing courtyard?, Value: 3
+												543 link Does your filled floor preserve the missing courtyard?, Value: …
+											544 text Change one input. Compare the resulting decision with a named reference. Courtyard floor Region area audit Cutout hit regions
+											545 link Try Polygon Triangulation, Value: …
+											546 text A small brief before you begin
+											547 container Explore the Polygon Triangulation brief
+												548 button Try a change
+												549 button Read the evidence
+												550 button Find the limit
+											551 link Explore Runtime Mesh Deformation, Value: …
+											552 text Runtime Mesh Deformation
+											553 heading What must stay fixed when you change a mesh?, Value: 3
+												554 link What must stay fixed when you change a mesh?, Value: …
+											555 text Change one input. Compare the resulting decision with a named reference. Supported impact Curved sign Local terrain sculpt
+											556 link Try Runtime Mesh Deformation, Value: …
+											557 text A small brief before you begin
+											558 container Explore the Runtime Mesh Deformation brief
+												559 button Try a change
+												560 button Read the evidence
+												561 button Find the limit
+											562 link Explore Signed Distance Fields, Value: …
+											563 text Signed Distance Fields
+											564 heading Is this point inside material, on its edge or outside?, Value: 3
+												565 link Is this point inside material, on its edge or outside?, Value: …
+											566 text Change one input. Compare the resulting decision with a named reference. Duct adapter blending Rover clearance Hollow gasket
+											567 link Try Signed Distance Fields, Value: …
+											568 text A small brief before you begin
+											569 container Explore the Signed Distance Fields brief
+												570 button Try a change
+												571 button Read the evidence
+												572 button Find the limit
+										573 container
+											574 text NOT EVERY CONVINCING ANIMATION IS A RELIABLE SYSTEM
+											575 heading Make it work. Then ask where it fails., Value: 2
+												576 text Make it work. Then ask where it fails.
+											577 text A flock can look natural and still overlap. A clear ray can leave a camera clipping through cover. The interesting lesson often starts where the simplest version stops working.
+											578 link Explore the visibility problem, Value: …
+										579 container
+											580 text BUILT TO KEEP EVOLVING
+											581 heading Learn the mechanism. Take the idea further., Value: 2
+												582 text Learn the mechanism. Take the idea further.
+											583 text I’m building more studies and sharing the practical decisions behind them. Each is a starting point for understanding a system, rather than a promise that one solution fits every project.
+											584 link Why I’m building the lab, Value: …
+											585 heading You set the pace, Value: 3
+												586 text You set the pace
+											587 text Start deliberately, pause, inspect and repeat. Experiments run when you choose to use them.
+											588 heading The comparison stays visible, Value: 3
+												589 text The comparison stays visible
+											590 text Named references and measurable outcomes let you judge the change, beyond how it looks.
+											591 heading The evidence has boundaries, Value: 3
+												592 text The evidence has boundaries
+											593 text These are browser teaching models. Corresponding native Unity Editor work and its validation are documented separately.
+								594 text Interactive studies. Choose an application, tune the inputs and compare the outcome. 
+								595 link Open the lab in a full window, Value: …
+								596 text .

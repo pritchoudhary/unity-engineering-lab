@@ -1,0 +1,29 @@
+{
+  "action": "Removed exactly five MENU LINKS in Portfoliobox Site Menu; confirmation explicitly said DELETE 5 MENU LINKS",
+  "removed": [
+    "Geometric Query Workbench",
+    "Convex Hull & Bounds",
+    "Polygon Triangulation",
+    "Runtime Mesh Deformation",
+    "Signed Distance Fields"
+  ],
+  "remainingMenu": [
+    "Engineering Lab",
+    "About",
+    "Experience & Skills",
+    "Contact"
+  ],
+  "adminPageCountAfter": 57,
+  "publicChromeHeaderAfter": [
+    "Engineering Lab",
+    "About",
+    "Experience & Skills",
+    "Contact"
+  ],
+  "publicPageAfter": "https://www.pritishchoudhary.com/unityengineeringlab-signeddistancefields",
+  "publicPageRenderedAfter": true,
+  "catalogCountObservedBeforeRefresh": 40,
+  "coordinateInputWorked": true,
+  "extraHttpVerification": "A separate urllib request received403; do not count additional post-cleanup HTTP checks as passed",
+  "uiStoppedForUser": true
+}

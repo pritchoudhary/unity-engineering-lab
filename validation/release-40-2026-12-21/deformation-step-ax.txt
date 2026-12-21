@@ -1,0 +1,136 @@
+Window: "Runtime Mesh Deformation", App: Google Chrome.
+					29 HTML content Runtime Mesh Deformation, URL: pritishchoudhary.com/unityengineeringlab-runtimemeshdeformation
+						30 container
+							31 link pritishchoudhary.com/
+							32 content list
+								33 link Engineering Lab, Value: pritishchoudhary.com/engineeringlab
+								34 link About, Value: pritishchoudhary.com/about
+								35 link Experience & Skills, Value: pritishchoudhary.com/experience
+								36 link Geometric Query Workbench, Value: pritishchoudhary.com/unityengineeringlab-geometricqueryworkbench
+								37 link Contact, Value: pritishchoudhary.com/connect
+								38 link Convex Hull & Bounds, Value: pritishchoudhary.com/unityengineeringlab-convexhullbounds
+								39 link Polygon Triangulation, Value: pritishchoudhary.com/unityengineeringlab-polygontriangulation
+								40 link Runtime Mesh Deformation, Value: pritishchoudhary.com/unityengineeringlab-runtimemeshdeformation
+								41 link Signed Distance Fields, Value: pritishchoudhary.com/unityengineeringlab-signeddistancefields
+							42 container
+								43 HTML content Runtime Mesh Deformation | Pritish Choudhary, URL: pritchoudhary.github.io/projects/runtime-mesh-deformation/?release=40-20261221
+									44 container
+										45 link Skip to content, Value: pritchoudhary.github.io/projects/runtime-mesh-deformation/?release=40-20261221#main
+										46 link All experiments, Value: pritishchoudhary.com/engineeringlab
+										47 container
+											48 text RUNTIME MESH DEFORMATION  /  TOOLS
+											49 heading What must stay fixed when you change a mesh?, Value: 1
+												50 text What must stay fixed when you change a mesh?
+											51 text Change one input. Compare the resulting decision with a named reference.
+											52 link Try the experiment, Value: pritchoudhary.github.io/projects/runtime-mesh-deformation/?release=40-20261221#workbench
+											53 link Find its limits, Value: pritchoudhary.github.io/projects/runtime-mesh-deformation/?release=40-20261221#failure
+											54 image Supported impact; Curved sign; Local terrain sculpt.
+										55 container Practical applications
+											56 text Supported impact Curved sign Local terrain sculpt
+										57 container Your experiment briefing
+											58 container
+												59 heading The question, Value: 2
+													60 text The question
+												61 text What must stay fixed when you change a mesh?
+											62 container
+												63 heading Your first change, Value: 2
+													64 text Your first change
+												65 text Choose a practical task, load its failure, then change one input while the reference receives the same values.
+											66 container
+												67 heading The evidence, Value: 2
+													68 text The evidence
+												69 text Inspect the displayed geometry and task metrics; apply the reference rule without resetting your inputs.
+										70 container
+											71 heading Take the controls, Value: 2
+												72 text Take the controls
+											73 text Choose an application below. Use its named reference and repeatable inputs to judge your result.
+											74 container Runtime Mesh Deformation
+												75 container Practical applications
+													76 toggle button 1. Supported impact, Value: 1
+														77 text 1
+														78 text . 
+														79 text Supported impact
+													80 toggle button 2. Curve a sign, Value: 0
+														81 text 2
+														82 text . 
+														83 text Curve a sign
+													84 toggle button 3. Sculpt a local hill, Value: 0
+														85 text 3
+														86 text . 
+														87 text Sculpt a local hill
+												88 text YOUR JOB
+												89 heading Place the impact near a support and advance the load. The support vertices must stay put., Value: 3
+													90 text Place the impact near a support and advance the load. The support vertices must stay put.
+												91 container
+													92 text Drag the amber input handle, or use the coordinate sliders.  Arrow keys nudge the selected input when the diagram has focus.
+												93 button Load failure
+												94 button (disabled) Use reference rule
+												95 toggle button Hide comparison, Value: 1
+												96 button Reset task
+												97 container
+													98 text Your rule:  Pinned-edge radial dent  · Reference:  Pinned-edge radial dent . Both receive the same edited inputs.
+												99 container
+													100 text Input  X:  -3.50  m
+													101 slider Input X, Value: -3.5, Secondary Actions: Increment, Decrement
+												102 container
+													103 text Y / ground axis:  0.00  m
+													104 slider Input Y, Value: 0, Secondary Actions: Increment, Decrement
+												105 container
+													106 text Displacement strength (m) :  1.20
+													107 slider Displacement strength (m), Value: 1.2, Secondary Actions: Increment, Decrement
+												108 button Step
+												109 button Play trial
+												110 button Reset time
+												111 container
+													112 text Trial step  30  / 40
+													113 slider Trial step, Value: 30, Secondary Actions: Increment, Decrement
+												114 container
+													115 heading Your setup, Value: 4
+														116 text Your setup
+													117 image deformation task 1, your setup; use the labeled controls below or drag in the diagram
+													118 definition list
+														119 container Peak displacement / height
+															120 text Peak displacement / height
+														121 text 1.260 m
+														122 container Support movement
+															123 text Support movement
+														124 text 0.000 m
+												125 container
+													126 heading Fixed-rule reference, Value: 4
+														127 text Fixed-rule reference
+													128 image deformation task 1, reference; use the labeled controls below or drag in the diagram
+													129 definition list
+														130 container Peak displacement / height
+															131 text Peak displacement / height
+														132 text 1.260 m
+														133 container Support movement
+															134 text Support movement
+														135 text 0.000 m
+												136 toggle button Undo stress: wider brush / stronger bend, Value: 1
+													137 text Undo stress
+													138 text : 
+													139 text wider brush / stronger bend
+												140 container
+													141 heading How and why, Value: 4
+														142 text How and why
+													143 text Evaluate displacement from rest coordinates and force support-edge displacement to zero. Large radius exposes the boundary constraint.
+												144 container
+													145 heading Use / avoid, Value: 4
+														146 text Use / avoid
+													147 text Stylized damage and authored deformation. This is not a physical material or FEM solver.
+												148 container
+													149 heading Your challenge, Value: 4
+														150 text Your challenge
+													151 text Put the brush near the edge and widen its radius. Which vertices must not move?
+												152 disclosure triangle Model limits and Unity mapping
+													153 text Model limits and Unity mapping
+										154 container
+											155 heading Push it until the trade-off appears., Value: 2
+												156 text Push it until the trade-off appears.
+											157 text Load the stress fixture and inspect the model limits. A visually plausible result can still violate a boundary, contact or eligibility rule.
+										158 container Keep exploring
+											159 link Next question: Is this point inside material, on its edge or outside?, Value: pritishchoudhary.com/unityengineeringlab-signeddistancefields
+											160 link Inspect the Unity source, Value: github.com/pritchoudhary/unity-engineering-lab
+								161 text Supported impact, curved signs and local sculpting. 
+								162 link Open Runtime Mesh Deformation in a full window, Value: pritchoudhary.github.io/projects/runtime-mesh-deformation/?release=40-20261221
+								163 text .
