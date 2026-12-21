@@ -1,0 +1,8 @@
+{
+  "method": "Native Chrome coordinate input and keyboard",
+  "wrapper": "http://127.0.0.1:3304/",
+  "child": "http://127.0.0.1:3303/projects/signed-distance-fields/",
+  "applicationShortcut": "Duct adapter blending selected the first workbench task",
+  "pointerAndKeyboardResult": "The following is a diff from the previous accessibility tree for Window: \"Geometry embed drag verification\" with ~ and + representing changed and added elements, respectively. Removed elements are summarized by ID range.\n~\t\t\t\t\t\t\t\t\t\t\t\t\t367 text Input  X:  -0.11  m\n~\t\t\t\t\t\t\t\t\t\t\t\t\t368 slider Input X, Value: -0.1, Secondary Actions: Increment, Decrement\n~\t\t\t\t\t\t\t\t\t\t\t\t\t370 text Y / ground axis:  0.95  m\n~\t\t\t\t\t\t\t\t\t\t\t\t\t371 slider Input Y, Value: 0.95, Secondary Actions: Increment, Decrement\n~\t\t\t\t\t\t\t\t\t\t\t\t\t\t382 text 1.366 m\n~\t\t\t\t\t\t\t\t\t\t\t\t\t\t385 text Outside material\n~\t\t\t\t\t\t\t\t\t\t\t\t\t\t388 text 8.32 m² (grid estimate)\nThe focused UI element is 378 image distance task 1, your setup; use the labeled controls below or drag in the diagram",
+  "dragLimitation": "Native app drag calls only applied the initial pointer location, so continuous native Chrome dragging is inconclusive. Continuous dragging passed in the in-app browser at desktop and narrow viewport. Both old and new Chrome screenshots stayed at the same grid position; old-build jump was not reproduced."
+}

@@ -1,0 +1,92 @@
+[
+  {
+    "slug": "geometric-query-workbench",
+    "application": 1,
+    "label": "Watchtower targeting",
+    "selected": true
+  },
+  {
+    "slug": "geometric-query-workbench",
+    "application": 2,
+    "label": "Swept drone clearance",
+    "selected": true
+  },
+  {
+    "slug": "geometric-query-workbench",
+    "application": 3,
+    "label": "Cable attachment",
+    "selected": true
+  },
+  {
+    "slug": "convex-hull-bounds",
+    "application": 1,
+    "label": "Cargo wrapping",
+    "selected": true
+  },
+  {
+    "slug": "convex-hull-bounds",
+    "application": 2,
+    "label": "Oriented crate bounds",
+    "selected": true
+  },
+  {
+    "slug": "convex-hull-bounds",
+    "application": 3,
+    "label": "False collision rejection",
+    "selected": true
+  },
+  {
+    "slug": "polygon-triangulation",
+    "application": 1,
+    "label": "Courtyard floor",
+    "selected": true
+  },
+  {
+    "slug": "polygon-triangulation",
+    "application": 2,
+    "label": "Region area audit",
+    "selected": true
+  },
+  {
+    "slug": "polygon-triangulation",
+    "application": 3,
+    "label": "Cutout hit regions",
+    "selected": true
+  },
+  {
+    "slug": "runtime-mesh-deformation",
+    "application": 1,
+    "label": "Supported impact",
+    "selected": true
+  },
+  {
+    "slug": "runtime-mesh-deformation",
+    "application": 2,
+    "label": "Curved sign",
+    "selected": true
+  },
+  {
+    "slug": "runtime-mesh-deformation",
+    "application": 3,
+    "label": "Local terrain sculpt",
+    "selected": true
+  },
+  {
+    "slug": "signed-distance-fields",
+    "application": 1,
+    "label": "Duct adapter blending",
+    "selected": true
+  },
+  {
+    "slug": "signed-distance-fields",
+    "application": 2,
+    "label": "Rover clearance",
+    "selected": true
+  },
+  {
+    "slug": "signed-distance-fields",
+    "application": 3,
+    "label": "Hollow gasket",
+    "selected": true
+  }
+]
