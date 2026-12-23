@@ -131,4 +131,10 @@ EditorBuildSettings:
   - enabled: 1
     path: Assets/Scenes/SignedDistanceLab.unity
     guid: 7b895407dfc804177b6bfb6697419b6a
+  - enabled: 1
+    path: Assets/Scenes/MeshSimplificationLab.unity
+    guid: 111f25277d5b04324ac1c85f93c8aa0e
+  - enabled: 1
+    path: Assets/Scenes/VoronoiDelaunayLab.unity
+    guid: 2c34aaef2acd4452c923975a1f400787
   m_configObjects: {}

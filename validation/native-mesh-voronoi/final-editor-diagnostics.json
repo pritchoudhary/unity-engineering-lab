@@ -1,0 +1,5 @@
+{
+  "interval": "last scene regeneration through final stopped Play session",
+  "errors": [],
+  "scope": "filtered relevant errors; historical namespace import error was fixed"
+}

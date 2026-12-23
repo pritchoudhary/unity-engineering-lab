@@ -195,3 +195,8 @@ Every existing and future native scene needs distinct practical settings, direct
 Actual240 Transform checks,57 Editor Play checks at900×650/1920×1080, saved references/materials, physical controls and scene-switch round trips are recorded in [the native review](validation/ik-native-polish-2026-12-03/results.md). The original articulated art and compact controls are ready for owner review; aesthetic approval and the other21 retrofits remain open. No website release or exported-player check is implied.
 
 Native camera/task revision for the newest ten scenes: [clarity and review guide](docs/NATIVE-CLARITY-TEN.md), including visible camera controls, Full HD sizing and validation limits.
+
+
+### Native spatial experiments in review
+
+[Mesh Simplification Workshop and Voronoi & Delaunay Field Station](docs/NATIVE-SPATIAL-CRAFT.md) add six practical Unity tasks across two saved scenes. Open them under `unity/Assets/Scenes/`; use Engineering Lab → Spatial Craft for generation and Editor checks. These candidates are native-only and do not add public website lessons. See the guide and `validation/native-mesh-voronoi/results.md` for actual validation and limits.

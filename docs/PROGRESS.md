@@ -796,6 +796,18 @@ Actual parent-domain checks: homepage shows35experiments; all15new practical app
 Counts:35live browser lessons /40merged native systems. The five geometry browser counterparts remain backlog; owner native aesthetic acceptance remains separate. No DNS/hosting migration, paid service, exported-player/WebGL check, GIF/YouTube recording or social upload. Unrelated LinkedIn changes and node_modules symlink preserved.
 
 
+## December 15 — Mesh Simplification and Voronoi & Delaunay native candidates
+
+Continued on `feat/native-mesh-voronoi` from main 03b2819. Reused proposal 67 (Mesh Simplification) and 70 (Voronoi & Delaunay) as implementation positions 41–42. Each has three working practical jobs with held starts, direct inspection/editing, useful tunables, named same-input references, repeatable failure/repair, invalid/stress cases, learning/use/avoid guidance and saved original Unity scene assets. The website catalog stays 35; five prior geometry counterparts and these two browser counterparts remain backlog.
+
+Mesh jobs: beacon antenna preservation, terrain border continuity and arch collision-proxy clearance. This is vertex clustering, not QEM. Partition jobs: nearest-service territories, candidate cable connectivity and affine temperature interpolation. Delaunay is a small-board empty-circle implementation, not production routing. The courier uses sampled triangle clearance; actual Physics.SphereCast is checked separately in the Editor. See [native guide](NATIVE-SPATIAL-CRAFT.md) for controls, method and limitations.
+
+Model suite has 42,452 assertions and all 307 local repository tests pass/no skips. Actual Unity 6000.5.2f1 imports and creates both saved scenes. Editor checks cover missing scripts/material/mesh references, six practical flows, repair input preservation, stress diagnostics, camera/UI rectangle separation, geometry framing and blocked/open MeshCollider sweeps at 1920×1080 and 900×650. Evidence and the separate physical/visual-review scope are in `validation/native-mesh-voronoi/results.md`; no exported-player or WebGL checks. Owner visual acceptance remains open. Video briefs are planned; validation screenshots are not footage.
+
+Physical review caught an underlying-control click interception in the all-labs menu. Fixed by making the menu consume its own screen before scene controls are drawn, then verified actual runtime switching. Moved tuning above detailed evidence, enlarged slider handles, labeled station flags/axes and suppressed conflicting flag labels. The beacon opens at a recognizable 0.75 m grid; Load failure deliberately selects the repeatable coarse 1.60 m fixture. Toolbar background now redraws fully after scene switching. Native quality-reset carryover on older scenes stays open.
+
+Checkpoint: 42 native implementations (40 merged and two in review) /35 live browser lessons. New candidates are prepared for PR review; no merge or publication is authorized by “continue.” No preview server, website edit, domain migration, exported player, GIF, social upload or YouTube recording. Preserved unrelated LinkedIn history changes and node_modules symlink.
+
 ## December 21 — five geometry browser counterparts prepared
 
 Pritish requested publishing more projects. Prepared Geometric Query Workbench, Convex Hull & Bounds, Polygon Triangulation, Runtime Mesh Deformation and Signed Distance Fields on feat/web-geometry-40, based on main03b2819. Fifteen practical browser tasks now have direct/coordinate input, meaningful tuning, named same-input shortcut/reference comparisons, failure/repair/stress, measurable evidence and how/why/use/avoid/challenge guidance. Added original gallery art, lazy lesson loading and explicit pending public-route registration.
