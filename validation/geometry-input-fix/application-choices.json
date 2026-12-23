@@ -1,0 +1,22 @@
+[
+  {
+    "shortcut": "Open Hollow gasket application",
+    "selected": "3. Cut a hollow gasket"
+  },
+  {
+    "shortcut": "Open Duct adapter blending application",
+    "selected": "1. Round a duct adapter"
+  },
+  {
+    "button": "3. Cut a hollow gasket",
+    "selected": true
+  },
+  {
+    "button": "1. Round a duct adapter",
+    "selected": true
+  },
+  {
+    "button": "2. Stop before impact",
+    "selected": true
+  }
+]

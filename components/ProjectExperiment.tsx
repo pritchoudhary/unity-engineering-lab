@@ -1,6 +1,7 @@
 'use client';
 import dynamic from 'next/dynamic';
 function Loading(){return <p className="experiment-loading" role="status">Opening this experiment…</p>;}
+const Geometry=dynamic(()=>import('./GeometryStudy'),{loading:Loading});
 const Tactical=dynamic(()=>import('./TacticalStudy'),{loading:Loading});
 const InfluenceMap=dynamic(()=>import('./InfluenceMapStudy'),{loading:Loading});
 const BehaviorTree=dynamic(()=>import('./BehaviorTreeStudy'),{loading:Loading});
@@ -30,6 +31,11 @@ const Ballistics=dynamic(()=>import('./BallisticsStudy'),{loading:Loading});
 const Steering=dynamic(()=>import('./SteeringStudy'),{loading:Loading});
 const Systems=dynamic(()=>import('./SystemStudies'),{loading:Loading});
 export default function ProjectExperiment({slug}:{slug:string}){
+ if(slug==='geometric-query-workbench')return <Geometry kind="queries"/>;
+ if(slug==='convex-hull-bounds')return <Geometry kind="hull"/>;
+ if(slug==='polygon-triangulation')return <Geometry kind="triangulation"/>;
+ if(slug==='runtime-mesh-deformation')return <Geometry kind="deformation"/>;
+ if(slug==='signed-distance-fields')return <Geometry kind="distance"/>;
  if(slug==='tactical-cover')return <Tactical kind="cover"/>;
  if(slug==='squad-coordination')return <Tactical kind="squad"/>;
  if(slug==='grid-field-of-view')return <Tactical kind="sight"/>;

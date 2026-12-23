@@ -1,0 +1,16 @@
+START geometric-query-workbench
+LOADED geometric-query-workbench
+INPUTS geometric-query-workbench
+START convex-hull-bounds
+LOADED convex-hull-bounds
+INPUTS convex-hull-bounds
+START polygon-triangulation
+LOADED polygon-triangulation
+INPUTS polygon-triangulation
+START runtime-mesh-deformation
+LOADED runtime-mesh-deformation
+INPUTS runtime-mesh-deformation
+START signed-distance-fields
+LOADED signed-distance-fields
+INPUTS signed-distance-fields
+BROWSER_CONTROLS_PASS 5

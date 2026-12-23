@@ -1,0 +1,58 @@
+{
+  "choices": [
+    {
+      "shortcut": "Open Rover clearance application",
+      "selected": true
+    },
+    {
+      "shortcut": "Open Hollow gasket application",
+      "selected": true
+    },
+    {
+      "shortcut": "Open Duct adapter blending application",
+      "selected": true
+    }
+  ],
+  "before": {
+    "child": {
+      "h": 241.5,
+      "height": 684,
+      "scrollY": 1849,
+      "w": 322,
+      "x": 34,
+      "y": 423.0625
+    },
+    "parent": {
+      "height": 844,
+      "scrollY": 19,
+      "width": 390,
+      "x": 0,
+      "y": 101
+    }
+  },
+  "after": {
+    "child": {
+      "overflow": false,
+      "scrollY": 1849,
+      "top": 423.0625
+    },
+    "parent": {
+      "overflow": false,
+      "scrollY": 19
+    },
+    "inputs": [
+      {
+        "name": "Input X",
+        "value": "-0.55"
+      },
+      {
+        "name": "Input Y",
+        "value": "1.5"
+      },
+      {
+        "name": "Blend width (m)",
+        "value": "0.9"
+      }
+    ]
+  }
+}
