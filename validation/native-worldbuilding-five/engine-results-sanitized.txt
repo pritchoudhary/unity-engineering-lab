@@ -1,0 +1,146 @@
+Historical rejected-run failures (corrected before final passes):
+WORLD_REVIEW_FAIL System.Exception: stress on
+
+Final guarded compact and Full HD runs:
+WORLD_REBUILD_CPU scene=ErosionLab edits=20 mean_ms=0.1403 max_ms=0.1829 allocation_counter=unavailable_or_zero not_frame_timing
+WORLD_PLAY_PASS scene=ErosionLab checks=27 size=900x650
+WORLD_CAMERA_RENDER $PROJECT/validation/native-worldbuilding-five/captures/ErosionLab-case1-shortcut-world.png excludes_GUI
+WORLD_ACTUAL_SCREEN_REQUEST ErosionLab case=0 shortcut size=900x650
+WORLD_CAMERA_RENDER $PROJECT/validation/native-worldbuilding-five/captures/ErosionLab-case1-reference-world.png excludes_GUI
+WORLD_ACTUAL_SCREEN_REQUEST ErosionLab case=0 reference size=900x650
+WORLD_CAMERA_RENDER $PROJECT/validation/native-worldbuilding-five/captures/ErosionLab-case2-shortcut-world.png excludes_GUI
+WORLD_ACTUAL_SCREEN_REQUEST ErosionLab case=1 shortcut size=900x650
+WORLD_CAMERA_RENDER $PROJECT/validation/native-worldbuilding-five/captures/ErosionLab-case2-reference-world.png excludes_GUI
+WORLD_ACTUAL_SCREEN_REQUEST ErosionLab case=1 reference size=900x650
+WORLD_CAMERA_RENDER $PROJECT/validation/native-worldbuilding-five/captures/ErosionLab-case3-shortcut-world.png excludes_GUI
+WORLD_ACTUAL_SCREEN_REQUEST ErosionLab case=2 shortcut size=900x650
+WORLD_CAMERA_RENDER $PROJECT/validation/native-worldbuilding-five/captures/ErosionLab-case3-reference-world.png excludes_GUI
+WORLD_ACTUAL_SCREEN_REQUEST ErosionLab case=2 reference size=900x650
+WORLD_REBUILD_CPU scene=RoadNetworkLab edits=20 mean_ms=0.1146 max_ms=0.1384 allocation_counter=unavailable_or_zero not_frame_timing
+WORLD_PLAY_PASS scene=RoadNetworkLab checks=24 size=900x650
+WORLD_CAMERA_RENDER $PROJECT/validation/native-worldbuilding-five/captures/RoadNetworkLab-case1-shortcut-world.png excludes_GUI
+WORLD_ACTUAL_SCREEN_REQUEST RoadNetworkLab case=0 shortcut size=900x650
+WORLD_CAMERA_RENDER $PROJECT/validation/native-worldbuilding-five/captures/RoadNetworkLab-case1-reference-world.png excludes_GUI
+WORLD_ACTUAL_SCREEN_REQUEST RoadNetworkLab case=0 reference size=900x650
+WORLD_CAMERA_RENDER $PROJECT/validation/native-worldbuilding-five/captures/RoadNetworkLab-case2-shortcut-world.png excludes_GUI
+WORLD_ACTUAL_SCREEN_REQUEST RoadNetworkLab case=1 shortcut size=900x650
+WORLD_CAMERA_RENDER $PROJECT/validation/native-worldbuilding-five/captures/RoadNetworkLab-case2-reference-world.png excludes_GUI
+WORLD_ACTUAL_SCREEN_REQUEST RoadNetworkLab case=1 reference size=900x650
+WORLD_CAMERA_RENDER $PROJECT/validation/native-worldbuilding-five/captures/RoadNetworkLab-case3-shortcut-world.png excludes_GUI
+WORLD_ACTUAL_SCREEN_REQUEST RoadNetworkLab case=2 shortcut size=900x650
+WORLD_CAMERA_RENDER $PROJECT/validation/native-worldbuilding-five/captures/RoadNetworkLab-case3-reference-world.png excludes_GUI
+WORLD_ACTUAL_SCREEN_REQUEST RoadNetworkLab case=2 reference size=900x650
+WORLD_REBUILD_CPU scene=ConstraintLayoutLab edits=20 mean_ms=0.0258 max_ms=0.0308 allocation_counter=unavailable_or_zero not_frame_timing
+WORLD_PLAY_PASS scene=ConstraintLayoutLab checks=24 size=900x650
+WORLD_CAMERA_RENDER $PROJECT/validation/native-worldbuilding-five/captures/ConstraintLayoutLab-case1-shortcut-world.png excludes_GUI
+WORLD_ACTUAL_SCREEN_REQUEST ConstraintLayoutLab case=0 shortcut size=900x650
+WORLD_CAMERA_RENDER $PROJECT/validation/native-worldbuilding-five/captures/ConstraintLayoutLab-case1-reference-world.png excludes_GUI
+WORLD_ACTUAL_SCREEN_REQUEST ConstraintLayoutLab case=0 reference size=900x650
+WORLD_CAMERA_RENDER $PROJECT/validation/native-worldbuilding-five/captures/ConstraintLayoutLab-case2-shortcut-world.png excludes_GUI
+WORLD_ACTUAL_SCREEN_REQUEST ConstraintLayoutLab case=1 shortcut size=900x650
+WORLD_CAMERA_RENDER $PROJECT/validation/native-worldbuilding-five/captures/ConstraintLayoutLab-case2-reference-world.png excludes_GUI
+WORLD_ACTUAL_SCREEN_REQUEST ConstraintLayoutLab case=1 reference size=900x650
+WORLD_CAMERA_RENDER $PROJECT/validation/native-worldbuilding-five/captures/ConstraintLayoutLab-case3-shortcut-world.png excludes_GUI
+WORLD_ACTUAL_SCREEN_REQUEST ConstraintLayoutLab case=2 shortcut size=900x650
+WORLD_CAMERA_RENDER $PROJECT/validation/native-worldbuilding-five/captures/ConstraintLayoutLab-case3-reference-world.png excludes_GUI
+WORLD_ACTUAL_SCREEN_REQUEST ConstraintLayoutLab case=2 reference size=900x650
+WORLD_REBUILD_CPU scene=ProceduralVegetationLab edits=20 mean_ms=0.0496 max_ms=0.0693 allocation_counter=unavailable_or_zero not_frame_timing
+WORLD_PLAY_PASS scene=ProceduralVegetationLab checks=24 size=900x650
+WORLD_CAMERA_RENDER $PROJECT/validation/native-worldbuilding-five/captures/ProceduralVegetationLab-case1-shortcut-world.png excludes_GUI
+WORLD_ACTUAL_SCREEN_REQUEST ProceduralVegetationLab case=0 shortcut size=900x650
+WORLD_CAMERA_RENDER $PROJECT/validation/native-worldbuilding-five/captures/ProceduralVegetationLab-case1-reference-world.png excludes_GUI
+WORLD_ACTUAL_SCREEN_REQUEST ProceduralVegetationLab case=0 reference size=900x650
+WORLD_CAMERA_RENDER $PROJECT/validation/native-worldbuilding-five/captures/ProceduralVegetationLab-case2-shortcut-world.png excludes_GUI
+WORLD_ACTUAL_SCREEN_REQUEST ProceduralVegetationLab case=1 shortcut size=900x650
+WORLD_CAMERA_RENDER $PROJECT/validation/native-worldbuilding-five/captures/ProceduralVegetationLab-case2-reference-world.png excludes_GUI
+WORLD_ACTUAL_SCREEN_REQUEST ProceduralVegetationLab case=1 reference size=900x650
+WORLD_CAMERA_RENDER $PROJECT/validation/native-worldbuilding-five/captures/ProceduralVegetationLab-case3-shortcut-world.png excludes_GUI
+WORLD_ACTUAL_SCREEN_REQUEST ProceduralVegetationLab case=2 shortcut size=900x650
+WORLD_CAMERA_RENDER $PROJECT/validation/native-worldbuilding-five/captures/ProceduralVegetationLab-case3-reference-world.png excludes_GUI
+WORLD_ACTUAL_SCREEN_REQUEST ProceduralVegetationLab case=2 reference size=900x650
+WORLD_REBUILD_CPU scene=TileAutotilingLab edits=20 mean_ms=0.0319 max_ms=0.0437 allocation_counter=unavailable_or_zero not_frame_timing
+WORLD_PLAY_PASS scene=TileAutotilingLab checks=24 size=900x650
+WORLD_CAMERA_RENDER $PROJECT/validation/native-worldbuilding-five/captures/TileAutotilingLab-case1-shortcut-world.png excludes_GUI
+WORLD_ACTUAL_SCREEN_REQUEST TileAutotilingLab case=0 shortcut size=900x650
+WORLD_CAMERA_RENDER $PROJECT/validation/native-worldbuilding-five/captures/TileAutotilingLab-case1-reference-world.png excludes_GUI
+WORLD_ACTUAL_SCREEN_REQUEST TileAutotilingLab case=0 reference size=900x650
+WORLD_CAMERA_RENDER $PROJECT/validation/native-worldbuilding-five/captures/TileAutotilingLab-case2-shortcut-world.png excludes_GUI
+WORLD_ACTUAL_SCREEN_REQUEST TileAutotilingLab case=1 shortcut size=900x650
+WORLD_CAMERA_RENDER $PROJECT/validation/native-worldbuilding-five/captures/TileAutotilingLab-case2-reference-world.png excludes_GUI
+WORLD_ACTUAL_SCREEN_REQUEST TileAutotilingLab case=1 reference size=900x650
+WORLD_CAMERA_RENDER $PROJECT/validation/native-worldbuilding-five/captures/TileAutotilingLab-case3-shortcut-world.png excludes_GUI
+WORLD_ACTUAL_SCREEN_REQUEST TileAutotilingLab case=2 shortcut size=900x650
+WORLD_CAMERA_RENDER $PROJECT/validation/native-worldbuilding-five/captures/TileAutotilingLab-case3-reference-world.png excludes_GUI
+WORLD_ACTUAL_SCREEN_REQUEST TileAutotilingLab case=2 reference size=900x650
+WORLD_SCRIPTED_PLAY_COMPLETE scenes=5 cases=15 physical_input_not_tested
+WORLD_REBUILD_CPU scene=ErosionLab edits=20 mean_ms=0.1824 max_ms=1.2988 allocation_counter=unavailable_or_zero not_frame_timing
+WORLD_PLAY_PASS scene=ErosionLab checks=27 size=1920x1080
+WORLD_CAMERA_RENDER $PROJECT/validation/native-worldbuilding-five/captures/ErosionLab-case1-shortcut-world.png excludes_GUI
+WORLD_ACTUAL_SCREEN_REQUEST ErosionLab case=0 shortcut size=1920x1080
+WORLD_CAMERA_RENDER $PROJECT/validation/native-worldbuilding-five/captures/ErosionLab-case1-reference-world.png excludes_GUI
+WORLD_ACTUAL_SCREEN_REQUEST ErosionLab case=0 reference size=1920x1080
+WORLD_CAMERA_RENDER $PROJECT/validation/native-worldbuilding-five/captures/ErosionLab-case2-shortcut-world.png excludes_GUI
+WORLD_ACTUAL_SCREEN_REQUEST ErosionLab case=1 shortcut size=1920x1080
+WORLD_CAMERA_RENDER $PROJECT/validation/native-worldbuilding-five/captures/ErosionLab-case2-reference-world.png excludes_GUI
+WORLD_ACTUAL_SCREEN_REQUEST ErosionLab case=1 reference size=1920x1080
+WORLD_CAMERA_RENDER $PROJECT/validation/native-worldbuilding-five/captures/ErosionLab-case3-shortcut-world.png excludes_GUI
+WORLD_ACTUAL_SCREEN_REQUEST ErosionLab case=2 shortcut size=1920x1080
+WORLD_CAMERA_RENDER $PROJECT/validation/native-worldbuilding-five/captures/ErosionLab-case3-reference-world.png excludes_GUI
+WORLD_ACTUAL_SCREEN_REQUEST ErosionLab case=2 reference size=1920x1080
+WORLD_REBUILD_CPU scene=RoadNetworkLab edits=20 mean_ms=0.1135 max_ms=0.1462 allocation_counter=unavailable_or_zero not_frame_timing
+WORLD_PLAY_PASS scene=RoadNetworkLab checks=24 size=1920x1080
+WORLD_CAMERA_RENDER $PROJECT/validation/native-worldbuilding-five/captures/RoadNetworkLab-case1-shortcut-world.png excludes_GUI
+WORLD_ACTUAL_SCREEN_REQUEST RoadNetworkLab case=0 shortcut size=1920x1080
+WORLD_CAMERA_RENDER $PROJECT/validation/native-worldbuilding-five/captures/RoadNetworkLab-case1-reference-world.png excludes_GUI
+WORLD_ACTUAL_SCREEN_REQUEST RoadNetworkLab case=0 reference size=1920x1080
+WORLD_CAMERA_RENDER $PROJECT/validation/native-worldbuilding-five/captures/RoadNetworkLab-case2-shortcut-world.png excludes_GUI
+WORLD_ACTUAL_SCREEN_REQUEST RoadNetworkLab case=1 shortcut size=1920x1080
+WORLD_CAMERA_RENDER $PROJECT/validation/native-worldbuilding-five/captures/RoadNetworkLab-case2-reference-world.png excludes_GUI
+WORLD_ACTUAL_SCREEN_REQUEST RoadNetworkLab case=1 reference size=1920x1080
+WORLD_CAMERA_RENDER $PROJECT/validation/native-worldbuilding-five/captures/RoadNetworkLab-case3-shortcut-world.png excludes_GUI
+WORLD_ACTUAL_SCREEN_REQUEST RoadNetworkLab case=2 shortcut size=1920x1080
+WORLD_CAMERA_RENDER $PROJECT/validation/native-worldbuilding-five/captures/RoadNetworkLab-case3-reference-world.png excludes_GUI
+WORLD_ACTUAL_SCREEN_REQUEST RoadNetworkLab case=2 reference size=1920x1080
+WORLD_REBUILD_CPU scene=ConstraintLayoutLab edits=20 mean_ms=0.0277 max_ms=0.0316 allocation_counter=unavailable_or_zero not_frame_timing
+WORLD_PLAY_PASS scene=ConstraintLayoutLab checks=24 size=1920x1080
+WORLD_CAMERA_RENDER $PROJECT/validation/native-worldbuilding-five/captures/ConstraintLayoutLab-case1-shortcut-world.png excludes_GUI
+WORLD_ACTUAL_SCREEN_REQUEST ConstraintLayoutLab case=0 shortcut size=1920x1080
+WORLD_CAMERA_RENDER $PROJECT/validation/native-worldbuilding-five/captures/ConstraintLayoutLab-case1-reference-world.png excludes_GUI
+WORLD_ACTUAL_SCREEN_REQUEST ConstraintLayoutLab case=0 reference size=1920x1080
+WORLD_CAMERA_RENDER $PROJECT/validation/native-worldbuilding-five/captures/ConstraintLayoutLab-case2-shortcut-world.png excludes_GUI
+WORLD_ACTUAL_SCREEN_REQUEST ConstraintLayoutLab case=1 shortcut size=1920x1080
+WORLD_CAMERA_RENDER $PROJECT/validation/native-worldbuilding-five/captures/ConstraintLayoutLab-case2-reference-world.png excludes_GUI
+WORLD_ACTUAL_SCREEN_REQUEST ConstraintLayoutLab case=1 reference size=1920x1080
+WORLD_CAMERA_RENDER $PROJECT/validation/native-worldbuilding-five/captures/ConstraintLayoutLab-case3-shortcut-world.png excludes_GUI
+WORLD_ACTUAL_SCREEN_REQUEST ConstraintLayoutLab case=2 shortcut size=1920x1080
+WORLD_CAMERA_RENDER $PROJECT/validation/native-worldbuilding-five/captures/ConstraintLayoutLab-case3-reference-world.png excludes_GUI
+WORLD_ACTUAL_SCREEN_REQUEST ConstraintLayoutLab case=2 reference size=1920x1080
+WORLD_REBUILD_CPU scene=ProceduralVegetationLab edits=20 mean_ms=0.3147 max_ms=0.4319 allocation_counter=unavailable_or_zero not_frame_timing
+WORLD_PLAY_PASS scene=ProceduralVegetationLab checks=24 size=1920x1080
+WORLD_CAMERA_RENDER $PROJECT/validation/native-worldbuilding-five/captures/ProceduralVegetationLab-case1-shortcut-world.png excludes_GUI
+WORLD_ACTUAL_SCREEN_REQUEST ProceduralVegetationLab case=0 shortcut size=1920x1080
+WORLD_CAMERA_RENDER $PROJECT/validation/native-worldbuilding-five/captures/ProceduralVegetationLab-case1-reference-world.png excludes_GUI
+WORLD_ACTUAL_SCREEN_REQUEST ProceduralVegetationLab case=0 reference size=1920x1080
+WORLD_CAMERA_RENDER $PROJECT/validation/native-worldbuilding-five/captures/ProceduralVegetationLab-case2-shortcut-world.png excludes_GUI
+WORLD_ACTUAL_SCREEN_REQUEST ProceduralVegetationLab case=1 shortcut size=1920x1080
+WORLD_CAMERA_RENDER $PROJECT/validation/native-worldbuilding-five/captures/ProceduralVegetationLab-case2-reference-world.png excludes_GUI
+WORLD_ACTUAL_SCREEN_REQUEST ProceduralVegetationLab case=1 reference size=1920x1080
+WORLD_CAMERA_RENDER $PROJECT/validation/native-worldbuilding-five/captures/ProceduralVegetationLab-case3-shortcut-world.png excludes_GUI
+WORLD_ACTUAL_SCREEN_REQUEST ProceduralVegetationLab case=2 shortcut size=1920x1080
+WORLD_CAMERA_RENDER $PROJECT/validation/native-worldbuilding-five/captures/ProceduralVegetationLab-case3-reference-world.png excludes_GUI
+WORLD_ACTUAL_SCREEN_REQUEST ProceduralVegetationLab case=2 reference size=1920x1080
+WORLD_REBUILD_CPU scene=TileAutotilingLab edits=20 mean_ms=0.1021 max_ms=0.1478 allocation_counter=unavailable_or_zero not_frame_timing
+WORLD_PLAY_PASS scene=TileAutotilingLab checks=24 size=1920x1080
+WORLD_CAMERA_RENDER $PROJECT/validation/native-worldbuilding-five/captures/TileAutotilingLab-case1-shortcut-world.png excludes_GUI
+WORLD_ACTUAL_SCREEN_REQUEST TileAutotilingLab case=0 shortcut size=1920x1080
+WORLD_CAMERA_RENDER $PROJECT/validation/native-worldbuilding-five/captures/TileAutotilingLab-case1-reference-world.png excludes_GUI
+WORLD_ACTUAL_SCREEN_REQUEST TileAutotilingLab case=0 reference size=1920x1080
+WORLD_CAMERA_RENDER $PROJECT/validation/native-worldbuilding-five/captures/TileAutotilingLab-case2-shortcut-world.png excludes_GUI
+WORLD_ACTUAL_SCREEN_REQUEST TileAutotilingLab case=1 shortcut size=1920x1080
+WORLD_CAMERA_RENDER $PROJECT/validation/native-worldbuilding-five/captures/TileAutotilingLab-case2-reference-world.png excludes_GUI
+WORLD_ACTUAL_SCREEN_REQUEST TileAutotilingLab case=1 reference size=1920x1080
+WORLD_CAMERA_RENDER $PROJECT/validation/native-worldbuilding-five/captures/TileAutotilingLab-case3-shortcut-world.png excludes_GUI
+WORLD_ACTUAL_SCREEN_REQUEST TileAutotilingLab case=2 shortcut size=1920x1080
+WORLD_CAMERA_RENDER $PROJECT/validation/native-worldbuilding-five/captures/TileAutotilingLab-case3-reference-world.png excludes_GUI
+WORLD_ACTUAL_SCREEN_REQUEST TileAutotilingLab case=2 reference size=1920x1080
+WORLD_SCRIPTED_PLAY_COMPLETE scenes=5 cases=15 physical_input_not_tested

@@ -1,0 +1,632 @@
+[
+  {
+    "path": "validation/native-worldbuilding-five/captures/ConstraintLayoutLab-case1-reference-1920x1080.png",
+    "width": 1920,
+    "height": 1080,
+    "scope": "actual Game view",
+    "sha256": "b41442acedd6b77c258c84eb5357ca2c813fb65bf5b6f81899a0b8a1cb89d1d6"
+  },
+  {
+    "path": "validation/native-worldbuilding-five/captures/ConstraintLayoutLab-case1-reference-900x650.png",
+    "width": 900,
+    "height": 650,
+    "scope": "actual Game view",
+    "sha256": "9c1277c745cd4f43bdd410687b6cbc02b41466e985b511e2e02b1b4de4dc9fc0"
+  },
+  {
+    "path": "validation/native-worldbuilding-five/captures/ConstraintLayoutLab-case1-reference-world.png",
+    "width": 1280,
+    "height": 720,
+    "scope": "world camera only; excludes GUI",
+    "sha256": "0f1528b343eea4b1c8861578d136f5f5150660c0a9cf2e064088e57d6c826597"
+  },
+  {
+    "path": "validation/native-worldbuilding-five/captures/ConstraintLayoutLab-case1-shortcut-1920x1080.png",
+    "width": 1920,
+    "height": 1080,
+    "scope": "actual Game view",
+    "sha256": "f9b36e633f93962f484e7c341f444e442c269d65c3744e2967e1ce4034f713ea"
+  },
+  {
+    "path": "validation/native-worldbuilding-five/captures/ConstraintLayoutLab-case1-shortcut-900x650.png",
+    "width": 900,
+    "height": 650,
+    "scope": "actual Game view",
+    "sha256": "ff1f4bd0a3fc77ea890a22b20fb64f0e66a112e0ec7df05093058d49c9189847"
+  },
+  {
+    "path": "validation/native-worldbuilding-five/captures/ConstraintLayoutLab-case1-shortcut-world.png",
+    "width": 1280,
+    "height": 720,
+    "scope": "world camera only; excludes GUI",
+    "sha256": "b8725c3c1e87a5b119e1c542a93f9702595aa75f5b16ab54053290c4857e5c9e"
+  },
+  {
+    "path": "validation/native-worldbuilding-five/captures/ConstraintLayoutLab-case2-reference-1920x1080.png",
+    "width": 1920,
+    "height": 1080,
+    "scope": "actual Game view",
+    "sha256": "7b47da65bd0aa4019ab4e58c5342ed9adf73c4b8085fea0222f6efc26b7195a3"
+  },
+  {
+    "path": "validation/native-worldbuilding-five/captures/ConstraintLayoutLab-case2-reference-900x650.png",
+    "width": 900,
+    "height": 650,
+    "scope": "actual Game view",
+    "sha256": "32e861c12afc058440350d5fce58241b67f27b6c3ee533ee506a9cc53bbf37d6"
+  },
+  {
+    "path": "validation/native-worldbuilding-five/captures/ConstraintLayoutLab-case2-reference-world.png",
+    "width": 1280,
+    "height": 720,
+    "scope": "world camera only; excludes GUI",
+    "sha256": "607477c98e55b846273b6b06b70df36af4496656b2a082f1fe0c21d752215b61"
+  },
+  {
+    "path": "validation/native-worldbuilding-five/captures/ConstraintLayoutLab-case2-shortcut-1920x1080.png",
+    "width": 1920,
+    "height": 1080,
+    "scope": "actual Game view",
+    "sha256": "12ab0b5ebbdd560709b8d3483858d62802ac1529f425ec7ee30d986e329e0a28"
+  },
+  {
+    "path": "validation/native-worldbuilding-five/captures/ConstraintLayoutLab-case2-shortcut-900x650.png",
+    "width": 900,
+    "height": 650,
+    "scope": "actual Game view",
+    "sha256": "4a1231d00a37c6e5e67979bbdde2ac167ca4b0abd097e4f508c62846c95af079"
+  },
+  {
+    "path": "validation/native-worldbuilding-five/captures/ConstraintLayoutLab-case2-shortcut-world.png",
+    "width": 1280,
+    "height": 720,
+    "scope": "world camera only; excludes GUI",
+    "sha256": "39cbff54b8731a01e6f08e951cf489418e3011db2ddd4eda1f40a3b74cea7174"
+  },
+  {
+    "path": "validation/native-worldbuilding-five/captures/ConstraintLayoutLab-case3-reference-1920x1080.png",
+    "width": 1920,
+    "height": 1080,
+    "scope": "actual Game view",
+    "sha256": "82199e9490ec1b4cb14d00028745b1e6fd3b662015956193017a6b0b54ca9971"
+  },
+  {
+    "path": "validation/native-worldbuilding-five/captures/ConstraintLayoutLab-case3-reference-900x650.png",
+    "width": 900,
+    "height": 650,
+    "scope": "actual Game view",
+    "sha256": "3935deb577627d495ce2002ec076c3fca6a7d31fbcf89a1029c272f69400ee9d"
+  },
+  {
+    "path": "validation/native-worldbuilding-five/captures/ConstraintLayoutLab-case3-reference-world.png",
+    "width": 1280,
+    "height": 720,
+    "scope": "world camera only; excludes GUI",
+    "sha256": "9fc20a26d68437df71d23cf20e9e96fe001c3a7f7171eb5b7d044c13b41df7f7"
+  },
+  {
+    "path": "validation/native-worldbuilding-five/captures/ConstraintLayoutLab-case3-shortcut-1920x1080.png",
+    "width": 1920,
+    "height": 1080,
+    "scope": "actual Game view",
+    "sha256": "5848477b4290246ce2683ce5b8d4fb1197c6dc6a70c2f6cf3325e8036e09bb7b"
+  },
+  {
+    "path": "validation/native-worldbuilding-five/captures/ConstraintLayoutLab-case3-shortcut-900x650.png",
+    "width": 900,
+    "height": 650,
+    "scope": "actual Game view",
+    "sha256": "c07bddaede78ea460f2612d979727c2c9269cb4469490f599ee17a06c2e24285"
+  },
+  {
+    "path": "validation/native-worldbuilding-five/captures/ConstraintLayoutLab-case3-shortcut-world.png",
+    "width": 1280,
+    "height": 720,
+    "scope": "world camera only; excludes GUI",
+    "sha256": "3f6f425217bb0a6f277708179be41b1de1c40ce7e99ca257d558bb97d3eff747"
+  },
+  {
+    "path": "validation/native-worldbuilding-five/captures/ErosionLab-case1-reference-1920x1080.png",
+    "width": 1920,
+    "height": 1080,
+    "scope": "actual Game view",
+    "sha256": "31c8418ec93867db11980a92a53e18a8f6df540e9a4d7fe95929e4d64d38e38f"
+  },
+  {
+    "path": "validation/native-worldbuilding-five/captures/ErosionLab-case1-reference-900x650.png",
+    "width": 900,
+    "height": 650,
+    "scope": "actual Game view",
+    "sha256": "58ede401a00c82c99a90f256b3a16c1681bc573c2e77bcddbbe06d8ab0428d21"
+  },
+  {
+    "path": "validation/native-worldbuilding-five/captures/ErosionLab-case1-reference-world.png",
+    "width": 1280,
+    "height": 720,
+    "scope": "world camera only; excludes GUI",
+    "sha256": "c6a0af99064cfb1d615915662c76a629b52512d20e7d3c93a03cedd0d30bcad4"
+  },
+  {
+    "path": "validation/native-worldbuilding-five/captures/ErosionLab-case1-shortcut-1920x1080.png",
+    "width": 1920,
+    "height": 1080,
+    "scope": "actual Game view",
+    "sha256": "a739160760d444fa0e026cc0625ccb11ff69745032b1fbc43f8d1ed9eebb7107"
+  },
+  {
+    "path": "validation/native-worldbuilding-five/captures/ErosionLab-case1-shortcut-900x650.png",
+    "width": 900,
+    "height": 650,
+    "scope": "actual Game view",
+    "sha256": "21304e127af3d045484d7ec0b5202c912efec4f8852370aef2411775322e2069"
+  },
+  {
+    "path": "validation/native-worldbuilding-five/captures/ErosionLab-case1-shortcut-world.png",
+    "width": 1280,
+    "height": 720,
+    "scope": "world camera only; excludes GUI",
+    "sha256": "24df721633b08805777d78f365571dcaf8780cde59bf5f3a1115809435faa4b1"
+  },
+  {
+    "path": "validation/native-worldbuilding-five/captures/ErosionLab-case2-reference-1920x1080.png",
+    "width": 1920,
+    "height": 1080,
+    "scope": "actual Game view",
+    "sha256": "2c3a32c88bb8da36aa99d5a6eb54e62a5eb8424b6fbb91e75c265528f5fcfb0b"
+  },
+  {
+    "path": "validation/native-worldbuilding-five/captures/ErosionLab-case2-reference-900x650.png",
+    "width": 900,
+    "height": 650,
+    "scope": "actual Game view",
+    "sha256": "76468447320ec7e8301b67825d71ab0f00aaa7f108167e2be556cc3e7ee932d7"
+  },
+  {
+    "path": "validation/native-worldbuilding-five/captures/ErosionLab-case2-reference-world.png",
+    "width": 1280,
+    "height": 720,
+    "scope": "world camera only; excludes GUI",
+    "sha256": "8f422739879c03616e0ecff6ac34efd57e725d7d7445bb51dd071b6de71e42c9"
+  },
+  {
+    "path": "validation/native-worldbuilding-five/captures/ErosionLab-case2-shortcut-1920x1080.png",
+    "width": 1920,
+    "height": 1080,
+    "scope": "actual Game view",
+    "sha256": "2e08af04fca59677b1063133306555d9be51747f14899ba1a34ff73a3970f80e"
+  },
+  {
+    "path": "validation/native-worldbuilding-five/captures/ErosionLab-case2-shortcut-900x650.png",
+    "width": 900,
+    "height": 650,
+    "scope": "actual Game view",
+    "sha256": "c0cfd09f7082b104f519cf413bc33e70998669c4ff068d682f000e988a3f0f4e"
+  },
+  {
+    "path": "validation/native-worldbuilding-five/captures/ErosionLab-case2-shortcut-world.png",
+    "width": 1280,
+    "height": 720,
+    "scope": "world camera only; excludes GUI",
+    "sha256": "8f422739879c03616e0ecff6ac34efd57e725d7d7445bb51dd071b6de71e42c9"
+  },
+  {
+    "path": "validation/native-worldbuilding-five/captures/ErosionLab-case3-reference-1920x1080.png",
+    "width": 1920,
+    "height": 1080,
+    "scope": "actual Game view",
+    "sha256": "15b93d50108d8d8324cfcda398ce435b7f0d7df7624bd8bd9ef35d942e65770f"
+  },
+  {
+    "path": "validation/native-worldbuilding-five/captures/ErosionLab-case3-reference-900x650.png",
+    "width": 900,
+    "height": 650,
+    "scope": "actual Game view",
+    "sha256": "756da591e5de24f19d76cc68d40a2114994f1b3960869bd7deffd3d15891089c"
+  },
+  {
+    "path": "validation/native-worldbuilding-five/captures/ErosionLab-case3-reference-world.png",
+    "width": 1280,
+    "height": 720,
+    "scope": "world camera only; excludes GUI",
+    "sha256": "8097cda35b7a140f84e27330023a4ffccfa3dd2c5b8ecad9ce8e688629ced539"
+  },
+  {
+    "path": "validation/native-worldbuilding-five/captures/ErosionLab-case3-shortcut-1920x1080.png",
+    "width": 1920,
+    "height": 1080,
+    "scope": "actual Game view",
+    "sha256": "56890e06340e21807f1316bb75be744e770f2533609439d9c76a2b7b0bb4e94d"
+  },
+  {
+    "path": "validation/native-worldbuilding-five/captures/ErosionLab-case3-shortcut-900x650.png",
+    "width": 900,
+    "height": 650,
+    "scope": "actual Game view",
+    "sha256": "5223ed3ed2b92977e7429d964ff84cc0e507537ea5299d1cea3f02841e6ce8f1"
+  },
+  {
+    "path": "validation/native-worldbuilding-five/captures/ErosionLab-case3-shortcut-world.png",
+    "width": 1280,
+    "height": 720,
+    "scope": "world camera only; excludes GUI",
+    "sha256": "8d37177d6f6dc2e6cd29dae27278c022d4e98377097ae985bd0e80e296c860c3"
+  },
+  {
+    "path": "validation/native-worldbuilding-five/captures/ProceduralVegetationLab-case1-reference-1920x1080.png",
+    "width": 1920,
+    "height": 1080,
+    "scope": "actual Game view",
+    "sha256": "36c0d916075b84f3225f7cd2d673bf7b33c7e67d6bed3a2424ab8ce0a84efcc2"
+  },
+  {
+    "path": "validation/native-worldbuilding-five/captures/ProceduralVegetationLab-case1-reference-900x650.png",
+    "width": 900,
+    "height": 650,
+    "scope": "actual Game view",
+    "sha256": "99f4838c530e5e4a3f471f2d161a36d82065c022224a3d7b3592870c7e99a98a"
+  },
+  {
+    "path": "validation/native-worldbuilding-five/captures/ProceduralVegetationLab-case1-reference-world.png",
+    "width": 1280,
+    "height": 720,
+    "scope": "world camera only; excludes GUI",
+    "sha256": "da108575a3835ae18476bb89bd1bad92d8ac87e995571afbfd8953959af46779"
+  },
+  {
+    "path": "validation/native-worldbuilding-five/captures/ProceduralVegetationLab-case1-shortcut-1920x1080.png",
+    "width": 1920,
+    "height": 1080,
+    "scope": "actual Game view",
+    "sha256": "ba728618200d10caa2dca54fc5b243c956b4b118fa71a9ba00499714506e6fa2"
+  },
+  {
+    "path": "validation/native-worldbuilding-five/captures/ProceduralVegetationLab-case1-shortcut-900x650.png",
+    "width": 900,
+    "height": 650,
+    "scope": "actual Game view",
+    "sha256": "57ac94df6ca1c8127d20dc629cddd63c501d2244b306c2f1ea5cd245b6407970"
+  },
+  {
+    "path": "validation/native-worldbuilding-five/captures/ProceduralVegetationLab-case1-shortcut-world.png",
+    "width": 1280,
+    "height": 720,
+    "scope": "world camera only; excludes GUI",
+    "sha256": "89b7dee1080a7d34021b07e2bc62ec33414d449d4915376041b33876ef9dfa88"
+  },
+  {
+    "path": "validation/native-worldbuilding-five/captures/ProceduralVegetationLab-case2-reference-1920x1080.png",
+    "width": 1920,
+    "height": 1080,
+    "scope": "actual Game view",
+    "sha256": "8bbcb2a985e099d8f26b6cdf1f26dc318b2dc96ef592b27a7513861a662f0681"
+  },
+  {
+    "path": "validation/native-worldbuilding-five/captures/ProceduralVegetationLab-case2-reference-900x650.png",
+    "width": 900,
+    "height": 650,
+    "scope": "actual Game view",
+    "sha256": "d8874e599c1039011048f3e7054ed069e82d23852990f42d154d14b44cc13f72"
+  },
+  {
+    "path": "validation/native-worldbuilding-five/captures/ProceduralVegetationLab-case2-reference-world.png",
+    "width": 1280,
+    "height": 720,
+    "scope": "world camera only; excludes GUI",
+    "sha256": "e852b740f83c0b6634a552db84bdea1a3efadfc21af036829a488275c0777ec9"
+  },
+  {
+    "path": "validation/native-worldbuilding-five/captures/ProceduralVegetationLab-case2-shortcut-1920x1080.png",
+    "width": 1920,
+    "height": 1080,
+    "scope": "actual Game view",
+    "sha256": "b4bc72be6a5901cc129775f00feb1bc9612ad0f46ca9a0f098e4fac5dd6a0002"
+  },
+  {
+    "path": "validation/native-worldbuilding-five/captures/ProceduralVegetationLab-case2-shortcut-900x650.png",
+    "width": 900,
+    "height": 650,
+    "scope": "actual Game view",
+    "sha256": "1a4cfea746c712eb9ffe84fa4bc26abe821ec01685f22f53c012ce9f1b98bde5"
+  },
+  {
+    "path": "validation/native-worldbuilding-five/captures/ProceduralVegetationLab-case2-shortcut-world.png",
+    "width": 1280,
+    "height": 720,
+    "scope": "world camera only; excludes GUI",
+    "sha256": "3a5cd6c67933b43d3336e1ce085e880f12044a38b50713223c3f7bffdd3453ab"
+  },
+  {
+    "path": "validation/native-worldbuilding-five/captures/ProceduralVegetationLab-case3-reference-1920x1080.png",
+    "width": 1920,
+    "height": 1080,
+    "scope": "actual Game view",
+    "sha256": "0ed01cb088fe13eff8aca2d017da083ea03e35aedc9b5bfa320617ed3170422d"
+  },
+  {
+    "path": "validation/native-worldbuilding-five/captures/ProceduralVegetationLab-case3-reference-900x650.png",
+    "width": 900,
+    "height": 650,
+    "scope": "actual Game view",
+    "sha256": "57ca182cd183118a3846fbdd6aa7fc053c4487bcc665d65f038985a4adeb00c5"
+  },
+  {
+    "path": "validation/native-worldbuilding-five/captures/ProceduralVegetationLab-case3-reference-world.png",
+    "width": 1280,
+    "height": 720,
+    "scope": "world camera only; excludes GUI",
+    "sha256": "d554fe583b59fc5c937f75be625f9f1c0e6db3a6ed13c2acbc3560c922e831c0"
+  },
+  {
+    "path": "validation/native-worldbuilding-five/captures/ProceduralVegetationLab-case3-shortcut-1920x1080.png",
+    "width": 1920,
+    "height": 1080,
+    "scope": "actual Game view",
+    "sha256": "f042c2f394930c39596b0ffa7f7520075847e12680246599d20ca94bd5b57f69"
+  },
+  {
+    "path": "validation/native-worldbuilding-five/captures/ProceduralVegetationLab-case3-shortcut-900x650.png",
+    "width": 900,
+    "height": 650,
+    "scope": "actual Game view",
+    "sha256": "540fabf5ab5ea9a7f4795e211e70bf1c46a46e4fc9af70c0092a35b3cc9728b4"
+  },
+  {
+    "path": "validation/native-worldbuilding-five/captures/ProceduralVegetationLab-case3-shortcut-world.png",
+    "width": 1280,
+    "height": 720,
+    "scope": "world camera only; excludes GUI",
+    "sha256": "cd9d7d8370cf8d618577e7c424908c5b2413046d429256ccf36c8bed711bfb17"
+  },
+  {
+    "path": "validation/native-worldbuilding-five/captures/RoadNetworkLab-case1-reference-1920x1080.png",
+    "width": 1920,
+    "height": 1080,
+    "scope": "actual Game view",
+    "sha256": "37b2fcb783eeedcc55a84d18186f9879ef3e851a3d0597c7c7603744f75685c0"
+  },
+  {
+    "path": "validation/native-worldbuilding-five/captures/RoadNetworkLab-case1-reference-900x650.png",
+    "width": 900,
+    "height": 650,
+    "scope": "actual Game view",
+    "sha256": "f8351531c5de52af19dc76d3af15bbe67202008eaf53b787e093b98b1b55c199"
+  },
+  {
+    "path": "validation/native-worldbuilding-five/captures/RoadNetworkLab-case1-reference-world.png",
+    "width": 1280,
+    "height": 720,
+    "scope": "world camera only; excludes GUI",
+    "sha256": "431d0ce6146ac26547f7d778dd2ddcbe46366e54a308073495555ee9733ba5eb"
+  },
+  {
+    "path": "validation/native-worldbuilding-five/captures/RoadNetworkLab-case1-shortcut-1920x1080.png",
+    "width": 1920,
+    "height": 1080,
+    "scope": "actual Game view",
+    "sha256": "a78e0e0f4c159f8975ace7386fed8bd287d02b6113417a42f1d45e3a1cc5ad85"
+  },
+  {
+    "path": "validation/native-worldbuilding-five/captures/RoadNetworkLab-case1-shortcut-900x650.png",
+    "width": 900,
+    "height": 650,
+    "scope": "actual Game view",
+    "sha256": "b4a5c35ac50be3cbf5d6e741b47f64b1fcd7a2a5ca5eedffa0a7bfe05da06a24"
+  },
+  {
+    "path": "validation/native-worldbuilding-five/captures/RoadNetworkLab-case1-shortcut-world.png",
+    "width": 1280,
+    "height": 720,
+    "scope": "world camera only; excludes GUI",
+    "sha256": "3f033d763c09c560295a58995253c0e1ff4bd8b5e0bcfd8c5b7b937ef15d0095"
+  },
+  {
+    "path": "validation/native-worldbuilding-five/captures/RoadNetworkLab-case2-reference-1920x1080.png",
+    "width": 1920,
+    "height": 1080,
+    "scope": "actual Game view",
+    "sha256": "66b2b55ec463149bf77fa0a8ae05257dd0a9af9a68f5c23aba051bba3580ed6b"
+  },
+  {
+    "path": "validation/native-worldbuilding-five/captures/RoadNetworkLab-case2-reference-900x650.png",
+    "width": 900,
+    "height": 650,
+    "scope": "actual Game view",
+    "sha256": "c1a11b4c5de64bf1633c110a163c386a9b7ad1039ed6bc7c69e445a3ea775161"
+  },
+  {
+    "path": "validation/native-worldbuilding-five/captures/RoadNetworkLab-case2-reference-world.png",
+    "width": 1280,
+    "height": 720,
+    "scope": "world camera only; excludes GUI",
+    "sha256": "3e3f637d9c0c7c65e23ea8d062cf8a06f002f303a4fb8df01a1b8b861936ecce"
+  },
+  {
+    "path": "validation/native-worldbuilding-five/captures/RoadNetworkLab-case2-shortcut-1920x1080.png",
+    "width": 1920,
+    "height": 1080,
+    "scope": "actual Game view",
+    "sha256": "919757838f2cf1762319986060fb213c7f48186a39ed45f9f3ad209f5941fb56"
+  },
+  {
+    "path": "validation/native-worldbuilding-five/captures/RoadNetworkLab-case2-shortcut-900x650.png",
+    "width": 900,
+    "height": 650,
+    "scope": "actual Game view",
+    "sha256": "037acb5ee6fe087c02d1f50cc20912bd2150981dc1bb6dfd6f9b89b0cbba579d"
+  },
+  {
+    "path": "validation/native-worldbuilding-five/captures/RoadNetworkLab-case2-shortcut-world.png",
+    "width": 1280,
+    "height": 720,
+    "scope": "world camera only; excludes GUI",
+    "sha256": "4314f77689c348ec217cccaff7c7ca85d6af75ebd1a9abff001a922363aea0da"
+  },
+  {
+    "path": "validation/native-worldbuilding-five/captures/RoadNetworkLab-case3-reference-1920x1080.png",
+    "width": 1920,
+    "height": 1080,
+    "scope": "actual Game view",
+    "sha256": "0b7935bc7cd616ebd34ca00af718b51bb9ea7da67e4a93dfd62729c4bdba5fe3"
+  },
+  {
+    "path": "validation/native-worldbuilding-five/captures/RoadNetworkLab-case3-reference-900x650.png",
+    "width": 900,
+    "height": 650,
+    "scope": "actual Game view",
+    "sha256": "2af2041ff9d49201fa9a1a6ae5b7c3e9a04e31b62fc85a6a6b5643b3a2197795"
+  },
+  {
+    "path": "validation/native-worldbuilding-five/captures/RoadNetworkLab-case3-reference-world.png",
+    "width": 1280,
+    "height": 720,
+    "scope": "world camera only; excludes GUI",
+    "sha256": "56a974819df46b5ff345bf5dc983c49374e575c0474bd5de379b625c8562e053"
+  },
+  {
+    "path": "validation/native-worldbuilding-five/captures/RoadNetworkLab-case3-shortcut-1920x1080.png",
+    "width": 1920,
+    "height": 1080,
+    "scope": "actual Game view",
+    "sha256": "5dc824063dfd85e557d02b877c8da91fddc366198fde876f09d47356a36964a3"
+  },
+  {
+    "path": "validation/native-worldbuilding-five/captures/RoadNetworkLab-case3-shortcut-900x650.png",
+    "width": 900,
+    "height": 650,
+    "scope": "actual Game view",
+    "sha256": "e9088bbc1d5b435e66a185bb6b33ba6b4da66c0fd1dfde2d45f0a3b7f8ec6a12"
+  },
+  {
+    "path": "validation/native-worldbuilding-five/captures/RoadNetworkLab-case3-shortcut-world.png",
+    "width": 1280,
+    "height": 720,
+    "scope": "world camera only; excludes GUI",
+    "sha256": "3f033d763c09c560295a58995253c0e1ff4bd8b5e0bcfd8c5b7b937ef15d0095"
+  },
+  {
+    "path": "validation/native-worldbuilding-five/captures/TileAutotilingLab-case1-reference-1920x1080.png",
+    "width": 1920,
+    "height": 1080,
+    "scope": "actual Game view",
+    "sha256": "73f15ceb0a95c1f9f381a3b72e355adc311f1e1726443332a4acaed8227bb646"
+  },
+  {
+    "path": "validation/native-worldbuilding-five/captures/TileAutotilingLab-case1-reference-900x650.png",
+    "width": 900,
+    "height": 650,
+    "scope": "actual Game view",
+    "sha256": "149495c433903a12472dffa6f1e3da980f21b1ea8e36d5a540fa9dee77abe7ed"
+  },
+  {
+    "path": "validation/native-worldbuilding-five/captures/TileAutotilingLab-case1-reference-world.png",
+    "width": 1280,
+    "height": 720,
+    "scope": "world camera only; excludes GUI",
+    "sha256": "cf525c0a2a5a895a81398278c1bf694286db52379280d72da725c4cf243a3bde"
+  },
+  {
+    "path": "validation/native-worldbuilding-five/captures/TileAutotilingLab-case1-shortcut-1920x1080.png",
+    "width": 1920,
+    "height": 1080,
+    "scope": "actual Game view",
+    "sha256": "839fe4bc190fa439402b1dd8bc85cbbc5df4c5de7d99b7f5b05a166e58a4825f"
+  },
+  {
+    "path": "validation/native-worldbuilding-five/captures/TileAutotilingLab-case1-shortcut-900x650.png",
+    "width": 900,
+    "height": 650,
+    "scope": "actual Game view",
+    "sha256": "328a5f9fae0a70b46b6324ea1ac28e31b91be3c305e46bef4fa33a9d3fee2e01"
+  },
+  {
+    "path": "validation/native-worldbuilding-five/captures/TileAutotilingLab-case1-shortcut-world.png",
+    "width": 1280,
+    "height": 720,
+    "scope": "world camera only; excludes GUI",
+    "sha256": "a00db141b90b8837cd035ed25e95af0734e0c47b8f037872be7a3f6505813bd0"
+  },
+  {
+    "path": "validation/native-worldbuilding-five/captures/TileAutotilingLab-case2-reference-1920x1080.png",
+    "width": 1920,
+    "height": 1080,
+    "scope": "actual Game view",
+    "sha256": "5ec4d6b11e029fc0060d91fc78fd8c9c518e431389c9118d661c7377a5f8f753"
+  },
+  {
+    "path": "validation/native-worldbuilding-five/captures/TileAutotilingLab-case2-reference-900x650.png",
+    "width": 900,
+    "height": 650,
+    "scope": "actual Game view",
+    "sha256": "18b1c48e32b6f3ff8a01ad58c62a0dba14efa3164605c9782c66e24053eecfba"
+  },
+  {
+    "path": "validation/native-worldbuilding-five/captures/TileAutotilingLab-case2-reference-world.png",
+    "width": 1280,
+    "height": 720,
+    "scope": "world camera only; excludes GUI",
+    "sha256": "2bfa4871395f0ddfe44c045579e579d4a020edde4df7aeeaa79d6ddae705352e"
+  },
+  {
+    "path": "validation/native-worldbuilding-five/captures/TileAutotilingLab-case2-shortcut-1920x1080.png",
+    "width": 1920,
+    "height": 1080,
+    "scope": "actual Game view",
+    "sha256": "e6e63dd00a5bbb29a95ca363eec98841a7c3615656f08f404c580524aae1b9a7"
+  },
+  {
+    "path": "validation/native-worldbuilding-five/captures/TileAutotilingLab-case2-shortcut-900x650.png",
+    "width": 900,
+    "height": 650,
+    "scope": "actual Game view",
+    "sha256": "70e145f5ca2802661d0e721476d513e99e840c81a4c994b11e5bb41fdc5a890a"
+  },
+  {
+    "path": "validation/native-worldbuilding-five/captures/TileAutotilingLab-case2-shortcut-world.png",
+    "width": 1280,
+    "height": 720,
+    "scope": "world camera only; excludes GUI",
+    "sha256": "6d9915380f9ae54e7027b2f6e87d1f67bdf6300215c8138fe32309371ae07942"
+  },
+  {
+    "path": "validation/native-worldbuilding-five/captures/TileAutotilingLab-case3-reference-1920x1080.png",
+    "width": 1920,
+    "height": 1080,
+    "scope": "actual Game view",
+    "sha256": "bd73b3803fd7a4917a83eb1572b0d6ba53715b5e6c9f1b73ebfdcbd460158d1d"
+  },
+  {
+    "path": "validation/native-worldbuilding-five/captures/TileAutotilingLab-case3-reference-900x650.png",
+    "width": 900,
+    "height": 650,
+    "scope": "actual Game view",
+    "sha256": "32b8a28cafa202d67cd0f53d91908cf56c037c35f6259348ac37d5a89ac8a12a"
+  },
+  {
+    "path": "validation/native-worldbuilding-five/captures/TileAutotilingLab-case3-reference-world.png",
+    "width": 1280,
+    "height": 720,
+    "scope": "world camera only; excludes GUI",
+    "sha256": "5e624bea5ce50c4e834de990a35198260ed1eca597c1e28542db204baf8f9dec"
+  },
+  {
+    "path": "validation/native-worldbuilding-five/captures/TileAutotilingLab-case3-shortcut-1920x1080.png",
+    "width": 1920,
+    "height": 1080,
+    "scope": "actual Game view",
+    "sha256": "360d84a775a9855ff14f587b5b98551c2ceb1e10f823c0e6ccddf10cc346c373"
+  },
+  {
+    "path": "validation/native-worldbuilding-five/captures/TileAutotilingLab-case3-shortcut-900x650.png",
+    "width": 900,
+    "height": 650,
+    "scope": "actual Game view",
+    "sha256": "6cdf4ee3a3404f8370796519852d4668d7ca9c5c05d67a606717839b4748b5a5"
+  },
+  {
+    "path": "validation/native-worldbuilding-five/captures/TileAutotilingLab-case3-shortcut-world.png",
+    "width": 1280,
+    "height": 720,
+    "scope": "world camera only; excludes GUI",
+    "sha256": "bea297a4b44dd39fafc5977e6211190d3772967cf7a9f3b857e0e764dfba9c68"
+  }
+]
