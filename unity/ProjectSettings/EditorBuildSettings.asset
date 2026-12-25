@@ -137,4 +137,19 @@ EditorBuildSettings:
   - enabled: 1
     path: Assets/Scenes/VoronoiDelaunayLab.unity
     guid: 2c34aaef2acd4452c923975a1f400787
+  - enabled: 1
+    path: Assets/Scenes/ErosionLab.unity
+    guid: 180227c2bef20410484130598e7d7291
+  - enabled: 1
+    path: Assets/Scenes/RoadNetworkLab.unity
+    guid: 2659bf7de2bbe4a468cb1d4703c4c047
+  - enabled: 1
+    path: Assets/Scenes/ConstraintLayoutLab.unity
+    guid: e56ddbf796fbf499c91ea4e9c3880a5f
+  - enabled: 1
+    path: Assets/Scenes/ProceduralVegetationLab.unity
+    guid: 77dac27e025024d9cba569c45ed40166
+  - enabled: 1
+    path: Assets/Scenes/TileAutotilingLab.unity
+    guid: e27ea622d81cf4123b9002c8df52c29f
   m_configObjects: {}
